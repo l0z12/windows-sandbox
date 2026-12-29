@@ -1,0 +1,202 @@
+# IumSdk.dll — Pure Forwarder DLL (200 forwarded exports, 0 code functions)
+# Format: [Ordinal] ExportName -> TargetModule.TargetExport
+[  1] AcquireSRWLockExclusive -> kernelbase.AcquireSRWLockExclusive
+[  2] AcquireSRWLockShared -> kernelbase.AcquireSRWLockShared
+[  3] AssignMemoryToSocDomain -> iumbase.AssignMemoryToSocDomain
+[  4] AwaitSmc -> iumbase.AwaitSmc
+[  5] CloseHandle -> kernelbase.CloseHandle
+[  6] CloseThreadpoolIo -> kernelbase.CloseThreadpoolIo
+[  7] CloseThreadpoolTimer -> kernelbase.CloseThreadpoolTimer
+[  8] CloseThreadpoolWait -> kernelbase.CloseThreadpoolWait
+[  9] CloseThreadpoolWork -> kernelbase.CloseThreadpoolWork
+[ 10] CreateEventW -> kernelbase.CreateEventW
+[ 11] CreateSecureDevice -> iumbase.CreateSecureDevice
+[ 12] CreateSecureSection -> iumbase.CreateSecureSection
+[ 13] CreateSecureSectionSpecifyPages -> iumbase.CreateSecureSectionSpecifyPages
+[ 14] CreateSemaphoreW -> kernelbase.CreateSemaphoreW
+[ 15] CreateThread -> kernelbase.CreateThread
+[ 16] CreateThreadpoolIo -> kernelbase.CreateThreadpoolIo
+[ 17] CreateThreadpoolTimer -> kernelbase.CreateThreadpoolTimer
+[ 18] CreateThreadpoolWait -> kernelbase.CreateThreadpoolWait
+[ 19] CreateThreadpoolWork -> kernelbase.CreateThreadpoolWork
+[ 20] DebugBreak -> kernelbase.DebugBreak
+[ 21] DecryptData -> iumbase.DecryptData
+[ 22] DecryptISKBoundData -> iumbase.DecryptISKBoundData
+[ 23] DeleteCriticalSection -> kernelbase.DeleteCriticalSection
+[ 24] DmaMapMemory -> iumbase.DmaMapMemory
+[ 25] DuplicateHandle -> kernelbase.DuplicateHandle
+[ 26] EmitSmc -> iumbase.EmitSmc
+[ 27] EncryptData -> iumbase.EncryptData
+[ 28] EnterCriticalSection -> kernelbase.EnterCriticalSection
+[ 29] EventRegister -> ntdll.EtwEventRegister
+[ 30] EventSetInformation -> ntdll.EtwEventSetInformation
+[ 31] EventUnregister -> ntdll.EtwEventUnregister
+[ 32] EventWrite -> ntdll.EtwEventWrite
+[ 33] EventWriteTransfer -> ntdll.EtwEventWriteTransfer
+[ 34] ExitProcess -> kernelbase.ExitProcess
+[ 35] ExitThread -> kernelbase.ExitThread
+[ 36] FileTimeToSystemTime -> kernelbase.FileTimeToSystemTime
+[ 37] FlushSecureSectionBuffers -> iumbase.FlushSecureSectionBuffers
+[ 38] FreeLibrary -> kernelbase.FreeLibrary
+[ 39] FreeLibraryWhenCallbackReturns -> kernelbase.FreeLibraryWhenCallbackReturns
+[ 40] GetCommandLineW -> kernelbase.GetCommandLineW
+[ 41] GetCurrentProcess -> kernelbase.GetCurrentProcess
+[ 42] GetCurrentProcessId -> kernelbase.GetCurrentProcessId
+[ 43] GetCurrentThread -> kernelbase.GetCurrentThread
+[ 44] GetCurrentThreadId -> kernelbase.GetCurrentThreadId
+[ 45] GetDmaEnabler -> iumbase.GetDmaEnabler
+[ 46] GetEnvironmentStringsW -> kernelbase.GetEnvironmentStringsW
+[ 47] GetEnvironmentVariableW -> kernelbase.GetEnvironmentVariableW
+[ 48] GetExitCodeThread -> kernelbase.GetExitCodeThread
+[ 49] GetExposedSecureSection -> iumbase.GetExposedSecureSection
+[ 50] GetFipsModeFromIumKernelState -> iumbase.GetFipsModeFromIumKernelState
+[ 51] GetLastError -> kernelbase.GetLastError
+[ 52] GetLocalTime -> kernelbase.GetLocalTime
+[ 53] GetModuleHandleW -> kernelbase.GetModuleHandleW
+[ 54] GetProcAddress -> kernelbase.GetProcAddress
+[ 55] GetProcessHeap -> kernelbase.GetProcessHeap
+[ 56] GetSecureIdentityKey -> iumbase.GetSecureIdentityKey
+[ 57] GetSecureIdentitySigningKey -> iumbase.GetSecureIdentitySigningKey
+[ 58] GetSeedFromIumKernelState -> iumbase.GetSeedFromIumKernelState
+[ 59] GetSignedReport -> iumbase.GetSignedReport
+[ 60] GetStartupInfoW -> kernelbase.GetStartupInfoW
+[ 61] GetSystemFirmwareTable -> kernelbase.GetSystemFirmwareTable
+[ 62] GetSystemInfo -> kernelbase.GetSystemInfo
+[ 63] GetSystemTime -> kernelbase.GetSystemTime
+[ 64] GetSystemTimeAsFileTime -> kernelbase.GetSystemTimeAsFileTime
+[ 65] GetTaggedData -> iumbase.GetTaggedData
+[ 66] GetTaggedDataSize -> iumbase.GetTaggedDataSize
+[ 67] GetThreadId -> kernelbase.GetThreadId
+[ 68] GetThreadPriority -> kernelbase.GetThreadPriority
+[ 69] GetTickCount -> kernelbase.GetTickCount
+[ 70] GetTickCount64 -> kernelbase.GetTickCount64
+[ 71] GetTpmBindingInfo -> iumbase.GetTpmBindingInfo
+[ 72] GetTraceEnableFlags -> ntdll.EtwGetTraceEnableFlags
+[ 73] GetTraceEnableLevel -> ntdll.EtwGetTraceEnableLevel
+[ 74] GetTraceLoggerHandle -> ntdll.EtwGetTraceLoggerHandle
+[ 75] HeapAlloc -> kernelbase.HeapAlloc
+[ 76] HeapCreate -> kernelbase.HeapCreate
+[ 77] HeapDestroy -> kernelbase.HeapDestroy
+[ 78] HeapFree -> kernelbase.HeapFree
+[ 79] HeapLock -> kernelbase.HeapLock
+[ 80] HeapQueryInformation -> kernelbase.HeapQueryInformation
+[ 81] HeapReAlloc -> kernelbase.HeapReAlloc
+[ 82] HeapSetInformation -> kernelbase.HeapSetInformation
+[ 83] HeapSize -> kernelbase.HeapSize
+[ 84] HeapUnlock -> kernelbase.HeapUnlock
+[ 85] HeapValidate -> kernelbase.HeapValidate
+[ 86] InitializeCriticalSection -> kernelbase.InitializeCriticalSection
+[ 87] InitializeCriticalSectionAndSpinCount -> kernelbase.InitializeCriticalSectionAndSpinCount
+[ 88] InitializeCriticalSectionEx -> kernelbase.InitializeCriticalSectionEx
+[ 89] InitializeSListHead -> kernelbase.InitializeSListHead
+[ 90] InitializeSRWLock -> kernelbase.InitializeSRWLock
+[ 91] IsDebuggerPresent -> kernelbase.IsDebuggerPresent
+[ 92] IsProcessorFeaturePresent -> kernelbase.IsProcessorFeaturePresent
+[ 93] IsSecureProcess -> iumbase.IsSecureProcess
+[ 94] LeaveCriticalSection -> kernelbase.LeaveCriticalSection
+[ 95] LeaveCriticalSectionWhenCallbackReturns -> kernelbase.LeaveCriticalSectionWhenCallbackReturns
+[ 96] LoadLibraryExW -> kernelbase.LoadLibraryExW
+[ 97] MapSecureIo -> iumbase.MapSecureIo
+[ 98] MapViewOfFile -> kernelbase.MapViewOfFile
+[ 99] NdrClientCall3 -> rpcrt4.NdrClientCall3
+[100] NdrServerCall2 -> rpcrt4.NdrServerCall2
+[101] NdrServerCallAll -> rpcrt4.NdrServerCallAll
+[102] NtAlertThreadByThreadId -> ntdll.NtAlertThreadByThreadId
+[103] NtOpenProcessToken -> ntdll.NtOpenProcessToken
+[104] NtOpenThreadToken -> ntdll.NtOpenThreadToken
+[105] NtQueryInformationProcess -> ntdll.NtQueryInformationProcess
+[106] NtQueryInformationThread -> ntdll.NtQueryInformationThread
+[107] NtQueryInformationToken -> ntdll.NtQueryInformationToken
+[108] NtSetInformationProcess -> ntdll.NtSetInformationProcess
+[109] NtSetInformationThread -> ntdll.NtSetInformationThread
+[110] NtTraceControl -> ntdll.NtTraceControl
+[111] NtTraceEvent -> ntdll.NtTraceEvent
+[112] NtWaitForAlertByThreadId -> ntdll.NtWaitForAlertByThreadId
+[113] OpenCurrentExtension -> iumbase.OpenCurrentExtension
+[114] OpenEventW -> kernelbase.OpenEventW
+[115] OpenSecureSection -> iumbase.OpenSecureSection
+[116] OutputDebugStringW -> kernelbase.OutputDebugStringW
+[117] PostMailbox -> iumbase.PostMailbox
+[118] ProtectSecureIo -> iumbase.ProtectSecureIo
+[119] QueryPerformanceCounter -> kernelbase.QueryPerformanceCounter
+[120] QueryPerformanceFrequency -> kernelbase.QueryPerformanceFrequency
+[121] QuerySecureDeviceInformation -> iumbase.QuerySecureDeviceInformation
+[122] QueryThreadCycleTime -> kernelbase.QueryThreadCycleTime
+[123] RaiseException -> kernelbase.RaiseException
+[124] RaiseFailFastException -> kernelbase.RaiseFailFastException
+[125] RegisterTraceGuidsW -> ntdll.EtwRegisterTraceGuidsW
+[126] ReleaseSRWLockExclusive -> kernelbase.ReleaseSRWLockExclusive
+[127] ReleaseSRWLockShared -> kernelbase.ReleaseSRWLockShared
+[128] ReleaseSemaphore -> kernelbase.ReleaseSemaphore
+[129] ReleaseSemaphoreWhenCallbackReturns -> kernelbase.ReleaseSemaphoreWhenCallbackReturns
+[130] ResetEvent -> kernelbase.ResetEvent
+[131] RpcExceptionFilter -> rpcrt4.RpcExceptionFilter
+[132] RpcMgmtStopServerListening -> rpcrt4.RpcMgmtStopServerListening
+[133] RpcMgmtWaitServerListen -> rpcrt4.RpcMgmtWaitServerListen
+[134] RpcServerInqCallAttributesW -> rpcrt4.RpcServerInqCallAttributesW
+[135] RpcServerListen -> rpcrt4.RpcServerListen
+[136] RpcServerRegisterIf -> rpcrt4.RpcServerRegisterIf
+[137] RpcServerUnregisterIf -> rpcrt4.RpcServerUnregisterIf
+[138] RpcServerUseProtseqEpW -> rpcrt4.RpcServerUseProtseqEpW
+[139] RtlAvlInsertNodeEx -> ntdll.RtlAvlInsertNodeEx
+[140] RtlAvlRemoveNode -> ntdll.RtlAvlRemoveNode
+[141] RtlCaptureContext -> ntdll.RtlCaptureContext
+[142] RtlEqualUnicodeString -> ntdll.RtlEqualUnicodeString
+[143] RtlGUIDFromString -> ntdll.RtlGUIDFromString
+[144] RtlImageNtHeader -> ntdll.RtlImageNtHeader
+[145] RtlInitUnicodeString -> ntdll.RtlInitUnicodeString
+[146] RtlInterlockedPushListSList -> ntdll.RtlInterlockedPushListSList
+[147] RtlLookupFunctionEntry -> ntdll.RtlLookupFunctionEntry
+[148] RtlNtStatusToDosError -> ntdll.RtlNtStatusToDosError
+[149] RtlRandom -> ntdll.RtlRandom
+[150] RtlRandomEx -> ntdll.RtlRandomEx
+[151] RtlTimeToTimeFields -> ntdll.RtlTimeToTimeFields
+[152] RtlVirtualUnwind -> ntdll.RtlVirtualUnwind
+[153] SecureProcessUsesAttestedKeys -> iumbase.SecureProcessUsesAttestedKeys
+[154] SecureStorageGet -> iumbase.SecureStorageGet
+[155] SecureStoragePut -> iumbase.SecureStoragePut
+[156] SetDmaTargetProperties -> iumbase.SetDmaTargetProperties
+[157] SetEnvironmentVariableW -> kernelbase.SetEnvironmentVariableW
+[158] SetEvent -> kernelbase.SetEvent
+[159] SetEventWhenCallbackReturns -> kernelbase.SetEventWhenCallbackReturns
+[160] SetLastError -> kernelbase.SetLastError
+[161] SetPolicyExtension -> iumbase.SetPolicyExtension
+[162] SetThreadpoolTimer -> kernelbase.SetThreadpoolTimer
+[163] SetThreadpoolTimerEx -> kernelbase.SetThreadpoolTimerEx
+[164] SetThreadpoolWait -> kernelbase.SetThreadpoolWait
+[165] SetUnhandledExceptionFilter -> kernelbase.SetUnhandledExceptionFilter
+[166] Sleep -> kernelbase.Sleep
+[167] StartThreadpoolIo -> kernelbase.StartThreadpoolIo
+[168] SystemTimeToFileTime -> kernelbase.SystemTimeToFileTime
+[169] TerminateProcess -> kernelbase.TerminateProcess
+[170] TerminateThread -> kernelbase.TerminateThread
+[171] TlsAlloc -> kernelbase.TlsAlloc
+[172] TlsFree -> kernelbase.TlsFree
+[173] TlsGetValue -> kernelbase.TlsGetValue
+[174] TlsSetValue -> kernelbase.TlsSetValue
+[175] TraceMessage -> ntdll.EtwTraceMessage
+[176] TraceMessageVa -> ntdll.EtwTraceMessageVa
+[177] TryAcquireSRWLockExclusive -> kernelbase.TryAcquireSRWLockExclusive
+[178] TryAcquireSRWLockShared -> kernelbase.TryAcquireSRWLockShared
+[179] UnhandledExceptionFilter -> kernelbase.UnhandledExceptionFilter
+[180] UnmapSecureIo -> iumbase.UnmapSecureIo
+[181] UnmapViewOfFile -> kernelbase.UnmapViewOfFile
+[182] UnregisterTraceGuids -> ntdll.EtwUnregisterTraceGuids
+[183] UpdateSecureDeviceState -> iumbase.UpdateSecureDeviceState
+[184] UuidCreate -> rpcrt4.UuidCreate
+[185] VbsVmSysCall -> iumbase.VbsVmSysCall
+[186] VerifyEnclaveAttestationReport -> iumbase.VerifyEnclaveAttestationReport
+[187] VirtualAlloc -> kernelbase.VirtualAlloc
+[188] VirtualFree -> kernelbase.VirtualFree
+[189] VirtualProtect -> kernelbase.VirtualProtect
+[190] VirtualQuery -> kernelbase.VirtualQuery
+[191] WaitForMultipleObjects -> kernelbase.WaitForMultipleObjects
+[192] WaitForSingleObject -> kernelbase.WaitForSingleObject
+[193] WaitForSingleObjectEx -> kernelbase.WaitForSingleObjectEx
+[194] WaitForThreadpoolIoCallbacks -> kernelbase.WaitForThreadpoolIoCallbacks
+[195] WaitForThreadpoolTimerCallbacks -> kernelbase.WaitForThreadpoolTimerCallbacks
+[196] WaitForThreadpoolWaitCallbacks -> kernelbase.WaitForThreadpoolWaitCallbacks
+[197] WaitForThreadpoolWorkCallbacks -> kernelbase.WaitForThreadpoolWorkCallbacks
+[198] WideCharToMultiByte -> kernelbase.WideCharToMultiByte
+[199] vDbgPrintEx -> ntdll.vDbgPrintEx
+[200] vDbgPrintExWithPrefix -> ntdll.vDbgPrintExWithPrefix

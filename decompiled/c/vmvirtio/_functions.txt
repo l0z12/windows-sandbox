@@ -1,0 +1,635 @@
+0x180001008 ??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456@Z
+0x1800012c0 ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z
+0x1800015c0 _tlgEnableCallback
+0x18000163c _tlgWriteTransfer_EventWriteTransfer
+0x180001700 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x180001720 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x1800017c0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180001800 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180001840 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x1800018a0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x1800018c0 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x180001930 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180001950 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x180001970 initialize_legacy_wide_specifiers
+0x180001994 __local_stdio_printf_options
+0x1800019a4 __local_stdio_scanf_options
+0x1800019c0 initialize_msvcrt_compatibility
+0x1800019f0 dllmain_crt_dispatch
+0x180001a48 dllmain_crt_process_attach
+0x180001b60 dllmain_crt_process_detach
+0x180001be8 dllmain_dispatch
+0x180001d20 _DllMainCRTStartup
+0x180001d70 __dyn_tls_init
+0x180001de4 ??3@YAXPEAX@Z
+0x180001e00 __security_check_cookie
+0x180001e24 __scrt_acquire_startup_lock
+0x180001e64 __scrt_dllmain_after_initialize_c
+0x180001ea0 __scrt_dllmain_before_initialize_c
+0x180001ebc __scrt_dllmain_crt_thread_attach
+0x180001eec __scrt_dllmain_crt_thread_detach
+0x180001f08 __scrt_dllmain_exception_filter
+0x180001f70 __scrt_dllmain_uninitialize_c
+0x180001fa8 __scrt_dllmain_uninitialize_critical
+0x180001fc4 __scrt_initialize_crt
+0x180002004 __scrt_initialize_onexit_tables
+0x180002098 __scrt_is_nonwritable_in_current_image
+0x180002138 __scrt_release_startup_lock
+0x180002164 __scrt_uninitialize_crt
+0x180002194 _onexit
+0x1800021d4 atexit
+0x1800021f4 ??3@YAXPEAX_K@Z
+0x180002200 ??_Gtype_info@@UEAAPEAXI@Z
+0x18000222c __security_init_cookie
+0x1800022e4 ?__scrt_initialize_type_info@@YAXXZ
+0x1800022f8 ?__scrt_uninitialize_type_info@@YAXXZ
+0x18000230c __scrt_initialize_default_local_stdio_options
+0x180002330 __scrt_get_dyn_tls_init_callback
+0x180002340 __crt_debugger_hook
+0x180002350 __scrt_fastfail
+0x1800024b8 _RTC_Initialize
+0x1800024fc _RTC_Terminate
+0x180002548 __raise_securityfailure
+0x180002590 __report_gsfailure
+0x180002668 capture_previous_context
+0x1800026f4 __isa_available_init
+0x1800028a8 _get_startup_argv_mode
+0x1800028b4 __scrt_is_ucrt_dll_in_use
+0x1800028d0 _guard_check_icall_nop
+0x1800028e6 _initterm_0
+0x1800028f2 _initterm_e_0
+0x1800028fe __CxxFrameHandler4_0
+0x18000290a __C_specific_handler_0
+0x180002916 __std_terminate_0
+0x180002922 _o___std_exception_copy_0
+0x18000292e _o___std_exception_destroy_0
+0x18000293a __std_type_info_destroy_list
+0x180002946 _o___stdio_common_vsnprintf_s_0
+0x180002952 _o___stdio_common_vswprintf_0
+0x18000295e _o__callnewh_0
+0x18000296a _o__cexit_0
+0x180002976 _o__configure_narrow_argv_0
+0x180002982 _crt_atexit
+0x18000298e _execute_onexit_table
+0x18000299a _initialize_narrow_environment
+0x1800029a6 _initialize_onexit_table
+0x1800029b2 _invalid_parameter_noinfo
+0x1800029c0 _purecall
+0x1800029cc _o__register_onexit_function_0
+0x1800029d8 _o__seh_filter_dll_0
+0x1800029e4 free
+0x1800029f0 _o_malloc_0
+0x1800029fc _o_terminate_0
+0x180002a08 __CxxFrameHandler3_0
+0x180002a14 __current_exception_0
+0x180002a20 __current_exception_context_0
+0x180002a2c memset_0
+0x180002a38 _vsnwprintf
+0x180002aa0 _vsnprintf_s
+0x180002b10 ??2@YAPEAX_K@Z
+0x180002b54 ??_M@YAXPEAX_K1P6AX0@Z@Z
+0x180002bc4 ?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z
+0x180002c2c ?__scrt_throw_std_bad_alloc@@YAXXZ
+0x180002c52 _CxxThrowException_0
+0x180002c60 __scrt_stub_for_acrt_uninitialize_critical
+0x180002c6c __scrt_stub_for_is_c_termination_complete
+0x180002c80 ?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z
+0x180002cb0 ?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z
+0x180002ce0 ?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x180002d60 ?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x180002e00 ?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z
+0x180002e0c ??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180002e18 ??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180002e60 ??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180002e98 ??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z
+0x180002f1c ??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z
+0x180002fe0 ??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z
+0x180003034 ??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z
+0x180003098 ??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z
+0x1800030fc ??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003390 ??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003638 ??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003754 ??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z
+0x1800037dc ??$verify_hresult@J@wil@@YAJJ@Z
+0x1800037e8 ??0ResultException@wil@@QEAA@AEBUFailureInfo@1@@Z
+0x18000383c ??0ResultException@wil@@QEAA@AEBV01@@Z
+0x180003950 ??0UsageIndexes@details_abi@wil@@QEAA@XZ
+0x180003a10 ??0exception@std@@QEAA@AEBV01@@Z
+0x180003a4c ??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ
+0x180003ac8 ??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ
+0x180003b4c ??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ
+0x180003b74 ??1EnabledStateManager@details@wil@@QEAA@XZ
+0x180003cc0 ??1FeatureStateData@details_abi@wil@@QEAA@XZ
+0x180003d3c ??1FeatureStateManager@details@wil@@QEAA@XZ
+0x180003f1c ??1RawUsageIndex@details_abi@wil@@QEAA@XZ
+0x180003f60 ??1ResultException@wil@@UEAA@XZ
+0x180003fe8 ??1SemaphoreValue@details_abi@wil@@QEAA@XZ
+0x180004050 ??1StoredFailureInfo@wil@@QEAA@XZ
+0x1800040c0 ??1ThreadLocalData@details_abi@wil@@QEAA@XZ
+0x180004174 ??1UsageIndexes@details_abi@wil@@QEAA@XZ
+0x180004230 ??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z
+0x1800042a0 ??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z
+0x1800042e0 ??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z
+0x180004320 ??_GResultException@wil@@UEAAPEAXI@Z
+0x180004360 ??_Glength_error@std@@UEAAPEAXI@Z
+0x1800043ac ?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x1800047a0 ?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x180004ba8 ?CreateFromPointer@SemaphoreValue@details_abi@wil@@QEAAJPEBGPEAX@Z
+0x180004d70 ?DebugBreak@details@wil@@YAXXZ
+0x180004d84 ?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ
+0x180004e64 ?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ
+0x180004f38 ?EnsureTimerUnderLock@FeatureStateManager@details@wil@@AEAAXXZ
+0x180005004 ?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180005034 ?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z
+0x1800052c0 ?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z
+0x180005340 ?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z
+0x180005370 ?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z
+0x1800054f0 ?GetCurrentModuleName@details@wil@@YAPEBDXZ
+0x180005534 ?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z
+0x1800057fc ?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z
+0x180005868 ?GetLastErrorFailHr@details@wil@@YAJXZ
+0x1800058c4 ?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z
+0x1800059bc ?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z
+0x180005a88 ?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z
+0x180005c2c ?HrToNtStatus@details@wil@@YAJJ@Z
+0x180005dfc ?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z
+0x180005ed8 ?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z
+0x18000601c ?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z
+0x180006334 ?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ
+0x1800063d0 ?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z
+0x1800064d0 ?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z
+0x18000660c ?NtStatusToHr@details@wil@@YAJJ@Z
+0x180006668 ?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z
+0x18000677c ?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ
+0x180006810 ?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z
+0x1800068d0 ?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ
+0x1800069a0 ?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ
+0x180006a48 ?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z
+0x180006b94 ?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z
+0x180006cdc ?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z
+0x180006d28 ?Record@UsageIndexes@details_abi@wil@@QEAAXXZ
+0x180006e38 ?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z
+0x18000700c ?RecordException@details@wil@@YAHJ@Z
+0x180007030 ?RecordFailFast@details@wil@@YAHJ@Z
+0x180007044 ?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z
+0x180007180 ?RecordLog@details@wil@@YAHJ@Z
+0x1800071a0 ?RecordReturn@details@wil@@YAHJ@Z
+0x1800071c0 ?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z
+0x1800071f4 ?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z
+0x180007248 ?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z
+0x1800072a0 ?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ
+0x180007364 ?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z
+0x1800074e0 ?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z
+0x1800078f8 ?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z
+0x180007cb0 ?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x180007e40 ?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x180007fe0 ?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z
+0x1800080e0 ?Rethrow@details@wil@@YAXXZ
+0x1800080f4 ?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x180008114 ?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x180008140 ?RtlDllShutdownInProgress@details@wil@@YAEXZ
+0x1800081c0 ?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z
+0x180008240 ?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z
+0x180008454 ?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z
+0x18000857c ?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z
+0x180008aac ?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z
+0x180008ba0 ?StringCchCatW@@YAJPEAG_KPEBG@Z
+0x180008c48 ?StringCchPrintfW@@YAJPEAG_KPEBGZZ
+0x180008cd8 ?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z
+0x180008d80 ?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x180008e78 ?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z
+0x180008f8c ?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x180009024 ?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z
+0x180009108 ?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z
+0x180009130 ?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x18000915c ?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z
+0x180009444 ?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z
+0x1800094b8 ?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z
+0x180009550 ?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z
+0x1800095c0 ?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z
+0x180009710 ?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x180009750 ?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z
+0x1800097a8 ?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z
+0x180009810 ?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x18000987c ?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x18000992c ?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x180009958 ?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z
+0x180009a64 ?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ
+0x180009a6b nullsub_1
+0x180009a74 ?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180009a90 ?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180009ac0 ?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z
+0x180009ae4 ?create@shared_buffer@details@wil@@QEAA_N_K@Z
+0x180009be0 ?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ
+0x180009bec ?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z
+0x180009c90 ?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z
+0x180009d80 ?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z
+0x180009e18 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x180009ea0 ?what@ResultException@wil@@UEBAPEBDXZ
+0x180009fb0 ?what@exception@std@@UEBAPEBDXZ
+0x180009fcc ?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z
+0x18000a1c0 memcpy_s
+0x18000a25c wil_QueryFeatureState
+0x18000a3d0 wil_StagingConfig_LogStagedFeatureUsage
+0x18000a474 wil_details_NtQueryWnfStateData
+0x18000a51c wil_details_NtUpdateWnfStateData
+0x18000a5e0 ?<lambda_invoker_cdecl>@<lambda_ddd5221c12c5210e730b75a411f98255>@@CA@XZ
+0x18000a658 ??1?$vector@U?$pair@_K_K@std@@V?$allocator@U?$pair@_K_K@std@@@2@@std@@QEAA@XZ
+0x18000a6c4 ??1Completer@?$static_lazy@VVmVirtioTracingProvider@@@details@wil@@QEAA@XZ
+0x18000a7d0 ??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z
+0x18000a840 ??_EVmVirtioTracingProvider@@UEAAPEAXI@Z
+0x18000a8b0 ?FallbackTelemetryCallback@VmVirtioTracingProvider@@SAX_NAEBUFailureInfo@wil@@@Z
+0x18000a8ec ?Instance@VmVirtioTracingProvider@@KAPEAV1@XZ
+0x18000a9c0 ?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z
+0x18000aa00 ?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z
+0x18000aa3c ?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z
+0x18000ab9c ?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z
+0x18000ad04 ?deallocate@?$allocator@UVirtioMsixTableEntry@VirtioSaveState@@@std@@QEAAXQEAUVirtioMsixTableEntry@VirtioSaveState@@_K@Z
+0x18000ad54 ?terminate@details@gsl@@YAXXZ
+0x18000ad6c DllMain
+0x18000ae10 VirtioCompleteWorkCallbackAsync
+0x18000aeb0 VirtioCreateInstance
+0x18000b0d0 VirtioDeleteInstance
+0x18000b110 VirtioDisableQueues
+0x18000b120 VirtioEnableQueues
+0x18000b170 VirtioGetDriverFeatures
+0x18000b180 VirtioGetPciPnpId
+0x18000b1c0 VirtioMemoryStreamAdvance
+0x18000b1d0 VirtioMemoryStreamGetCurrentReadSpanLength
+0x18000b1f0 VirtioMemoryStreamGetCurrentWriteSpanLength
+0x18000b210 VirtioMemoryStreamGetNextReadBuffer
+0x18000b2a0 VirtioMemoryStreamGetNextWriteBuffer
+0x18000b330 VirtioMemoryStreamRead
+0x18000b3f0 VirtioMemoryStreamWrite
+0x18000b4b0 VirtioPauseQueues
+0x18000b510 VirtioReadConfigSpace
+0x18000b5d0 VirtioReadInterceptedBar
+0x18000b620 VirtioRestoreQueues
+0x18000b6a0 VirtioResumeQueues
+0x18000b740 VirtioSaveQueues
+0x18000b780 VirtioWriteConfigSpace
+0x18000b900 VirtioWriteInterceptedBar
+0x18000b948 ?TraceInfoMessage@VmVirtioTracingProvider@@SAXPEBDZZ
+0x18000ba30 ?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x18000ba90 ?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z
+0x18000baf0 ??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x18000bb28 ??$ReportFailure_Hr@$0A@@details@wil@@YAXPEAXIPEBD110J@Z
+0x18000bb8c ??$ReportFailure_HrMsg@$0A@@details@wil@@YAXPEAXIPEBD110J1PEAD@Z
+0x18000bc04 ??$ReportFailure_Msg@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z
+0x18000bc74 ??$ReportFailure_NoReturn@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x18000bf54 wil::ResultFromException<<lambda_f957b65a9da2a8ec7a49c84f48501b65> >
+0x18000bf88 ??$_Destroy_range@V?$allocator@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@@std@@YAXPEAUMemoryMappedRange@VmVirtioMemoryStream@@QEAU12@AEAV?$allocator@UMemoryMappedRange@VmVirtioMemoryStream@@@0@@Z
+0x18000bfd0 ??$_Emplace_reallocate@AEAPEAXAEA_KAEA_N@?$vector@UMemoryBlockDescription@VmVirtioMemoryStream@@V?$allocator@UMemoryBlockDescription@VmVirtioMemoryStream@@@std@@@std@@AEAAPEAUMemoryBlockDescription@VmVirtioMemoryStream@@QEAU23@AEAPEAXAEA_KAEA_N@Z
+0x18000c228 ??$_Emplace_reallocate@AEA_KAEA_KAEA_N@?$vector@UMemoryMappedRange@VmVirtioMemoryStream@@V?$allocator@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@@std@@AEAAPEAUMemoryMappedRange@VmVirtioMemoryStream@@QEAU23@AEA_K1AEA_N@Z
+0x18000c4d0 ??$_Emplace_reallocate@AEBUMemoryMappedRange@VmVirtioMemoryStream@@@?$vector@UMemoryMappedRange@VmVirtioMemoryStream@@V?$allocator@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@@std@@AEAAPEAUMemoryMappedRange@VmVirtioMemoryStream@@QEAU23@AEBU23@@Z
+0x18000c79c ??$_Emplace_reallocate@V?$span@W4byte@gsl@@$0?0@gsl@@@?$vector@V?$span@W4byte@gsl@@$0?0@gsl@@V?$allocator@V?$span@W4byte@gsl@@$0?0@gsl@@@std@@@std@@AEAAPEAV?$span@W4byte@gsl@@$0?0@gsl@@QEAV23@$$QEAV23@@Z
+0x18000c958 ??0bad_alloc@std@@QEAA@AEBV01@@Z
+0x18000c99c ??0bad_array_new_length@std@@QEAA@AEBV01@@Z
+0x18000c9e0 ??0bad_array_new_length@std@@QEAA@XZ
+0x18000ca08 ??1?$com_ptr_t@UIUnknown@@Uerr_exception_policy@wil@@@wil@@QEAA@XZ
+0x18000ca30 ??1?$vector@UMemoryBlockDescription@VmVirtioMemoryStream@@V?$allocator@UMemoryBlockDescription@VmVirtioMemoryStream@@@std@@@std@@QEAA@XZ
+0x18000cab0 ??1?$vector@UMemoryMappedRange@VmVirtioMemoryStream@@V?$allocator@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@@std@@QEAA@XZ
+0x18000cb6c ??1VirtioAvailableQueue@@QEAA@XZ
+0x18000cb94 ??1bad_function_call@std@@UEAA@XZ
+0x18000cbb0 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_3106027833@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18000cd80 ?GetCurrentSpan@VmVirtioMemoryStream@@AEBA_K_KPEAV?$vector@V?$span@W4byte@gsl@@$0?0@gsl@@V?$allocator@V?$span@W4byte@gsl@@$0?0@gsl@@@std@@@std@@_N@Z
+0x18000cec0 ?GetNextBuffer@VmVirtioMemoryStream@@AEAAJ_NPEAV?$span@W4byte@gsl@@$0?0@gsl@@@Z
+0x18000cfac ?MapGuestMemory@VmVirtioMemoryStream@@QEAAJAEAV?$com_ptr_t@UIVmFiovGuestMemoryAccess@@Uerr_returncode_policy@wil@@@wil@@@Z
+0x18000d424 ?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z
+0x18000d4c8 ?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z
+0x18000d63c ?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_3106027833@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z
+0x18000d734 ?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z
+0x18000d908 ?ResultFromCaughtException@wil@@YAJXZ
+0x18000d970 wil::details::functor_wrapper_void<<lambda_f957b65a9da2a8ec7a49c84f48501b65> >::Run
+0x18000da9c ?Throw_HrIfFalseMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ
+0x18000db00 ?Throw_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ
+0x18000db68 ?_Change_array@?$vector@UMemoryMappedRange@VmVirtioMemoryStream@@V?$allocator@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@@std@@AEAAXQEAUMemoryMappedRange@VmVirtioMemoryStream@@_K1@Z
+0x18000dc54 ?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18000dc80 ?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18000dca0 ?_Throw_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBD0J1PEAD@Z
+0x18000dcdc ?__scrt_throw_std_bad_array_new_length@@YAXXZ
+0x18000dd04 ?_Xlength@?$vector@VVirtioQueue@@V?$allocator@VVirtioQueue@@@std@@@std@@CAXXZ
+0x18000dd1c ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_3106027833@@@details@wil@@QEAA_NXZ
+0x18000dd7c ?deallocate@?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@QEAAXQEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@2@_K@Z
+0x18000ddcc ?deallocate@?$allocator@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@QEAAXQEAUMemoryMappedRange@VmVirtioMemoryStream@@_K@Z
+0x18000de1c ?insert@?$vector@UMemoryMappedRange@VmVirtioMemoryStream@@V?$allocator@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UMemoryMappedRange@VmVirtioMemoryStream@@@std@@@std@@@2@AEBUMemoryMappedRange@VmVirtioMemoryStream@@@Z
+0x18000dfb0 wil_details_FeatureReporting_RecordUsageInCache
+0x18000e298 ??$FormatString@$0CA@@Details@Marshal@@YAXAEAY0CA@GPEBGZZ
+0x18000e2fc ??$FromJson@UVirtioState@VirtioSaveState@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@AEAVJsonParser@0@PEAUVirtioState@VirtioSaveState@@W4UnmarshalFlags@0@@Z
+0x18000e4ac ??$FromJsonGeneric@E$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAEAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x18000e4fc ??$FromJsonGeneric@G$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAGAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x18000e54c ??$FromJsonGeneric@I$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAIAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x18000e598 ??$FromJsonGeneric@_K$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEA_KAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x18000e5c0 ??$FromJsonGeneric@_N$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEA_NAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x18000e61c ??$FromJsonValue@UVirtioMsixTableEntry@VirtioSaveState@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUVirtioMsixTableEntry@VirtioSaveState@@AEBVUnmarshalContext@0@@Z
+0x18000e694 ??$FromJsonValue@UVirtioQueue@VirtioSaveState@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUVirtioQueue@VirtioSaveState@@AEBVUnmarshalContext@0@@Z
+0x18000e710 ??$FromJsonVoid@E$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000e720 ??$FromJsonVoid@G$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000e730 ??$FromJsonVoid@I$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000e740 ??$FromJsonVoid@UVirtioMsix@VirtioSaveState@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000e7c0 ??$FromJsonVoid@UVirtioMsixTableEntry@VirtioSaveState@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000e7d0 ??$FromJsonVoid@UVirtioQueue@VirtioSaveState@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000e7e0 ??$FromJsonVoid@V?$vector@UVirtioMsixTableEntry@VirtioSaveState@@V?$allocator@UVirtioMsixTableEntry@VirtioSaveState@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000e930 ??$FromJsonVoid@V?$vector@UVirtioQueue@VirtioSaveState@@V?$allocator@UVirtioQueue@VirtioSaveState@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000eac0 ??$FromJsonVoid@_K$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000ead0 ??$FromJsonVoid@_N$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x18000eae0 ??$IsDefaultVoid@E@Details@Marshal@@YA_NPEBX_K@Z
+0x18000eaf0 ??$IsDefaultVoid@G@Details@Marshal@@YA_NPEBX_K@Z
+0x18000eb00 ??$IsDefaultVoid@I@Details@Marshal@@YA_NPEBX_K@Z
+0x18000eb10 ??$IsDefaultVoid@UVirtioMsix@VirtioSaveState@@@Details@Marshal@@YA_NPEBX_K@Z
+0x18000eb30 ??$IsDefaultVoid@V?$vector@UVirtioMsixTableEntry@VirtioSaveState@@V?$allocator@UVirtioMsixTableEntry@VirtioSaveState@@@std@@@std@@@Details@Marshal@@YA_NPEBX_K@Z
+0x18000eb60 ??$IsDefaultVoid@_K@Details@Marshal@@YA_NPEBX_K@Z
+0x18000eb70 ??$IsDefaultVoid@_N@Details@Marshal@@YA_NPEBX_K@Z
+0x18000eb84 wil::ResultFromException<<lambda_1368c653510c5e5f52411c9fab678b09> >
+0x18000ebb8 wil::ResultFromException<<lambda_326f9e597443c8a9c0a3a31b01bfcd60> >
+0x18000ebec wil::ResultFromException<<lambda_6cfde3cff294484be64fb68790685407> >
+0x18000ec20 wil::ResultFromException<<lambda_b036489492977139d8f8a43fbc35e68e> >
+0x18000ec54 wil::ResultFromException<<lambda_dc779a0e66936303001ab47de18cd54e> >
+0x18000ecb0 wil::ResultFromException<<lambda_e49bac1eb0b81e990a3072fad798e0a2> >
+0x18000ece4 wil::ResultFromException<<lambda_fbce40b8f5bff88613e6784ec0bf8285> >
+0x18000ed20 ??$SetDefaultVoid@E@Details@Marshal@@YAXPEAX_K@Z
+0x18000ed30 ??$SetDefaultVoid@G@Details@Marshal@@YAXPEAX_K@Z
+0x18000ed40 ??$SetDefaultVoid@I@Details@Marshal@@YAXPEAX_K@Z
+0x18000ed50 ??$SetDefaultVoid@UVirtioMsix@VirtioSaveState@@@Details@Marshal@@YAXPEAX_K@Z
+0x18000edd0 ??$SetDefaultVoid@V?$vector@UVirtioMsixTableEntry@VirtioSaveState@@V?$allocator@UVirtioMsixTableEntry@VirtioSaveState@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x18000ee70 ??$SetDefaultVoid@V?$vector@UVirtioQueue@VirtioSaveState@@V?$allocator@UVirtioQueue@VirtioSaveState@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x18000ef30 ??$SetDefaultVoid@_K@Details@Marshal@@YAXPEAX_K@Z
+0x18000ef40 ??$SetDefaultVoid@_N@Details@Marshal@@YAXPEAX_K@Z
+0x18000ef50 ??$ToJsonVoid@E$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000ef80 ??$ToJsonVoid@G$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000efb0 ??$ToJsonVoid@I$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000efe0 ??$ToJsonVoid@UVirtioMsix@VirtioSaveState@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000f070 ??$ToJsonVoid@UVirtioMsixTableEntry@VirtioSaveState@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000f100 ??$ToJsonVoid@UVirtioQueue@VirtioSaveState@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000f190 ??$ToJsonVoid@V?$vector@UVirtioMsixTableEntry@VirtioSaveState@@V?$allocator@UVirtioMsixTableEntry@VirtioSaveState@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000f1d0 ??$ToJsonVoid@V?$vector@UVirtioQueue@VirtioSaveState@@V?$allocator@UVirtioQueue@VirtioSaveState@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000f220 ??$ToJsonVoid@_K$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000f250 ??$ToJsonVoid@_N$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x18000f284 ??$WriteJson@_K@Details@Marshal@@YAXAEAVJsonWriter@1@AEB_K@Z
+0x18000f2d8 ??$_Allocate_for_capacity@$0A@@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@CAPEAGAEAV?$allocator@G@1@AEA_K@Z
+0x18000f358 ??$_Construct@$00PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z
+0x18000f418 ??$_Destroy_range@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@@std@@YAXPEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@0@QEAU10@AEAV?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@0@@Z
+0x18000f450 ??$_Destroy_range@V?$allocator@VVirtioQueue@@@std@@@std@@YAXPEAVVirtioQueue@@QEAV1@AEAV?$allocator@VVirtioQueue@@@0@@Z
+0x18000f48c ??$_Emplace_reallocate@$$V@?$vector@UVirtioMsixTableEntry@VirtioSaveState@@V?$allocator@UVirtioMsixTableEntry@VirtioSaveState@@@std@@@std@@AEAAPEAUVirtioMsixTableEntry@VirtioSaveState@@QEAU23@@Z
+0x18000f5f0 ??$_Emplace_reallocate@$$V@?$vector@UVirtioQueue@VirtioSaveState@@V?$allocator@UVirtioQueue@VirtioSaveState@@@std@@@std@@AEAAPEAUVirtioQueue@VirtioSaveState@@QEAU23@@Z
+0x18000f7b0 ??$_Emplace_reallocate@AEAV?$basic_string_view@GU?$char_traits@G@std@@@std@@AEAW4UnmarshalError@Marshal@@@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAPEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@1@QEAU21@AEAV?$basic_string_view@GU?$char_traits@G@std@@@1@AEAW4UnmarshalError@Marshal@@@Z
+0x18000fb0c ??$_Emplace_reallocate@AEA_KAEA_K@?$vector@U?$pair@_K_K@std@@V?$allocator@U?$pair@_K_K@std@@@2@@std@@AEAAPEAU?$pair@_K_K@1@QEAU21@AEA_K1@Z
+0x18000fc90 ??$_Emplace_reallocate@U?$pair@_K_K@std@@@?$vector@U?$pair@_K_K@std@@V?$allocator@U?$pair@_K_K@std@@@2@@std@@AEAAPEAU?$pair@_K_K@1@QEAU21@$$QEAU21@@Z
+0x18000fe04 ??$_Reallocate_grow_by@V<lambda_3fdb14453883e86a37ebade6a7a0ebb0>@@G@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_3fdb14453883e86a37ebade6a7a0ebb0>@@G@Z
+0x18000ff38 ??$_Reallocate_grow_by@V<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@Z
+0x180010088 ??$_Reallocate_grow_by@V<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@Z
+0x1800101c4 ??$_Resize_reallocate@I@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBI@Z
+0x18001036c ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UVirtioMsixTableEntry@VirtioSaveState@@V?$allocator@UVirtioMsixTableEntry@VirtioSaveState@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x1800104b4 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UVirtioQueue@VirtioSaveState@@V?$allocator@UVirtioQueue@VirtioSaveState@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x18001062c ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@VVirtioQueue@@V?$allocator@VVirtioQueue@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x180010898 ??0?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@QEAA@AEBU01@@Z
+0x18001096c ??0?$vector@_NV?$allocator@_N@std@@@std@@QEAA@_KAEBV?$allocator@_N@1@@Z
+0x180010aa4 ??0VmVirtioEmulator@@QEAA@XZ
+0x180010d18 ??1?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_CONFIG@VmVirtioEmulator@@@@QEAA@XZ
+0x180010d2c ??1?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_MSIX_REGISTERS@VmVirtioEmulator@@@@QEAA@XZ
+0x180010d40 ??1?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_REGISTERS@VmVirtioEmulator@@@@QEAA@XZ
+0x180010d50 ??1?$DeviceRegisters@U_PCI_EXPRESS_ENHANCED_CAPABILITY_HEADER@@@@QEAA@XZ
+0x180010d60 ??1?$_Tidy_guard@V?$vector@IV?$allocator@I@std@@@std@@@std@@QEAA@XZ
+0x180010dd0 ??1?$_Tidy_guard@V?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@QEAA@XZ
+0x180010df0 ??1?$_Uninitialized_backout_al@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@@std@@QEAA@XZ
+0x180010e28 ??1?$_Uninitialized_backout_al@V?$allocator@VVirtioQueue@@@std@@@std@@QEAA@XZ
+0x180010e64 ??1?$vector@_NV?$allocator@_N@std@@@std@@QEAA@XZ
+0x180010e70 ??1?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@XZ
+0x180010ee0 ??1?$function@$$A6AXPEAXE@Z@std@@QEAA@XZ
+0x180010f18 ??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ
+0x180010f48 ??1?$optional@V?$lock_guard@Vmutex@std@@@std@@@std@@QEAA@XZ
+0x180010f80 ??1?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@QEAA@XZ
+0x180010f8c ??1?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@QEAA@XZ
+0x180010f9c ??1?$vector@IV?$allocator@I@std@@@std@@QEAA@XZ
+0x180011008 ??1?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@QEAA@XZ
+0x180011014 ??1?$vector@VVirtioQueue@@V?$allocator@VVirtioQueue@@@std@@@std@@QEAA@XZ
+0x1800110c4 ??1JsonParser@Marshal@@QEAA@XZ
+0x1800110ec ??1VirtioState@VirtioSaveState@@QEAA@XZ
+0x180011114 ??1VmVirtioEmulator@@QEAA@XZ
+0x1800111b0 ??Y?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@QEBG@Z
+0x180011250 ?AppendKeySuffix@UnmarshalFieldContext@Details@Marshal@@MEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x180011308 ?ArrayToJson@Details@Marshal@@YA_NAEAVJsonWriter@2@PEBX_KAEBVMarshalContext@2@PEBUBaseTypeData@12@PEBUJsonTypeData@12@2@Z
+0x180011440 ?BeginAggregate@JsonParser@Marshal@@AEAA_NDDW4ParseError@12@@Z
+0x180011564 ?DisableQueues@VmVirtioEmulator@@QEAAXXZ
+0x1800115e0 ?EnableQueues@VmVirtioEmulator@@QEAAJGIP6AJPEAXGPEAU_VIRTIO_MEMORY_STREAM@@PEAK@Z0@Z
+0x18001166c ?FailFast@Details@Marshal@@YAXXZ
+0x180011673 nullsub_2
+0x18001167c ?FindField@Details@Marshal@@YAIAEBUClassData@2@V?$basic_string_view@GU?$char_traits@G@std@@@std@@AEBVUnmarshalContext@2@@Z
+0x180011938 ?GetKey@UnmarshalContext@Marshal@@AEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x180011990 ?InitializeRegisters@VmVirtioEmulator@@AEAAXXZ
+0x180011b58 ?MarkReadOnlySection@?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_REGISTERS@VmVirtioEmulator@@@@QEAAX_K0@Z
+0x180011bf8 ?MarkWriteableSection@?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_CONFIG@VmVirtioEmulator@@@@QEAAX_K0@Z
+0x180011d78 ?MarkWriteableSection@?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_MSIX_REGISTERS@VmVirtioEmulator@@@@QEAAX_K0@Z
+0x180011efc ?MarkWriteableSection@?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_REGISTERS@VmVirtioEmulator@@@@QEAAX_K0@Z
+0x18001206c ?NextElement@JsonParser@Marshal@@AEAA_NDW4ParseError@12@@Z
+0x180012118 ?ObjectFromJson@Details@Marshal@@YA_NAEAVJsonParser@2@PEAXAEBVUnmarshalContext@2@AEBUClassData@2@V?$ArrayView@PEBUBaseTypeData@Details@Marshal@@@12@V?$ArrayView@PEBUJsonTypeData@Details@Marshal@@@12@@Z
+0x180012554 ?ObjectToJson@Details@Marshal@@YA_NAEAVJsonWriter@2@PEBXAEBVMarshalContext@2@V?$ArrayView@UFieldData@Marshal@@@12@V?$ArrayView@PEBUBaseTypeData@Details@Marshal@@@12@V?$ArrayView@PEBUJsonTypeData@Details@Marshal@@@12@@Z
+0x1800127f4 ?ParseBoolean@JsonParser@Marshal@@QEAA_NXZ
+0x1800129bc ?ParseJsonSimple@Details@Marshal@@YA_KAEAVJsonParser@2@U?$Tag@_K@12@@Z
+0x180012a50 ?ParseNull@JsonParser@Marshal@@QEAAXXZ
+0x180012b20 ?ParseNumber@JsonParser@Marshal@@QEAA?AUNumber@12@XZ
+0x180012f1c ?ParseObjectKey@JsonParser@Marshal@@AEAAXXZ
+0x180012fd8 ?ParseString@JsonParser@Marshal@@QEAAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ
+0x180013388 ?PeekValueType@JsonParser@Marshal@@QEAA?AW4ValueType@12@XZ
+0x180013418 ?ReadConfigSpace@VmVirtioEmulator@@QEAAJKV?$span@W4byte@gsl@@$0?0@gsl@@PEAKPEAV23@@Z
+0x1800136e4 ?ReadInterceptedBar@VmVirtioEmulator@@QEAAJW4__MIDL_IFiovDevice_0001@@_K1PEAE@Z
+0x180013904 ?ReportError@UnmarshalContext@Marshal@@QEBAXW4UnmarshalError@2@@Z
+0x180013a1c ?RestoreQueues@VmVirtioEmulator@@QEAAJV?$basic_string_view@GU?$char_traits@G@std@@@std@@GIP6AJPEAXGPEAU_VIRTIO_MEMORY_STREAM@@PEAK@Z1@Z
+0x180013dd0 wil::details::functor_wrapper_void<<lambda_1368c653510c5e5f52411c9fab678b09> >::Run
+0x180013e50 wil::details::functor_wrapper_void<<lambda_326f9e597443c8a9c0a3a31b01bfcd60> >::Run
+0x180013fe0 wil::details::functor_wrapper_void<<lambda_6cfde3cff294484be64fb68790685407> >::Run
+0x1800141c0 wil::details::functor_wrapper_void<<lambda_b036489492977139d8f8a43fbc35e68e> >::Run
+0x180014330 wil::details::functor_wrapper_void<<lambda_e49bac1eb0b81e990a3072fad798e0a2> >::Run
+0x180014440 wil::details::functor_wrapper_void<<lambda_fbce40b8f5bff88613e6784ec0bf8285> >::Run
+0x1800144fc ?SaveQueues@VmVirtioEmulator@@QEAAJPEAGPEAK@Z
+0x180014808 ?SkipValue@JsonParser@Marshal@@QEAA?AV?$basic_string_view@GU?$char_traits@G@std@@@std@@XZ
+0x180014aac ?StartQueues@VmVirtioEmulator@@AEAAXXZ
+0x180014b80 ?StringCompareCaseInsensitive@Details@Marshal@@YAHV?$basic_string_view@GU?$char_traits@G@std@@@std@@0@Z
+0x180014c28 ?SynchronizeRegisterAccess@VmVirtioEmulator@@AEAA?AV?$optional@V?$lock_guard@Vmutex@std@@@std@@@std@@XZ
+0x180014ca4 ?Throw_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ
+0x180014cd8 ?Write@?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_CONFIG@VmVirtioEmulator@@@@QEAAX_KPEBX0@Z
+0x180014e28 ?Write@?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_MSIX_REGISTERS@VmVirtioEmulator@@@@QEAAX_KPEBX0@Z
+0x180014f78 ?Write@?$DeviceRegisters@UVIRTIO_COMMON_DEVICE_REGISTERS@VmVirtioEmulator@@@@QEAAX_KPEBX0@Z
+0x1800150c0 ?WriteInterceptedBar@VmVirtioEmulator@@QEAAJW4__MIDL_IFiovDevice_0001@@_K1PEBE@Z
+0x1800156a8 ?WriteValue@JsonWriter@Marshal@@QEAAXV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z
+0x18001591c ?_Buy_nonzero@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAX_K@Z
+0x1800159bc ?_Change_array@?$vector@U?$pair@_K_K@std@@V?$allocator@U?$pair@_K_K@std@@@2@@std@@AEAAXQEAU?$pair@_K_K@2@_K1@Z
+0x180015a58 ?_Change_array@?$vector@UVirtioQueue@VirtioSaveState@@V?$allocator@UVirtioQueue@VirtioSaveState@@@std@@@std@@AEAAXQEAUVirtioQueue@VirtioSaveState@@_K1@Z
+0x180015b10 std::_Func_impl_no_alloc<<lambda_0cafa16f3373424f6dff6226c35e4f62>,long,VmVirtioMemoryStream *,unsigned long *>::_Move
+0x180015b30 std::_Func_impl_no_alloc<<lambda_434fa47475b308e6b989351f2aa72614>,void,void *,unsigned char>::_Move
+0x180015b50 std::_Func_impl_no_alloc<<lambda_a02f63905ccaa089f5af3242754de6d0>,long,unsigned short>::_Move
+0x180015b70 std::_Func_impl_no_alloc<<lambda_434fa47475b308e6b989351f2aa72614>,void,void *,unsigned char>::_Delete_this
+0x180015b90 std::_Func_impl_no_alloc<<lambda_a02f63905ccaa089f5af3242754de6d0>,long,unsigned short>::_Delete_this
+0x180015bb0 std::_Func_impl_no_alloc<<lambda_0cafa16f3373424f6dff6226c35e4f62>,long,VmVirtioMemoryStream *,unsigned long *>::_Do_call
+0x180015bf0 std::_Func_impl_no_alloc<<lambda_434fa47475b308e6b989351f2aa72614>,void,void *,unsigned char>::_Do_call
+0x180015c60 std::_Func_impl_no_alloc<<lambda_a02f63905ccaa089f5af3242754de6d0>,long,unsigned short>::_Do_call
+0x180015cd0 std::_Func_impl_no_alloc<<lambda_a02f63905ccaa089f5af3242754de6d0>,long,unsigned short>::_Get
+0x180015cdc ?_Insert_n@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_KAEB_N@Z
+0x180016000 std::_Func_impl_no_alloc<<lambda_0cafa16f3373424f6dff6226c35e4f62>,long,VmVirtioMemoryStream *,unsigned long *>::_Target_type
+0x180016010 std::_Func_impl_no_alloc<<lambda_434fa47475b308e6b989351f2aa72614>,void,void *,unsigned char>::_Target_type
+0x180016020 std::_Func_impl_no_alloc<<lambda_a02f63905ccaa089f5af3242754de6d0>,long,unsigned short>::_Target_type
+0x180016030 ?_Tidy@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAXXZ
+0x1800160e0 ?_Xlen@?$vector@_NV?$allocator@_N@std@@@std@@SAXXZ
+0x1800160f8 ?_Xlen_string@std@@YAXXZ
+0x180016110 ?assign@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG_K@Z
+0x18001622c ?c_str@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEBAPEBGXZ
+0x180016244 ?deallocate@?$allocator@I@std@@QEAAXQEAI_K@Z
+0x180016294 ?deallocate@?$allocator@VVirtioQueue@@@std@@QEAAXQEAVVirtioQueue@@_K@Z
+0x1800162e4 ?end@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@XZ
+0x180016364 ?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@@Z
+0x1800165e0 ?front@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@QEBAAEBU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@2@XZ
+0x1800165ec ?insert@?$vector@U?$pair@_K_K@std@@V?$allocator@U?$pair@_K_K@std@@@2@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@U?$pair@_K_K@std@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@U?$pair@_K_K@std@@@std@@@std@@@2@$$QEAU?$pair@_K_K@2@@Z
+0x180016680 <lambda_a362d77567c9cec7dffdfa06489d69e0>::<lambda_invoker_cdecl>
+0x1800166a0 ??$ReportFailure_CaughtException@$01@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z
+0x180016808 wil::ResultFromException<<lambda_b7c3f482ad231389c6988778de44e743> >
+0x180016828 ??0VirtioQueue@@QEAA@XZ
+0x1800169bc ??1?$_Alloc_construct_ptr@V?$allocator@U?$_List_node@V?$VmVirtioMemoryStreamWithContext@UAsyncData@VirtioQueue@@@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x1800169e0 wil::details::lambda_call<<lambda_c83bffdc3e9b4be398aac629b5a38faf> >::~lambda_call<<lambda_c83bffdc3e9b4be398aac629b5a38faf> >
+0x180016a00 wil::details::lambda_call<<lambda_daeeee3db331c2fa94a0cd38f0110971> >::~lambda_call<<lambda_daeeee3db331c2fa94a0cd38f0110971> >
+0x180016b00 ??1?$list@V?$VmVirtioMemoryStreamWithContext@UAsyncData@VirtioQueue@@@@V?$allocator@V?$VmVirtioMemoryStreamWithContext@UAsyncData@VirtioQueue@@@@@std@@@std@@QEAA@XZ
+0x180016b70 ??1?$tuple@V?$span@U_VIRTIO_QUEUE_DESCRIPTOR@@$0?0@gsl@@V?$com_ptr_t@UIUnknown@@Uerr_exception_policy@wil@@@wil@@@std@@QEAA@XZ
+0x180016b98 ??1?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ
+0x180016bd0 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_WAIT@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolWait@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180016c24 ??1VirtioQueue@@QEAA@XZ
+0x180016e0c <lambda_a362d77567c9cec7dffdfa06489d69e0>::operator()
+0x180016e4c <lambda_b7c3f482ad231389c6988778de44e743>::operator()
+0x180017060 <lambda_c83bffdc3e9b4be398aac629b5a38faf>::operator()
+0x1800171b0 ??_G?$VmVirtioMemoryStreamWithContext@UAsyncData@VirtioQueue@@@@UEAAPEAXI@Z
+0x1800171f8 ?GetDescriptorMemory@VirtioQueue@@AEAAJAEBV?$span@U_VIRTIO_QUEUE_DESCRIPTOR@@$0?0@gsl@@GPEAV?$VmVirtioMemoryStreamWithContext@UAsyncData@VirtioQueue@@@@AEAG@Z
+0x18001758c ?Initialize@VirtioUsedQueue@@QEAAJAEBV?$com_ptr_t@UIVmFiovGuestMemoryAccess@@Uerr_returncode_policy@wil@@@wil@@_KG_N@Z
+0x1800176c4 ?IoThread@VirtioQueue@@AEAAXPEAU_TP_WAIT@@@Z
+0x180017898 ?IoThreadCompleteDescriptor@VirtioQueue@@AEAAXPEAPEAV?$VmVirtioMemoryStreamWithContext@UAsyncData@VirtioQueue@@@@K@Z
+0x180017a9c ?IoThreadProcessDescriptor@VirtioQueue@@AEAAJAEBV?$span@U_VIRTIO_QUEUE_DESCRIPTOR@@$0?0@gsl@@G@Z
+0x180017c4c ?Log_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x180017c6c ?Reset@VirtioQueue@@QEAAXXZ
+0x180017e88 ?Resume@VirtioQueue@@QEAAJXZ
+0x180017fc4 ?Start@VirtioQueue@@QEAAJAEBT_LARGE_INTEGER@@IAEBV?$com_ptr_t@UIVmFiovGuestMemoryAccess@@Uerr_returncode_policy@wil@@@wil@@$$QEAV?$function@$$A6AJPEAVVmVirtioMemoryStream@@PEAK@Z@std@@$$QEAV?$function@$$A6AJG@Z@6@$$QEAV?$function@$$A6AXPEAXE@Z@6@@Z
+0x180018500 ?reset@?$unique_storage@U?$resource_policy@PEAU_TP_WAIT@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolWait@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_WAIT@@@Z
+0x180018594 ??0bad_alloc@std@@QEAA@XZ
+0x1800185bc ??0bad_function_call@std@@QEAA@AEBV01@@Z
+0x180018600 ??0bad_function_call@std@@QEAA@XZ
+0x18001861c ??0invalid_argument@std@@QEAA@AEBV01@@Z
+0x180018660 ??0invalid_argument@std@@QEAA@PEBD@Z
+0x1800186c4 ??0length_error@std@@QEAA@AEBV01@@Z
+0x180018708 ??0length_error@std@@QEAA@PEBD@Z
+0x180018764 ??0logic_error@std@@QEAA@AEBV01@@Z
+0x1800187a8 ??0out_of_range@std@@QEAA@AEBV01@@Z
+0x1800187ec ??0out_of_range@std@@QEAA@PEBD@Z
+0x180018848 ??0runtime_error@std@@QEAA@AEBV01@@Z
+0x18001888c ?_Xbad_function_call@std@@YAXXZ
+0x1800188b4 ?_Xinvalid_argument@std@@YAXPEBD@Z
+0x1800188dc ?_Xlength_error@std@@YAXPEBD@Z
+0x180018908 ?_Xout_of_range@std@@YAXPEBD@Z
+0x180018940 ?what@bad_function_call@std@@UEBAPEBDXZ
+0x180018950 mtx_do_lock
+0x1800189e0 ??$_Reallocate_grow_by@V<lambda_1>@?1??append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV34@QEBD_K@Z@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_1>@?1??append@01@QEAAAEAV01@QEBD0@Z@PEBD_K@Z
+0x180018b64 ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@QEBD@Z
+0x180018ca0 ??0_System_error@std@@IEAA@Verror_code@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@@Z
+0x180018f78 ??0_System_error@std@@QEAA@AEBV01@@Z
+0x180018fd0 ??0system_error@std@@QEAA@AEBV01@@Z
+0x180019030 ??0system_error@std@@QEAA@HAEBVerror_category@1@PEBD@Z
+0x1800190d0 ??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ
+0x180019140 ??_E_Generic_error_category@std@@UEAAPEAXI@Z
+0x180019170 ??_G_System_error@std@@UEAAPEAXI@Z
+0x1800191bc ?_Throw_Cpp_error@std@@YAXH@Z
+0x180019210 ?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z
+0x180019230 ?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z
+0x180019260 ?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z
+0x1800192a8 ?generic_category@std@@YAAEBVerror_category@1@XZ
+0x1800192c0 ?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z
+0x180019310 ?name@_Generic_error_category@std@@UEBAPEBDXZ
+0x180019320 __GSHandlerCheck
+0x180019344 __GSHandlerCheckCommon
+0x1800193a8 __GSHandlerCheck_EH4
+0x180019440 _alloca_probe
+0x180019494 __RTDynamicCast_0
+0x1800194a0 memcmp_0
+0x1800194ac memcpy_0
+0x1800194b8 memmove_0
+0x1800194e0 _guard_dispatch_icall
+0x180019500 _guard_dispatch_icall_nop
+0x180019520 _guard_xfg_dispatch_icall_nop
+0x18001966d `wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0
+0x18001967f `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x1800196e4 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x180019708 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x18001971a `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x18001972c `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x180019795 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x180019808 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x180019860 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x1800198c9 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x18001993c `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x1800199af `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6
+0x1800199d3 `wil::ResultFromException<<lambda_fbce40b8f5bff88613e6784ec0bf8285> >'::`1'::catch$0
+0x1800199ff `std::vector<VirtioSaveState::VirtioQueue,std::allocator<VirtioSaveState::VirtioQueue> >::_Emplace_reallocate<>'::`1'::catch$0
+0x180019a29 `std::vector<VmVirtioMemoryStream::MemoryMappedRange,std::allocator<VmVirtioMemoryStream::MemoryMappedRange> >::_Emplace_reallocate<unsigned __int64 &,unsigned __int64 &,bool &>'::`1'::catch$9
+0x180019a60 `std::vector<VmVirtioMemoryStream::MemoryMappedRange,std::allocator<VmVirtioMemoryStream::MemoryMappedRange> >::_Emplace_reallocate<VmVirtioMemoryStream::MemoryMappedRange const &>'::`1'::catch$12
+0x180019a97 `std::vector<std::pair<unsigned __int64,unsigned __int64>,std::allocator<std::pair<unsigned __int64,unsigned __int64> > >::_Emplace_reallocate<std::pair<unsigned __int64,unsigned __int64> >'::`1'::catch$0
+0x180019ac1 `VmVirtioMemoryStream::GetNextBuffer'::`1'::dtor$0
+0x180019ad3 `VmVirtioMemoryStream::MapGuestMemory'::`1'::dtor$0
+0x180019ae5 `Marshal::FromJson<VirtioSaveState::VirtioState>'::`1'::dtor$0
+0x180019af7 `Marshal::FromJson<VirtioSaveState::VirtioState>'::`1'::dtor$2
+0x180019b27 `Marshal::FromJson<VirtioSaveState::VirtioState>'::`1'::dtor$4
+0x180019b5b `Marshal::FromJson<VirtioSaveState::VirtioState>'::`1'::dtor$5
+0x180019b6d `Marshal::FromJson<VirtioSaveState::VirtioState>'::`1'::dtor$15
+0x180019b7f `Marshal::FromJson<VirtioSaveState::VirtioState>'::`1'::dtor$16
+0x180019b91 `Marshal::FromJson<VirtioSaveState::VirtioState>'::`1'::catch$18
+0x180019d1d `Marshal::Details::FromJsonGeneric<unsigned __int64>'::`1'::catch$0
+0x180019d4e `Marshal::Details::FromJsonGeneric<bool>'::`1'::catch$0
+0x180019d7f `wil::ResultFromException<<lambda_dc779a0e66936303001ab47de18cd54e> >'::`1'::dtor$0
+0x180019da3 `wil::ResultFromException<<lambda_b7c3f482ad231389c6988778de44e743> >'::`1'::catch$0
+0x180019dcf `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::_Emplace_reallocate<std::basic_string_view<unsigned short,std::char_traits<unsigned short> > &,enum Marshal::UnmarshalError &>'::`1'::catch$19
+0x180019e06 `std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$0
+0x180019e30 `std::vector<VirtioSaveState::VirtioMsixTableEntry,std::allocator<VirtioSaveState::VirtioMsixTableEntry> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x180019e5a `std::vector<VirtioSaveState::VirtioQueue,std::allocator<VirtioSaveState::VirtioQueue> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x180019e84 `std::vector<VirtioQueue,std::allocator<VirtioQueue> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::dtor$1
+0x180019e96 `std::vector<VirtioQueue,std::allocator<VirtioQueue> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$3
+0x180019ecd `std::vector<bool,std::allocator<bool> >::vector<bool,std::allocator<bool> >'::`1'::dtor$0
+0x180019edf `VmVirtioEmulator::VmVirtioEmulator'::`1'::dtor$0
+0x180019ef1 `VmVirtioEmulator::VmVirtioEmulator'::`1'::dtor$1
+0x180019f0a `VmVirtioEmulator::VmVirtioEmulator'::`1'::dtor$2
+0x180019f23 `VmVirtioEmulator::VmVirtioEmulator'::`1'::dtor$3
+0x180019f3c `VmVirtioEmulator::VmVirtioEmulator'::`1'::dtor$4
+0x180019f55 `VmVirtioEmulator::VmVirtioEmulator'::`1'::dtor$5
+0x180019f6e `VmVirtioEmulator::VmVirtioEmulator'::`1'::dtor$6
+0x180019f87 `VmVirtioEmulator::VmVirtioEmulator'::`1'::dtor$7
+0x180019fa0 `Marshal::Details::ObjectFromJson'::`1'::dtor$0
+0x180019fb2 `Marshal::JsonParser::ParseNumber'::`1'::catch$0
+0x180019fdd `Marshal::UnmarshalContext::ReportError'::`1'::dtor$0
+0x180019fef `VmVirtioEmulator::RestoreQueues'::`1'::dtor$0
+0x18001a001 `wil::details::functor_wrapper_void<<lambda_326f9e597443c8a9c0a3a31b01bfcd60> >::Run'::`1'::dtor$1
+0x18001a02e `wil::details::functor_wrapper_void<<lambda_6cfde3cff294484be64fb68790685407> >::Run'::`1'::dtor$0
+0x18001a040 `wil::details::functor_wrapper_void<<lambda_6cfde3cff294484be64fb68790685407> >::Run'::`1'::dtor$1
+0x18001a052 `wil::details::functor_wrapper_void<<lambda_6cfde3cff294484be64fb68790685407> >::Run'::`1'::dtor$2
+0x18001a064 `wil::details::functor_wrapper_void<<lambda_b036489492977139d8f8a43fbc35e68e> >::Run'::`1'::dtor$0
+0x18001a076 `wil::details::functor_wrapper_void<<lambda_b036489492977139d8f8a43fbc35e68e> >::Run'::`1'::dtor$1
+0x18001a088 `wil::details::functor_wrapper_void<<lambda_e49bac1eb0b81e990a3072fad798e0a2> >::Run'::`1'::dtor$0
+0x18001a09a `Marshal::JsonParser::SkipValue'::`1'::dtor$0
+0x18001a0ac `VmVirtioEmulator::WriteInterceptedBar'::`1'::dtor$0
+0x18001a0be `VirtioQueue::VirtioQueue'::`1'::dtor$0
+0x18001a0d4 `VirtioQueue::VirtioQueue'::`1'::dtor$1
+0x18001a0ea `VirtioQueue::VirtioQueue'::`1'::dtor$2
+0x18001a100 `VirtioQueue::VirtioQueue'::`1'::dtor$3
+0x18001a119 `VirtioQueue::VirtioQueue'::`1'::dtor$4
+0x18001a132 `VirtioQueue::VirtioQueue'::`1'::dtor$5
+0x18001a14b `VirtioQueue::VirtioQueue'::`1'::dtor$6
+0x18001a164 `VirtioQueue::VirtioQueue'::`1'::dtor$7
+0x18001a17d `VirtioQueue::VirtioQueue'::`1'::dtor$8
+0x18001a196 `VirtioQueue::VirtioQueue'::`1'::dtor$9
+0x18001a1af `<lambda_a362d77567c9cec7dffdfa06489d69e0>::operator()'::`1'::catch$0
+0x18001a1dd `<lambda_b7c3f482ad231389c6988778de44e743>::operator()'::`1'::dtor$0
+0x18001a1ef `<lambda_b7c3f482ad231389c6988778de44e743>::operator()'::`1'::dtor$2
+0x18001a201 `VirtioQueue::GetDescriptorMemory'::`1'::dtor$0
+0x18001a213 `VirtioQueue::IoThreadCompleteDescriptor'::`1'::dtor$0
+0x18001a225 `VirtioQueue::IoThreadProcessDescriptor'::`1'::dtor$0
+0x18001a237 `VirtioQueue::Start'::`1'::dtor$0
+0x18001a249 `VirtioQueue::Start'::`1'::dtor$1
+0x18001a25b `std::_System_error::_System_error'::`1'::dtor$5
+0x18001a26d `std::_System_error::_System_error'::`1'::dtor$6
+0x18001a27f `std::system_error::system_error'::`1'::dtor$0
+0x18001a2a0 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x18001a2f0 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x18001a350 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x18001a380 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x18001b010 _guard_dispatch_icall$thunk$10345483385596137414

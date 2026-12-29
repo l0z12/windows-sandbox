@@ -1,0 +1,1790 @@
+0x180001008 TraceLoggingRegisterEx_EventRegister_EventSetInformation
+0x1800010d0 _tlgEnableCallback
+0x18000114c ??$Write@U?$_tlgWrapSz@D@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@3@Z
+0x180001280 ??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456@Z
+0x180001538 ??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z
+0x18000184c ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4@Z
+0x1800018dc ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z
+0x180001bd4 _tlgWriteTransfer_EventWriteTransfer
+0x180001c94 ??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@U2@U?$_tlgWrapperByRef@$0BA@@@U4@U3@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@454564564454AEBU?$_tlgWrapperByRef@$0BA@@@654@Z
+0x180002070 ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U2@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@U?$_tlgWrapSz@D@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@44AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapSz@D@@4@Z
+0x1800021a0 ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapperByRef@$0BA@@@U?$_tlgWrapSz@G@@U?$_tlgWrapSz@D@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapperByRef@$0BA@@@AEBU?$_tlgWrapSz@G@@AEBU?$_tlgWrapSz@D@@4@Z
+0x1800022c0 `dynamic initializer for '_VML_ETW_TRACE::tls_TraceContext''
+0x180002320 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x1800023c0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180002400 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180002440 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x180002480 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x180002500 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180002520 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x180002540 `dynamic initializer for 'Vml::VmSingletonObject<Vml::VmComClassObject<Vpci::Com::VpciBus>,Vml::VmComClassObject<Vpci::Com::VpciBus> >::gm_SingletonLock''
+0x180002570 Vpci::Com::`dynamic initializer for 'g_Module''
+0x180002590 `dynamic initializer for 'g_VpciEtwTrace''
+0x1800026a0 Vpci::Diag::`dynamic initializer for 'g_VirtualMachineIdString''
+0x1800026d0 Vpci::Diag::`dynamic initializer for 'g_VirtualMachineName''
+0x180002700 `dynamic initializer for 'Vpci::Core::VirtualBus::g_Instances''
+0x180002720 ??__E?$_Immortalize_impl@V?$_ExceptionPtr_static@Vbad_alloc@std@@@?A0x327206fc@@@?A0x327206fc@@YAXXZ
+0x180002760 ??__E?$_Immortalize_impl@V?$_ExceptionPtr_static@Vbad_exception@std@@@?A0x327206fc@@@?A0x327206fc@@YAXXZ
+0x1800027a0 Concurrency::details::`anonymous namespace'::`dynamic initializer for '_Task_cv''
+0x1800027c0 Concurrency::details::`anonymous namespace'::`dynamic initializer for '_Task_cv_mutex''
+0x1800027e0 `dynamic initializer for 'initlocks''
+0x180002810 Concurrency::details::`anonymous namespace'::`dynamic atexit destructor for '_Task_scheduler_main_block_instance''
+0x180002830 std::`dynamic initializer for 'initlocks''
+0x180002860 initialize_legacy_wide_specifiers
+0x180002884 __local_stdio_printf_options
+0x180002894 __local_stdio_scanf_options
+0x1800028b0 initialize_msvcrt_compatibility
+0x1800028e0 dllmain_crt_dispatch
+0x180002938 dllmain_crt_process_attach
+0x180002a50 dllmain_crt_process_detach
+0x180002ad8 dllmain_dispatch
+0x180002c10 _DllMainCRTStartup
+0x180002c60 __dyn_tls_init
+0x180002ce0 __security_check_cookie
+0x180002d04 ??2@YAPEAX_K@Z
+0x180002d48 ??2@YAPEAX_KAEBUnothrow_t@std@@@Z
+0x180002d6c __scrt_acquire_startup_lock
+0x180002dac __scrt_dllmain_after_initialize_c
+0x180002de8 __scrt_dllmain_before_initialize_c
+0x180002e04 __scrt_dllmain_crt_thread_attach
+0x180002e34 __scrt_dllmain_crt_thread_detach
+0x180002e50 __scrt_dllmain_exception_filter
+0x180002eb8 __scrt_dllmain_uninitialize_c
+0x180002ef0 __scrt_dllmain_uninitialize_critical
+0x180002f0c __scrt_initialize_crt
+0x180002f4c __scrt_initialize_onexit_tables
+0x180002fe0 __scrt_is_nonwritable_in_current_image
+0x180003080 __scrt_release_startup_lock
+0x1800030ac __scrt_uninitialize_crt
+0x1800030dc _onexit
+0x18000311c atexit
+0x18000313c ??3@YAXPEAX_K@Z
+0x180003150 ??_Gtype_info@@UEAAPEAXI@Z
+0x18000317c __security_init_cookie
+0x180003234 ?__scrt_initialize_type_info@@YAXXZ
+0x180003248 ?__scrt_uninitialize_type_info@@YAXXZ
+0x18000325c __scrt_initialize_default_local_stdio_options
+0x180003280 __scrt_get_dyn_tls_init_callback
+0x180003290 __crt_debugger_hook
+0x1800032a0 __scrt_fastfail
+0x180003408 _RTC_Initialize
+0x18000344c _RTC_Terminate
+0x180003498 __raise_securityfailure
+0x1800034e0 __report_gsfailure
+0x1800035b8 capture_previous_context
+0x180003644 ?__scrt_throw_std_bad_alloc@@YAXXZ
+0x18000366c __isa_available_init
+0x180003820 _get_startup_argv_mode
+0x18000382c __scrt_is_ucrt_dll_in_use
+0x180003840 _guard_check_icall_nop
+0x180003856 _initterm_0
+0x180003862 _initterm_e_0
+0x18000386e __CxxFrameHandler4_0
+0x18000387a __C_specific_handler_0
+0x180003886 __std_terminate_0
+0x180003892 _o___std_exception_copy_0
+0x18000389e _o___std_exception_destroy_0
+0x1800038aa __std_type_info_destroy_list
+0x1800038b6 _o___stdio_common_vsnprintf_s_0
+0x1800038c2 __stdio_common_vsnwprintf_s
+0x1800038ce _o___stdio_common_vswprintf_0
+0x1800038da __stdio_common_vswprintf_s
+0x1800038e6 _aligned_free
+0x1800038f2 _o__aligned_malloc_0
+0x1800038fe _o__callnewh_0
+0x18000390a _o__cexit_0
+0x180003916 _o__configure_narrow_argv_0
+0x180003922 _crt_atexit
+0x18000392e _execute_onexit_table
+0x18000393a _initialize_narrow_environment
+0x180003946 _initialize_onexit_table
+0x180003952 _invalid_parameter_noinfo
+0x180003960 _purecall
+0x18000396c _o__register_onexit_function_0
+0x180003978 _o__seh_filter_dll_0
+0x180003984 abort
+0x180003990 _o_calloc_0
+0x18000399c free
+0x1800039a8 _o_malloc_0
+0x1800039b4 _o_terminate_0
+0x1800039c0 __CxxFrameHandler3_0
+0x1800039cc __current_exception_0
+0x1800039d8 __current_exception_context_0
+0x1800039e4 memset_0
+0x1800039f0 _CxxThrowException_0
+0x1800039fc _vsnwprintf_s
+0x180003a6c _vsnwprintf
+0x180003ad4 vswprintf_s
+0x180003b38 _vscwprintf
+0x180003b88 _vsnprintf_s
+0x180003bf8 ??3@YAXPEAX_KW4align_val_t@std@@@Z
+0x180003c08 ??2@YAPEAX_KW4align_val_t@std@@@Z
+0x180003c5c ??_U@YAPEAX_K@Z
+0x180003c68 ??_M@YAXPEAX_K1P6AX0@Z@Z
+0x180003cd8 ?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z
+0x180003d40 ??_L@YAXPEAX_K1P6AX0@Z2@Z
+0x180003dc0 __scrt_initialize_thread_safe_statics
+0x180003ea0 __scrt_uninitialize_thread_safe_statics
+0x180003ed0 _Init_thread_footer
+0x180003f38 _Init_thread_header
+0x180003fa0 _Init_thread_notify
+0x180003fe8 _Init_thread_wait_v2
+0x18000404c ??3@YAXPEAXW4align_val_t@std@@@Z
+0x180004058 __scrt_stub_for_acrt_uninitialize_critical
+0x180004064 __scrt_stub_for_is_c_termination_complete
+0x180004070 ?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z
+0x1800040a0 ?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z
+0x1800040d0 ?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x180004150 ?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x1800041e4 ??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1800041f0 ??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180004238 ??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180004270 ??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1800042a8 ??$ReportFailure_CaughtException@$00@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z
+0x1800043f0 ??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z
+0x180004474 ??$ReportFailure_GetLastError@$0A@@details@wil@@YAKPEAXIPEBD110@Z
+0x1800044f4 ??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z
+0x1800045bc ??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z
+0x18000461c ??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z
+0x180004680 ??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z
+0x1800046e4 ??$ReportFailure_Hr@$0A@@details@wil@@YAXPEAXIPEBD110J@Z
+0x180004748 ??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1800049dc ??$ReportFailure_NoReturn@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180004cbc ??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180004f7c ??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180005098 ??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z
+0x180005108 ??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z
+0x180005190 ??$_Allocate_for_capacity@$0A@@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@CAPEAGAEAV?$allocator@G@1@AEA_K@Z
+0x180005210 ??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@1@@Z
+0x180005274 ??$_Reallocate_grow_by@V<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@Z
+0x1800053b0 ??$insert@U?$pair@PEAXVVmpModuleInfo@Vml@@@std@@$0A@@?$map@PEAXVVmpModuleInfo@Vml@@U?$less@PEAX@std@@V?$allocator@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@4@@std@@QEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@PEAXVVmpModuleInfo@Vml@@@1@@Z
+0x1800054e4 ??$swprintf_s@$09@@YAHAEAY09GPEBGZZ
+0x180005530 ??$verify_hresult@J@wil@@YAJJ@Z
+0x18000553c ??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z
+0x180005604 ??0ResultException@wil@@QEAA@AEBUFailureInfo@1@@Z
+0x180005658 ??0ResultException@wil@@QEAA@AEBV01@@Z
+0x18000576c ??0UsageIndexes@details_abi@wil@@QEAA@XZ
+0x18000582c ??0bad_alloc@std@@QEAA@AEBV01@@Z
+0x180005870 ??0bad_array_new_length@std@@QEAA@AEBV01@@Z
+0x1800058b4 ??0bad_array_new_length@std@@QEAA@XZ
+0x1800058dc ??0exception@std@@QEAA@AEBV01@@Z
+0x180005918 ??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ
+0x180005994 ??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ
+0x180005a18 ??1?$VmComPtr@UIUnknown@@@Vml@@QEAA@XZ
+0x180005a3c ??1?$_Tree_temp_node_alloc@V?$allocator@U?$_Tree_node@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x180005a60 ??1?$_Tree@V?$_Tmap_traits@PEAXVVmpModuleInfo@Vml@@U?$less@PEAX@std@@V?$allocator@U?$pair@QEAXVVmpModuleInfo@Vml@@@std@@@4@$0A@@std@@@std@@QEAA@XZ
+0x180005ad0 ??1?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@XZ
+0x180005b40 ??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ
+0x180005b68 ??1?$pair@PEAXVVmpModuleInfo@Vml@@@std@@QEAA@XZ
+0x180005b78 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180005b9c ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockShared@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180005bc0 ??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x180005bf8 ??1FeatureStateData@details_abi@wil@@QEAA@XZ
+0x180005c74 ??1FeatureStateManager@details@wil@@QEAA@XZ
+0x180005e54 ??1RawUsageIndex@details_abi@wil@@QEAA@XZ
+0x180005e98 ??1ResultException@wil@@UEAA@XZ
+0x180005f20 ??1SemaphoreValue@details_abi@wil@@QEAA@XZ
+0x180005f88 ??1StoredFailureInfo@wil@@QEAA@XZ
+0x180005ff8 ??1ThreadLocalData@details_abi@wil@@QEAA@XZ
+0x1800060ac ??1UsageIndexes@details_abi@wil@@QEAA@XZ
+0x18000615c ??1VmRegistryKey@Vml@@QEAA@XZ
+0x180006190 ??1?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@QEAA@XZ
+0x18000619c ??1bad_variant_access@std@@UEAA@XZ
+0x1800061b8 ??1init_once_completer@details@wil@@QEAA@XZ
+0x1800061d4 ??2@YAPEAX_KPEAX@Z
+0x1800061e0 ??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z
+0x180006250 ??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z
+0x180006290 ??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z
+0x1800062d0 ??_GResultException@wil@@UEAAPEAXI@Z
+0x180006310 ??_Glength_error@std@@UEAAPEAXI@Z
+0x18000635c ?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x18000672c ?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x180006b10 ?AttachToProcess@?$VmDllModule@VModule@Com@Vpci@@@Vml@@AEAAXPEAUHINSTANCE__@@@Z
+0x180006cb4 ?CacheModulePath@Details@Vml@@YAXXZ
+0x180006de0 ?Create@VmRegistryKey@Vml@@QEAAHPEAUHKEY__@@PEBGKKPEAU_SECURITY_ATTRIBUTES@@@Z
+0x180006e74 ?CreateFromPointer@SemaphoreValue@details_abi@wil@@QEAAJPEBGPEAX@Z
+0x180007030 ?DebugBreak@details@wil@@YAXXZ
+0x180007044 ?DllGetClassObject@?$VmComDllModule@VModule@Com@Vpci@@V?$VmDllModule@VModule@Com@Vpci@@@Vml@@@Vml@@QEAAJAEBU_GUID@@0PEAPEAX@Z
+0x180007150 ?DllMain@?$VmDllModule@VModule@Com@Vpci@@@Vml@@QEAAHPEAUHINSTANCE__@@KPEAX@Z
+0x1800071b4 ?DllRegisterServer@?$VmComDllModule@VModule@Com@Vpci@@V?$VmDllModule@VModule@Com@Vpci@@@Vml@@@Vml@@QEAAJXZ
+0x180007350 ?DllUnregisterServer@?$VmComDllModule@VModule@Com@Vpci@@V?$VmDllModule@VModule@Com@Vpci@@@Vml@@@Vml@@QEAAJXZ
+0x180007390 ?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ
+0x180007470 ?EnsureTimerUnderLock@FeatureStateManager@details@wil@@AEAAXXZ
+0x18000753c ?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180007560 ?Finalize@?$VmModule@VModule@Com@Vpci@@@Vml@@QEAAXXZ
+0x180007654 ?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z
+0x1800078e0 ?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z
+0x180007960 ?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z
+0x180007990 ?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z
+0x180007b04 ?GetCurrentModuleName@Vml@@YAPEBGXZ
+0x180007b20 ?GetCurrentModuleName@details@wil@@YAPEBDXZ
+0x180007b64 ?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z
+0x180007e2c ?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z
+0x180007e98 ?GetLastErrorFailHr@details@wil@@YAJXZ
+0x180007ef4 ?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z
+0x180007fb0 ?GetModuleInfoFromPc@VmpModuleInfo@Vml@@SAPEBV12@PEAX@Z
+0x1800082ac ?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z
+0x1800083a4 ?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z
+0x180008470 ?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z
+0x180008604 ?HrToNtStatus@details@wil@@YAJJ@Z
+0x1800087d4 ?Initalize@VmpModuleInfo@Vml@@SAXXZ
+0x180008860 ?K32GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z
+0x1800089a4 ?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z
+0x180008cbc ?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ
+0x180008d58 ?LowerBound@RawUsageIndex@details_abi@wil@@AEAAPEAEPEAE_KPEAX1@Z
+0x180008e60 ?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z
+0x180008f9c ?NtStatusToHr@details@wil@@YAJJ@Z
+0x180008ff8 ?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z
+0x18000910c ?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z
+0x1800091cc ?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ
+0x180009274 ?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z
+0x1800093c0 ?RaiseExceptionAndTerminate@Vml@@YAXIIPEA_K@Z
+0x180009458 ?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z
+0x1800095a0 ?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z
+0x1800095ec ?Record@UsageIndexes@details_abi@wil@@QEAAXXZ
+0x1800096fc ?RecordException@details@wil@@YAHJ@Z
+0x180009720 ?RecordFailFast@details@wil@@YAHJ@Z
+0x180009734 ?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z
+0x180009870 ?RecordLog@details@wil@@YAHJ@Z
+0x180009890 ?RecordReturn@details@wil@@YAHJ@Z
+0x1800098b0 ?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z
+0x180009904 ?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z
+0x18000995c ?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ
+0x180009a20 ?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z
+0x180009b9c ?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z
+0x180009fb4 ?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z
+0x18000a36c ?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x18000a508 ?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x18000a6c0 ?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z
+0x18000a7c0 ?Rethrow@details@wil@@YAXXZ
+0x18000a7d4 ?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x18000a7f4 ?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x18000a814 ?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18000a840 ?RtlDllShutdownInProgress@details@wil@@YAEXZ
+0x18000a8c0 ?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z
+0x18000a940 ?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z
+0x18000ab54 ?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z
+0x18000ac88 ?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z
+0x18000b1b8 ?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z
+0x18000b2ac ?StringCchCatW@@YAJPEAG_KPEBG@Z
+0x18000b354 ?StringCchPrintfW@@YAJPEAG_KPEBGZZ
+0x18000b3e4 ?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x18000b4dc ?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z
+0x18000b5f0 ?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x18000b688 ?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z
+0x18000b76c ?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z
+0x18000b790 ?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x18000b7bc ?Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x18000b7d8 ?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z
+0x18000baa0 ?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z
+0x18000bb14 ?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z
+0x18000bba0 ?VmlDebugSetDefaultTraceFilter@@YAXXZ
+0x18000beb0 ?VmlEtwTraceFilterCallback@@YAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z
+0x18000bf40 ?VmlIsEtwTraceEnabled@@YAEG@Z
+0x18000c024 ?VmlpEtwInitializeModuleDescriptors@@YAKPEAPEAXKPEAUVmlEventDataForStackTrace@@@Z
+0x18000c190 ?VmlpEtwUnifiedTraceOutput@@YAXGPEBG@Z
+0x18000c550 ?VmlpTraceWilFailure@@YAXAEBUFailureInfo@wil@@@Z
+0x18000c5e8 ?WaitUntilAllocatedObjectCountIsZero@VmSharableObject@Vml@@SAXXZ
+0x18000c800 ?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z
+0x18000c950 ?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x18000c990 ?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z
+0x18000c9f0 ?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x18000ca5c ?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x18000cb10 ?WilInternalTelAssertUM@details@wil@@YAXPEBDPEBX@Z
+0x18000cbe0 ?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x18000cc0c ?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z
+0x18000cd18 ?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ
+0x18000cd1f nullsub_1
+0x18000cd28 ?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x18000cd44 ?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@UMmioSectionProperties@VirtualDevice@Core@Vpci@@@std@@@std@@QEAAPEAU?$_Tree_node@UMmioSectionProperties@VirtualDevice@Core@Vpci@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@UMmioSectionProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@2@QEAU32@@Z
+0x18000cf74 ?Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18000cf94 ?_Throw_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z
+0x18000cfbc ?__scrt_throw_std_bad_array_new_length@@YAXXZ
+0x18000cfe4 ?_Throw_tree_length_error@std@@YAXXZ
+0x18000cffc ?_Xlen_string@std@@YAXXZ
+0x18000d020 ?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z
+0x18000d044 ?create@shared_buffer@details@wil@@QEAA_N_K@Z
+0x18000d140 ?deallocate@?$allocator@G@std@@QEAAXQEAG_K@Z
+0x18000d190 ?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ
+0x18000d19c ?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z
+0x18000d240 ?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z
+0x18000d330 ?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z
+0x18000d3c8 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x18000d448 ?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z
+0x18000d4d0 ?what@ResultException@wil@@UEBAPEBDXZ
+0x18000d5e0 ?what@exception@std@@UEBAPEBDXZ
+0x18000d5fc ?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z
+0x18000d7f0 DllCanUnloadNow
+0x18000d820 DllGetClassObject
+0x18000d834 DllMain
+0x18000d850 DllRegisterServer
+0x18000d860 DllUnregisterServer
+0x18000d86c RtlpImageNtHeader
+0x18000d8c8 VmlDebugTrace
+0x18000d99c VmlDebugTraceWithError
+0x18000db94 VmlIsDebugTraceEnabled
+0x18000dc0c VmlpDebugTraceCaptureStackTrace
+0x18000dc64 memcpy_s
+0x18000dd00 wil_details_NtQueryWnfStateData
+0x18000dda8 wil_details_NtUpdateWnfStateData
+0x18000de64 ??$ReportFailure_CaughtException@$01@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z
+0x18000dff0 ??0VmRegistryKey@Vml@@QEAA@PEAUHKEY__@@PEBGK@Z
+0x18000e06c ??0VmSharableObject@Vml@@IEAA@XZ
+0x18000e110 ??1?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@UEAA@XZ
+0x18000e1a8 ??1VmSharableObject@Vml@@MEAA@XZ
+0x18000e2c0 ??_E?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@$4PPPPPPPM@CA@EAAPEAXI@Z
+0x18000e2e0 ??_G?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@UEAAPEAXI@Z
+0x18000e330 ??_EModule@Com@Vpci@@UEAAPEAXI@Z
+0x18000e360 ?AddRef@?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@UEAAKXZ
+0x18000e384 ?AddUserInternal@VmSharableObject@Vml@@AEAAKAEBVtype_info@@@Z
+0x18000e50c ?AddWeakUserInternal@VmSharableObject@Vml@@AEAAKAEBVtype_info@@@Z
+0x18000e650 ?CreateInstance@?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@UEAAJPEAUIUnknown@@AEBU_GUID@@PEAPEAX@Z
+0x18000e7e0 ?CreateUnknown@?$VmComSingletonObject@V?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@@Vml@@SAPEAUIUnknown@@XZ
+0x18000e8dc ?DecrementContainedObjectCount@VmSharableObject@Vml@@AEAAXXZ
+0x18000e9d0 ?DecrementUserCount@VmSharableObject@Vml@@AEAAKXZ
+0x18000eae8 ?DecrementWeakUserCount@VmSharableObject@Vml@@AEAAKXZ
+0x18000ec50 ?GetDelegateThreadState@VmModuleBase@Vml@@UEAAPEAXXZ
+0x18000ec5c ?IncrementUserCount@VmSharableObject@Vml@@AEAAKXZ
+0x18000ede0 ?IncrementWeakUserCount@VmSharableObject@Vml@@AEAAKXZ
+0x18000ef10 ?InnerAddRef@VirtualBusMmioHandler@Core@Vpci@@UEAAKXZ
+0x18000ef40 ?InnerQueryInterface@?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x18000efc0 ?InnerRelease@VpciBus@Com@Vpci@@UEAAKXZ
+0x18000f000 ?LockServer@?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@UEAAJH@Z
+0x18000f070 ?LockServer@?$VmComDllModule@VModule@Com@Vpci@@V?$VmDllModule@VModule@Com@Vpci@@@Vml@@@Vml@@UEAAXH@Z
+0x18000f088 ?Log_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x18000f0b0 ?Log_Hr@in1diag3@details@wil@@YAJPEAXIPEBDJ@Z
+0x18000f0e4 ?NotifyUnprepared@VmSharableObject@Vml@@AEAAXXZ
+0x18000f190 ?OnAddRefBounce@VmComObject@Vml@@MEAAKXZ
+0x18000f1d0 ?OnFirstContainedObjectAdded@VmSharableObject@Vml@@AEAAXXZ
+0x18000f284 ?OnFirstUserAdded@VmSharableObject@Vml@@AEAAXXZ
+0x18000f30c ?OnLastUserRemoved@VmSharableObject@Vml@@AEAAXXZ
+0x18000f420 ?OnReleaseUnderflow@VmComObject@Vml@@MEAAKXZ
+0x18000f460 ?OpenSharedInternal@?$VmSingletonObject@V?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@V12@@Vml@@CAPEAV?$VmComClassObject@VVpciBus@Com@Vpci@@@2@XZ
+0x18000f5b0 ?QueryInterface@?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x18000f5c0 ?QuiesceSelf@?$VmComSingletonObject@V?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@@Vml@@$2PPPPPPPM@7EAAXXZ
+0x18000f5d8 ?QuiesceSelf@?$VmComSingletonObject@V?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@@Vml@@MEAAXXZ
+0x18000f650 ?QuiesceSelf@VmSharableObject@Vml@@MEAAXXZ
+0x18000f6c0 ?Release@?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@UEAAKXZ
+0x18000f700 ?ResultFromCaughtException@wil@@YAJXZ
+0x18000f768 ?Throw_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z
+0x18000f790 ?UnprepareSelf@?$VmComSingletonObject@V?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@@Vml@@$2PPPPPPPM@7EAAXXZ
+0x18000f7a8 ?UnprepareSelf@?$VmComSingletonObject@V?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@@Vml@@MEAAXXZ
+0x18000f7b4 ?UnprepareSelf@?$VmSingletonObject@V?$VmComClassObject@VVpciBus@Com@Vpci@@@Vml@@V12@@Vml@@MEAAXXZ
+0x18000f810 ?_AddRef@VmComObject@Vml@@IEAAKPEAVVmSharableObject@2@@Z
+0x18000f8ac ?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18000f8e0 ?_RegisterClass@?$VmComObjectBase@VVpciBus@Com@Vpci@@V?$VmComMultiInstanceObject@VVpciBus@Com@Vpci@@@Vml@@$0A@@Vml@@SAPEAUHKEY__@@XZ
+0x18000fd60 ?_UnregisterClass@?$VmComObjectBase@VVpciBus@Com@Vpci@@V?$VmComMultiInstanceObject@VVpciBus@Com@Vpci@@@Vml@@$0A@@Vml@@SAXXZ
+0x180010160 ??0bad_alloc@std@@QEAA@XZ
+0x180010188 ??0bad_function_call@std@@QEAA@AEBV01@@Z
+0x1800101cc ??0bad_function_call@std@@QEAA@XZ
+0x1800101e8 ??0invalid_argument@std@@QEAA@AEBV01@@Z
+0x18001022c ??0invalid_argument@std@@QEAA@PEBD@Z
+0x180010290 ??0length_error@std@@QEAA@AEBV01@@Z
+0x1800102d4 ??0length_error@std@@QEAA@PEBD@Z
+0x180010330 ??0logic_error@std@@QEAA@AEBV01@@Z
+0x180010374 ??0out_of_range@std@@QEAA@AEBV01@@Z
+0x1800103b8 ??0out_of_range@std@@QEAA@PEBD@Z
+0x180010414 ??0runtime_error@std@@QEAA@AEBV01@@Z
+0x180010458 ??0runtime_error@std@@QEAA@PEBD@Z
+0x1800104b4 ?_Xbad_function_call@std@@YAXXZ
+0x1800104dc ?_Xinvalid_argument@std@@YAXPEBD@Z
+0x180010504 ?_Xlength_error@std@@YAXPEBD@Z
+0x180010530 ?_Xout_of_range@std@@YAXPEBD@Z
+0x180010560 ?what@bad_function_call@std@@UEBAPEBDXZ
+0x180010570 ?<lambda_invoker_cdecl>@<lambda_9adc3cf279bfbfb5c402766a8a131797>@@CA@XZ
+0x1800105e8 std::_Ref_count_obj2<Vpci::Core::VirtualBus>::_Ref_count_obj2<Vpci::Core::VirtualBus><_GUID const &,<lambda_591868d0e8ac5e7e860172cbbfb1f882> &,std::array<_VM_MMIO_RANGE_INFO,2> const &,IVmCommonEmulationServices *,IVmProcessorServices *,IVmNumaManager *,IVmGuestMemoryAccess *,IVmPowerServices *>
+0x180010710 ??$FormatString@$0CA@@Details@Marshal@@YAXAEAY0CA@GPEBGZZ
+0x180010774 ??$FromJson@UVpciBusSavedState@Vpci@Devices@Config@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@AEAVJsonParser@0@PEAUVpciBusSavedState@Vpci@Devices@Config@@W4UnmarshalFlags@0@@Z
+0x180010924 ??$FromJson@UVpciBusSavedState@Vpci@Devices@Config@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@PEBGPEAUVpciBusSavedState@Vpci@Devices@Config@@W4UnmarshalFlags@0@@Z
+0x180010a3c ??$FromJsonGeneric@E$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAEAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x180010a8c ??$FromJsonGeneric@G$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAGAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x180010adc ??$FromJsonGeneric@I$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAIAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x180010b28 ??$FromJsonGeneric@_K$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEA_KAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x180010b50 ??$FromJsonGeneric@_N$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEA_NAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x180010bac ??$FromJsonValue@UVpciDeviceSavedState@Vpci@Devices@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUVpciDeviceSavedState@Vpci@Devices@Config@@AEBVUnmarshalContext@0@@Z
+0x180010c24 ??$FromJsonValue@UVpciInterrupt@Vpci@Devices@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUVpciInterrupt@Vpci@Devices@Config@@AEBVUnmarshalContext@0@@Z
+0x180010c9c ??$FromJsonValue@UVpciMmioRange@Vpci@Devices@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUVpciMmioRange@Vpci@Devices@Config@@AEBVUnmarshalContext@0@@Z
+0x180010d14 ??$FromJsonValue@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUVpciTargetProcessorDescriptor@Vpci@Devices@Config@@AEBVUnmarshalContext@0@@Z
+0x180010d90 ??$FromJsonVoid@E$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010da0 ??$FromJsonVoid@G$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010db0 ??$FromJsonVoid@I$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010dc0 ??$FromJsonVoid@UVpciConfigSpaceEmulatorSavedState@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010e40 ??$FromJsonVoid@UVpciDeviceSavedState@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010e50 ??$FromJsonVoid@UVpciInterrupt@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010e60 ??$FromJsonVoid@UVpciMmioRange@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010e70 ??$FromJsonVoid@UVpciProtocolSavedState@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010ef0 ??$FromJsonVoid@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180010f00 ??$FromJsonVoid@V?$array@I$05@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180011000 ??$FromJsonVoid@V?$vector@EV?$allocator@E@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180011140 ??$FromJsonVoid@V?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180011290 ??$FromJsonVoid@V?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x1800113c0 ??$FromJsonVoid@V?$vector@UVpciMmioRange@Vpci@Devices@Config@@V?$allocator@UVpciMmioRange@Vpci@Devices@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180011520 ??$FromJsonVoid@V?$vector@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@V?$allocator@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180011670 ??$FromJsonVoid@_K$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180011680 ??$FromJsonVoid@_N$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x180011690 ??$IsDefaultVoid@E@Details@Marshal@@YA_NPEBX_K@Z
+0x1800116a0 ??$IsDefaultVoid@G@Details@Marshal@@YA_NPEBX_K@Z
+0x1800116b0 ??$IsDefaultVoid@I@Details@Marshal@@YA_NPEBX_K@Z
+0x1800116c0 ??$IsDefaultVoid@UVpciProtocolSavedState@Vpci@Devices@Config@@@Details@Marshal@@YA_NPEBX_K@Z
+0x1800116e0 ??$IsDefaultVoid@V?$array@I$05@std@@@Details@Marshal@@YA_NPEBX_K@Z
+0x180011710 ??$IsDefaultVoid@V?$vector@EV?$allocator@E@std@@@std@@@Details@Marshal@@YA_NPEBX_K@Z
+0x180011740 ??$IsDefaultVoid@_K@Details@Marshal@@YA_NPEBX_K@Z
+0x180011750 ??$IsDefaultVoid@_N@Details@Marshal@@YA_NPEBX_K@Z
+0x180011764 ??$ReadCompressedData@UIVirtualDeviceRepository@@@RepositoryUtilities@@YA_NPEAUIVirtualDeviceRepository@@PEBGPEAE_KPEA_K@Z
+0x180011a70 ??$ReportFailure_NtStatus@$0A@@details@wil@@YAJPEAXIPEBD110J@Z
+0x180011ae0 ??$SetDefaultVoid@E@Details@Marshal@@YAXPEAX_K@Z
+0x180011af0 ??$SetDefaultVoid@G@Details@Marshal@@YAXPEAX_K@Z
+0x180011b00 ??$SetDefaultVoid@I@Details@Marshal@@YAXPEAX_K@Z
+0x180011b10 ??$SetDefaultVoid@UVpciConfigSpaceEmulatorSavedState@Vpci@Devices@Config@@@Details@Marshal@@YAXPEAX_K@Z
+0x180011b90 ??$SetDefaultVoid@UVpciProtocolSavedState@Vpci@Devices@Config@@@Details@Marshal@@YAXPEAX_K@Z
+0x180011c10 ??$SetDefaultVoid@V?$array@I$05@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x180011c50 ??$SetDefaultVoid@V?$vector@EV?$allocator@E@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x180011cd0 ??$SetDefaultVoid@V?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x180011d30 ??$SetDefaultVoid@V?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x180011d90 ??$SetDefaultVoid@V?$vector@UVpciMmioRange@Vpci@Devices@Config@@V?$allocator@UVpciMmioRange@Vpci@Devices@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x180011e30 ??$SetDefaultVoid@V?$vector@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@V?$allocator@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x180011e90 ??$SetDefaultVoid@_K@Details@Marshal@@YAXPEAX_K@Z
+0x180011ea0 ??$SetDefaultVoid@_N@Details@Marshal@@YAXPEAX_K@Z
+0x180011eb0 ??$ToJson@AEAUVpciBusSavedState@Vpci@Devices@Config@@$$V@Marshal@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAUVpciBusSavedState@Vpci@Devices@Config@@W4MarshalFlags@0@@Z
+0x180011fa0 ??$ToJsonVoid@E$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180011fd0 ??$ToJsonVoid@G$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012000 ??$ToJsonVoid@I$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012030 ??$ToJsonVoid@UVpciConfigSpaceEmulatorSavedState@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x1800120c0 ??$ToJsonVoid@UVpciDeviceSavedState@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012150 ??$ToJsonVoid@UVpciInterrupt@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x1800121e0 ??$ToJsonVoid@UVpciMmioRange@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012270 ??$ToJsonVoid@UVpciProtocolSavedState@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012300 ??$ToJsonVoid@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012390 ??$ToJsonVoid@V?$array@I$05@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x1800123d0 ??$ToJsonVoid@V?$vector@EV?$allocator@E@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012410 ??$ToJsonVoid@V?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012460 ??$ToJsonVoid@V?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x1800124b0 ??$ToJsonVoid@V?$vector@UVpciMmioRange@Vpci@Devices@Config@@V?$allocator@UVpciMmioRange@Vpci@Devices@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x1800124f0 ??$ToJsonVoid@V?$vector@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@V?$allocator@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012540 ??$ToJsonVoid@_K$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x180012570 ??$ToJsonVoid@_N$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x1800125a4 ??$WriteJson@_K@Details@Marshal@@YAXAEAVJsonWriter@1@AEB_K@Z
+0x1800125f8 ??$_Construct@$00PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z
+0x1800126b8 ??$_Destroy_range@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@@std@@YAXPEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@0@QEAU10@AEAV?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@0@@Z
+0x1800126f0 ??$_Destroy_range@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@YAXPEAUVpciDeviceSavedState@Vpci@Devices@Config@@QEAU1234@AEAV?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@0@@Z
+0x180012738 ??$_Destroy_range@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@YAXPEAUVpciInterrupt@Vpci@Devices@Config@@QEAU1234@AEAV?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@0@@Z
+0x180012774 ??$_Destroy_range@V?$allocator@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@std@@@std@@YAXPEAV?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@0@QEAV10@AEAV?$allocator@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@0@@Z
+0x1800127f4 ??$_Destroy_range@V?$allocator@V?$future@X@std@@@std@@@std@@YAXPEAV?$future@X@0@QEAV10@AEAV?$allocator@V?$future@X@std@@@0@@Z
+0x180012868 ??$_Emplace_reallocate@$$V@?$vector@EV?$allocator@E@std@@@std@@AEAAPEAEQEAE@Z
+0x1800129f4 ??$_Emplace_reallocate@$$V@?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@AEAAPEAUVpciDeviceSavedState@Vpci@Devices@Config@@QEAU2345@@Z
+0x180012bc4 ??$_Emplace_reallocate@$$V@?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@AEAAPEAUVpciInterrupt@Vpci@Devices@Config@@QEAU2345@@Z
+0x180012d6c ??$_Emplace_reallocate@$$V@?$vector@UMmioRangeDescriptor@Core@Vpci@@V?$allocator@UMmioRangeDescriptor@Core@Vpci@@@std@@@std@@AEAAPEAUMmioRangeDescriptor@Core@Vpci@@QEAU234@@Z
+0x180012ed0 ??$_Emplace_reallocate@$$V@?$vector@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@V?$allocator@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@@std@@@std@@AEAAPEAUVpciTargetProcessorDescriptor@Vpci@Devices@Config@@QEAU2345@@Z
+0x180013184 ??$_Emplace_reallocate@AEAV?$basic_string_view@GU?$char_traits@G@std@@@std@@AEAW4UnmarshalError@Marshal@@@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAPEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@1@QEAU21@AEAV?$basic_string_view@GU?$char_traits@G@std@@@1@AEAW4UnmarshalError@Marshal@@@Z
+0x1800134e0 ??$_Emplace_reallocate@UVpciDeviceSavedState@Vpci@Devices@Config@@@?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@AEAAPEAUVpciDeviceSavedState@Vpci@Devices@Config@@QEAU2345@$$QEAU2345@@Z
+0x1800136f8 ??$_Emplace_reallocate@UVpciInterrupt@Vpci@Devices@Config@@@?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@AEAAPEAUVpciInterrupt@Vpci@Devices@Config@@QEAU2345@$$QEAU2345@@Z
+0x1800138f8 ??$_Emplace_reallocate@UVpciMmioRange@Vpci@Devices@Config@@@?$vector@UVpciMmioRange@Vpci@Devices@Config@@V?$allocator@UVpciMmioRange@Vpci@Devices@Config@@@std@@@std@@AEAAPEAUVpciMmioRange@Vpci@Devices@Config@@QEAU2345@$$QEAU2345@@Z
+0x180013a6c ??$_Emplace_reallocate@V?$future@X@std@@@?$vector@V?$future@X@std@@V?$allocator@V?$future@X@std@@@2@@std@@AEAAPEAV?$future@X@1@QEAV21@$$QEAV21@@Z
+0x180013cd0 ??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@PEAX@1@@Z
+0x180013d38 ??$_Reallocate@$0A@@?$vector@V?$future@X@std@@V?$allocator@V?$future@X@std@@@2@@std@@AEAAXAEA_K@Z
+0x180013e68 ??$_Reallocate_grow_by@V<lambda_3fdb14453883e86a37ebade6a7a0ebb0>@@G@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_3fdb14453883e86a37ebade6a7a0ebb0>@@G@Z
+0x180013f9c ??$_Reallocate_grow_by@V<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@Z
+0x1800140ec ??$_Resize_reallocate@I@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBI@Z
+0x180014294 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x1800143f4 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x180014598 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x180014730 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UVpciMmioRange@Vpci@Devices@Config@@V?$allocator@UVpciMmioRange@Vpci@Devices@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x180014874 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@V?$allocator@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x180014a34 ??$_Uninitialized_move@PEAUVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@YAPEAUVpciDeviceSavedState@Vpci@Devices@Config@@QEAU1234@0PEAU1234@AEAV?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@0@@Z
+0x180014af0 ??$_Uninitialized_move@PEAUVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@YAPEAUVpciInterrupt@Vpci@Devices@Config@@QEAU1234@0PEAU1234@AEAV?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@0@@Z
+0x180014b98 ??$_tlgWriteActivityAutoStop@$03$03@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z
+0x180014c00 ??$assign@V?$span_iterator@W4byte@gsl@@@details@gsl@@$0A@@?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@QEAAXV?$span_iterator@W4byte@gsl@@@details@gsl@@0@Z
+0x180014cf8 ??$copy@$$CBW4byte@gsl@@$0?0W412@$0?0@gsl@@YAXV?$span@$$CBW4byte@gsl@@$0?0@0@V?$span@W4byte@gsl@@$0?0@0@@Z
+0x180014d2c ??$insert@$0A@$0A@@?$_Tree@V?$_Tmap_traits@IUVspHandleEntry@VpciBus@Com@Vpci@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@@6@$0A@@std@@@std@@QEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@1@@Z
+0x180014e20 ??0?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$03$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@PEBD_N@Z
+0x180014ee8 ??0?$VmReferencePtr@VIVspInterface@Vpci@@VVmUserReferenceTraits@Vml@@@Vml@@QEAA@AEBV01@@Z
+0x180014f90 ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@QEBD@Z
+0x1800150c0 ??0?$promise@X@std@@QEAA@XZ
+0x180015174 ??0VpciBus@Com@Vpci@@QEAA@XZ
+0x1800152c0 ??0exception_ptr@std@@QEAA@AEBV01@@Z
+0x1800152f0 ??0future_error@std@@QEAA@AEBV01@@Z
+0x180015348 ??0future_error@std@@QEAA@W4future_errc@1@@Z
+0x1800153c4 ??0narrowing_error@gsl@@QEAA@AEBU01@@Z
+0x180015408 ??0narrowing_error@gsl@@QEAA@XZ
+0x180015424 ??1?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$03$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ
+0x1800154a0 ??1?$ActivityData@VTlProvider@Diag@Vpci@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$03$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ
+0x180015528 ??1?$VmComObjectBase@VVpciBus@Com@Vpci@@V?$VmComMultiInstanceObject@VVpciBus@Com@Vpci@@@Vml@@$0A@@Vml@@UEAA@XZ
+0x180015588 ??1VspHandleEntry@VpciBus@Com@Vpci@@QEAA@XZ
+0x1800155a8 ??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x1800155cc ??1?$_Associated_state@H@std@@UEAA@XZ
+0x1800156bc ??1?$_Promise@H@std@@QEAA@XZ
+0x180015714 ??1?$_Tidy_guard@V?$vector@IV?$allocator@I@std@@@std@@@std@@QEAA@XZ
+0x180015784 ??1?$_Tidy_guard@V?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@QEAA@XZ
+0x1800157a4 ??1?$_Tidy_guard@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@std@@QEAA@XZ
+0x180015810 ??1?$_Tree@V?$_Tmap_traits@IUVspHandleEntry@VpciBus@Com@Vpci@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@@6@$0A@@std@@@std@@QEAA@XZ
+0x180015884 ??1?$_Uninitialized_backout_al@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@@std@@QEAA@XZ
+0x1800158bc ??1?$_Uninitialized_backout_al@V?$allocator@V?$future@X@std@@@std@@@std@@QEAA@XZ
+0x180015930 ??1?$vector@_NV?$allocator@_N@std@@@std@@QEAA@XZ
+0x18001593c ??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ
+0x1800159a8 ??1?$com_ptr_t@UIVmGuestMemoryAccess@@Uerr_exception_policy@wil@@@wil@@QEAA@XZ
+0x1800159d0 ??1?$_Func_class@X$$V@std@@QEAA@XZ
+0x180015a08 wil::details::lambda_call<<lambda_5ee92f7d54ea9a6a55d97a3672bd5df5> >::~lambda_call<<lambda_5ee92f7d54ea9a6a55d97a3672bd5df5> >
+0x180015a3c wil::details::lambda_call<<lambda_cc9f49f296c5884d92e8e040358dafdd> >::~lambda_call<<lambda_cc9f49f296c5884d92e8e040358dafdd> >
+0x180015ac8 ??1?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@QEAA@XZ
+0x180015ae8 ??1?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@QEAA@XZ
+0x180015af8 ??1?$promise@X@std@@QEAA@XZ
+0x180015cc4 ??1?$shared_ptr@VIVirtualBus@Core@Vpci@@@std@@QEAA@XZ
+0x180015d18 ??1?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180015d44 ??1?$unique_lock@Vmutex@std@@@std@@QEAA@XZ
+0x180015d78 ??1?$unique_ptr@$$BY0A@EU?$default_delete@$$BY0A@E@std@@@std@@QEAA@XZ
+0x180015d98 ??1?$unique_ptr@U_VPCI_ALLOCATE_HARDWARE_OUTPUT@@U?$default_delete@U_VPCI_ALLOCATE_HARDWARE_OUTPUT@@@std@@@std@@QEAA@XZ
+0x180015dbc ??1?$unique_ptr@VIConfigSpaceEmulator@Core@Vpci@@U?$default_delete@VIConfigSpaceEmulator@Core@Vpci@@@std@@@std@@QEAA@XZ
+0x180015de4 ??1?$unique_struct@URESTORABLE_CONTEXT@_VML_ETW_TRACE@@P6AXPEAU12@@_E$1?RestoreThreadLocalContext@2@SAX0@Z$$T$0A@@wil@@QEAA@XZ
+0x180015df0 ??1?$vector@HV?$allocator@H@std@@@std@@QEAA@XZ
+0x180015e5c ??1?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@QEAA@XZ
+0x180015e68 ??1?$vector@UDeviceDescriptor@Core@Vpci@@V?$allocator@UDeviceDescriptor@Core@Vpci@@@std@@@std@@QEAA@XZ
+0x180015ee8 ??1?$vector@UVpciMmioRange@Vpci@Devices@Config@@V?$allocator@UVpciMmioRange@Vpci@Devices@Config@@@std@@@std@@QEAA@XZ
+0x180015f54 ??1?$vector@V?$future@X@std@@V?$allocator@V?$future@X@std@@@2@@std@@QEAA@XZ
+0x180015f60 ??1ProtocolMessage@ProtocolDetails@Core@Vpci@@QEAA@XZ
+0x180015fc8 ??1?$weak_ptr@U_Task_impl_base@details@Concurrency@@@std@@QEAA@XZ
+0x180015ffc ??1ActivityThreadWatcher@wil@@QEAA@XZ
+0x180016060 ??1JsonParser@Marshal@@QEAA@XZ
+0x180016088 ??1VpciBus@Com@Vpci@@UEAA@XZ
+0x1800162bc ??1VpciBusSavedState@Vpci@Devices@Config@@QEAA@XZ
+0x1800162cc ??1VpciComMethod@TlProvider@Diag@Vpci@@QEAA@XZ
+0x18001641c ??1VpciDeviceSavedState@Vpci@Devices@Config@@QEAA@XZ
+0x180016444 ??1VpciInterrupt@Vpci@Devices@Config@@QEAA@XZ
+0x180016454 ??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z
+0x1800164f4 ??A?$map@IUVspHandleEntry@VpciBus@Com@Vpci@@U?$less@I@std@@V?$allocator@U?$pair@$$CBIUVspHandleEntry@VpciBus@Com@Vpci@@@std@@@6@@std@@QEAAAEAUVspHandleEntry@VpciBus@Com@Vpci@@AEBI@Z
+0x1800165f4 ??C?$unique_ptr@U_VPCI_ALLOCATE_HARDWARE_OUTPUT@@U?$default_delete@U_VPCI_ALLOCATE_HARDWARE_OUTPUT@@@std@@@std@@QEBAPEAU_VPCI_ALLOCATE_HARDWARE_OUTPUT@@XZ
+0x180016600 ??Y?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@QEBG@Z
+0x1800166a0 ??_EVpciBus@Com@Vpci@@WLA@EAAPEAXI@Z
+0x1800166c0 ??_E?$_Associated_state@H@std@@UEAAPEAXI@Z
+0x180016700 ??_E?$_Ref_count_obj2@VVirtualBus@Core@Vpci@@@std@@UEAAPEAXI@Z
+0x180016740 ??_GProtocolHandler@Core@Vpci@@UEAAPEAXI@Z
+0x180016780 ??_GTlProvider@Diag@Vpci@@UEAAPEAXI@Z
+0x1800167f0 ??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z
+0x180016860 ??_EVirtualBus@Core@Vpci@@UEAAPEAXI@Z
+0x1800168a0 ??_GVmbusPacketTransport@Core@Vpci@@UEAAPEAXI@Z
+0x1800168f0 ??_GVpciBus@Com@Vpci@@UEAAPEAXI@Z
+0x180016940 ??_E_Generic_error_category@std@@UEAAPEAXI@Z
+0x180016970 ??_G_System_error@std@@UEAAPEAXI@Z
+0x1800169c0 ?AddHardwareToDevice@VpciBus@Com@Vpci@@UEAAJKU_LUID@@0@Z
+0x180016b50 ?AddRef@VpciBus@Com@Vpci@@UEAAKXZ
+0x180016b90 ?AllocateHardware@VpciBus@Com@Vpci@@UEAAJAEBU_GUID@@PEBU_VPCI_HARDWARE_ALLOCATION_REQUEST@@PEAPEAGPEAU_VPCI_VF_DESCRIPTOR@@PEAW4__MIDL___MIDL_itf_vmbservices_0000_0004_0002@@@Z
+0x180017540 ?AppendKeySuffix@UnmarshalFieldContext@Details@Marshal@@MEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x1800175f8 ?ArrayToJson@Details@Marshal@@YA_NAEAVJsonWriter@2@PEBX_KAEBVMarshalContext@2@PEBUBaseTypeData@12@PEBUJsonTypeData@12@2@Z
+0x180017730 ?AssertDeviceInterrupt@VpciBus@Com@Vpci@@UEAAJ_KK@Z
+0x180017a38 ?BeginAggregate@JsonParser@Marshal@@AEAA_NDDW4ParseError@12@@Z
+0x180017b5c ?ConnectToPartition@VpciBus@Com@Vpci@@AEAA?AV?$VmReferencePtr@VIVspInterface@Vpci@@VVmUserReferenceTraits@Vml@@@Vml@@IAEBU_GUID@@0@Z
+0x180017dc0 ?CreateDevice@VpciBus@Com@Vpci@@UEAAJAEBU_GUID@@0PEBU_VPCI_DEVICE_PARAMETERS@@PEAUIVpciBusClient@@@Z
+0x180018270 ?CreateSectionBackedMmioRange@VpciBus@Com@Vpci@@UEAAJKI_KPEAX0H0I@Z
+0x180018430 ?CreateVirtualBus@VpciBus@Com@Vpci@@AEAAXAEBU_GUID@@@Z
+0x180018710 ?DestroySectionBackedMmioRange@VpciBus@Com@Vpci@@UEAAJKI_K@Z
+0x180018890 ?DuplicateVirtualBusHandle@VpciBus@Com@Vpci@@UEAAJPEAPEAX@Z
+0x180018994 ?FailFast@Details@Marshal@@YAXXZ
+0x18001899b nullsub_2
+0x1800189a4 ?FindField@Details@Marshal@@YAIAEBUClassData@2@V?$basic_string_view@GU?$char_traits@G@std@@@std@@AEBVUnmarshalContext@2@@Z
+0x180018c60 ?FinishUnassignDevices@VpciBus@Com@Vpci@@UEAAJXZ
+0x180018f5c ?FormatString@Vml@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBGZZ
+0x180018fd0 ?FormatString@Vml@@YAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBGZZ
+0x180019014 ?FormatStringV@Vml@@YAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@PEBGPEAD@Z
+0x1800190b0 ?FreeHardware@VpciBus@Com@Vpci@@UEAAJPEBU_VPCI_VF_DESCRIPTOR@@@Z
+0x180019224 ?FromStatus@ResultStatus@details@wil@@SA?AU123@J@Z
+0x18001925c ?GenericInfoTrace@TlProvider@Diag@Vpci@@SAXPEBDZZ
+0x1800193b0 ?GetInformation@VpciBus@Com@Vpci@@UEAAJPEAH00@Z
+0x180019530 ?GetKey@UnmarshalContext@Marshal@@AEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x180019590 ?Initialize@VpciBus@Com@Vpci@@UEAAJAEBU_GUID@@PEBGPEAUIVmCommonEmulationServices@@PEAUIVmMemoryTopology@@PEAUIVmbusServices@@PEAUIVmProcessorServices@@PEAUIVmNumaManager@@PEAUIVmGuestMemoryAccess@@PEAUIVmPowerServices@@@Z
+0x180019920 ?InnerQueryInterface@VpciBus@Com@Vpci@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x18001999c ?Instance@TlProvider@Diag@Vpci@@KAPEAV123@XZ
+0x180019ab0 ?IsDmaRemappingEnabled@VpciBus@Com@Vpci@@UEAAJKPEAH@Z
+0x180019c30 ?LockExclusive@?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$03$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ
+0x180019cdc ?ModifyVMInfo@CONTEXT@_VML_ETW_TRACE@@QEAAXPEBG0@Z
+0x180019d68 ?NextElement@JsonParser@Marshal@@AEAA_NDW4ParseError@12@@Z
+0x180019e20 ?NotifyFailure@?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$03$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z
+0x18001a050 ?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z
+0x18001a08c ?ObjectFromJson@Details@Marshal@@YA_NAEAVJsonParser@2@PEAXAEBVUnmarshalContext@2@AEBUClassData@2@V?$ArrayView@PEBUBaseTypeData@Details@Marshal@@@12@V?$ArrayView@PEBUJsonTypeData@Details@Marshal@@@12@@Z
+0x18001a524 ?ObjectToJson@Details@Marshal@@YA_NAEAVJsonWriter@2@PEBXAEBVMarshalContext@2@V?$ArrayView@UFieldData@Marshal@@@12@V?$ArrayView@PEBUBaseTypeData@Details@Marshal@@@12@V?$ArrayView@PEBUJsonTypeData@Details@Marshal@@@12@@Z
+0x18001a760 ?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z
+0x18001a79c ?ParseBoolean@JsonParser@Marshal@@QEAA_NXZ
+0x18001a964 ?ParseJsonSimple@Details@Marshal@@YA_KAEAVJsonParser@2@U?$Tag@_K@12@@Z
+0x18001a9f8 ?ParseNull@JsonParser@Marshal@@QEAAXXZ
+0x18001aac8 ?ParseNumber@JsonParser@Marshal@@QEAA?AUNumber@12@XZ
+0x18001aec4 ?ParseObjectKey@JsonParser@Marshal@@AEAAXXZ
+0x18001af80 ?ParseString@JsonParser@Marshal@@QEAAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ
+0x18001b330 ?Pause@VpciBus@Com@Vpci@@UEAAJW4VDEVStateFlags@@@Z
+0x18001b43c ?PeekValueType@JsonParser@Marshal@@QEAA?AW4ValueType@12@XZ
+0x18001b4d0 ?QueryInterface@VpciBus@Com@Vpci@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x18001b4f8 ?QueryVspState@VpciBus@Com@Vpci@@AEAAXAEAUVpciBusSavedState@3Devices@Config@@AEAV?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@Z
+0x18001baa0 ?RegisterDoorbell@VpciBus@Com@Vpci@@UEAAJKK_K00PEAX@Z
+0x18001bc50 ?Release@VirtualBusMmioHandler@Core@Vpci@@UEAAKXZ
+0x18001bca0 ?RemoveHardwareFromDevice@VpciBus@Com@Vpci@@UEAAJKU_LUID@@0@Z
+0x18001be28 ?ReportError@UnmarshalContext@Marshal@@QEBAXW4UnmarshalError@2@@Z
+0x18001bf40 ?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z
+0x18001c0a0 ?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z
+0x18001c210 ?ResetDevice@VpciBus@Com@Vpci@@UEAAJK@Z
+0x18001c330 ?RestoreState@VpciBus@Com@Vpci@@UEAAJPEAUIVirtualDeviceRepository@@W4VDEVStateFlags@@@Z
+0x18001c748 ?RestoreThreadLocalContext@_VML_ETW_TRACE@@SAXPEAURESTORABLE_CONTEXT@1@@Z
+0x18001c838 ?RestoreVspState@VpciBus@Com@Vpci@@AEAAXPEAUIVirtualDeviceRepository@@@Z
+0x18001ce60 ?Resume@VpciBus@Com@Vpci@@UEAAJW4VDEVStateFlags@@@Z
+0x18001cf50 ?SaveState@VpciBus@Com@Vpci@@UEAAJPEAUIVirtualDeviceRepository@@W4VDEVStateFlags@@@Z
+0x18001d150 ?SkipValue@JsonParser@Marshal@@QEAA?AV?$basic_string_view@GU?$char_traits@G@std@@@std@@XZ
+0x18001d3f4 ?StartActivity@VpciComMethod@TlProvider@Diag@Vpci@@QEAAXPEBD@Z
+0x18001d630 ?StartUnassignDevices@VpciBus@Com@Vpci@@UEAAJH@Z
+0x18001d934 ?StartWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ
+0x18001d9d0 ?Stop@?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$03$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXJ@Z
+0x18001db30 ?StopActivity@VpciComMethod@TlProvider@Diag@Vpci@@MEAAXXZ
+0x18001de24 ?StopWatching@ThreadFailureCallbackHolder@details@wil@@QEAAXXZ
+0x18001de94 ?StringCompareCaseInsensitive@Details@Marshal@@YAHV?$basic_string_view@GU?$char_traits@G@std@@@std@@0@Z
+0x18001df3c ?Throw_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18001df68 ?TranslateVspHardwareAllocationFailureToComAttribution@Com@Vpci@@YA?AW4__MIDL___MIDL_itf_vmbservices_0000_0004_0002@@W4_VPCI_HARDWARE_ALLOCATION_ATTRIBUTABLE_FAILURE@@@Z
+0x18001df90 ?UnregisterDoorbell@VpciBus@Com@Vpci@@UEAAJKK_K00@Z
+0x18001e120 ?Vsp@VpciBus@Com@Vpci@@AEAA?AV?$VmReferencePtr@VIVspInterface@Vpci@@VVmUserReferenceTraits@Vml@@@Vml@@I_N@Z
+0x18001e2c0 ?WasAlreadyReportedToTelemetry@VpciProcessProtocolMessage@TlProvider@Diag@Vpci@@MEAA_NJ@Z
+0x18001e2dc ?WriteValue@JsonWriter@Marshal@@QEAAXV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z
+0x18001e550 ?_Buy_nonzero@?$vector@IV?$allocator@I@std@@@std@@AEAAX_K@Z
+0x18001e5ec ?_Buy_nonzero@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAX_K@Z
+0x18001e68c ?_Buy_nonzero@?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@AEAAX_K@Z
+0x18001e720 ?_Change_array@?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@AEAAXQEAUVpciDeviceSavedState@Vpci@Devices@Config@@_K1@Z
+0x18001e7fc ?_Change_array@?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@AEAAXQEAUVpciInterrupt@Vpci@Devices@Config@@_K1@Z
+0x18001e8cc ?_Change_array@?$vector@UMappedInterruptDescriptor@Core@Vpci@@V?$allocator@UMappedInterruptDescriptor@Core@Vpci@@@std@@@std@@AEAAXQEAUMappedInterruptDescriptor@Core@Vpci@@_K1@Z
+0x18001e968 ?_Change_array@?$vector@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@V?$allocator@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@@std@@@std@@AEAAXQEAUVpciTargetProcessorDescriptor@Vpci@Devices@Config@@_K1@Z
+0x18001ea2c ?_Change_array@?$vector@V?$future@X@std@@V?$allocator@V?$future@X@std@@@2@@std@@AEAAXQEAV?$future@X@2@_K1@Z
+0x18001eb2c ?_Clear_and_reserve_geometric@?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@AEAAX_K@Z
+0x18001ec30 std::_Func_impl_no_alloc<<lambda_591868d0e8ac5e7e860172cbbfb1f882>,std::unique_ptr<Vpci::Core::IProtocolHandler,std::default_delete<Vpci::Core::IProtocolHandler> > >::_Move
+0x18001ec50 std::_Func_impl_no_alloc<<lambda_9f84f67e145242c4400cac97d6ed32f7>,std::unique_ptr<Vpci::Core::ITransport,std::default_delete<Vpci::Core::ITransport> >,unsigned long,gsl::not_null<Vpci::Core::ITransportClient *> >::_Move
+0x18001ec70 std::_Func_impl_no_alloc<<lambda_9f84f67e145242c4400cac97d6ed32f7>,std::unique_ptr<Vpci::Core::ITransport,std::default_delete<Vpci::Core::ITransport> >,unsigned long,gsl::not_null<Vpci::Core::ITransportClient *> >::_Delete_this
+0x18001ec90 ?_Delete_this@?$_Ref_count_obj2@U?$_Task_impl@E@details@Concurrency@@@std@@EEAAXXZ
+0x18001ecc0 ?_Destroy@?$_Ref_count_obj2@VVirtualBus@Core@Vpci@@@std@@EEAAXXZ
+0x18001ecd0 std::_Func_impl_no_alloc<<lambda_591868d0e8ac5e7e860172cbbfb1f882>,std::unique_ptr<Vpci::Core::IProtocolHandler,std::default_delete<Vpci::Core::IProtocolHandler> > >::_Do_call
+0x18001edb0 std::_Func_impl_no_alloc<<lambda_9f84f67e145242c4400cac97d6ed32f7>,std::unique_ptr<Vpci::Core::ITransport,std::default_delete<Vpci::Core::ITransport> >,unsigned long,gsl::not_null<Vpci::Core::ITransportClient *> >::_Do_call
+0x18001ee70 ?_Do_notify@?$_Associated_state@H@std@@EEAAXPEAV?$unique_lock@Vmutex@std@@@2@_N@Z
+0x18001efa0 ?_Get@?$_Func_impl_no_alloc@V<lambda_052e919cc0e5399df76dff3972c0cac1>@@E$$V@std@@EEBAPEBXXZ
+0x18001efb0 ?_Get_value@?$_Associated_state@H@std@@UEAAAEAH_N@Z
+0x18001f120 ?_Has_deferred_function@?$_Associated_state@H@std@@EEBA_NXZ
+0x18001f12c ?_Insert_n@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_KAEB_N@Z
+0x18001f444 ?_Set_exception@?$_Associated_state@H@std@@QEAAXVexception_ptr@2@_N@Z
+0x18001f648 ?_Set_exception@?$_State_manager@H@std@@QEAAXVexception_ptr@2@_N@Z
+0x18001f720 std::_Func_impl_no_alloc<<lambda_591868d0e8ac5e7e860172cbbfb1f882>,std::unique_ptr<Vpci::Core::IProtocolHandler,std::default_delete<Vpci::Core::IProtocolHandler> > >::_Target_type
+0x18001f730 std::_Func_impl_no_alloc<<lambda_9f84f67e145242c4400cac97d6ed32f7>,std::unique_ptr<Vpci::Core::ITransport,std::default_delete<Vpci::Core::ITransport> >,unsigned long,gsl::not_null<Vpci::Core::ITransportClient *> >::_Target_type
+0x18001f740 ?_Throw_future_error2@std@@YAXW4future_errc@1@@Z
+0x18001f768 ?_Tidy@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAXXZ
+0x18001f818 ?_Tidy@?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@AEAAXXZ
+0x18001f8cc ?_Tidy@?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@AEAAXXZ
+0x18001f978 ?_Tidy@?$vector@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@V?$allocator@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@2@@std@@AEAAXXZ
+0x18001fa04 ?_Tidy@?$vector@V?$future@X@std@@V?$allocator@V?$future@X@std@@@2@@std@@AEAAXXZ
+0x18001fae0 ?_Wait@?$_Associated_state@H@std@@UEAAXXZ
+0x18001fbd4 ?_Xlen@?$vector@_NV?$allocator@_N@std@@@std@@SAXXZ
+0x18001fbec ?_Xlength@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@CAXXZ
+0x18001fc04 ?_Xrange@?$vector@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@V?$allocator@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@@std@@@std@@CAXXZ
+0x18001fc1c ?assign@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG_K@Z
+0x18001fd38 ?current_exception@std@@YA?AVexception_ptr@1@XZ
+0x18001fdcc ?deallocate@?$allocator@E@std@@QEAAXQEAE_K@Z
+0x18001fe18 ?deallocate@?$allocator@I@std@@QEAAXQEAI_K@Z
+0x18001fe68 ?deallocate@?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@QEAAXQEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@2@_K@Z
+0x18001feb8 ?deallocate@?$allocator@UDeviceDescriptor@Core@Vpci@@@std@@QEAAXQEAUDeviceDescriptor@Core@Vpci@@_K@Z
+0x18001ff08 ?deallocate@?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@QEAAXQEAUVpciDeviceSavedState@Vpci@Devices@Config@@_K@Z
+0x18001ff54 ?deallocate@?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@QEAAXQEAUVpciInterrupt@Vpci@Devices@Config@@_K@Z
+0x18001ffa0 ?deallocate@?$allocator@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@std@@QEAAXQEAV?$shared_ptr@VVirtualDevice@Core@Vpci@@@2@_K@Z
+0x18001fff0 ?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z
+0x180020004 ?end@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@XZ
+0x180020090 ?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z
+0x1800200c0 ?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z
+0x180020108 ?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@@Z
+0x180020390 ?message@_Future_error_category2@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z
+0x180020420 ?name@_Future_error_category2@std@@UEBAPEBDXZ
+0x180020430 ?push_back@?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@QEAAX$$QEAUVpciDeviceSavedState@Vpci@Devices@Config@@@Z
+0x1800204cc ?resize@?$vector@UVpciDeviceSavedState@Vpci@Devices@Config@@V?$allocator@UVpciDeviceSavedState@Vpci@Devices@Config@@@std@@@std@@QEAAX_K@Z
+0x1800205dc ?resize@?$vector@UVpciInterrupt@Vpci@Devices@Config@@V?$allocator@UVpciInterrupt@Vpci@Devices@Config@@@std@@@std@@QEAAX_K@Z
+0x1800206d4 ?resize@?$vector@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@V?$allocator@UVpciTargetProcessorDescriptor@Vpci@Devices@Config@@@std@@@std@@QEAAX_K@Z
+0x180020788 ?rethrow_exception@std@@YAXVexception_ptr@1@@Z
+0x1800207a0 ?size_bytes@?$span@$$CBW4byte@gsl@@$0?0@gsl@@QEBA_KXZ
+0x1800207c0 ?terminate@details@gsl@@YAXXZ
+0x1800207e0 ?what@future_error@std@@UEBAPEBDXZ
+0x180020830 ?what@narrowing_error@gsl@@UEBAPEBDXZ
+0x180020840 ??$_snwprintf_s@$0BA@@@YAHAEAY0BA@G_KPEBGZZ
+0x180020890 <lambda_a4db0168beab7389cece63b608c40229>::operator()
+0x1800209b0 ?FallbackTelemetryCallback@TlProvider@Diag@Vpci@@SAX_NAEBUFailureInfo@wil@@@Z
+0x1800209ec ?GuidToString@CommonUtilities@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBU_GUID@@_N@Z
+0x180020ef8 ?LogEvent@Diag@Vpci@@YAXAEBU_EVENT_DESCRIPTOR@@JPEBG11@Z
+0x180021064 ?LogLuidAsString@Diag@Vpci@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U_LUID@@@Z
+0x1800210a0 ?LogPnpIdAsString@Diag@Vpci@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBU_VPCI_PNP_ID@@@Z
+0x1800210f8 ?LogUInt32AsString@Diag@Vpci@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@I@Z
+0x18002112c ?SetVirtualMachineId@_VML_ETW_TRACE@@QEAAXAEBU_GUID@@@Z
+0x180021164 ?ToStringInternal@VmGuid@Vml@@CAXAEBU_GUID@@PEAG@Z
+0x1800211e8 ?VmCreateDataDescriptor@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@AEAIPEBG@Z
+0x180021278 ??$?0V?$span_iterator@$$CBG@details@gsl@@$0A@@?$vector@GV?$allocator@G@std@@@std@@QEAA@V?$span_iterator@$$CBG@details@gsl@@0AEBV?$allocator@G@1@@Z
+0x18002134c ??$ReportFailure_HrMsg@$01@details@wil@@YAXPEAXIPEBD110J1PEAD@Z
+0x180021410 ??$ReportFailure_HrMsg@$0A@@details@wil@@YAXPEAXIPEBD110J1PEAD@Z
+0x180021488 ??$ReportFailure_Msg@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z
+0x1800214f8 ??$Start@PEBDI@VpciProcessProtocolMessage@TlProvider@Diag@Vpci@@SA?AV0123@$$QEAPEBD$$QEAI@Z
+0x1800215ec ??$Start@PEBDI@VpciProcessProtocolMessageVerbose@TlProvider@Diag@Vpci@@SA?AV0123@$$QEAPEBD$$QEAI@Z
+0x1800216e0 ??$VirtualDeviceCreateInterrupt@U_VPCI_CREATE_INTERRUPT_MESSAGE@@U_VPCI_CREATE_INTERRUPT_REPLY@@@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180021a10 ??$VirtualDeviceCreateInterrupt@U_VPCI_CREATE_INTERRUPT_MESSAGE_2@@U_VPCI_CREATE_INTERRUPT_REPLY_2@@@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180021d50 ??$VirtualDeviceCreateInterrupt@U_VPCI_CREATE_INTERRUPT_MESSAGE_3@@U_VPCI_CREATE_INTERRUPT_REPLY_2@@@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180022090 ??$VirtualDeviceDeleteInterrupt@U_VPCI_DELETE_INTERRUPT_MESSAGE@@@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180022260 ??$VirtualDeviceDeleteInterrupt@U_VPCI_DELETE_INTERRUPT_MESSAGE_2@@@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180022430 ??$VirtualDeviceTranslateResources@U_VPCI_DEVICE_TRANSLATE@@U_VPCI_MESSAGE_RESOURCE@@@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180022ae0 ??$VirtualDeviceTranslateResources@U_VPCI_DEVICE_TRANSLATE_2@@U_VPCI_MESSAGE_RESOURCE_2@@@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1800231a0 ??$VirtualDeviceTranslateResources@U_VPCI_DEVICE_TRANSLATE_3@@U_VPCI_MESSAGE_RESOURCE_3@@@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002385c ??$_Destroy_range@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@YAXPEAUInterruptDescriptor@Core@Vpci@@QEAU123@AEAV?$allocator@UInterruptDescriptor@Core@Vpci@@@0@@Z
+0x180023898 ??$_Emplace_reallocate@AEA_JAEA_K@?$vector@UMmioRangeDescriptor@Core@Vpci@@V?$allocator@UMmioRangeDescriptor@Core@Vpci@@@std@@@std@@AEAAPEAUMmioRangeDescriptor@Core@Vpci@@QEAU234@AEA_JAEA_K@Z
+0x180023a1c ??$_Emplace_reallocate@AEBEEAEBEV?$vector@GV?$allocator@G@std@@@std@@@?$vector@UInterruptDescriptor@Core@Vpci@@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@AEAAPEAUInterruptDescriptor@Core@Vpci@@QEAU234@AEBE$$QEAE1$$QEAV?$vector@GV?$allocator@G@std@@@1@@Z
+0x180023ce8 ??$_Emplace_reallocate@AEBG@?$vector@GV?$allocator@G@std@@@std@@AEAAPEAGQEAGAEBG@Z
+0x180023e9c ??$_Emplace_reallocate@AEBIEAEBEV?$vector@GV?$allocator@G@std@@@std@@@?$vector@UInterruptDescriptor@Core@Vpci@@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@AEAAPEAUInterruptDescriptor@Core@Vpci@@QEAU234@AEBI$$QEAEAEBE$$QEAV?$vector@GV?$allocator@G@std@@@1@@Z
+0x180024168 ??$_Reallocate@$0A@@?$vector@GV?$allocator@G@std@@@std@@AEAAXAEA_K@Z
+0x18002427c ??$_Reallocate@$0A@@?$vector@UInterruptDescriptor@Core@Vpci@@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@AEAAXAEA_K@Z
+0x1800243a0 ??$_Reallocate@$0A@@?$vector@UMappedInterruptDescriptor@Core@Vpci@@V?$allocator@UMappedInterruptDescriptor@Core@Vpci@@@std@@@std@@AEAAXAEA_K@Z
+0x180024468 ??$_Resize_reallocate@W4byte@gsl@@@?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@AEAAX_KAEBW4byte@gsl@@@Z
+0x1800245cc ??$_tlgWriteActivityAutoStop@$01$03@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z
+0x180024634 ??$_tlgWriteActivityAutoStop@$01$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z
+0x18002469c ??0?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$01$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@$$QEAV01@_N@Z
+0x180024880 ??0?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$01$04$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@$$QEAV01@_N@Z
+0x180024a64 ??0?$DeviceTranslatedResourcesMessage@U_VPCI_MESSAGE_RESOURCE@@@ProtocolDetails@Core@Vpci@@QEAA@V?$span@$$CBU_CM_PARTIAL_RESOURCE_DESCRIPTOR@@$0?0@gsl@@V?$span@$$CBUMappedInterruptDescriptor@Core@Vpci@@$0?0@5@@Z
+0x180024c28 ??0?$DeviceTranslatedResourcesMessage@U_VPCI_MESSAGE_RESOURCE_2@@@ProtocolDetails@Core@Vpci@@QEAA@V?$span@$$CBU_CM_PARTIAL_RESOURCE_DESCRIPTOR@@$0?0@gsl@@V?$span@$$CBUMappedInterruptDescriptor@Core@Vpci@@$0?0@5@@Z
+0x180024e18 ??0?$DeviceTranslatedResourcesMessage@U_VPCI_MESSAGE_RESOURCE_3@@@ProtocolDetails@Core@Vpci@@QEAA@V?$span@$$CBU_CM_PARTIAL_RESOURCE_DESCRIPTOR@@$0?0@gsl@@V?$span@$$CBUMappedInterruptDescriptor@Core@Vpci@@$0?0@5@@Z
+0x180025010 ??0?$function@$$A6AXPEAVProtocolHandler@Core@Vpci@@_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z@std@@QEAA@XZ
+0x180025020 ??0BusRelationsMessage2@ProtocolDetails@Core@Vpci@@QEAA@V?$span@$$CBUDeviceDescriptor@Core@Vpci@@$0?0@gsl@@@Z
+0x1800251f4 ??0BusRelationsMessage@ProtocolDetails@Core@Vpci@@QEAA@V?$span@$$CBUDeviceDescriptor@Core@Vpci@@$0?0@gsl@@@Z
+0x1800253a0 ??0InterruptDescriptor@Core@Vpci@@QEAA@IEE$$QEAV?$vector@GV?$allocator@G@std@@@std@@@Z
+0x18002543c ??0MmioRangeDescriptor@Core@Vpci@@QEAA@XZ
+0x180025450 ??0ProtocolHandler@Core@Vpci@@QEAA@$$QEAV?$function@$$A6A?AV?$unique_ptr@VITransport@Core@Vpci@@U?$default_delete@VITransport@Core@Vpci@@@std@@@std@@KV?$not_null@PEAVITransportClient@Core@Vpci@@@gsl@@@Z@std@@@Z
+0x180025ff8 ??0SafeIntException@utilities@msl@@QEAA@W4SafeIntError@12@@Z
+0x18002600c ??1?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$01$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ
+0x180026088 ??1?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$01$04$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ
+0x180026104 ??1?$ActivityData@VTlProvider@Diag@Vpci@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$01$03$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ
+0x18002618c ??1?$ActivityData@VTlProvider@Diag@Vpci@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$01$04$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ
+0x180026214 ??1?$_Tidy_guard@V?$vector@GV?$allocator@G@std@@@std@@@std@@QEAA@XZ
+0x180026288 ??1?$_Tidy_guard@V?$vector@U_CM_PARTIAL_RESOURCE_DESCRIPTOR@@V?$allocator@U_CM_PARTIAL_RESOURCE_DESCRIPTOR@@@std@@@std@@@std@@QEAA@XZ
+0x180026310 ??1?$array@V?$function@$$A6AXPEAVProtocolHandler@Core@Vpci@@_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z@std@@$0BN@@std@@QEAA@XZ
+0x180026338 ??1?$lambda_call@V<lambda_51ca01e871760e00fda41615425005e4>@@@details@wil@@QEAA@XZ
+0x180026364 ??1?$vector@GV?$allocator@G@std@@@std@@QEAA@XZ
+0x1800263d0 ??1?$vector@UInterruptDescriptor@Core@Vpci@@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@QEAA@XZ
+0x180026468 ??1?$vector@U_CM_PARTIAL_RESOURCE_DESCRIPTOR@@V?$allocator@U_CM_PARTIAL_RESOURCE_DESCRIPTOR@@@std@@@std@@QEAA@XZ
+0x1800264e8 ??1ProtocolHandler@Core@Vpci@@UEAA@XZ
+0x180026588 ??1VpciProcessProtocolMessage@TlProvider@Diag@Vpci@@QEAA@XZ
+0x1800266d8 ??1VpciProcessProtocolMessageVerbose@TlProvider@Diag@Vpci@@QEAA@XZ
+0x180026828 ??4StoredCallContextInfo@details@wil@@QEAAAEAV012@$$QEAV012@@Z
+0x1800268bc ??4StoredFailureInfo@wil@@QEAAAEAV01@$$QEAV01@@Z
+0x1800269b4 ??4VpciProcessProtocolMessage@TlProvider@Diag@Vpci@@QEAAAEAV0123@$$QEAV0123@@Z
+0x180026b78 ??4VpciProcessProtocolMessageVerbose@TlProvider@Diag@Vpci@@QEAAAEAV0123@$$QEAV0123@@Z
+0x180026d40 ??_EProtocolHandler@Core@Vpci@@W7EAAPEAXI@Z
+0x180026d50 ?ChannelClosed@ProtocolHandler@Core@Vpci@@UEAAXXZ
+0x180026e30 ?ChannelOpened@ProtocolHandler@Core@Vpci@@UEAAXXZ
+0x180026eec ?CompletePacket@ProtocolHandler@Core@Vpci@@AEAAX_KJ@Z
+0x180026fac ?CompletePacket@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002704c ?GenericVerboseTrace@TlProvider@Diag@Vpci@@SAXPEBDZZ
+0x180027198 ?GetDevice@ProtocolHandler@Core@Vpci@@AEAA?AV?$shared_ptr@VIVirtualDevice@Core@Vpci@@@std@@U_PCI_SLOT_NUMBER@@@Z
+0x1800272b4 ?Log_HrMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ
+0x18002730c ?MessageIdToString@ProtocolDetails@Core@Vpci@@YAPEBDI@Z
+0x1800274b0 ?NotifyFailure@?$ActivityBase@VTlProvider@Diag@Vpci@@$0A@$01$04$0A@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z
+0x1800276d4 ?NtStatusFromHResult@ProtocolHandler@Core@Vpci@@CAJJ@Z
+0x1800277f0 ?PacketReceived@ProtocolHandler@Core@Vpci@@UEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180027b9c ?ParseMmioResources@ProtocolDetails@Core@Vpci@@YA?AV?$vector@UMmioRangeDescriptor@Core@Vpci@@V?$allocator@UMmioRangeDescriptor@Core@Vpci@@@std@@@std@@V?$span@$$CBU_CM_PARTIAL_RESOURCE_DESCRIPTOR@@$0?0@gsl@@@Z
+0x180027cd4 ?ParseMsiResources@ProtocolDetails@Core@Vpci@@YA?AV?$vector@UInterruptDescriptor@Core@Vpci@@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@V?$span@$$CBU_VPCI_MESSAGE_RESOURCE@@$0?0@gsl@@@Z
+0x180027f58 ?ParseMsiResources@ProtocolDetails@Core@Vpci@@YA?AV?$vector@UInterruptDescriptor@Core@Vpci@@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@V?$span@$$CBU_VPCI_MESSAGE_RESOURCE_2@@$0?0@gsl@@@Z
+0x1800281c0 ?ParseMsiResources@ProtocolDetails@Core@Vpci@@YA?AV?$vector@UInterruptDescriptor@Core@Vpci@@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@V?$span@$$CBU_VPCI_MESSAGE_RESOURCE_3@@$0?0@gsl@@@Z
+0x180028430 ?Pause@ProtocolHandler@Core@Vpci@@UEAAXXZ
+0x18002844c ?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z
+0x1800284f0 ?QueryProtocolVersion@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1800287a0 ?RequestBackChannelBlockInvalidation@ProtocolHandler@Core@Vpci@@UEAAXU_PCI_SLOT_NUMBER@@_K@Z
+0x180028850 ?RequestDeviceEjection@ProtocolHandler@Core@Vpci@@UEAA_NU_PCI_SLOT_NUMBER@@@Z
+0x180028900 ?RequestDeviceEnumeration@ProtocolHandler@Core@Vpci@@UEAAXXZ
+0x180028ce0 ?Restore@ProtocolHandler@Core@Vpci@@UEAAXAEBUVpciProtocolSavedState@3Devices@Config@@V?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180028d60 ?Resume@ProtocolHandler@Core@Vpci@@UEAAXXZ
+0x180028d7c ?SafeIntOnOverflow@SafeIntErrorPolicy_SafeIntException@utilities@msl@@SAXXZ
+0x180028db0 ?Save@ProtocolHandler@Core@Vpci@@UEAA?AUVpciProtocolSavedState@3Devices@Config@@XZ
+0x180028dc4 ?SendPacket@ProtocolHandler@Core@Vpci@@AEAAXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180028df0 ?SetMessageHandler@ProtocolHandler@Core@Vpci@@AEAAXW4_VPCI_MESSAGE@@$$QEAV?$function@$$A6AXPEAVProtocolHandler@Core@Vpci@@_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z@std@@@Z
+0x180028fe0 ?Shutdown@ProtocolHandler@Core@Vpci@@UEAAXXZ
+0x180029000 ?Start@ProtocolHandler@Core@Vpci@@UEAAXAEBV?$shared_ptr@VIVirtualBus@Core@Vpci@@@std@@@Z
+0x180029094 ?StartActivity@VpciProcessProtocolMessage@TlProvider@Diag@Vpci@@QEAAXPEBDI@Z
+0x180029268 ?StartActivity@VpciProcessProtocolMessageVerbose@TlProvider@Diag@Vpci@@QEAAXPEBDI@Z
+0x18002943c ?Stop@VpciProcessProtocolMessage@TlProvider@Diag@Vpci@@QEAAXJI@Z
+0x180029830 ?Stop@VpciProcessProtocolMessageVerbose@TlProvider@Diag@Vpci@@QEAAXJI@Z
+0x180029c30 ?StopActivity@VpciProcessProtocolMessage@TlProvider@Diag@Vpci@@MEAAXXZ
+0x180029f30 ?StopActivity@VpciProcessProtocolMessageVerbose@TlProvider@Diag@Vpci@@MEAAXXZ
+0x18002a224 ?Throw_HrIfMsg@in1diag3@details@wil@@YA_NPEAXIPEBDJ_N1ZZ
+0x18002a28c ?TrySendPacket@ProtocolHandler@Core@Vpci@@AEAAXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002a320 ?VirtualBusD0Entry@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002a4d0 ?VirtualBusD0Exit@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002a670 ?VirtualBusQueryRelations@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002aa00 ?VirtualDeviceChangePowerState@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002ab90 ?VirtualDeviceEjectComplete@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002ad60 ?VirtualDeviceGetResourceRequirements@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002af30 ?VirtualDeviceGetResources@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002b420 ?VirtualDeviceQueryStopFailed@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002b450 ?VirtualDeviceReadBlock@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002b720 ?VirtualDeviceReleaseResources@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002b870 ?VirtualDeviceReset@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002b9e0 ?VirtualDeviceWriteBlock@ProtocolHandler@Core@Vpci@@AEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002bbc0 ?_Buy_nonzero@?$vector@GV?$allocator@G@std@@@std@@AEAAX_K@Z
+0x18002bc58 ?_Change_array@?$vector@UInterruptDescriptor@Core@Vpci@@V?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@@std@@AEAAXQEAUInterruptDescriptor@Core@Vpci@@_K1@Z
+0x18002bd20 ?_Copy@?$_Func_impl_no_alloc@P8ProtocolHandler@Core@Vpci@@EAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@ZXPEAV123@_KV45@@std@@EEBAPEAV?$_Func_base@XPEAVProtocolHandler@Core@Vpci@@_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@2@PEAX@Z
+0x18002bd40 ?_Delete_this@?$_Func_impl_no_alloc@P8ProtocolHandler@Core@Vpci@@EAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@ZXPEAV123@_KV45@@std@@EEAAX_N@Z
+0x18002bd60 ?_Do_call@?$_Func_impl_no_alloc@P8ProtocolHandler@Core@Vpci@@EAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@ZXPEAV123@_KV45@@std@@EEAAX$$QEAPEAVProtocolHandler@Core@Vpci@@$$QEA_K$$QEAV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002bda0 ?_Target_type@?$_Func_impl_no_alloc@P8ProtocolHandler@Core@Vpci@@EAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@ZXPEAV123@_KV45@@std@@EEBAAEBVtype_info@@XZ
+0x18002bdb0 ?_Throw_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBD0J1PEAD@Z
+0x18002bdec ?_Throw_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18002be0c ?deallocate@?$allocator@UInterruptDescriptor@Core@Vpci@@@std@@QEAAXQEAUInterruptDescriptor@Core@Vpci@@_K@Z
+0x18002be60 VMBus::InterruptHandler::WaitCallback<<lambda_4aac381515658355c99d0e450b74b551> >
+0x18002bf3c ??$_Emplace_reallocate@V?$span_iterator@$$CBW4byte@gsl@@@details@gsl@@V123@@?$vector@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@V?$allocator@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@2@@std@@AEAAPEAV?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@1@QEAV21@$$QEAV?$span_iterator@$$CBW4byte@gsl@@@details@gsl@@1@Z
+0x18002c244 ??$construct@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@V?$span_iterator@$$CBW4byte@gsl@@@details@gsl@@V345@@?$_Default_allocator_traits@V?$allocator@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@std@@@std@@SAXAEAV?$allocator@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@1@QEAV?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@1@$$QEAV?$span_iterator@$$CBW4byte@gsl@@@details@gsl@@2@Z
+0x18002c308 ??0VmbusPacketTransport@Core@Vpci@@QEAA@PEAXAEBU_GUID@@IEV?$not_null@PEAVITransportClient@Core@Vpci@@@gsl@@@Z
+0x18002c66c std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >::~_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >
+0x18002c6c0 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_WAIT@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolWait@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x18002c714 ??1?$vector@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@V?$allocator@V?$vector@W4byte@gsl@@V?$allocator@W4byte@gsl@@@std@@@std@@@2@@std@@QEAA@XZ
+0x18002c720 ??1InterruptHandler@VMBus@@QEAA@XZ
+0x18002c7c0 ??1VmbusPacketTransport@Core@Vpci@@UEAA@XZ
+0x18002c870 std::_Ref_count_obj2<<lambda_4aac381515658355c99d0e450b74b551> >::`scalar deleting destructor'
+0x18002c8a4 ?ChannelClosed@VmbusPacketTransport@Core@Vpci@@AEAAXXZ
+0x18002cac8 ?ChannelOpened@VmbusPacketTransport@Core@Vpci@@AEAAX_N@Z
+0x18002ccac ?EnableInterrupt@VmbusPacketTransport@Core@Vpci@@AEAAXXZ
+0x18002cd20 ?Name@VmbusPacketTransport@Core@Vpci@@UEBAPEBGXZ
+0x18002cd40 ?Open@VmbusPacketTransport@Core@Vpci@@UEAAXXZ
+0x18002cdb0 ?Pause@VmbusPacketTransport@Core@Vpci@@UEAAXXZ
+0x18002ce00 ?ProcessIncomingPackets@VmbusPacketTransport@Core@Vpci@@AEAAXXZ
+0x18002d1b0 ?Restore@VmbusPacketTransport@Core@Vpci@@UEAAXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002d650 ?Resume@VmbusPacketTransport@Core@Vpci@@UEAAXXZ
+0x18002d860 ?SendCompletionPacket@VmbusPacketTransport@Core@Vpci@@UEAAX_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002da60 ?SendPacket@VmbusPacketTransport@Core@Vpci@@UEAAXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18002dc50 ?Shutdown@VmbusPacketTransport@Core@Vpci@@UEAAXXZ
+0x18002dccc ?Throw_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ
+0x18002dd00 std::_Func_impl_no_alloc<<lambda_277e32fb9b9a522890272d2c2ddf33bc>,void>::_Move
+0x18002dd20 std::_Func_impl_no_alloc<<lambda_513cbbf8c0de93fd217d8b58cf5ee64d>,void,bool>::_Move
+0x18002dd40 std::_Func_impl_no_alloc<<lambda_5998bb3eec897e398d90e80ea48edbde>,void,bool>::_Move
+0x18002dd60 std::_Func_impl_no_alloc<<lambda_c175bcf1beefd32c829a7776ede5f5b6>,void>::_Move
+0x18002dd80 std::_Func_impl_no_alloc<<lambda_ef038ea047a7dbc09f21ba473fe1d560>,void>::_Delete_this
+0x18002dda0 std::_Ref_count_obj2<<lambda_4aac381515658355c99d0e450b74b551> >::_Delete_this
+0x18002ddd0 std::_Func_impl_no_alloc<<lambda_c175bcf1beefd32c829a7776ede5f5b6>,void>::_Do_call
+0x18002dde0 std::_Func_impl_no_alloc<<lambda_5998bb3eec897e398d90e80ea48edbde>,void,bool>::_Do_call
+0x18002de00 std::_Func_impl_no_alloc<<lambda_277e32fb9b9a522890272d2c2ddf33bc>,void>::_Target_type
+0x18002de10 std::_Func_impl_no_alloc<<lambda_513cbbf8c0de93fd217d8b58cf5ee64d>,void,bool>::_Target_type
+0x18002de20 std::_Func_impl_no_alloc<<lambda_5998bb3eec897e398d90e80ea48edbde>,void,bool>::_Target_type
+0x18002de30 std::_Func_impl_no_alloc<<lambda_c175bcf1beefd32c829a7776ede5f5b6>,void>::_Target_type
+0x18002de40 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >,void>::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >,void><std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> > const &,0>
+0x18002de6c Concurrency::task<void>::task<void><<lambda_ef038ea047a7dbc09f21ba473fe1d560> >
+0x18002e1e8 std::_Task_async_state<void>::_Task_async_state<void><std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> > >
+0x18002e3f4 ??$?0_KV?$shared_ptr@VVirtualBus@Core@Vpci@@@std@@AEAU_PCI_SLOT_NUMBER@@AEAIAEAV?$optional@U_VPCI_PNP_ID@@@1@AEAV?$optional@V?$span@$$CBI$05@gsl@@@1@AEAV?$optional@U_VPCI_VF_DESCRIPTOR@@@1@AEAV?$optional@G@1@AEAW4VirtualDeviceCreationOptions@Core@Vpci@@AEBV?$VmReferencePtr@VIVspInterface@Vpci@@VVmUserReferenceTraits@Vml@@@Vml@@PEAVVirtualBusMmioHandler@89@AEAPEAUIVpciBusClient@@@?$_Ref_count_obj2@VVirtualDevice@Core@Vpci@@@std@@QEAA@$$QEA_K$$QEAV?$shared_ptr@VVirtualBus@Core@Vpci@@@1@AEAU_PCI_SLOT_NUMBER@@AEAIAEAV?$optional@U_VPCI_PNP_ID@@@1@AEAV?$optional@V?$span@$$CBI$05@gsl@@@1@AEAV?$optional@U_VPCI_VF_DESCRIPTOR@@@1@AEAV?$optional@G@1@AEAW4VirtualDeviceCreationOptions@Core@Vpci@@AEBV?$VmReferencePtr@VIVspInterface@Vpci@@VVmUserReferenceTraits@Vml@@@Vml@@$$QEAPEAVVirtualBusMmioHandler@9Vpci@@AEAPEAUIVpciBusClient@@@Z
+0x18002e548 <lambda_9daa814a32118e1f2ed44cfd9d8e2c87>::operator()<Vpci::Core::VirtualDeviceRemovalNotification const &>
+0x18002e750 ??$_Assign_counted_range@PEAPEAX@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEAAXPEAPEAX_K@Z
+0x18002e88c ??$_Destroy_range@V?$allocator@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@std@@@std@@YAXPEAV?$shared_ptr@VVirtualDevice@Core@Vpci@@@0@QEAV10@AEAV?$allocator@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@0@@Z
+0x18002e908 std::_Variant_dispatcher<std::integer_sequence<unsigned __int64,0> >::_Dispatch2<void,<lambda_3f37ccaedda054df05caaaf7db24b8bd>,std::variant<std::monostate,Vpci::Core::VirtualDeviceRemapMmioRangesNotification,Vpci::Core::VirtualDeviceBackChannelInvalidatedBlockNotification,Vpci::Core::VirtualDeviceRemovalNotification> const &,1>
+0x18002e918 ??$_Emplace_reallocate@AEBV?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@?$vector@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@V?$allocator@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@2@@std@@AEAAPEAV?$shared_ptr@VVirtualDevice@Core@Vpci@@@1@QEAV21@AEBV21@@Z
+0x18002eb48 ??$_Emplace_reallocate@PEAVVirtualBus@Core@Vpci@@@?$vector@PEAVVirtualBus@Core@Vpci@@V?$allocator@PEAVVirtualBus@Core@Vpci@@@std@@@std@@AEAAPEAPEAVVirtualBus@Core@Vpci@@QEAPEAV234@$$QEAPEAV234@@Z
+0x18002ed1c ??$_Emplace_reallocate@U_PCI_SLOT_NUMBER@@IAEBU_VPCI_PNP_ID@@V?$optional@G@std@@@?$vector@UDeviceDescriptor@Core@Vpci@@V?$allocator@UDeviceDescriptor@Core@Vpci@@@std@@@std@@AEAAPEAUDeviceDescriptor@Core@Vpci@@QEAU234@$$QEAU_PCI_SLOT_NUMBER@@$$QEAIAEBU_VPCI_PNP_ID@@$$QEAV?$optional@G@1@@Z
+0x18002eef4 ??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBIV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBIV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBIV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBIV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@@std@@PEAX@1@@Z
+0x18002ef58 ??$_Reallocate@$0A@@?$vector@UDeviceDescriptor@Core@Vpci@@V?$allocator@UDeviceDescriptor@Core@Vpci@@@std@@@std@@AEAAXAEA_K@Z
+0x18002f038 ??$_Uninitialized_move@PEAV?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@V?$allocator@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@2@@std@@YAPEAV?$shared_ptr@VVirtualDevice@Core@Vpci@@@0@QEAV10@0PEAV10@AEAV?$allocator@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@0@@Z
+0x18002f0c8 ??$__std_find_trivial@PEAVVirtualBus@Core@Vpci@@PEAV123@@@YAPEAPEAVVirtualBus@Core@Vpci@@PEAPEAV012@0QEAV012@@Z
+0x18002f17c std::async<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >
+0x18002f2dc ??$atomic_exchange@J@details@Concurrency@@YAJAEAU?$atomic@J@std@@J@Z
+0x18002f2e8 Concurrency::create_task<<lambda_ef038ea047a7dbc09f21ba473fe1d560> >
+0x18002f3b0 std::move<std::tuple<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> > &>
+0x18002f3bc std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >
+0x18002f3ec ??0?$_Task_impl@E@details@Concurrency@@QEAA@PEAV_CancellationTokenState@12@Uscheduler_ptr@2@@Z
+0x18002f5f4 std::tuple<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >::tuple<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >
+0x18002f630 ??0VirtualBus@Core@Vpci@@QEAA@AEBU_GUID@@$$QEAV?$function@$$A6A?AV?$unique_ptr@VIProtocolHandler@Core@Vpci@@U?$default_delete@VIProtocolHandler@Core@Vpci@@@std@@@std@@XZ@std@@AEBV?$array@U_VM_MMIO_RANGE_INFO@@$01@5@V?$not_null@PEAUIVmCommonEmulationServices@@@gsl@@V?$not_null@PEAUIVmProcessorServices@@@8@V?$not_null@PEAUIVmNumaManager@@@8@V?$not_null@PEAUIVmGuestMemoryAccess@@@8@V?$not_null@PEAUIVmPowerServices@@@8@@Z
+0x18002fa18 ??0_System_error@std@@QEAA@AEBV01@@Z
+0x18002fa70 ??0_TaskCreationCallstack@details@Concurrency@@QEAA@AEBV012@@Z
+0x18002fb1c ??0bad_optional_access@std@@QEAA@AEBV01@@Z
+0x18002fb60 ??0bad_optional_access@std@@QEAA@XZ
+0x18002fb7c ??0bad_variant_access@std@@QEAA@AEBV01@@Z
+0x18002fbc0 ??0bad_variant_access@std@@QEAA@XZ
+0x18002fbdc ??0bad_weak_ptr@std@@QEAA@AEBV01@@Z
+0x18002fc20 ??0bad_weak_ptr@std@@QEAA@XZ
+0x18002fc3c ??0invalid_operation@Concurrency@@QEAA@AEBV01@@Z
+0x18002fc80 ??0invalid_operation@Concurrency@@QEAA@PEBD@Z
+0x18002fce4 ??0system_error@std@@QEAA@AEBV01@@Z
+0x18002fd44 ??1<lambda_f25c37099038263181b5186a3fa41b37>@@QEAA@XZ
+0x18002fd98 ??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBIV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x18002fdbc Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::~_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>
+0x18002fe30 ??1?$_Packaged_state@$$A6AXXZ@std@@UEAA@XZ
+0x18002fe7c ??1?$_Task_async_state@X@std@@UEAA@XZ
+0x18002ff30 ??1?$_Task_impl@E@details@Concurrency@@UEAA@XZ
+0x18002ffbc ??1?$_Tidy_guard@V?$vector@PEAXV?$allocator@PEAX@std@@@std@@@std@@QEAA@XZ
+0x18003002c ??1?$_Tree@V?$_Tmap_traits@IV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@U?$less@I@2@V?$allocator@U?$pair@$$CBIV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@@std@@@2@$0A@@std@@@std@@QEAA@XZ
+0x18003009c ??1?$_Uninitialized_backout_al@V?$allocator@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@std@@@std@@QEAA@XZ
+0x180030114 ??1?$com_ptr_t@VVirtualBusMmioHandler@Core@Vpci@@Uerr_exception_policy@wil@@@wil@@QEAA@XZ
+0x180030174 wil::details::lambda_call<<lambda_11f3b40de835e405953a5dc741c02f70> >::~lambda_call<<lambda_11f3b40de835e405953a5dc741c02f70> >
+0x180030210 wil::details::lambda_call<<lambda_48cb4fecf85eba65b4b1c4e940e6a1e5> >::~lambda_call<<lambda_48cb4fecf85eba65b4b1c4e940e6a1e5> >
+0x180030270 ??1?$lock_guard@Vmutex@std@@@std@@QEAA@XZ
+0x1800302a0 ??1?$map@IV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@U?$less@I@2@V?$allocator@U?$pair@$$CBIV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@@std@@@2@@std@@QEAA@XZ
+0x1800302ac ??1?$pair@$$CBIV?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@@std@@QEAA@XZ
+0x1800302bc ??1?$unique_ptr@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@U?$default_delete@UVirtualDeviceInfo@VirtualBus@Core@Vpci@@@std@@@std@@QEAA@XZ
+0x180030338 ??1?$unique_ptr@V_PPLTaskChore@_DefaultPPLTaskScheduler@details@Concurrency@@U?$default_delete@V_PPLTaskChore@_DefaultPPLTaskScheduler@details@Concurrency@@@std@@@std@@QEAA@XZ
+0x180030378 ??1?$vector@PEAVVirtualBus@Core@Vpci@@V?$allocator@PEAVVirtualBus@Core@Vpci@@@std@@@std@@QEAA@XZ
+0x1800303e4 ??1?$vector@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@V?$allocator@V?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@@2@@std@@QEAA@XZ
+0x1800304c4 ??1VirtualBus@Core@Vpci@@UEAA@XZ
+0x180030728 ??1VirtualBusMmioHandler@Core@Vpci@@UEAA@XZ
+0x1800307ac ??1_ExceptionHolder@details@Concurrency@@QEAA@XZ
+0x18003081c ??1_Guard_type@?1???$_Global_new@V?$_Func_impl_no_alloc@V<lambda_052e919cc0e5399df76dff3972c0cac1>@@E$$V@std@@AEBV<lambda_052e919cc0e5399df76dff3972c0cac1>@@@std@@YAPEAV?$_Func_impl_no_alloc@V<lambda_052e919cc0e5399df76dff3972c0cac1>@@E$$V@1@AEBV<lambda_052e919cc0e5399df76dff3972c0cac1>@@@Z@QEAA@XZ
+0x180030840 ??1_Holder@_TaskProcThunk@details@Concurrency@@QEAA@XZ
+0x180030888 ??1_TaskCreationCallstack@details@Concurrency@@QEAA@XZ
+0x180030898 ??1_Task_impl_base@details@Concurrency@@UEAA@XZ
+0x180030978 ??1cancellation_token@Concurrency@@QEAA@XZ
+0x1800309b4 ??1task_options@Concurrency@@QEAA@XZ
+0x180030a54 ??B?$atomic@J@std@@QEBAJXZ
+0x180030a60 ??R<lambda_2fa3e3d11fb97352afa77a4a13bfb543>@@QEBA@XZ
+0x180030be0 ??_EVirtualBusMmioHandler@Core@Vpci@@WDA@EAAPEAXI@Z
+0x180030bf0 ??_G?$_CancellationTokenCallback@V<lambda_be3e5d9dce35d2c8dbfa8485373731d5>@@@details@Concurrency@@UEAAPEAXI@Z
+0x180030c60 Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>::`scalar deleting destructor'
+0x180030cb0 Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::`scalar deleting destructor'
+0x180030cf0 ??_G?$_Packaged_state@$$A6AXXZ@std@@UEAAPEAXI@Z
+0x180030d60 ??_E?$_Ref_count_obj2@U?$_Task_impl@E@details@Concurrency@@@std@@UEAAPEAXI@Z
+0x180030da0 ??_G?$_Ref_count_obj2@U_ExceptionHolder@details@Concurrency@@@std@@UEAAPEAXI@Z
+0x180030de0 ??_G?$_Ref_count_obj2@VVirtualDevice@Core@Vpci@@@std@@UEAAPEAXI@Z
+0x180030e20 ??_E?$_Task_async_state@X@std@@UEAAPEAXI@Z
+0x180030e60 ??_E?$_Task_impl@E@details@Concurrency@@UEAAPEAXI@Z
+0x180030ea0 ??_GVirtualBusMmioHandler@Core@Vpci@@UEAAPEAXI@Z
+0x180030ef0 ??_EVirtualDevice@Core@Vpci@@UEAAPEAXI@Z
+0x180030f2c ??_G_PPLTaskChore@_DefaultPPLTaskScheduler@details@Concurrency@@QEAAPEAXI@Z
+0x180030f70 ??_E_RefCounter@details@Concurrency@@UEAAPEAXI@Z
+0x180030fb0 ??_E_TaskProcHandle@details@Concurrency@@UEAAPEAXI@Z
+0x180030ff0 ??_G_Task_impl_base@details@Concurrency@@UEAAPEAXI@Z
+0x180031030 ?ChannelConnected@VirtualBus@Core@Vpci@@UEBAXXZ
+0x1800310e0 ?ChannelDisconnected@VirtualBus@Core@Vpci@@UEBAXXZ
+0x180031190 ?CompleteDeviceEjection@VirtualBus@Core@Vpci@@UEAAXU_PCI_SLOT_NUMBER@@@Z
+0x1800312f0 ?CreateDevice@VirtualBus@Core@Vpci@@UEAAXU_PCI_SLOT_NUMBER@@IV?$optional@U_VPCI_PNP_ID@@@std@@V?$optional@V?$span@$$CBI$05@gsl@@@6@V?$optional@U_VPCI_VF_DESCRIPTOR@@@6@V?$optional@G@6@W4VirtualDeviceCreationOptions@23@AEBV?$VmReferencePtr@VIVspInterface@Vpci@@VVmUserReferenceTraits@Vml@@@Vml@@PEAUIVpciBusClient@@@Z
+0x180031a50 ?EnumerateDevices@VirtualBus@Core@Vpci@@UEBA?AV?$vector@UDeviceDescriptor@Core@Vpci@@V?$allocator@UDeviceDescriptor@Core@Vpci@@@std@@@std@@_N@Z
+0x180031c10 ?GetConfigOffsetForGpa@VirtualBus@Core@Vpci@@UEBA?AV?$optional@_K@std@@_K@Z
+0x180031ca0 ?GetDevice@VirtualBus@Core@Vpci@@UEBA?AV?$shared_ptr@VIVirtualDevice@Core@Vpci@@@std@@U_PCI_SLOT_NUMBER@@@Z
+0x180031d24 ?GetDeviceInternal@VirtualBus@Core@Vpci@@AEBA?AV?$shared_ptr@VVirtualDevice@Core@Vpci@@@std@@U_PCI_SLOT_NUMBER@@@Z
+0x180031e54 ?GetPhysicalDeviceId@VirtualBus@Core@Vpci@@AEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@U_PCI_SLOT_NUMBER@@@Z
+0x180031f50 ?IndicateSurpriseRemoval@VirtualBus@Core@Vpci@@AEAAXU_PCI_SLOT_NUMBER@@JW4_VPCI_DEVICE_REMOVAL_REASON@@@Z
+0x1800321d0 ?InnerQueryInterface@VirtualBusMmioHandler@Core@Vpci@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x18003224c ?MmioRead@VirtualBus@Core@Vpci@@QEBAX_K0V?$span@W4byte@gsl@@$0?0@gsl@@@Z
+0x180032674 ?MmioWrite@VirtualBus@Core@Vpci@@QEAAX_K0V?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180032ac0 ?NotifyEvent@VirtualBus@Core@Vpci@@UEAAXU_PCI_SLOT_NUMBER@@AEBV?$variant@Umonostate@std@@UVirtualDeviceRemapMmioRangesNotification@Core@Vpci@@UVirtualDeviceBackChannelInvalidatedBlockNotification@45@UVirtualDeviceRemovalNotification@45@@std@@@Z
+0x180032c40 ?NotifyMmioRead@VirtualBusMmioHandler@Core@Vpci@@UEAAJ_K00QEAE@Z
+0x180032e30 ?NotifyMmioWrite@VirtualBusMmioHandler@Core@Vpci@@UEAAJ_K00QEBE@Z
+0x180033020 ?Pause@VirtualBus@Core@Vpci@@UEAAXXZ
+0x180033064 ?PowerOff@VirtualBus@Core@Vpci@@AEAAXXZ
+0x1800330e0 ?QueryInterface@VirtualBusMmioHandler@Core@Vpci@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x180033108 ?RegisterMmioHandler@VirtualBus@Core@Vpci@@QEAA?AV?$com_ptr_t@UIVndRegisteredNotifier@@Uerr_exception_policy@wil@@@wil@@_K0V?$not_null@PEAUIVndMmioHandler@@@gsl@@PEAPEAX@Z
+0x180033210 ?RemoveDevice@VirtualBus@Core@Vpci@@UEAA?AV?$future@X@std@@U_PCI_SLOT_NUMBER@@_N@Z
+0x180033474 ?RemoveDeviceInternal@VirtualBus@Core@Vpci@@AEAAXV?$not_null@PEAUVirtualDeviceInfo@VirtualBus@Core@Vpci@@@gsl@@_N@Z
+0x1800337d0 ?ResetDevice@VirtualBus@Core@Vpci@@UEAAXU_PCI_SLOT_NUMBER@@@Z
+0x180033880 ?ResetState@VirtualBus@Core@Vpci@@UEAAXW4ResetOptions@23@@Z
+0x180033aa0 ?Restore@VirtualBus@Core@Vpci@@UEAAXAEBUVpciBusSavedState@3Devices@Config@@W4SaveRestoreOptions@23@V?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180033fd0 ?Resume@VirtualBus@Core@Vpci@@UEAAXXZ
+0x180034020 ?Save@VirtualBus@Core@Vpci@@UEAA?AUVpciBusSavedState@3Devices@Config@@W4SaveRestoreOptions@23@@Z
+0x180034290 ?SetPowerStateD0@VirtualBus@Core@Vpci@@UEAAX_K@Z
+0x1800344c0 ?SetPowerStateDx@VirtualBus@Core@Vpci@@UEAAXXZ
+0x180034560 ?Shutdown@VirtualBus@Core@Vpci@@UEAAXXZ
+0x1800345a4 ?ValidateMmioRange@VirtualBus@Core@Vpci@@QEAAX_K0@Z
+0x180034670 ?_Bridge@_TaskProcThunk@details@Concurrency@@SAXPEAX@Z
+0x1800346d4 ?_Buy_raw@?$vector@PEAXV?$allocator@PEAX@std@@@std@@AEAAX_K@Z
+0x180034768 ?_CallInContext@_ContextCallback@details@Concurrency@@QEBAXV?$function@$$A6AXXZ@std@@@Z
+0x1800348ac ?_Call_immediate@?$_Packaged_state@$$A6AXXZ@std@@QEAAXXZ
+0x180034900 ?_Callback@_PPLTaskChore@_DefaultPPLTaskScheduler@details@Concurrency@@CAXPEAX@Z
+0x180034970 ?_CancelAndRunContinuations@?$_Task_impl@E@details@Concurrency@@UEAA_N_N00AEBV?$shared_ptr@U_ExceptionHolder@details@Concurrency@@@std@@@Z
+0x180034b78 ?_CancelWithException@_Task_impl_base@details@Concurrency@@QEAA_NAEBVexception_ptr@std@@@Z
+0x180034cb8 ?_Change_array@?$vector@UDeviceDescriptor@Core@Vpci@@V?$allocator@UDeviceDescriptor@Core@Vpci@@@std@@@std@@AEAAXQEAUDeviceDescriptor@Core@Vpci@@_K1@Z
+0x180034d70 ?_Complete@_TaskCollectionBaseImpl@details@Concurrency@@QEAAXXZ
+0x180034e00 ?_Copy@?$_Func_impl_no_alloc@V<lambda_052e919cc0e5399df76dff3972c0cac1>@@E$$V@std@@EEBAPEAV?$_Func_base@E$$V@2@PEAX@Z
+0x180034e80 ?_Move@?$_Func_impl_no_alloc@V<lambda_2fa3e3d11fb97352afa77a4a13bfb543>@@X$$V@std@@EEAAPEAV?$_Func_base@X$$V@2@PEAX@Z
+0x180034ea0 ?_Move@?$_Func_impl_no_alloc@V<lambda_763529b0c7473cbc215a52d189ac9b18>@@X$$V@std@@EEAAPEAV?$_Func_base@X$$V@2@PEAX@Z
+0x180034ec0 std::_Func_impl_no_alloc<<lambda_ef038ea047a7dbc09f21ba473fe1d560>,void>::_Move
+0x180034ee0 ?_Copy@?$_Func_impl_no_alloc@V<lambda_f25c37099038263181b5186a3fa41b37>@@X$$V@std@@EEBAPEAV?$_Func_base@X$$V@2@PEAX@Z
+0x180034f30 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >,void>::_Copy
+0x180034f50 ?_Delete_this@?$_Func_impl_no_alloc@V<lambda_052e919cc0e5399df76dff3972c0cac1>@@E$$V@std@@EEAAX_N@Z
+0x180034fc0 ?_Delete_this@?$_Func_impl_no_alloc@V<lambda_2fa3e3d11fb97352afa77a4a13bfb543>@@X$$V@std@@EEAAX_N@Z
+0x180034fe0 ?_Delete_this@?$_Func_impl_no_alloc@V<lambda_f25c37099038263181b5186a3fa41b37>@@X$$V@std@@EEAAX_N@Z
+0x180035060 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >,void>::_Delete_this
+0x1800350e0 ?_DeregisterCallback@_CancellationTokenState@details@Concurrency@@QEAAXPEAV_CancellationTokenRegistration@23@@Z
+0x180035280 ?_Destroy@?$_Ref_count_obj2@U?$_Task_impl@E@details@Concurrency@@@std@@EEAAXXZ
+0x1800352a0 ?_Destroy@?$_Ref_count_obj2@U_ExceptionHolder@details@Concurrency@@@std@@EEAAXXZ
+0x1800352b0 ?_Destroy@?$_Ref_count_obj2@VVirtualDevice@Core@Vpci@@@std@@EEAAXXZ
+0x1800352c0 ?_Destroy@_RefCounter@details@Concurrency@@MEAAXXZ
+0x1800352f0 ?_Do_call@?$_Func_impl_no_alloc@V<lambda_052e919cc0e5399df76dff3972c0cac1>@@E$$V@std@@EEAAEXZ
+0x180035320 ?_Do_call@?$_Func_impl_no_alloc@V<lambda_2fa3e3d11fb97352afa77a4a13bfb543>@@X$$V@std@@EEAAXXZ
+0x180035330 ?_Do_call@?$_Func_impl_no_alloc@V<lambda_763529b0c7473cbc215a52d189ac9b18>@@X$$V@std@@EEAAXXZ
+0x180035340 std::_Func_impl_no_alloc<<lambda_ef038ea047a7dbc09f21ba473fe1d560>,void>::_Do_call
+0x180035350 ?_Do_call@?$_Func_impl_no_alloc@V<lambda_f25c37099038263181b5186a3fa41b37>@@X$$V@std@@EEAAXXZ
+0x180035370 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >,void>::_Do_call
+0x1800353f0 ?_Exec@?$_CancellationTokenCallback@V<lambda_be3e5d9dce35d2c8dbfa8485373731d5>@@@details@Concurrency@@MEAAXXZ
+0x1800354dc ?_Extract@?$_Tree_val@U?$_Tree_simple_types@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@@std@@QEAAPEAU?$_Tree_node@UDoorbellProperties@VirtualDevice@Core@Vpci@@PEAX@2@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@@std@@U_Iterator_base0@2@@2@@Z
+0x180035950 ?_Get_value@?$_Task_async_state@X@std@@UEAAAEAH_N@Z
+0x180035994 ?_HasUserException@_Task_impl_base@details@Concurrency@@QEAA_NXZ
+0x1800359a4 Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>::_Init
+0x180035bb0 ?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x180035be0 ?_Move@?$_Func_impl_no_alloc@V<lambda_f25c37099038263181b5186a3fa41b37>@@X$$V@std@@EEAAPEAV?$_Func_base@X$$V@2@PEAX@Z
+0x180035c20 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >,void>::_Move
+0x180035c6c ?_NoCallOnDefaultTask_ErrorImpl@_DefaultTaskHelper@details@Concurrency@@SAXXZ
+0x180035c94 ?_RegisterCancellation@_Task_impl_base@details@Concurrency@@QEAAXV?$weak_ptr@U_Task_impl_base@details@Concurrency@@@std@@@Z
+0x180035f7c ?_RethrowUserException@_ExceptionHolder@details@Concurrency@@QEAAXXZ
+0x180035fb0 ?_RunChoreBridge@_TaskProcHandle@details@Concurrency@@SAXPEAX@Z
+0x180035ff0 ?_RunTaskContinuations@_Task_impl_base@details@Concurrency@@QEAAXXZ
+0x180036194 ?_ScheduleFuncWithAutoInline@details@Concurrency@@YAXAEBV?$function@$$A6AXXZ@std@@W4_TaskInliningMode@12@@Z
+0x1800362c4 ?_ScheduleTask@_Task_impl_base@details@Concurrency@@QEAAXPEAU_TaskProcHandle@23@W4_TaskInliningMode@23@@Z
+0x180036354 ?_Set_value@?$_Associated_state@H@std@@QEAAX$$QEAH_N@Z
+0x180036450 ?_Target_type@?$_Func_impl_no_alloc@V<lambda_052e919cc0e5399df76dff3972c0cac1>@@E$$V@std@@EEBAAEBVtype_info@@XZ
+0x180036460 ?_Target_type@?$_Func_impl_no_alloc@V<lambda_2fa3e3d11fb97352afa77a4a13bfb543>@@X$$V@std@@EEBAAEBVtype_info@@XZ
+0x180036470 ?_Target_type@?$_Func_impl_no_alloc@V<lambda_763529b0c7473cbc215a52d189ac9b18>@@X$$V@std@@EEBAAEBVtype_info@@XZ
+0x180036480 std::_Func_impl_no_alloc<<lambda_ef038ea047a7dbc09f21ba473fe1d560>,void>::_Target_type
+0x180036490 ?_Target_type@?$_Func_impl_no_alloc@V<lambda_f25c37099038263181b5186a3fa41b37>@@X$$V@std@@EEBAAEBVtype_info@@XZ
+0x1800364a0 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >,void>::_Target_type
+0x1800364b0 ?_Throw_bad_optional_access@std@@YAXXZ
+0x1800364e8 ?_Throw_bad_variant_access@std@@YAXXZ
+0x180036520 ?_Throw_bad_weak_ptr@std@@YAXXZ
+0x180036550 ?_Wait@?$_Task_async_state@X@std@@UEAAXXZ
+0x180036578 ?_Wait@_TaskCollectionBaseImpl@details@Concurrency@@QEAAXXZ
+0x1800365fc ?_Wait@_Task_impl_base@details@Concurrency@@QEAA?AW4task_group_status@3@XZ
+0x180036670 ?deallocate@?$allocator@PEAVVirtualBus@Core@Vpci@@@std@@QEAAXQEAPEAVVirtualBus@Core@Vpci@@_K@Z
+0x1800366c0 ?generic_category@std@@YAAEBVerror_category@1@XZ
+0x1800366d0 ?get_ambient_scheduler@Concurrency@@YAAEBV?$shared_ptr@Uscheduler_interface@Concurrency@@@std@@XZ
+0x1800367c0 Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::invoke
+0x1800368a0 ?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z
+0x1800368f0 ?name@_Generic_error_category@std@@UEBAPEBDXZ
+0x180036900 ?schedule@_DefaultPPLTaskScheduler@details@Concurrency@@UEAAXP6AXPEAX@Z0@Z
+0x1800369fc ?wait@?$slim_event_t@$00@wil@@QEAA_NK@Z
+0x180036b70 ?what@bad_optional_access@std@@UEBAPEBDXZ
+0x180036b80 ?what@bad_variant_access@std@@UEBAPEBDXZ
+0x180036b90 ?what@bad_weak_ptr@std@@UEBAPEBDXZ
+0x180036ba0 ??$?0V?$span_iterator@$$CBI@details@gsl@@$0A@@?$vector@IV?$allocator@I@std@@@std@@QEAA@V?$span_iterator@$$CBI@details@gsl@@0AEBV?$allocator@I@1@@Z
+0x180036c78 ??$?0W4EventOptions@wil@@$$V@?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@QEAA@$$QEAW4EventOptions@1@@Z
+0x180036cf8 wil::ResultFromException<<lambda_7923cec6c7ff0824396742a674936e03> >
+0x180036d2c ??$_Allocate_at_least_helper@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@YAPEAUMitigatedRange@VirtualDevice@Core@Vpci@@AEAV?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@0@AEA_K@Z
+0x180036da8 ??$_Destroy_range@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@YAXPEAUMitigatedRange@VirtualDevice@Core@Vpci@@QEAU1234@AEAV?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@0@@Z
+0x180036e04 ??$_Emplace_reallocate@AEA_KAEAIAEAE@?$vector@UMappedInterruptDescriptor@Core@Vpci@@V?$allocator@UMappedInterruptDescriptor@Core@Vpci@@@std@@@std@@AEAAPEAUMappedInterruptDescriptor@Core@Vpci@@QEAU234@AEA_KAEAIAEAE@Z
+0x180036f94 ??$_Emplace_reallocate@AEBUMitigatedRange@VirtualDevice@Core@Vpci@@@?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@AEAAPEAUMitigatedRange@VirtualDevice@Core@Vpci@@QEAU2345@AEBU2345@@Z
+0x180037234 ??$_Emplace_reallocate@H@?$vector@HV?$allocator@H@std@@@std@@AEAAPEAHQEAH$$QEAH@Z
+0x1800373ec ??$_Erase_tree@V?$allocator@U?$_Tree_node@UDoorbellProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@UDoorbellProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@1@PEAU?$_Tree_node@UDoorbellProperties@VirtualDevice@Core@Vpci@@PEAX@1@@Z
+0x180037460 ??$_Erase_tree@V?$allocator@U?$_Tree_node@UMmioSectionProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@UMmioSectionProperties@VirtualDevice@Core@Vpci@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@UMmioSectionProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@1@PEAU?$_Tree_node@UMmioSectionProperties@VirtualDevice@Core@Vpci@@PEAX@1@@Z
+0x1800374d4 ??$_Find_lower_bound@UMmioSectionProperties@VirtualDevice@Core@Vpci@@@?$_Tree@V?$_Tset_traits@UMmioSectionProperties@VirtualDevice@Core@Vpci@@UMmioSectionPropertiesLessThan@234@V?$allocator@UMmioSectionProperties@VirtualDevice@Core@Vpci@@@std@@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@UMmioSectionProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@1@AEBUMmioSectionProperties@VirtualDevice@Core@Vpci@@@Z
+0x180037588 ??$_Insert_counted_range@PEAUMitigatedRange@VirtualDevice@Core@Vpci@@@?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@AEAAXV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@@1@PEAUMitigatedRange@VirtualDevice@Core@Vpci@@_K@Z
+0x1800379c0 std::thread::_Invoke<std::tuple<<lambda_37d2d2de5e7331b55dfbc3c067b78278> >,0>
+0x180037a74 ??$_Move_unchecked@PEAUMitigatedRange@VirtualDevice@Core@Vpci@@PEAU1234@@std@@YAPEAUMitigatedRange@VirtualDevice@Core@Vpci@@PEAU1234@00@Z
+0x180037ac4 ??$_Reallocate@$0A@@?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@AEAAXAEA_K@Z
+0x180037b8c ??$_Uninitialized_copy_n@PEAUMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@YAPEAUMitigatedRange@VirtualDevice@Core@Vpci@@PEAU1234@_K0AEAV?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@0@@Z
+0x180037c38 ??$_Uninitialized_move@PEAUMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@YAPEAUMitigatedRange@VirtualDevice@Core@Vpci@@QEAU1234@0PEAU1234@AEAV?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@0@@Z
+0x180037ca4 ??$emplace@AEAIAEA_KAEA_KAEA_KAEAPEAX@?$_Tree@V?$_Tset_traits@UDoorbellProperties@VirtualDevice@Core@Vpci@@UDoorbellPropertiesLessThan@234@V?$allocator@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@$0A@@std@@@std@@QEAA?AU?$pair@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@@std@@@std@@_N@1@AEAIAEA_K11AEAPEAX@Z
+0x180037e58 wil::scope_exit_log<<lambda_3940b52d97e515bb44217f8fdb4d00f4> >
+0x180037e84 wil::scope_exit_log<<lambda_67cb0ec0d8aa2f8cdb4034273b7e704c> >
+0x180037eb4 wil::scope_exit_log<<lambda_6d42552f1e52d7c82afe0cfeddbf28d4> >
+0x180037eec wil::scope_exit_log<<lambda_aa65174eef0e0bba77127f938eec2a5d> >
+0x180037f2c ??0DoorbellProperties@VirtualDevice@Core@Vpci@@QEAA@I_K00PEAX@Z
+0x180037fdc ??0MappedInterrupt@VirtualDevice@Core@Vpci@@QEAA@XZ
+0x180037ff8 ??0MmioSectionProperties@VirtualDevice@Core@Vpci@@QEAA@K_KPEAX0H0I@Z
+0x1800380fc ??0VirtualDevice@Core@Vpci@@QEAA@_KAEBV?$shared_ptr@VVirtualBus@Core@Vpci@@@std@@U_PCI_SLOT_NUMBER@@IV?$optional@U_VPCI_PNP_ID@@@4@V?$optional@V?$span@$$CBI$05@gsl@@@4@V?$optional@U_VPCI_VF_DESCRIPTOR@@@4@V?$optional@G@4@W4VirtualDeviceCreationOptions@12@AEBV?$VmReferencePtr@VIVspInterface@Vpci@@VVmUserReferenceTraits@Vml@@@Vml@@V?$not_null@PEAUIVndMmioHandler@@@gsl@@PEAUIVpciBusClient@@@Z
+0x180038c00 ??1?$_Tree_temp_node_alloc@V?$allocator@U?$_Tree_node@UDoorbellProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x180038c24 ??1?$_Tree_temp_node_alloc@V?$allocator@U?$_Tree_node@UMmioSectionProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x180038c48 ??1?$_Tidy_guard@V?$vector@UMmioRangeDescriptor@Core@Vpci@@V?$allocator@UMmioRangeDescriptor@Core@Vpci@@@std@@@std@@@std@@QEAA@XZ
+0x180038cb8 ??1?$_Tree@V?$_Tset_traits@UDoorbellProperties@VirtualDevice@Core@Vpci@@UDoorbellPropertiesLessThan@234@V?$allocator@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@$0A@@std@@@std@@QEAA@XZ
+0x180038d38 ??1?$_Tree@V?$_Tset_traits@UMmioSectionProperties@VirtualDevice@Core@Vpci@@UMmioSectionPropertiesLessThan@234@V?$allocator@UMmioSectionProperties@VirtualDevice@Core@Vpci@@@std@@$0A@@std@@@std@@QEAA@XZ
+0x180038db8 ??1?$_Tree_temp_node@V?$allocator@U?$_Tree_node@UDoorbellProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x180038e04 ??1?$_Tree_temp_node@V?$allocator@U?$_Tree_node@UMmioSectionProperties@VirtualDevice@Core@Vpci@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x180038e50 wil::details::lambda_call<<lambda_ed61131a6312f3a89a8adc855fd09661> >::~lambda_call<<lambda_ed61131a6312f3a89a8adc855fd09661> >
+0x180038e74 wil::details::lambda_call<<lambda_43fa4e56ec046bd329f29b5e25125cb0> >::~lambda_call<<lambda_43fa4e56ec046bd329f29b5e25125cb0> >
+0x180038e98 wil::details::lambda_call<<lambda_541a8821af1e97273267b9475bbe3295> >::~lambda_call<<lambda_541a8821af1e97273267b9475bbe3295> >
+0x180038ed0 wil::details::lambda_call<<lambda_ccdc71d93ee3e3c231dafa5916db97a4> >::~lambda_call<<lambda_ccdc71d93ee3e3c231dafa5916db97a4> >
+0x180038f08 wil::details::lambda_call<<lambda_d0ae2e92abe282a3c7095b60e51bdf2c> >::~lambda_call<<lambda_d0ae2e92abe282a3c7095b60e51bdf2c> >
+0x180038fa8 wil::details::lambda_call<<lambda_e15097cc05cdb2a206185795abda76bf> >::~lambda_call<<lambda_e15097cc05cdb2a206185795abda76bf> >
+0x18003905c wil::details::lambda_call<<lambda_f6498bf4b563338e6ac5f141f94cd529> >::~lambda_call<<lambda_f6498bf4b563338e6ac5f141f94cd529> >
+0x180039080 wil::details::lambda_call_log<<lambda_29e740dbb781c2013f9ab2ebc0b044fd> >::~lambda_call_log<<lambda_29e740dbb781c2013f9ab2ebc0b044fd> >
+0x18003908c wil::details::lambda_call_log<<lambda_3940b52d97e515bb44217f8fdb4d00f4> >::~lambda_call_log<<lambda_3940b52d97e515bb44217f8fdb4d00f4> >
+0x180039098 wil::details::lambda_call_log<<lambda_46716809e6a6e99088a3034e25a21582> >::~lambda_call_log<<lambda_46716809e6a6e99088a3034e25a21582> >
+0x1800390a4 wil::details::lambda_call_log<<lambda_6d42552f1e52d7c82afe0cfeddbf28d4> >::~lambda_call_log<<lambda_6d42552f1e52d7c82afe0cfeddbf28d4> >
+0x1800390b0 wil::details::lambda_call_log<<lambda_aa65174eef0e0bba77127f938eec2a5d> >::~lambda_call_log<<lambda_aa65174eef0e0bba77127f938eec2a5d> >
+0x1800390bc wil::details::lambda_call_log<<lambda_cfecf161102449af1cf1200cd1e67b33> >::~lambda_call_log<<lambda_cfecf161102449af1cf1200cd1e67b33> >
+0x1800390c8 std::pair<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (__cdecl*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive,wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t> > >,wil::details::lambda_call<<lambda_c1a51d06e0e9abfa89f17d9bec237c49> > >::~pair<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (__cdecl*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive,wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t> > >,wil::details::lambda_call<<lambda_c1a51d06e0e9abfa89f17d9bec237c49> > >
+0x180039110 ??1?$pair@_KV?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@@std@@QEAA@XZ
+0x180039120 ??1?$set@UDoorbellProperties@VirtualDevice@Core@Vpci@@UDoorbellPropertiesLessThan@234@V?$allocator@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@@std@@QEAA@XZ
+0x18003912c ??1?$set@UMmioSectionProperties@VirtualDevice@Core@Vpci@@UMmioSectionPropertiesLessThan@234@V?$allocator@UMmioSectionProperties@VirtualDevice@Core@Vpci@@@std@@@std@@QEAA@XZ
+0x180039138 ??1?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?DevObjDestroyDeviceInfoList@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180039164 ??1?$unique_ptr@U_VPCI_BACK_CHANNEL_WRITE_INPUT@@U?$default_delete@U_VPCI_BACK_CHANNEL_WRITE_INPUT@@@std@@@std@@QEAA@XZ
+0x180039188 ??1?$unique_ptr@U_VPCI_MAPPED_INTERRUPT@@U?$default_delete@U_VPCI_MAPPED_INTERRUPT@@@std@@@std@@QEAA@XZ
+0x1800391ac std::unique_ptr<std::tuple<<lambda_37d2d2de5e7331b55dfbc3c067b78278> >,std::default_delete<std::tuple<<lambda_37d2d2de5e7331b55dfbc3c067b78278> > > >::~unique_ptr<std::tuple<<lambda_37d2d2de5e7331b55dfbc3c067b78278> >,std::default_delete<std::tuple<<lambda_37d2d2de5e7331b55dfbc3c067b78278> > > >
+0x1800391d0 ??1?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@QEAA@XZ
+0x1800391dc ??1MitigatedRange@VirtualDevice@Core@Vpci@@QEAA@XZ
+0x180039220 ??1VirtualDevice@Core@Vpci@@UEAA@XZ
+0x1800393c0 ??1thread@std@@QEAA@XZ
+0x1800393e4 ??4MitigatedRange@VirtualDevice@Core@Vpci@@QEAAAEAU0123@$$QEAU0123@@Z
+0x180039470 ??_GConfigSpaceEmulator@Core@Vpci@@UEAAPEAXI@Z
+0x1800394a0 ?AddHardware@VirtualDevice@Core@Vpci@@UEAAXU_LUID@@0@Z
+0x180039744 ?AddSectionToMitigatedRange@VirtualDevice@Core@Vpci@@AEAAXAEAV?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@AEBUMmioSectionProperties@123@_N@Z
+0x180039a78 ?AssertStateLockOwnership@VirtualDevice@Core@Vpci@@AEBAX_N@Z
+0x180039ad0 ?AssignMmioResources@VirtualDevice@Core@Vpci@@UEAAXV?$span@$$CBUMmioRangeDescriptor@Core@Vpci@@$0?0@gsl@@@Z
+0x180039e80 ?BackChannelRead@VirtualDevice@Core@Vpci@@UEAAXIV?$span@W4byte@gsl@@$0?0@gsl@@@Z
+0x18003a000 ?BackChannelWrite@VirtualDevice@Core@Vpci@@UEAAXIV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x18003a220 ?ChannelConnected@VirtualDevice@Core@Vpci@@UEBAXXZ
+0x18003a250 ?ChannelDisconnected@VirtualDevice@Core@Vpci@@UEBAXXZ
+0x18003a280 ?ClientInterface@VirtualDevice@Core@Vpci@@UEBAPEAUIVpciBusClient@@XZ
+0x18003a290 ?CompleteMitigationsSetup@VirtualDevice@Core@Vpci@@AEAAXI@Z
+0x18003a9a0 ?ConfigSpaceEmulator@VirtualDevice@Core@Vpci@@UEBAPEAVIConfigSpaceEmulator@23@XZ
+0x18003a9b0 ?CreateNewRangesForSection@VirtualDevice@Core@Vpci@@AEAA?AU?$pair@_KV?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@@std@@AEBV?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@5@AEBUMmioSectionProperties@123@@Z
+0x18003add0 ?CreateSectionBackedMmioRange@VirtualDevice@Core@Vpci@@UEAAXI_KPEAX0H0I@Z
+0x18003b1a0 ?DestroySectionBackedMmioRange@VirtualDevice@Core@Vpci@@UEAAXI_K@Z
+0x18003b3b0 ?DisableMmio@VirtualDevice@Core@Vpci@@UEAAXXZ
+0x18003b4d0 ?EnableMmio@VirtualDevice@Core@Vpci@@UEAAXXZ
+0x18003b660 ?GetBarIndexAndOffsetForGpa@VirtualDevice@Core@Vpci@@UEBA?AV?$optional@UMmioRegisterDescriptor@Core@Vpci@@@std@@_K@Z
+0x18003b6c4 ?GetBarIndexAndOffsetForGpaLocked@VirtualDevice@Core@Vpci@@AEBA?AV?$optional@UMmioRegisterDescriptor@Core@Vpci@@@std@@_K@Z
+0x18003b7a0 ?GuestInitiatedReset@VirtualDevice@Core@Vpci@@UEAAX_N@Z
+0x18003b858 ?HandleNotification@VirtualDevice@Core@Vpci@@AEAAXXZ
+0x18003bc50 ?Initialize@VirtualDevice@Core@Vpci@@UEAAXXZ
+0x18003bd0c ?InitializeProbedBars@VirtualDevice@Core@Vpci@@AEAAXV?$span@$$CBI$05@gsl@@@Z
+0x18003bd7c ?InterruptIndexFromAddress@VirtualDevice@Core@Vpci@@AEAAG_K@Z
+0x18003bdf0 ?IsDmaRemappingEnabled@VirtualDevice@Core@Vpci@@UEBA_NXZ
+0x18003be00 Vpci::Core::VirtualDevice::LockAndValidateState
+0x18003be70 ?MapInterrupts@VirtualDevice@Core@Vpci@@UEAA?AV?$vector@UMappedInterruptDescriptor@Core@Vpci@@V?$allocator@UMappedInterruptDescriptor@Core@Vpci@@@std@@@std@@V?$span@$$CBUInterruptDescriptor@Core@Vpci@@$0?0@gsl@@@Z
+0x18003c5a0 ?Name@VirtualDevice@Core@Vpci@@UEBAPEBGXZ
+0x18003c5b8 ?NotifyBusReset@VirtualDevice@Core@Vpci@@QEAAXW4ResetOptions@23@@Z
+0x18003c810 ?NotifyEvent@VirtualDevice@Core@Vpci@@UEAAXAEBV?$variant@Umonostate@std@@UVirtualDeviceRemapMmioRangesNotification@Core@Vpci@@UVirtualDeviceBackChannelInvalidatedBlockNotification@45@UVirtualDeviceRemovalNotification@45@@std@@@Z
+0x18003c918 Vpci::Core::VirtualDevice::PauseVirtualProcessors
+0x18003ca90 ?PhysicalDeviceInstanceId@VirtualDevice@Core@Vpci@@QEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ
+0x18003cb60 ?PowerOff@VirtualDevice@Core@Vpci@@AEAAXXZ
+0x18003cc08 ?PowerOn@VirtualDevice@Core@Vpci@@AEAAXXZ
+0x18003ccc0 ?QueryAssignedResources@VirtualDevice@Core@Vpci@@UEBA?AV?$vector@UMmioRangeDescriptor@Core@Vpci@@V?$allocator@UMmioRangeDescriptor@Core@Vpci@@@std@@@std@@XZ
+0x18003ce70 ?QueryInterruptTarget@VirtualDevice@Core@Vpci@@UEAA?AUInterruptTarget@23@_KI@Z
+0x18003cfc0 ?QueryMmioEnabled@VirtualDevice@Core@Vpci@@UEBA_NXZ
+0x18003d048 ?QueryPhysicalNumaNode@VirtualDevice@Core@Vpci@@CA?AV?$optional@G@std@@PEBG@Z
+0x18003d2c0 ?QueryPowerState@VirtualDevice@Core@Vpci@@UEBA?AW4_DEVICE_POWER_STATE@@XZ
+0x18003d350 ?QueryRequestedMmioResources@VirtualDevice@Core@Vpci@@UEBA?AV?$vector@IV?$allocator@I@std@@@std@@XZ
+0x18003d3e0 ?ReadMitigatedRegister@VirtualDevice@Core@Vpci@@UEAAXAEBUMmioRegisterDescriptor@23@V?$span@W4byte@gsl@@$0?0@gsl@@@Z
+0x18003d580 ?ReadPhysicalConfigSpace@VirtualDevice@Core@Vpci@@UEBAXIV?$span@W4byte@gsl@@$0?0@gsl@@@Z
+0x18003d720 ?RegisterDoorbell@VirtualDevice@Core@Vpci@@UEAAXI_K00PEAX@Z
+0x18003db10 ?RegisterMitigatedRange@VirtualDevice@Core@Vpci@@AEAAXAEBV?$shared_ptr@VVirtualBus@Core@Vpci@@@std@@AEAUMitigatedRange@123@@Z
+0x18003dd90 ?RemoveHardware@VirtualDevice@Core@Vpci@@UEAAXU_LUID@@0@Z
+0x18003e098 ?RemoveSectionFromMitigatedRange@VirtualDevice@Core@Vpci@@AEAAXAEAV?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@AEBUMmioSectionProperties@123@@Z
+0x18003e5ec ?RemoveVspDevice@VirtualDevice@Core@Vpci@@AEAAXXZ
+0x18003e760 ?Reset@VirtualDevice@Core@Vpci@@UEAAXXZ
+0x18003e808 ?ResetInternal@VirtualDevice@Core@Vpci@@AEAAXW4DeviceResetBehavior@23@@Z
+0x18003ead4 ?Restore@VirtualDevice@Core@Vpci@@QEAAXAEBUVpciDeviceSavedState@3Devices@Config@@W4SaveRestoreOptions@23@@Z
+0x18003ed18 ?RestoreState@VirtualDevice@Core@Vpci@@AEAAXAEBUVpciDeviceSavedState@3Devices@Config@@_NPEAUPhysicalDeviceDescriptor@123@@Z
+0x18003f4b8 ?ResultFromException@details@wil@@YAJAEBUDiagnosticsInfo@2@W4SupportedExceptions@2@AEAUIFunctor@12@@Z
+0x18003f4f0 wil::details::functor_wrapper_void<<lambda_7923cec6c7ff0824396742a674936e03> >::Run
+0x18003f580 wil::details::functor_wrapper_void<<lambda_a01d2d291aabe8107060c0acc72f6bfb> >::Run
+0x18003f608 ?Save@VirtualDevice@Core@Vpci@@QEAA?AUVpciDeviceSavedState@3Devices@Config@@W4SaveRestoreOptions@23@@Z
+0x18003f6fc ?SaveState@VirtualDevice@Core@Vpci@@AEBA?AUVpciDeviceSavedState@3Devices@Config@@_N@Z
+0x18003fd70 ?SetPowerState@VirtualDevice@Core@Vpci@@UEAAXW4_DEVICE_POWER_STATE@@_N@Z
+0x18003ff94 ?SetupMmioRanges@VirtualDevice@Core@Vpci@@AEAAX_N@Z
+0x1800406e0 ?Teardown@VirtualDevice@Core@Vpci@@UEAAXXZ
+0x1800407cc ?TeardownInternal@VirtualDevice@Core@Vpci@@AEAAXXZ
+0x180040980 ?TeardownMmioRanges@VirtualDevice@Core@Vpci@@AEAAXXZ
+0x180040a30 ?UnmapInterrupt@VirtualDevice@Core@Vpci@@UEAAX_KI@Z
+0x180040c80 ?UnregisterDoorbell@VirtualDevice@Core@Vpci@@UEAAXI_K00@Z
+0x180040ef8 ?UnregisterMitigatedRange@VirtualDevice@Core@Vpci@@AEAAXAEAUMitigatedRange@123@@Z
+0x180040f54 ?UnregisterMmioHandlers@VirtualDevice@Core@Vpci@@AEAAXXZ
+0x180040ff4 ?ValidateState@VirtualDevice@Core@Vpci@@AEBAXXZ
+0x180041050 ?WaitCallback@VirtualDevice@Core@Vpci@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WAIT@@J@Z
+0x180041060 ?WriteMitigatedRegister@VirtualDevice@Core@Vpci@@UEAAXAEBUMmioRegisterDescriptor@23@V?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1800411f0 ?WritePhysicalConfigSpace@VirtualDevice@Core@Vpci@@UEAAXIV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180041350 ?_Change_array@?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@AEAAXQEAUMitigatedRange@VirtualDevice@Core@Vpci@@_K1@Z
+0x180041454 ?_Tidy@?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@AEAAXXZ
+0x180041528 ?_Xran@?$array@_K$05@std@@CAXXZ
+0x180041540 ?deallocate@?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@QEAAXQEAUMitigatedRange@VirtualDevice@Core@Vpci@@_K@Z
+0x180041590 ?erase@?$_Tree@V?$_Tset_traits@UDoorbellProperties@VirtualDevice@Core@Vpci@@UDoorbellPropertiesLessThan@234@V?$allocator@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@$0A@@std@@@std@@QEAA?AV?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@UDoorbellProperties@VirtualDevice@Core@Vpci@@@std@@@std@@@2@V32@@Z
+0x180041634 ?erase@?$_Tree@V?$_Tset_traits@UMmioSectionProperties@VirtualDevice@Core@Vpci@@UMmioSectionPropertiesLessThan@234@V?$allocator@UMmioSectionProperties@VirtualDevice@Core@Vpci@@@std@@$0A@@std@@@std@@QEAA?AV?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@UMmioSectionProperties@VirtualDevice@Core@Vpci@@@std@@@std@@@2@V32@@Z
+0x1800416d8 ?insert@?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@QEAA?AV?$_Vector_iterator@V?$_Vector_val@U?$_Simple_types@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@@2@V?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@@2@AEBUMitigatedRange@VirtualDevice@Core@Vpci@@@Z
+0x180041890 ?push_back@?$vector@UMitigatedRange@VirtualDevice@Core@Vpci@@V?$allocator@UMitigatedRange@VirtualDevice@Core@Vpci@@@std@@@std@@QEAAXAEBUMitigatedRange@VirtualDevice@Core@Vpci@@@Z
+0x180041928 wil::details::lambda_call_log<<lambda_29e740dbb781c2013f9ab2ebc0b044fd> >::reset
+0x180041954 wil::details::lambda_call_log<<lambda_3940b52d97e515bb44217f8fdb4d00f4> >::reset
+0x1800419d4 wil::details::lambda_call_log<<lambda_46716809e6a6e99088a3034e25a21582> >::reset
+0x180041a9c wil::details::lambda_call_log<<lambda_6d42552f1e52d7c82afe0cfeddbf28d4> >::reset
+0x180041ad0 wil::details::lambda_call_log<<lambda_aa65174eef0e0bba77127f938eec2a5d> >::reset
+0x180041b54 wil::details::lambda_call_log<<lambda_cfecf161102449af1cf1200cd1e67b33> >::reset
+0x180041b88 ?reset@?$unique_storage@U?$resource_policy@PEAU_TP_WAIT@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolWait@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_WAIT@@@Z
+0x180041c1c ?QueryGracefulEjectionTimeoutSeconds@Settings@Core@Vpci@@YAIXZ
+0x180041cf0 ??0ConfigSpaceEmulator@Core@Vpci@@QEAA@V?$not_null@PEAVIVirtualDevice@Core@Vpci@@@gsl@@V?$span@$$CBI$05@4@GGG@Z
+0x180041d8c wil::details::lambda_call_log<<lambda_67cb0ec0d8aa2f8cdb4034273b7e704c> >::~lambda_call_log<<lambda_67cb0ec0d8aa2f8cdb4034273b7e704c> >
+0x180041d98 ?DecodeBars@ConfigSpaceEmulator@Core@Vpci@@AEBA?AV?$vector@UMmioRangeDescriptor@Core@Vpci@@V?$allocator@UMmioRangeDescriptor@Core@Vpci@@@std@@@std@@XZ
+0x180041f3c ?InitializeBars@ConfigSpaceEmulator@Core@Vpci@@AEAAXXZ
+0x180041fcc ?IsUpperBar@ConfigSpaceEmulator@Core@Vpci@@AEBA_NI@Z
+0x180042040 ?ReadBaseAddressRegister@ConfigSpaceEmulator@Core@Vpci@@AEBAXIV?$span@W4byte@gsl@@$0?0@gsl@@@Z
+0x180042110 ?ReadConfigSpace@ConfigSpaceEmulator@Core@Vpci@@UEBAXIV?$span@W4byte@gsl@@$0?0@gsl@@@Z
+0x1800424dc ?ReadPmcsRegister@ConfigSpaceEmulator@Core@Vpci@@AEBAXV?$span@W4byte@gsl@@$0?0@gsl@@@Z
+0x180042590 ?Reset@ConfigSpaceEmulator@Core@Vpci@@UEAAXXZ
+0x180042610 ?Restore@ConfigSpaceEmulator@Core@Vpci@@UEAAXAEBUVpciConfigSpaceEmulatorSavedState@3Devices@Config@@@Z
+0x1800426f0 ?Save@ConfigSpaceEmulator@Core@Vpci@@UEAA?AUVpciConfigSpaceEmulatorSavedState@3Devices@Config@@XZ
+0x1800427f0 ?ValidateConfigSpaceAccess@ConfigSpaceEmulator@Core@Vpci@@CAXII@Z
+0x180042878 ?WriteBaseAddressRegister@ConfigSpaceEmulator@Core@Vpci@@AEAAXIV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1800429a0 ?WriteBaseAddressRegisters@ConfigSpaceEmulator@Core@Vpci@@UEAAXV?$span@$$CBUMmioRangeDescriptor@Core@Vpci@@$0?0@gsl@@@Z
+0x180042a2c ?WriteBaseAddressRegistersInternal@ConfigSpaceEmulator@Core@Vpci@@AEAAXV?$span@$$CBUMmioRangeDescriptor@Core@Vpci@@$0?0@gsl@@@Z
+0x180042c10 ?WriteCommandRegister@ConfigSpaceEmulator@Core@Vpci@@AEAAXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180042d90 ?WriteConfigSpace@ConfigSpaceEmulator@Core@Vpci@@UEAAXIV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1800430b4 ?WritePciExpressDeviceControlRegister@ConfigSpaceEmulator@Core@Vpci@@AEAAXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180043228 ?WritePmcsRegister@ConfigSpaceEmulator@Core@Vpci@@AEAAXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x180043318 wil::details::lambda_call_log<<lambda_67cb0ec0d8aa2f8cdb4034273b7e704c> >::reset
+0x180043384 PciGetLengthFromBar
+0x1800433e0 ??$ReportFailure_GetLastErrorMsg@$0A@@details@wil@@YAKPEAXIPEBD1101PEAD@Z
+0x180043474 ??$ReportFailure_Win32Msg@$0A@@details@wil@@YAJPEAXIPEBD110K1PEAD@Z
+0x1800434f8 ??0VspInterface@Vpci@@QEAA@XZ
+0x1800435e4 ??1IVspInterface@Vpci@@UEAA@XZ
+0x1800435f0 ??1VspInterface@Vpci@@UEAA@XZ
+0x180043630 ??_GVspInterface@Vpci@@UEAAPEAXI@Z
+0x18004366c ?CreateVspInterface@Vpci@@YA?AV?$VmReferencePtr@VIVspInterface@Vpci@@VVmUserReferenceTraits@Vml@@@Vml@@XZ
+0x1800436d0 ?DuplicateHandle@VspInterface@Vpci@@UEAAPEAXK@Z
+0x180043790 ?QueueFastIoctl@VspInterface@Vpci@@UEAA?AV?$span@W4byte@gsl@@$0?0@gsl@@KV?$span@$$CBW4byte@gsl@@$0?0@4@V34@@Z
+0x1800438e0 ?QueueSynchronousIoctl@VspInterface@Vpci@@UEAA?AV?$span@W4byte@gsl@@$0?0@gsl@@KV?$span@$$CBW4byte@gsl@@$0?0@4@V34@@Z
+0x180043b00 ?SetIoCompletionCallback@VspInterface@Vpci@@UEAAXAEBV?$function@$$A6AXKKPEAU_OVERLAPPED@@@Z@std@@@Z
+0x180043b30 ?Throw_IfWin32BoolFalseMsg@in1diag3@details@wil@@YAHPEAXIPEBDH1ZZ
+0x180043b84 ?Throw_Win32Msg@in1diag3@details@wil@@YAXPEAXIPEBDK1ZZ
+0x180043bb4 ?_Throw_GetLastErrorMsg@in1diag3@details@wil@@YAXPEAXIPEBD01PEAD@Z
+0x180043be0 ??$_Reallocate_grow_by@V<lambda_1>@?1??append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV34@QEBD_K@Z@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_1>@?1??append@01@QEAAAEAV01@QEBD0@Z@PEBD_K@Z
+0x180043d64 ??0_System_error@std@@IEAA@Verror_code@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@@Z
+0x18004403c ??0system_error@std@@QEAA@HAEBVerror_category@1@PEBD@Z
+0x1800440dc ?_Throw_Cpp_error@std@@YAXH@Z
+0x180044124 mtx_do_lock
+0x1800441b4 _Cnd_wait
+0x18004420c _Cnd_do_broadcast_at_thread_exit
+0x180044308 ??0bad_exception@std@@QEAA@AEBV01@@Z
+0x18004434c ??0bad_exception@std@@QEAA@XZ
+0x180044374 ??4?$shared_ptr@$$CBU_EXCEPTION_RECORD@@@std@@QEAAAEAV01@$$QEAV01@@Z
+0x1800443f0 `anonymous namespace'::_ExceptionPtr_static<std::bad_exception>::`scalar deleting destructor'
+0x180044440 `anonymous namespace'::_ExceptionPtr_normal::`scalar deleting destructor'
+0x180044468 `anonymous namespace'::_Assign_cpp_exception_ptr_from_record
+0x18004461c `anonymous namespace'::_Assign_seh_exception_ptr_from_record
+0x180044764 ?_CallMemberFunction0@@YAXQEAX0@Z
+0x180044774 ?_CallMemberFunction1@@YAXQEAX00@Z
+0x180044788 ?_CallMemberFunction2@@YAXQEAX00H@Z
+0x1800447a4 `anonymous namespace'::_CopyExceptionObject
+0x180044850 ??3@YAXPEAX@Z
+0x180044860 `anonymous namespace'::_ExceptionPtr_normal::_Destroy
+0x1800448f0 `anonymous namespace'::_PopulateCppExceptionRecord
+0x180044994 ?__ExceptionPtrRethrow@@YAXPEBX@Z
+0x180044b24 Concurrency::details::`anonymous namespace'::_Task_scheduler_main_block::~_Task_scheduler_main_block
+0x180044bb4 Concurrency::details::`anonymous namespace'::_Get_STL_host_status
+0x180044c10 Concurrency::details::`anonymous namespace'::_Task_scheduler_callback
+0x180044d80 Concurrency::details::_PPLTaskContextCallbackBridge
+0x180044db4 __std_init_once_link_alternate_names_and_abort
+0x180044dc4 ??0_Init_locks@std@@QEAA@XZ
+0x180044e20 ??1_Init_locks@std@@QEAA@XZ
+0x180044e6c VmCompressUnpack
+0x180045120 PkCompleteInsertion
+0x180045180 PkCompleteRemoval
+0x180045244 PkGetSendBufferEx
+0x180045394 PkWritePacketFooter
+0x180045430 ??$ReportFailure_NtStatusMsg@$0A@@details@wil@@YAJPEAXIPEBD110J1PEAD@Z
+0x1800454b0 ??$ReportFailure_Win32@$01@details@wil@@YAJPEAXIPEBD110K@Z
+0x18004552c ??0Channel@VMBus@@AEAA@PEAXV?$basic_string_view@GU?$char_traits@G@std@@@std@@AEBU_VMBUS_CHANNEL_OFFER@@@Z
+0x180045870 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_IO@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolIo@$00@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x1800458ac ??1Channel@VMBus@@QEAA@XZ
+0x1800459d0 ?CloseComplete@Channel@VMBus@@QEAAXXZ
+0x180045a90 ?IoCallback@Channel@VMBus@@CAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z
+0x180045aa8 ?IoComplete@Channel@VMBus@@AEAAXPEAU_OVERLAPPED@@K@Z
+0x180045e24 ?Log_Win32@in1diag3@details@wil@@YAKPEAXIPEBDK@Z
+0x180045e50 ?MapGpadl@Channel@VMBus@@QEAA?AV?$span@W4byte@gsl@@$0?0@gsl@@III@Z
+0x180045f30 ?Open@Channel@VMBus@@QEAAXV?$function@$$A6AX_N@Z@std@@V?$function@$$A6AXXZ@4@@Z
+0x18004636c ?OpenComplete@Channel@VMBus@@AEAAXJ@Z
+0x1800463f8 ?SendInterrupt@Channel@VMBus@@QEAAXXZ
+0x18004647c ?StartWaitForAction@Channel@VMBus@@AEAAXXZ
+0x180046540 ?Throw_IfNtStatusFailedMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ
+0x1800465a4 ?_Throw_NtStatusMsg@in1diag3@details@wil@@YAXPEAXIPEBD0J1PEAD@Z
+0x1800465e0 ?InitializeRingBuffer@VMBus@@YAXPEAU_PACKET_LIB_CONTEXT@@AEBURingBuffer@1@@Z
+0x18004678c ?ParseRingBufferGpadl@VMBus@@YA?AURingBuffer@1@V?$span@W4byte@gsl@@$0?0@gsl@@I@Z
+0x180046868 __GSHandlerCheck
+0x18004688c __GSHandlerCheckCommon
+0x1800468f0 __GSHandlerCheck_EH4
+0x180046978 __GSHandlerCheck_SEH
+0x180046a10 _alloca_probe
+0x180046a64 memcmp_0
+0x180046a70 memcpy_0
+0x180046a7c memmove_0
+0x180046ab0 _guard_dispatch_icall
+0x180046ad0 _guard_dispatch_icall_nop
+0x180046af0 _guard_xfg_dispatch_icall_nop
+0x180046b88 `operator new'::`1'::catch$0
+0x180046c90 `std::map<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo> > >::insert<std::pair<void *,Vml::VmpModuleInfo>,0>'::`1'::dtor$1
+0x180046ca2 `Vml::VmDllModule<Vpci::Com::Module>::AttachToProcess'::`1'::catch$0
+0x180046cca `Vml::Details::CacheModulePath'::`1'::dtor$0
+0x180046cdc `Vml::VmComDllModule<Vpci::Com::Module,Vml::VmDllModule<Vpci::Com::Module> >::DllGetClassObject'::`1'::dtor$0
+0x180046cee `Vml::VmComDllModule<Vpci::Com::Module,Vml::VmDllModule<Vpci::Com::Module> >::DllGetClassObject'::`1'::catch$1
+0x180046d2a `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x180046d4e `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_UnregisterClass'::`1'::dtor$2
+0x180046d60 `Vml::VmComDllModule<Vpci::Com::Module,Vml::VmDllModule<Vpci::Com::Module> >::DllRegisterServer'::`1'::dtor$1
+0x180046d72 `Vml::VmComDllModule<Vpci::Com::Module,Vml::VmDllModule<Vpci::Com::Module> >::DllRegisterServer'::`1'::catch$2
+0x180046dae `Vml::VmComDllModule<Vpci::Com::Module,Vml::VmDllModule<Vpci::Com::Module> >::DllUnregisterServer'::`1'::catch$0
+0x180046dea `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$0
+0x180046dfc `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$1
+0x180046e0e `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$2
+0x180046e20 `Vml::VmpModuleInfo::Initalize'::`1'::dtor$0
+0x180046e44 `wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0
+0x180046e56 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x180046ebb `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x180046ecd `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x180046edf `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x180046f48 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x180046fbb `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x180047013 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x18004707c `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x1800470ef `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x180047162 `_VML_ETW_TRACE::SetVirtualMachineId'::`1'::catch$0
+0x1800471ac `Vml::VmComClassObject<Vpci::Com::VpciBus>::CreateInstance'::`1'::dtor$0
+0x1800471d0 `Vml::VmComClassObject<Vpci::Com::VpciBus>::CreateInstance'::`1'::catch$1
+0x18004720c `Vml::VmSharableObject::DecrementUserCount'::`1'::catch$0
+0x180047246 `Vml::VmComClassObject<Vpci::Com::VpciBus>::LockServer'::`1'::catch$0
+0x180047282 `Vml::VmSharableObject::OnFirstUserAdded'::`1'::catch$0
+0x1800472bd `Vml::VmSingletonObject<Vml::VmComClassObject<Vpci::Com::VpciBus>,Vml::VmComClassObject<Vpci::Com::VpciBus> >::OpenSharedInternal'::`1'::catch$0
+0x180047337 `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_UnregisterClass'::`1'::dtor$4
+0x180047349 `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_RegisterClass'::`1'::dtor$1
+0x18004735b `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_RegisterClass'::`1'::dtor$3
+0x18004736d `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_RegisterClass'::`1'::dtor$4
+0x18004737f `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_UnregisterClass'::`1'::dtor$1
+0x180047391 `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_RegisterClass'::`1'::dtor$6
+0x1800473a3 `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_UnregisterClass'::`1'::dtor$0
+0x1800473b5 `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_UnregisterClass'::`1'::dtor$3
+0x1800473c7 `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_RegisterClass'::`1'::catch$9
+0x180047407 `Vml::VmComObjectBase<Vpci::Com::VpciBus,Vml::VmComMultiInstanceObject<Vpci::Com::VpciBus>,0>::_UnregisterClass'::`1'::catch$5
+0x180047441 `std::_Ref_count_obj2<Vpci::Core::VirtualBus>::_Ref_count_obj2<Vpci::Core::VirtualBus><_GUID const &,<lambda_591868d0e8ac5e7e860172cbbfb1f882> &,std::array<_VM_MMIO_RANGE_INFO,2> const &,IVmCommonEmulationServices *,IVmProcessorServices *,IVmNumaManager *,IVmGuestMemoryAccess *,IVmPowerServices *>'::`1'::dtor$0
+0x180047453 `Marshal::FromJson<Config::Devices::Vpci::VpciBusSavedState>'::`1'::dtor$0
+0x180047465 `Marshal::FromJson<Config::Devices::Vpci::VpciBusSavedState>'::`1'::dtor$2
+0x180047495 `Marshal::FromJson<Config::Devices::Vpci::VpciBusSavedState>'::`1'::dtor$4
+0x1800474c9 `Marshal::FromJson<Config::Devices::Vpci::VpciBusSavedState>'::`1'::dtor$5
+0x1800474db `Marshal::FromJson<Config::Devices::Vpci::VpciBusSavedState>'::`1'::dtor$16
+0x1800474ed `Marshal::FromJson<Config::Devices::Vpci::VpciBusSavedState>'::`1'::dtor$17
+0x1800474ff `Marshal::FromJson<Config::Devices::Vpci::VpciBusSavedState>'::`1'::catch$20
+0x18004769a `Marshal::FromJson<Config::Devices::Vpci::VpciBusSavedState>'::`1'::dtor$0_0
+0x1800476ac `Marshal::Details::FromJsonGeneric<unsigned __int64>'::`1'::catch$0
+0x1800476dd `Marshal::Details::FromJsonGeneric<bool>'::`1'::catch$0
+0x18004770e `RepositoryUtilities::ReadCompressedData<IVirtualDeviceRepository>'::`1'::dtor$0
+0x180047720 `RepositoryUtilities::ReadCompressedData<IVirtualDeviceRepository>'::`1'::dtor$1
+0x180047732 `RepositoryUtilities::ReadCompressedData<IVirtualDeviceRepository>'::`1'::dtor$6
+0x180047744 `Marshal::ToJson<Config::Devices::Vpci::VpciBusSavedState &>'::`1'::dtor$0
+0x180047771 `std::vector<enum gsl::byte,std::allocator<enum gsl::byte> >::_Resize_reallocate<enum gsl::byte>'::`1'::catch$0
+0x18004779b `std::vector<Config::Devices::Vpci::VpciDeviceSavedState,std::allocator<Config::Devices::Vpci::VpciDeviceSavedState> >::_Emplace_reallocate<>'::`1'::catch$1
+0x1800477d8 `std::vector<Config::Devices::Vpci::VpciInterrupt,std::allocator<Config::Devices::Vpci::VpciInterrupt> >::_Emplace_reallocate<>'::`1'::catch$1
+0x18004780f `std::vector<Vpci::Core::MmioRangeDescriptor,std::allocator<Vpci::Core::MmioRangeDescriptor> >::_Emplace_reallocate<__int64 &,unsigned __int64 &>'::`1'::catch$0
+0x180047839 `std::vector<Config::Devices::Vpci::VpciTargetProcessorDescriptor,std::allocator<Config::Devices::Vpci::VpciTargetProcessorDescriptor> >::_Emplace_reallocate<>'::`1'::catch$4
+0x180047870 `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::_Emplace_reallocate<std::basic_string_view<unsigned short,std::char_traits<unsigned short> > &,enum Marshal::UnmarshalError &>'::`1'::catch$19
+0x1800478a7 `std::vector<Config::Devices::Vpci::VpciDeviceSavedState,std::allocator<Config::Devices::Vpci::VpciDeviceSavedState> >::_Emplace_reallocate<Config::Devices::Vpci::VpciDeviceSavedState>'::`1'::catch$1
+0x1800478e1 `std::vector<Config::Devices::Vpci::VpciInterrupt,std::allocator<Config::Devices::Vpci::VpciInterrupt> >::_Emplace_reallocate<Config::Devices::Vpci::VpciInterrupt>'::`1'::catch$1
+0x18004791b `std::vector<std::future<void>,std::allocator<std::future<void> > >::_Emplace_reallocate<std::future<void> >'::`1'::catch$4
+0x180047952 `std::vector<Vpci::Core::MappedInterruptDescriptor,std::allocator<Vpci::Core::MappedInterruptDescriptor> >::_Reallocate<0>'::`1'::catch$0
+0x18004797f `std::vector<int,std::allocator<int> >::_Emplace_reallocate<int>'::`1'::catch$0
+0x1800479a9 `std::vector<Config::Devices::Vpci::VpciDeviceSavedState,std::allocator<Config::Devices::Vpci::VpciDeviceSavedState> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2
+0x1800479e0 `std::vector<Config::Devices::Vpci::VpciInterrupt,std::allocator<Config::Devices::Vpci::VpciInterrupt> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2
+0x180047a17 `std::vector<Config::Devices::Vpci::VpciMmioRange,std::allocator<Config::Devices::Vpci::VpciMmioRange> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x180047a41 `std::vector<Config::Devices::Vpci::VpciTargetProcessorDescriptor,std::allocator<Config::Devices::Vpci::VpciTargetProcessorDescriptor> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2
+0x180047a78 `std::_Tree<std::_Tmap_traits<unsigned int,Vpci::Com::VpciBus::VspHandleEntry,std::less<unsigned int>,std::allocator<std::pair<unsigned int const ,Vpci::Com::VpciBus::VspHandleEntry> >,0> >::insert<0,0>'::`1'::dtor$2
+0x180047a8a `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$0
+0x180047abe `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$1
+0x180047ad0 `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$2
+0x180047ae6 `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$3
+0x180047afc `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$4
+0x180047b12 `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$5
+0x180047b28 `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$6
+0x180047b3e `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$7
+0x180047b54 `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$8
+0x180047b6a `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$9
+0x180047b80 `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$10
+0x180047b96 `Vpci::Com::VpciBus::VpciBus'::`1'::dtor$11
+0x180047baf `std::map<unsigned int,Vpci::Com::VpciBus::VspHandleEntry,std::less<unsigned int>,std::allocator<std::pair<unsigned int const ,Vpci::Com::VpciBus::VspHandleEntry> > >::operator[]'::`1'::dtor$1
+0x180047bc1 `Vpci::Com::VpciBus::RemoveHardwareFromDevice'::`1'::dtor$0
+0x180047bd3 `Vpci::Com::VpciBus::ResetDevice'::`1'::dtor$1
+0x180047be5 `Vpci::Core::VirtualDevice::PauseVirtualProcessors'::`1'::dtor$0
+0x180047bf7 `Vpci::Com::VpciBus::AddHardwareToDevice'::`1'::catch$8
+0x180047c36 `Vpci::Com::VpciBus::AllocateHardware'::`1'::dtor$0
+0x180047c48 `Vpci::Com::VpciBus::AllocateHardware'::`1'::dtor$1
+0x180047c5a `Vpci::Com::VpciBus::AllocateHardware'::`1'::dtor$2
+0x180047c6c `Vpci::Com::VpciBus::AllocateHardware'::`1'::dtor$3
+0x180047c7e `Vpci::Com::VpciBus::AllocateHardware'::`1'::dtor$5
+0x180047c90 `Vpci::Com::VpciBus::AllocateHardware'::`1'::dtor$6
+0x180047ca2 `Vpci::Com::VpciBus::AllocateHardware'::`1'::dtor$7
+0x180047cb4 `Vpci::Com::VpciBus::AllocateHardware'::`1'::catch$15
+0x180047cf6 `Vpci::Com::VpciBus::AssertDeviceInterrupt'::`1'::dtor$0
+0x180047d08 `Vpci::Com::VpciBus::GetInformation'::`1'::dtor$1
+0x180047d1a `Vpci::Com::VpciBus::AssertDeviceInterrupt'::`1'::dtor$2
+0x180047d2c `Vpci::Core::VirtualDevice::AssignMmioResources'::`1'::dtor$1
+0x180047d3e `Vpci::Com::VpciBus::AssertDeviceInterrupt'::`1'::catch$13
+0x180047d7d `Vpci::Com::VpciBus::ConnectToPartition'::`1'::dtor$0
+0x180047d8f `Vpci::Com::VpciBus::ConnectToPartition'::`1'::dtor$1
+0x180047dbc `Vpci::Com::VpciBus::RestoreVspState'::`1'::dtor$6
+0x180047dce `Vpci::Com::VpciBus::ConnectToPartition'::`1'::dtor$5
+0x180047de0 `Vpci::Com::VpciBus::CreateDevice'::`1'::dtor$0
+0x180047df2 `Vpci::Core::VmbusPacketTransport::ChannelClosed'::`1'::dtor$3
+0x180047e04 `Vpci::Com::VpciBus::CreateDevice'::`1'::dtor$2
+0x180047e16 `Vpci::Com::VpciBus::CreateDevice'::`1'::dtor$3
+0x180047e28 `Vpci::Com::VpciBus::CreateDevice'::`1'::catch$10
+0x180047e67 `Vpci::Com::VpciBus::GetInformation'::`1'::dtor$0
+0x180047e79 `Vpci::Core::VirtualBus::EnumerateDevices'::`1'::dtor$0
+0x180047e8b `Vpci::Com::VpciBus::CreateSectionBackedMmioRange'::`1'::dtor$2
+0x180047e9d `Vpci::Com::VpciBus::CreateSectionBackedMmioRange'::`1'::catch$8
+0x180047edc `Vpci::Com::VpciBus::CreateVirtualBus'::`1'::dtor$1
+0x180047f00 `Vpci::Com::VpciBus::DestroySectionBackedMmioRange'::`1'::catch$8
+0x180047f3f `Vpci::Com::VpciBus::ResetDevice'::`1'::dtor$0
+0x180047f51 `Vpci::Com::VpciBus::Vsp'::`1'::dtor$4
+0x180047f63 `Vpci::Com::VpciBus::DuplicateVirtualBusHandle'::`1'::catch$3
+0x180047fa2 `Vpci::Com::VpciBus::UnregisterDoorbell'::`1'::dtor$0
+0x180047fb4 `Vpci::Com::VpciBus::FinishUnassignDevices'::`1'::dtor$1
+0x180047fc6 `Vpci::Core::VirtualDevice::QueryInterruptTarget'::`1'::dtor$0
+0x180047fd8 `Vpci::Com::VpciBus::FinishUnassignDevices'::`1'::dtor$9
+0x180047fea `Vpci::Com::VpciBus::FinishUnassignDevices'::`1'::catch$17
+0x180048029 `Vml::FormatString'::`1'::dtor$0
+0x180048056 `Vpci::Com::VpciBus::FreeHardware'::`1'::dtor$0
+0x180048068 `Vpci::Com::VpciBus::FreeHardware'::`1'::dtor$1
+0x18004807a `Vpci::Com::VpciBus::FreeHardware'::`1'::catch$3
+0x1800480b9 `Vpci::Com::VpciBus::GetInformation'::`1'::catch$3
+0x1800480f8 `Vpci::Com::VpciBus::Initialize'::`1'::dtor$1
+0x18004810a `Vpci::Com::VpciBus::Initialize'::`1'::catch$12
+0x180048149 `Vpci::Com::VpciBus::IsDmaRemappingEnabled'::`1'::catch$8
+0x180048188 `Marshal::Details::ObjectFromJson'::`1'::dtor$0
+0x18004819a `Marshal::JsonParser::ParseNumber'::`1'::catch$0
+0x1800481c5 `Vpci::Com::VpciBus::Pause'::`1'::dtor$0
+0x1800481d7 `Vpci::Com::VpciBus::Pause'::`1'::catch$7
+0x180048216 `Vpci::Com::VpciBus::QueryVspState'::`1'::dtor$0
+0x180048228 `Vpci::Com::VpciBus::QueryVspState'::`1'::dtor$1
+0x18004823a `Vpci::Com::VpciBus::QueryVspState'::`1'::dtor$2
+0x18004824c `Vpci::Com::VpciBus::QueryVspState'::`1'::dtor$5
+0x18004825e `Vpci::Com::VpciBus::QueryVspState'::`1'::dtor$7
+0x180048270 `Vpci::Com::VpciBus::RegisterDoorbell'::`1'::dtor$0
+0x180048282 `Vpci::Core::VirtualBus::GetDeviceInternal'::`1'::dtor$0
+0x180048294 `Vpci::Com::VpciBus::RegisterDoorbell'::`1'::dtor$2
+0x1800482a6 `Vpci::Com::VpciBus::RegisterDoorbell'::`1'::catch$8
+0x1800482e5 `Vpci::Com::VpciBus::RemoveHardwareFromDevice'::`1'::catch$8
+0x180048324 `Marshal::UnmarshalContext::ReportError'::`1'::dtor$0
+0x180048336 `Vpci::Com::VpciBus::ResetDevice'::`1'::catch$7
+0x180048375 `Vpci::Com::VpciBus::RestoreState'::`1'::dtor$0
+0x180048387 `Vpci::Com::VpciBus::RestoreState'::`1'::dtor$1
+0x180048399 `Vpci::Com::VpciBus::RestoreState'::`1'::dtor$3
+0x1800483ab `Vpci::Com::VpciBus::RestoreState'::`1'::dtor$4
+0x1800483bd `Vpci::Com::VpciBus::RestoreState'::`1'::dtor$5
+0x1800483cf `Vpci::Com::VpciBus::RestoreState'::`1'::dtor$6
+0x1800483e1 `Vpci::Com::VpciBus::RestoreState'::`1'::catch$16
+0x180048420 `Vpci::Com::VpciBus::RestoreVspState'::`1'::dtor$0
+0x180048432 `Vpci::Com::VpciBus::RestoreVspState'::`1'::dtor$2
+0x180048444 `Vpci::Com::VpciBus::RestoreVspState'::`1'::dtor$3
+0x180048456 `Vpci::Com::VpciBus::RestoreVspState'::`1'::dtor$4
+0x180048468 `Vpci::Com::VpciBus::SaveState'::`1'::dtor$0
+0x18004847a `Vpci::Core::VirtualBus::GetPhysicalDeviceId'::`1'::dtor$0
+0x18004848c `Vpci::Com::VpciBus::SaveState'::`1'::dtor$2
+0x18004849e `CommonUtilities::GuidToString'::`1'::dtor$0
+0x1800484b0 `Vpci::Com::VpciBus::SaveState'::`1'::catch$14
+0x1800484ef `Marshal::JsonParser::SkipValue'::`1'::dtor$0
+0x180048501 `Vpci::Com::VpciBus::StartUnassignDevices'::`1'::dtor$0
+0x180048513 `Vpci::Com::VpciBus::StartUnassignDevices'::`1'::dtor$1
+0x180048525 `Vpci::Core::ProtocolHandler::RequestDeviceEnumeration'::`1'::dtor$1
+0x180048537 `Vpci::Com::VpciBus::StartUnassignDevices'::`1'::dtor$3
+0x180048549 `Vpci::Com::VpciBus::StartUnassignDevices'::`1'::dtor$4
+0x18004855b `Vpci::Com::VpciBus::StartUnassignDevices'::`1'::dtor$5
+0x18004856d `Vpci::Com::VpciBus::StartUnassignDevices'::`1'::dtor$15
+0x18004857f `Vpci::Com::VpciBus::StartUnassignDevices'::`1'::catch$20
+0x180048798 `Vpci::Com::VpciBus::StartUnassignDevices'::`1'::catch$21
+0x1800487d7 `Vpci::Com::VpciBus::UnregisterDoorbell'::`1'::dtor$1
+0x1800487e9 `Vpci::Com::VpciBus::UnregisterDoorbell'::`1'::dtor$2
+0x1800487fb `Vpci::Com::VpciBus::UnregisterDoorbell'::`1'::catch$8
+0x18004883a `Vpci::Com::VpciBus::Vsp'::`1'::dtor$0
+0x180048867 `Vpci::Core::VirtualBus::RemoveDevice'::`1'::dtor$0
+0x180048879 `Vpci::Com::VpciBus::Vsp'::`1'::dtor$5
+0x18004888b `std::_Func_impl_no_alloc<<lambda_591868d0e8ac5e7e860172cbbfb1f882>,std::unique_ptr<Vpci::Core::IProtocolHandler,std::default_delete<Vpci::Core::IProtocolHandler> > >::_Do_call'::`1'::dtor$4
+0x1800488af `std::_Func_impl_no_alloc<<lambda_591868d0e8ac5e7e860172cbbfb1f882>,std::unique_ptr<Vpci::Core::IProtocolHandler,std::default_delete<Vpci::Core::IProtocolHandler> > >::_Do_call'::`1'::dtor$5
+0x1800488dc `std::_Func_impl_no_alloc<<lambda_9f84f67e145242c4400cac97d6ed32f7>,std::unique_ptr<Vpci::Core::ITransport,std::default_delete<Vpci::Core::ITransport> >,unsigned long,gsl::not_null<Vpci::Core::ITransportClient *> >::_Do_call'::`1'::dtor$4
+0x180048906 `std::_Associated_state<int>::_Get_value'::`1'::dtor$0
+0x180048918 `std::_Associated_state<int>::_Set_exception'::`1'::dtor$0
+0x18004892a `std::_Associated_state<int>::_Set_exception'::`1'::dtor$1
+0x18004893c `std::_State_manager<int>::_Set_exception'::`1'::dtor$0
+0x18004894e `std::_Associated_state<int>::_Set_value'::`1'::dtor$0
+0x180048960 `std::rethrow_exception'::`1'::dtor$0
+0x180048972 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$15
+0x18004899f `Vpci::Diag::LogUInt32AsString'::`1'::catch$3
+0x1800489e7 `Vpci::Diag::LogPnpIdAsString'::`1'::catch$3
+0x180048a2f `Vpci::Core::ProtocolHandler::VirtualDeviceCreateInterrupt<_VPCI_CREATE_INTERRUPT_MESSAGE,_VPCI_CREATE_INTERRUPT_REPLY>'::`1'::dtor$0
+0x180048a41 `Vpci::Core::ProtocolHandler::VirtualDeviceCreateInterrupt<_VPCI_CREATE_INTERRUPT_MESSAGE,_VPCI_CREATE_INTERRUPT_REPLY>'::`1'::dtor$1
+0x180048a53 `Vpci::Core::ProtocolHandler::VirtualDeviceCreateInterrupt<_VPCI_CREATE_INTERRUPT_MESSAGE,_VPCI_CREATE_INTERRUPT_REPLY>'::`1'::dtor$2
+0x180048a65 `Vpci::Core::ProtocolHandler::VirtualDeviceCreateInterrupt<_VPCI_CREATE_INTERRUPT_MESSAGE_3,_VPCI_CREATE_INTERRUPT_REPLY_2>'::`1'::dtor$0
+0x180048a77 `Vpci::Core::VirtualDevice::SetupMmioRanges'::`1'::dtor$1
+0x180048a89 `Vpci::Core::ProtocolHandler::VirtualDeviceCreateInterrupt<_VPCI_CREATE_INTERRUPT_MESSAGE_3,_VPCI_CREATE_INTERRUPT_REPLY_2>'::`1'::dtor$2
+0x180048a9b `Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::invoke'::`1'::dtor$0
+0x180048aad `Vpci::Core::ProtocolHandler::VirtualDeviceTranslateResources<_VPCI_DEVICE_TRANSLATE_3,_VPCI_MESSAGE_RESOURCE_3>'::`1'::dtor$0
+0x180048abf `Vpci::Core::ProtocolHandler::VirtualDeviceTranslateResources<_VPCI_DEVICE_TRANSLATE_3,_VPCI_MESSAGE_RESOURCE_3>'::`1'::dtor$1
+0x180048ad1 `Vpci::Core::ProtocolHandler::VirtualDeviceTranslateResources<_VPCI_DEVICE_TRANSLATE_3,_VPCI_MESSAGE_RESOURCE_3>'::`1'::dtor$2
+0x180048ae3 `Vpci::Core::ProtocolHandler::VirtualDeviceTranslateResources<_VPCI_DEVICE_TRANSLATE_3,_VPCI_MESSAGE_RESOURCE_3>'::`1'::dtor$3
+0x180048af5 `Vpci::Core::ProtocolHandler::VirtualDeviceTranslateResources<_VPCI_DEVICE_TRANSLATE_3,_VPCI_MESSAGE_RESOURCE_3>'::`1'::dtor$4
+0x180048b07 `std::vector<Vpci::Core::InterruptDescriptor,std::allocator<Vpci::Core::InterruptDescriptor> >::_Emplace_reallocate<unsigned int const &,unsigned char,unsigned char const &,std::vector<unsigned short,std::allocator<unsigned short> > >'::`1'::catch$6
+0x180048b3e `std::vector<unsigned short,std::allocator<unsigned short> >::_Emplace_reallocate<unsigned short const &>'::`1'::catch$0
+0x180048b68 `std::vector<unsigned short,std::allocator<unsigned short> >::_Reallocate<0>'::`1'::catch$0
+0x180048b95 `std::vector<Vpci::Core::InterruptDescriptor,std::allocator<Vpci::Core::InterruptDescriptor> >::_Reallocate<0>'::`1'::catch$2
+0x180048bc2 `Vpci::Core::ProtocolDetails::BusRelationsMessage::BusRelationsMessage'::`1'::dtor$0
+0x180048bd4 `Vpci::Core::ProtocolHandler::ProtocolHandler'::`1'::dtor$2
+0x180048bea `Vpci::Core::ProtocolHandler::ProtocolHandler'::`1'::dtor$3
+0x180048c03 `Vpci::Core::ProtocolHandler::ProtocolHandler'::`1'::dtor$4
+0x180048c1c `Vpci::Core::ProtocolHandler::ProtocolHandler'::`1'::dtor$5
+0x180048c35 `Vpci::Core::ProtocolHandler::ProtocolHandler'::`1'::dtor$6
+0x180048c4e `Vpci::Core::ProtocolHandler::CompletePacket'::`1'::catch$0
+0x180048cbd `Vpci::Core::ProtocolHandler::CompletePacket'::`1'::catch$0_0
+0x180048d2c `Vpci::Core::ProtocolHandler::PacketReceived'::`1'::catch$8
+0x180048dc5 `Vpci::Core::ConfigSpaceEmulator::DecodeBars'::`1'::dtor$0
+0x180048df2 `Vpci::Core::ProtocolDetails::ParseMsiResources'::`1'::dtor$0
+0x180048e1f `Vpci::Core::ProtocolDetails::ParseMsiResources'::`1'::dtor$1
+0x180048e31 `Vpci::Core::ProtocolDetails::ParseMsiResources'::`1'::dtor$0_0
+0x180048e5e `Vpci::Core::ProtocolDetails::ParseMsiResources'::`1'::dtor$1_0
+0x180048e70 `Vpci::Core::ProtocolHandler::RequestBackChannelBlockInvalidation'::`1'::catch$0
+0x180048eaa `Vpci::Core::ProtocolHandler::RequestDeviceEjection'::`1'::catch$0
+0x180048ee4 `Vpci::Core::ProtocolHandler::RequestDeviceEnumeration'::`1'::dtor$0
+0x180048ef6 `Vpci::Core::ProtocolHandler::RequestDeviceEnumeration'::`1'::dtor$3
+0x180048f08 `Vpci::Core::ProtocolHandler::RequestDeviceEnumeration'::`1'::catch$10
+0x180048f45 `Vpci::Core::ProtocolHandler::SendPacket'::`1'::catch$0
+0x180048fb4 `Concurrency::details::_Task_impl_base::_Wait'::`1'::dtor$0
+0x180048fc6 `Vpci::Core::ProtocolHandler::VirtualBusQueryRelations'::`1'::dtor$0
+0x180048fd8 `Vpci::Core::ProtocolHandler::VirtualBusQueryRelations'::`1'::dtor$1
+0x180048fea `Vpci::Core::ProtocolHandler::VirtualBusQueryRelations'::`1'::dtor$3
+0x180048ffc `Vpci::Core::VirtualBusMmioHandler::NotifyMmioWrite'::`1'::dtor$1
+0x18004900e `Vpci::Core::ProtocolHandler::VirtualDeviceGetResources'::`1'::dtor$0
+0x180049020 `Vpci::Core::ProtocolHandler::VirtualDeviceGetResources'::`1'::dtor$1
+0x180049032 `Vpci::Core::ProtocolHandler::VirtualDeviceGetResources'::`1'::dtor$2
+0x180049044 `Vpci::Core::ProtocolHandler::VirtualDeviceGetResources'::`1'::dtor$5
+0x180049056 `Vpci::Core::VirtualBus::Restore'::`1'::dtor$4
+0x180049068 `Vpci::Core::ProtocolHandler::VirtualDeviceReadBlock'::`1'::dtor$1
+0x18004907a `std::vector<std::vector<enum gsl::byte,std::allocator<enum gsl::byte> >,std::allocator<std::vector<enum gsl::byte,std::allocator<enum gsl::byte> > > >::_Emplace_reallocate<gsl::details::span_iterator<enum gsl::byte const >,gsl::details::span_iterator<enum gsl::byte const > >'::`1'::catch$0
+0x1800490b1 `Vpci::Core::VmbusPacketTransport::VmbusPacketTransport'::`1'::dtor$1
+0x1800490c7 `Vpci::Core::VmbusPacketTransport::VmbusPacketTransport'::`1'::dtor$2
+0x1800490dd `Vpci::Core::VmbusPacketTransport::VmbusPacketTransport'::`1'::dtor$3
+0x1800490f6 `Vpci::Core::VmbusPacketTransport::VmbusPacketTransport'::`1'::dtor$4
+0x18004910f `Vpci::Core::VmbusPacketTransport::VmbusPacketTransport'::`1'::dtor$6
+0x18004913c `Vpci::Core::VmbusPacketTransport::VmbusPacketTransport'::`1'::dtor$12
+0x18004914e `Concurrency::task<void>::task<void><<lambda_ef038ea047a7dbc09f21ba473fe1d560> >'::`1'::dtor$12
+0x180049160 `Vpci::Core::VmbusPacketTransport::VmbusPacketTransport'::`1'::dtor$18
+0x180049176 `Vpci::Core::VmbusPacketTransport::VmbusPacketTransport'::`1'::dtor$19
+0x18004918c `Vpci::Core::VirtualDevice::HandleNotification'::`1'::dtor$0
+0x18004919e `Vpci::Core::VmbusPacketTransport::ChannelClosed'::`1'::catch$23
+0x1800491db `Vpci::Core::VmbusPacketTransport::ChannelOpened'::`1'::dtor$0
+0x1800491ed `Vpci::Core::VmbusPacketTransport::ChannelOpened'::`1'::dtor$1
+0x1800491ff `Vpci::Core::VmbusPacketTransport::ChannelOpened'::`1'::dtor$2
+0x180049211 `Vpci::Core::VmbusPacketTransport::ProcessIncomingPackets'::`1'::dtor$1
+0x180049223 `Vpci::Core::VmbusPacketTransport::SendPacket'::`1'::dtor$0
+0x180049235 `Vpci::Core::VmbusPacketTransport::ProcessIncomingPackets'::`1'::catch$17
+0x180049272 `Vpci::Core::VmbusPacketTransport::Restore'::`1'::dtor$0
+0x180049284 `Vpci::Core::VmbusPacketTransport::Resume'::`1'::dtor$0
+0x180049296 `Concurrency::task<void>::task<void><<lambda_ef038ea047a7dbc09f21ba473fe1d560> >'::`1'::dtor$0
+0x1800492a8 `Concurrency::task<void>::task<void><<lambda_ef038ea047a7dbc09f21ba473fe1d560> >'::`1'::dtor$2
+0x1800492ba `Concurrency::task<void>::task<void><<lambda_ef038ea047a7dbc09f21ba473fe1d560> >'::`1'::dtor$3
+0x1800492ea `Concurrency::task<void>::task<void><<lambda_ef038ea047a7dbc09f21ba473fe1d560> >'::`1'::dtor$4
+0x180049317 `Concurrency::task<void>::task<void><<lambda_ef038ea047a7dbc09f21ba473fe1d560> >'::`1'::dtor$7
+0x180049329 `std::_Task_async_state<void>::_Task_async_state<void><std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> > >'::`1'::dtor$0
+0x18004933b `std::_Task_async_state<void>::_Task_async_state<void><std::_Fake_no_copy_callable_adapter<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> > >'::`1'::dtor$1
+0x180049354 `<lambda_9daa814a32118e1f2ed44cfd9d8e2c87>::operator()<Vpci::Core::VirtualDeviceRemovalNotification const &>'::`1'::dtor$0
+0x180049366 `std::vector<std::shared_ptr<Vpci::Core::VirtualDevice>,std::allocator<std::shared_ptr<Vpci::Core::VirtualDevice> > >::_Emplace_reallocate<std::shared_ptr<Vpci::Core::VirtualDevice> const &>'::`1'::catch$0
+0x18004939d `std::vector<Vpci::Core::VirtualBus *,std::allocator<Vpci::Core::VirtualBus *> >::_Emplace_reallocate<Vpci::Core::VirtualBus *>'::`1'::catch$0
+0x1800493c7 `std::vector<Vpci::Core::DeviceDescriptor,std::allocator<Vpci::Core::DeviceDescriptor> >::_Emplace_reallocate<_PCI_SLOT_NUMBER,unsigned int,_VPCI_PNP_ID const &,std::optional<unsigned short> >'::`1'::catch$0
+0x1800493f1 `std::vector<Vpci::Core::DeviceDescriptor,std::allocator<Vpci::Core::DeviceDescriptor> >::_Reallocate<0>'::`1'::catch$0
+0x18004941e `std::async<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >'::`1'::dtor$0
+0x180049430 `std::async<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >'::`1'::dtor$1
+0x180049442 `std::async<<lambda_c2968567344f2a0b03755e88225ff731>,std::shared_ptr<Vpci::Core::VirtualBus> >'::`1'::dtor$5
+0x180049466 `Concurrency::create_task<<lambda_ef038ea047a7dbc09f21ba473fe1d560> >'::`1'::dtor$0
+0x180049478 `Concurrency::create_task<<lambda_ef038ea047a7dbc09f21ba473fe1d560> >'::`1'::dtor$1
+0x18004948a `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$0
+0x1800494a0 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$2
+0x1800494b6 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$3
+0x1800494cc `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$4
+0x1800494e5 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$5
+0x1800494fe `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$6
+0x180049517 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$7
+0x180049530 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$8
+0x180049549 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$9
+0x180049562 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$10
+0x18004957b `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$11
+0x180049594 `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$12
+0x1800495ad `Vpci::Core::VirtualBus::VirtualBus'::`1'::dtor$13
+0x1800495bf `<lambda_2fa3e3d11fb97352afa77a4a13bfb543>::operator()'::`1'::dtor$2
+0x1800495d1 `<lambda_2fa3e3d11fb97352afa77a4a13bfb543>::operator()'::`1'::catch$8
+0x180049655 `Vpci::Core::VirtualBus::CompleteDeviceEjection'::`1'::dtor$0
+0x180049667 `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$0
+0x180049679 `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$1
+0x18004968b `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$2
+0x18004969d `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$4
+0x1800496af `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$5
+0x1800496c1 `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$6
+0x1800496d3 `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$7
+0x1800496e5 `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$8
+0x1800496f7 `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$14
+0x18004971b `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$16
+0x18004972d `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$19
+0x180049754 `Vpci::Core::VirtualBus::CreateDevice'::`1'::dtor$25
+0x180049766 `Vpci::Core::VirtualBus::EnumerateDevices'::`1'::dtor$1
+0x180049793 `Vpci::Core::VirtualBus::GetPhysicalDeviceId'::`1'::catch$14
+0x1800497d8 `Vpci::Core::VirtualDevice::AddSectionToMitigatedRange'::`1'::dtor$1
+0x1800497ea `Vpci::Core::VirtualBus::NotifyEvent'::`1'::dtor$0
+0x1800497fc `Vpci::Core::VirtualBus::NotifyEvent'::`1'::catch$6
+0x180049839 `Vpci::Core::VirtualBusMmioHandler::NotifyMmioWrite'::`1'::dtor$0
+0x18004984b `Vpci::Core::VirtualBusMmioHandler::NotifyMmioRead'::`1'::catch$8
+0x180049888 `Vpci::Core::VirtualBusMmioHandler::NotifyMmioWrite'::`1'::catch$8
+0x1800498c5 `Vpci::Core::VirtualBus::RegisterMmioHandler'::`1'::dtor$0
+0x1800498f2 `Vpci::Core::VirtualBus::ResetDevice'::`1'::catch$1
+0x180049931 `Vpci::Core::VirtualBus::ResetState'::`1'::dtor$0
+0x180049943 `Vpci::Core::VirtualBus::ResetState'::`1'::dtor$1
+0x180049955 `Vpci::Core::VirtualBus::ResetState'::`1'::catch$16
+0x180049a54 `Vpci::Core::VirtualBus::ResetState'::`1'::catch$17
+0x180049a91 `Vpci::Core::VirtualBus::Restore'::`1'::dtor$0
+0x180049aa3 `Vpci::Core::VirtualBus::Restore'::`1'::dtor$1
+0x180049ab5 `Vpci::Core::ConfigSpaceEmulator::ReadConfigSpace'::`1'::dtor$0
+0x180049ac7 `Vpci::Core::VirtualDevice::WritePhysicalConfigSpace'::`1'::dtor$0
+0x180049ad9 `Vpci::Core::VirtualBus::Save'::`1'::dtor$2
+0x180049aeb `Vpci::Core::VirtualBus::Save'::`1'::dtor$3
+0x180049afd `Vpci::Core::VirtualBus::Save'::`1'::dtor$4
+0x180049b0f `Vpci::Core::VirtualBus::SetPowerStateD0'::`1'::dtor$0
+0x180049b21 `Vpci::Core::VirtualBus::SetPowerStateDx'::`1'::dtor$0
+0x180049b33 `Concurrency::details::_TaskProcThunk::_Bridge'::`1'::dtor$0
+0x180049b45 `VMBus::Channel::Open'::`1'::dtor$0
+0x180049b57 `VMBus::Channel::Open'::`1'::dtor$1
+0x180049b69 `std::_Packaged_state<void __cdecl(void)>::_Call_immediate'::`1'::catch$1
+0x180049ba3 `Concurrency::details::_DefaultPPLTaskScheduler::_PPLTaskChore::_Callback'::`1'::dtor$0
+0x180049bb5 `Concurrency::details::_Task_impl<unsigned char>::_CancelAndRunContinuations'::`1'::dtor$1
+0x180049bc7 `Concurrency::details::_Task_impl_base::_CancelWithException'::`1'::dtor$0
+0x180049bd9 `Concurrency::details::_Task_impl_base::_CancelWithException'::`1'::dtor$3
+0x180049bfd `Concurrency::details::_Task_impl_base::_CancelWithException'::`1'::dtor$5
+0x180049c13 `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$9
+0x180049c25 `Concurrency::details::_ScheduleFuncWithAutoInline'::`1'::dtor$2
+0x180049c37 `Concurrency::details::_Task_impl_base::_RegisterCancellation'::`1'::dtor$5
+0x180049c49 `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$2
+0x180049c5b `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$4
+0x180049c6d `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$7
+0x180049c7f `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$8
+0x180049c91 `Concurrency::details::_Task_impl_base::_RegisterCancellation'::`1'::dtor$0
+0x180049ca3 `Concurrency::details::_Task_impl_base::_RegisterCancellation'::`1'::dtor$1
+0x180049cb5 `Concurrency::details::_TaskProcHandle::_RunChoreBridge'::`1'::dtor$0
+0x180049cc7 `Concurrency::details::_Task_impl_base::_RunTaskContinuations'::`1'::dtor$1
+0x180049cd9 `Concurrency::details::_ScheduleFuncWithAutoInline'::`1'::dtor$0
+0x180049cfd `Concurrency::details::_Task_impl_base::_ScheduleTask'::`1'::dtor$1
+0x180049d0f `Concurrency::details::_Task_impl_base::_ScheduleTask'::`1'::catch$3
+0x180049d33 `Concurrency::details::_Task_impl_base::_ScheduleTask'::`1'::catch$4
+0x180049dbb `Concurrency::details::_Task_impl_base::_Wait'::`1'::catch$2
+0x180049ddf `Concurrency::details::_Task_impl_base::_Wait'::`1'::catch$3
+0x180049e34 `Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::invoke'::`1'::catch$3
+0x180049e7e `Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_ef038ea047a7dbc09f21ba473fe1d560>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::invoke'::`1'::catch$4
+0x180049f03 `wil::unique_any_t<wil::event_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_exception_policy> >::unique_any_t<wil::event_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_exception_policy> ><enum wil::EventOptions>'::`1'::dtor$1
+0x180049f15 `wil::ResultFromException<<lambda_7923cec6c7ff0824396742a674936e03> >'::`1'::catch$0
+0x180049f41 `std::vector<Vpci::Core::VirtualDevice::MitigatedRange,std::allocator<Vpci::Core::VirtualDevice::MitigatedRange> >::_Emplace_reallocate<Vpci::Core::VirtualDevice::MitigatedRange const &>'::`1'::catch$17
+0x180049f78 `std::vector<Vpci::Core::VirtualDevice::MitigatedRange,std::allocator<Vpci::Core::VirtualDevice::MitigatedRange> >::_Insert_counted_range<Vpci::Core::VirtualDevice::MitigatedRange *>'::`1'::catch$26
+0x180049faf `std::vector<Vpci::Core::VirtualDevice::MitigatedRange,std::allocator<Vpci::Core::VirtualDevice::MitigatedRange> >::_Insert_counted_range<Vpci::Core::VirtualDevice::MitigatedRange *>'::`1'::catch$27
+0x180049ff3 `std::vector<Vpci::Core::VirtualDevice::MitigatedRange,std::allocator<Vpci::Core::VirtualDevice::MitigatedRange> >::_Insert_counted_range<Vpci::Core::VirtualDevice::MitigatedRange *>'::`1'::catch$28
+0x18004a070 `std::vector<Vpci::Core::VirtualDevice::MitigatedRange,std::allocator<Vpci::Core::VirtualDevice::MitigatedRange> >::_Insert_counted_range<Vpci::Core::VirtualDevice::MitigatedRange *>'::`1'::catch$29
+0x18004a0a8 `std::vector<Vpci::Core::VirtualDevice::MitigatedRange,std::allocator<Vpci::Core::VirtualDevice::MitigatedRange> >::_Insert_counted_range<Vpci::Core::VirtualDevice::MitigatedRange *>'::`1'::catch$30
+0x18004a0f1 `std::vector<Vpci::Core::VirtualDevice::MitigatedRange,std::allocator<Vpci::Core::VirtualDevice::MitigatedRange> >::_Reallocate<0>'::`1'::catch$4
+0x18004a11e `std::_Tree<std::_Tset_traits<Vpci::Core::VirtualDevice::DoorbellProperties,Vpci::Core::VirtualDevice::DoorbellPropertiesLessThan,std::allocator<Vpci::Core::VirtualDevice::DoorbellProperties>,0> >::emplace<unsigned int &,unsigned __int64 &,unsigned __int64 &,unsigned __int64 &,void * &>'::`1'::dtor$0
+0x18004a130 `std::_Tree<std::_Tset_traits<Vpci::Core::VirtualDevice::DoorbellProperties,Vpci::Core::VirtualDevice::DoorbellPropertiesLessThan,std::allocator<Vpci::Core::VirtualDevice::DoorbellProperties>,0> >::emplace<unsigned int &,unsigned __int64 &,unsigned __int64 &,unsigned __int64 &,void * &>'::`1'::dtor$1
+0x18004a142 `Vpci::Core::VirtualDevice::MmioSectionProperties::MmioSectionProperties'::`1'::dtor$0
+0x18004a154 `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$1
+0x18004a16a `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$2
+0x18004a180 `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$3
+0x18004a199 `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$4
+0x18004a1b2 `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$5
+0x18004a1cb `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$6
+0x18004a1e4 `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$7
+0x18004a1fd `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$8
+0x18004a216 `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$9
+0x18004a22f `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$11
+0x18004a241 `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$12
+0x18004a253 `Vpci::Core::VirtualDevice::VirtualDevice'::`1'::dtor$14
+0x18004a289 `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$0
+0x18004a29f `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$1
+0x18004a2b5 `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$2
+0x18004a2ce `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$3
+0x18004a2e7 `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$4
+0x18004a300 `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$5
+0x18004a319 `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$6
+0x18004a332 `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$7
+0x18004a34b `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::dtor$8
+0x18004a364 `Vpci::Core::VirtualDevice::~VirtualDevice'::`1'::catch$14
+0x18004a39e `Vpci::Core::VirtualDevice::AddHardware'::`1'::dtor$0
+0x18004a3b0 `Vpci::Core::VirtualDevice::AddHardware'::`1'::dtor$1
+0x18004a3c2 `Vpci::Core::VirtualDevice::AddHardware'::`1'::dtor$2
+0x18004a3d4 `Vpci::Core::VirtualDevice::AddHardware'::`1'::dtor$3
+0x18004a3e6 `Vpci::Core::VirtualDevice::AddSectionToMitigatedRange'::`1'::dtor$0
+0x18004a3f8 `Vpci::Core::VirtualDevice::AddSectionToMitigatedRange'::`1'::dtor$3
+0x18004a40a `Vpci::Core::VirtualDevice::RemoveHardware'::`1'::dtor$1
+0x18004a41c `Vpci::Core::VirtualDevice::BackChannelRead'::`1'::dtor$0
+0x18004a42e `Vpci::Core::VirtualDevice::DestroySectionBackedMmioRange'::`1'::dtor$0
+0x18004a440 `Vpci::Core::VirtualDevice::BackChannelWrite'::`1'::dtor$1
+0x18004a452 `Vpci::Core::VirtualDevice::CompleteMitigationsSetup'::`1'::dtor$0
+0x18004a464 `Vpci::Core::VirtualDevice::CompleteMitigationsSetup'::`1'::dtor$1
+0x18004a476 `Vpci::Core::VirtualDevice::CompleteMitigationsSetup'::`1'::dtor$2
+0x18004a488 `Vpci::Core::VirtualDevice::CompleteMitigationsSetup'::`1'::dtor$3
+0x18004a49a `Vpci::Core::VirtualDevice::CompleteMitigationsSetup'::`1'::dtor$4
+0x18004a4ac `Vpci::Core::VirtualDevice::CompleteMitigationsSetup'::`1'::dtor$7
+0x18004a4be `Vpci::Core::VirtualDevice::CreateNewRangesForSection'::`1'::dtor$0
+0x18004a4d0 `Vpci::Core::VirtualDevice::CreateNewRangesForSection'::`1'::dtor$3
+0x18004a4e2 `Vpci::Core::VirtualDevice::CreateNewRangesForSection'::`1'::dtor$6
+0x18004a4f4 `Vpci::Core::VirtualDevice::CreateNewRangesForSection'::`1'::dtor$9
+0x18004a506 `Vpci::Core::VirtualDevice::RegisterDoorbell'::`1'::dtor$0
+0x18004a518 `Vpci::Core::VirtualDevice::CreateSectionBackedMmioRange'::`1'::dtor$1
+0x18004a52a `Vpci::Core::VirtualDevice::CreateSectionBackedMmioRange'::`1'::dtor$2
+0x18004a53c `Vpci::Core::VirtualDevice::CreateSectionBackedMmioRange'::`1'::dtor$3
+0x18004a54e `Vpci::Core::VirtualDevice::DestroySectionBackedMmioRange'::`1'::dtor$2
+0x18004a560 `Vpci::Core::VirtualDevice::Restore'::`1'::dtor$0
+0x18004a572 `Vpci::Core::VirtualDevice::SetPowerState'::`1'::dtor$0
+0x18004a584 `Vpci::Core::VirtualDevice::SetPowerState'::`1'::dtor$1
+0x18004a596 `Vpci::Core::VirtualDevice::QueryAssignedResources'::`1'::dtor$0
+0x18004a5a8 `Vpci::Core::VirtualDevice::HandleNotification'::`1'::dtor$1
+0x18004a5ba `Vpci::Core::VirtualDevice::HandleNotification'::`1'::dtor$3
+0x18004a5cc `Vpci::Core::VirtualDevice::HandleNotification'::`1'::dtor$18
+0x18004a5de `Vpci::Core::VirtualDevice::HandleNotification'::`1'::catch$22
+0x18004a61b `Vpci::Core::VirtualDevice::MapInterrupts'::`1'::dtor$0
+0x18004a62d `Vpci::Core::VirtualDevice::MapInterrupts'::`1'::dtor$1
+0x18004a65d `Vpci::Core::VirtualDevice::MapInterrupts'::`1'::dtor$2
+0x18004a66f `Vpci::Core::VirtualDevice::NotifyEvent'::`1'::dtor$0
+0x18004a681 `Vpci::Core::VirtualDevice::NotifyEvent'::`1'::dtor$2
+0x18004a693 `Vpci::Core::VirtualDevice::NotifyEvent'::`1'::catch$8
+0x18004a6cd `Vpci::Core::VirtualDevice::QueryPhysicalNumaNode'::`1'::dtor$0
+0x18004a6df `Vpci::Core::VirtualDevice::WriteMitigatedRegister'::`1'::dtor$0
+0x18004a6f1 `Vpci::Core::VirtualDevice::ReadPhysicalConfigSpace'::`1'::dtor$0
+0x18004a703 `Vpci::Core::VirtualDevice::RegisterDoorbell'::`1'::dtor$1
+0x18004a715 `Vpci::Core::VirtualDevice::RegisterDoorbell'::`1'::dtor$2
+0x18004a727 `Vpci::Core::VirtualDevice::RemoveHardware'::`1'::dtor$0
+0x18004a739 `Vpci::Core::VirtualDevice::RemoveHardware'::`1'::dtor$2
+0x18004a74b `Vpci::Core::VirtualDevice::RemoveHardware'::`1'::dtor$3
+0x18004a75d `Vpci::Core::VirtualDevice::RemoveSectionFromMitigatedRange'::`1'::dtor$0
+0x18004a76f `Vpci::Core::VirtualDevice::RestoreState'::`1'::dtor$0
+0x18004a781 `Vpci::Core::VirtualDevice::RestoreState'::`1'::dtor$1
+0x18004a793 `wil::details::ResultFromException'::`1'::catch$0
+0x18004a7df `Vpci::Core::VirtualDevice::Save'::`1'::dtor$0
+0x18004a7f1 `Vpci::Core::VirtualDevice::Save'::`1'::dtor$1
+0x18004a81e `Vpci::Core::VirtualDevice::SaveState'::`1'::dtor$2
+0x18004a830 `Vpci::Core::VirtualDevice::SaveState'::`1'::dtor$4
+0x18004a842 `Vpci::Core::VirtualDevice::SaveState'::`1'::dtor$5
+0x18004a854 `Vpci::Core::VirtualDevice::SetupMmioRanges'::`1'::dtor$0
+0x18004a866 `Vpci::Core::VirtualDevice::SetupMmioRanges'::`1'::dtor$2
+0x18004a878 `Vpci::Core::VirtualDevice::SetupMmioRanges'::`1'::dtor$4
+0x18004a88a `Vpci::Core::VirtualDevice::SetupMmioRanges'::`1'::dtor$7
+0x18004a8ba `Vpci::Core::VirtualDevice::TeardownMmioRanges'::`1'::catch$0
+0x18004a8f4 `Vpci::Core::VirtualDevice::UnmapInterrupt'::`1'::dtor$0
+0x18004a906 `Vpci::Core::VirtualDevice::UnregisterDoorbell'::`1'::dtor$0
+0x18004a918 `Vpci::Core::VirtualDevice::UnregisterDoorbell'::`1'::dtor$2
+0x18004a92a `Vpci::Core::VirtualDevice::UnregisterDoorbell'::`1'::dtor$3
+0x18004a93c `wil::details::lambda_call_log<<lambda_cfecf161102449af1cf1200cd1e67b33> >::reset'::`1'::catch$0
+0x18004a983 `wil::details::lambda_call_log<<lambda_67cb0ec0d8aa2f8cdb4034273b7e704c> >::reset'::`1'::catch$0
+0x18004a9ca `Vpci::Core::ConfigSpaceEmulator::ReadConfigSpace'::`1'::catch$5
+0x18004aa07 `Vpci::Core::ConfigSpaceEmulator::WriteBaseAddressRegisters'::`1'::dtor$0
+0x18004aa19 `Vpci::Core::ConfigSpaceEmulator::WriteCommandRegister'::`1'::dtor$0
+0x18004aa2b `Vpci::Core::ConfigSpaceEmulator::WriteCommandRegister'::`1'::catch$1
+0x18004aa65 `Vpci::Core::ConfigSpaceEmulator::WriteConfigSpace'::`1'::dtor$0
+0x18004aa77 `Vpci::Core::ConfigSpaceEmulator::WriteConfigSpace'::`1'::catch$5
+0x18004aab4 `Vpci::Core::ConfigSpaceEmulator::WritePciExpressDeviceControlRegister'::`1'::dtor$0
+0x18004aac6 `Vpci::Core::ConfigSpaceEmulator::WritePciExpressDeviceControlRegister'::`1'::dtor$1
+0x18004aad8 `Vpci::VspInterface::VspInterface'::`1'::dtor$0
+0x18004aaea `Vpci::VspInterface::VspInterface'::`1'::dtor$1
+0x18004ab00 `Vpci::CreateVspInterface'::`1'::dtor$2
+0x18004ab24 `Vpci::CreateVspInterface'::`1'::dtor$3
+0x18004ab51 `Vpci::VspInterface::QueueSynchronousIoctl'::`1'::dtor$0
+0x18004ab63 `std::_System_error::_System_error'::`1'::dtor$5
+0x18004ab75 `std::_System_error::_System_error'::`1'::dtor$6
+0x18004ab87 `std::system_error::system_error'::`1'::dtor$0
+0x18004ab99 ``anonymous namespace'::_Assign_cpp_exception_ptr_from_record'::`1'::catch$10
+0x18004ac3e ``anonymous namespace'::_Assign_cpp_exception_ptr_from_record'::`1'::catch$11
+0x18004af29 `VMBus::Channel::Channel'::`1'::dtor$0
+0x18004af3b `VMBus::Channel::Channel'::`1'::dtor$1
+0x18004af51 `VMBus::Channel::Channel'::`1'::dtor$2
+0x18004af6a `VMBus::Channel::Channel'::`1'::dtor$3
+0x18004af83 `VMBus::Channel::Channel'::`1'::dtor$4
+0x18004af9c `VMBus::Channel::Channel'::`1'::dtor$5
+0x18004afb5 `VMBus::Channel::CloseComplete'::`1'::catch$0
+0x18004afef `VMBus::Channel::IoComplete'::`1'::dtor$0
+0x18004b001 `VMBus::Channel::IoComplete'::`1'::dtor$1
+0x18004b013 `VMBus::Channel::IoComplete'::`1'::catch$6
+0x18004b053 `VMBus::Channel::IoComplete'::`1'::catch$7
+0x18004b090 `VMBus::Channel::IoComplete'::`1'::catch$8
+0x18004b0cd `VMBus::Channel::IoComplete'::`1'::catch$9
+0x18004b16d `VMBus::Channel::Open'::`1'::dtor$3
+0x18004b17f `VMBus::Channel::Open'::`1'::dtor$7
+0x18004b1a0 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x18004b200 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x18004b230 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x18004b250 `dynamic atexit destructor for 'Vml::VmSingletonObject<Vml::VmComClassObject<Vpci::Com::VpciBus>,Vml::VmComClassObject<Vpci::Com::VpciBus> >::gm_SingletonLock''
+0x18004b270 Vpci::Com::`dynamic atexit destructor for 'g_Module''
+0x18004b280 `dynamic atexit destructor for 'g_VpciEtwTrace''
+0x18004b290 Vpci::Diag::`dynamic atexit destructor for 'g_VirtualMachineIdString''
+0x18004b2b0 Vpci::Diag::`dynamic atexit destructor for 'g_VirtualMachineName''
+0x18004b2d0 `dynamic atexit destructor for 'Vpci::Core::VirtualBus::g_Instances''
+0x18004b2f0 ??__F_S_scheduler@?1??_GetStaticAmbientSchedulerStorage@details@Concurrency@@YAPEAV?$shared_ptr@Uscheduler_interface@Concurrency@@@std@@XZ@YAXXZ
+0x18004b350 ??__F?$_Immortalize_impl@V?$_ExceptionPtr_static@Vbad_alloc@std@@@?A0x327206fc@@@?A0x327206fc@@YAXXZ
+0x18004b360 ??__F?$_Immortalize_impl@V?$_ExceptionPtr_static@Vbad_exception@std@@@?A0x327206fc@@@?A0x327206fc@@YAXXZ
+0x18004b370 Concurrency::details::`anonymous namespace'::`dynamic atexit destructor for '_Task_cv''
+0x18004b380 Concurrency::details::`anonymous namespace'::`dynamic atexit destructor for '_Task_cv_mutex''
+0x18004b390 Concurrency::details::`anonymous namespace'::`dynamic atexit destructor for '_Task_scheduler_main_block_instance''_0
+0x18004b3b0 `dynamic atexit destructor for 'initlocks''
+0x18004b3d0 std::`dynamic atexit destructor for 'initlocks''
+0x18004c010 _guard_dispatch_icall$thunk$10345483385596137414

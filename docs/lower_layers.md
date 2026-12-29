@@ -1,6 +1,6 @@
 # Kernel, Hypervisor & Binary Formats
 
-> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · **Kernel & Formats** · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · **Kernel & Formats** · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [VMMS & VDEVs](vmms_vdevs.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
 
 Ring-0 virtualization drivers (`vid.sys`, `dxgkrnl.sys`, `vpcivsp.sys`/`vpci.sys`, `vmbus`/`vmbusr`, `hvsocket`, `storvsp`, `vhdmp`, `vmswitch`), protocol engines (`vmusrv`, `rdp4vs`, `rdpcorets`, `vmickrnl`), offline PBL/WIM servicing (`wcimage`), and on-disk `.vmgs`/`.vmrs` binary formats. All symbol names, IOCTLs, and struct layouts correspond to the pseudocode in [`decompiled/c/`](../decompiled/c/).
 
@@ -70,11 +70,11 @@ The Virtualization Infrastructure Driver ([`vid.sys`](../decompiled/c/vid/) + [`
 
 ### NT SLAT Memory-Hosting Extension & Minimal `vmmem` Processes
 
-During driver startup (`VidDeviceAddVsmmLayerSetup`, [`vid_memory.c`](../decompiled/c/vid/vid_memory.c)), `vid.sys` registers with `ntoskrnl.exe` via `ExRegisterExtension(&gVsmmNtSlatIf, 0x10001, ...)` providing two driver callbacks (`VsmmNtSlatDriverFunctionTable`):
+During driver startup (`VidDeviceAddVsmmLayerSetup`, [`vid_memory.c`](../decompiled/c/vid/vid_memory.c)), `vid.sys` registers with `ntoskrnl.exe`'s **`VmpExtensionHost`** (Extension Host ID `0x0001_0008`, registered by `VmInitSystem`) via `ExRegisterExtension(&gVsmmNtSlatIf, 0x10001, ...)` providing two driver callbacks (`VsmmNtSlatDriverFunctionTable`):
 - `[0]` `VsmmNtSlatpSpeculativeFault` — speculative SLAT fault callback.
 - `[1]` `VsmmNtSlatpAddressSpaceCleanNotify` — address space cleanup callback.
 
-In return, `ntoskrnl.exe` populates an internal SLAT dispatch table exposing NT Memory Manager SLAT primitives directly to `vid.sys`:
+In return, `ntoskrnl.exe` populates the 33-slot **`VmpHostInterface`** dispatch table exposing NT Memory Manager SLAT primitives directly to `vid.sys` (key slots below; see [docs/hypervisor_apis.md](hypervisor_apis.md) for all 33 `VmpHostInterface` slots, all 154 `vid.sys` IOCTLs, `\Device\VidExo`, Ring-3 Hypercall Doorbell Pages, `VidKmIf`, `winhvr.sys`/`winhv.sys` hypercalls, `hvservice.sys`, and `vmbusproxy.sys`):
 
 | Table Offset | Wrapper in `vid.sys` | Role |
 | :---: | :--- | :--- |
@@ -440,14 +440,16 @@ typedef struct _VMRS_REGION_ENTRY {
 
 ## Decompiled Module Index
 
-Summary of the **52 native C/C++ modules** in [`decompiled/c/`](../decompiled/c/) and **6 .NET 9 assemblies** (+ [`sandbox.proto`](../decompiled/cs/SandboxGrpc/Protos/sandbox.proto)) in [`decompiled/cs/`](../decompiled/cs/):
+Summary of the **119 native C/C++ modules** in [`decompiled/c/`](../decompiled/c/), **5 standalone C11/C++17 headers** in [`include/`](../include/), **2 companion tools** in [`tools/`](../tools/), and **6 .NET 9 assemblies** (+ [`sandbox.proto`](../decompiled/cs/SandboxGrpc/Protos/sandbox.proto)) in [`decompiled/cs/`](../decompiled/cs/):
 
 | Layer | Modules in `decompiled/c/` | Total `.c` Files |
 | :--- | :--- | :---: |
 | **AppX / WinRT / Launchers** | `WindowsSandbox`, `WindowsSandboxClient`, `ManagedWindowsVM` (+ 6 .NET assemblies in `decompiled/cs/`) | 148 (+ 412 `.cs`) |
-| **Container Manager & Servicing** | `CmService`, `cmclient`, `CmAgent`, `cmproxyd`, `cmimageworker`, `wcimage`, `wcsetupagent`, `container`, `computestorage`, `containerdevicemanagement`, `IsolationProxy` | 599 |
-| **Storage Minifilters & VHD/SCSI** | `wcifs`, `wci`, `bindflt`, `bindfltapi`, `UnionFS`, `UnionFSApi`, `storvsp`, `vhdmp` | 122 |
-| **Hypervisor, HCS, VMWP & Chipset** | `vmcompute`, `vmwp`, `VmComputeAgent`, `vid` (`vid.sys`), `vid_dll` (`vid.dll`), `vmchipset`, `vmickrnl` | 389 |
-| **vSMB, GPU-PV, VPCI & RDP Engines** | `vmsmb`, `vmusrv`, `gpupvdev`, `dxgkrnl`, `vpci`, `vpcivsp`, `vmuidevices`, `vmrdvcore`, `rdvvmtransport`, `vmicrdv`, `rdpbase`, `rdp4vs`, `rdpcorets` | 594 |
-| **VMBus, HvSocket & Virtual Networking** | `vmbusr`, `vmbus`, `vmbkmclr`, `vmbkmcl`, `vmbuspiper`, `hvsocket`, `hvsocketcontrol`, `vmswitch`, `hostnetsvc`, `computenetwork` | 144 |
-| **Total** | **52 C/C++ modules + 6 .NET assemblies** | **1,996 `.c` + 412 `.cs`** |
+| **Container Manager & Servicing** | `CmService`, `cmclient`, `CmAgent`, `cmproxyd`, `cmimageworker`, `wcimage`, `wcsetupagent`, `container`, `computestorage`, `containerdevicemanagement`, `IsolationProxy`, `wc_storage` | 599 |
+| **Storage Minifilters, CIMFS & VHD/SCSI** | `wcifs`, `wci`, `bindflt`, `bindfltapi`, `UnionFS`, `UnionFSApi`, `cimfs` (`cimfs.sys`), `cimfs_dll` (`cimfs.dll`), `storvsp`, `storvsc`, `vmstorfl`, `vhdmp`, `vhdparser` | 101 |
+| **Boot, VSM / VTL1 Secure Kernel & Enclaves** | `winload`, `tcblaunch`, `ci`, `securekernel`, `skci`, `iumdll`, `iumbase`, `iumcrypt`, `IumSdk`, `vertdll`, `vmsvc`, `vmsvcext` | 16 |
+| **Hypervisor, HCS, WHP, NT, Saved State & Chipset** | `vmcompute`, `vmcompute_dll`, `VmComputeProxy`, `computecore`, `vmwp`, `VmComputeAgent`, `VmDataStore`, `vmdevicehost`, `vid` (`vid.sys`), `vid_dll` (`vid.dll`), `WinHvPlatform`, `winhvr`, `winhv`, `hvservice`, `hvhostsvc`, `hvc`, `ntoskrnl` (SLAT/Cross-VM/Hvl/Vsl/Partition), `vmchipset`, `vmickrnl`, `vmiccore`, `hvcrash`, `VmCrashDump`, `vmdebug`, `kdhvcom`, `vmgid`, `vmgencounter`, `dmvsc`, `VMBusHID`, `vms3cap` | 415 |
+| **VMMS, VMSP, Proxies & VDEVs** | `vmms`, `vmmsprox`, `vmprox`, `vmwpctrl`, `vmsp`, `vmhgs`, `vmbusvdev`, `vmvpci`, `vpcievdev`, `vmtpm`, `vmicvdev`, `vmvirtio`, `vmflexio`, `vmdynmem`, `vmsynthstor`, `VmSynthNic`, `vmpmem`, `vmserial` | 19 |
+| **vSMB, GPU-PV, VPCI, Video & RDP Engines** | `vmsmb`, `vmusrv`, `gpupvdev`, `dxgkrnl`, `vpci`, `vpcivsp`, `HyperVideo`, `vmuidevices`, `vmrdvcore`, `rdvvmtransport`, `vmicrdv`, `rdpbase`, `rdp4vs`, `rdpcorets` | 621 |
+| **VMBus, HvSocket & Virtual Networking** | `vmbusr`, `vmbus`, `vmbkmclr`, `vmbkmcl`, `vmbusproxy`, `vmbuspipe`, `vmbuspiper`, `hvsocket`, `hvsocket_dll`, `hvsocketcontrol`, `vmswitch`, `VmsProxy`, `VmsProxyHNic`, `vmsif`, `vmsifcore`, `hostnetsvc`, `computenetwork`, `hnswfpdriver` | 153 |
+| **Total** | **119 C/C++ modules + 6 .NET assemblies** | **2,072 `.c` + 412 `.cs`** |

@@ -71,9 +71,9 @@ Windows Sandbox relies heavily on **undocumented Microsoft-internal interfaces**
 | Category | Public / Standard | Private / Internal to Windows |
 | :--- | :--- | :--- |
 | **Frontend & Viewer** | `.NET 9` / WinUI 3, gRPC over Named Pipe, ActiveX MSTSC (`IMsRdpClient10`) | `WindowsUdk.Security.Isolation.ManagedWindowsVM` (UDK WinRT), `rdp4vs.dll` / `rdpbase.dll` Hyper-V Named-Pipe listener |
-| **Orchestration** | Core HCS (`computecore.dll`), HCN (`computenetwork.dll`), `virtdisk.dll` | `cmclient.dll` / `CmService.dll` / `CmAgent.dll` RPC, HCS `UtilityVmTemplate` cloning |
+| **Orchestration** | Core HCS (`computecore.dll`), HCN (`computenetwork.dll`), `virtdisk.dll` | `cmclient.dll` / `CmService.dll` / `CmAgent.dll` RPC, HCS `UtilityVmTemplate` cloning & RPC (`e7a216af-...`), `HcsSystemControl` / KSR preservation |
 | **OS Image & Layering** | Standard guest SMB2 (`mrxsmb20.sys`) | `wcimage.dll` PBL synthesis, `wcifs.sys` (`\WcifsPort`), `bindflt.sys` (`.bcf`), `vmusrv.dll` DirectMap |
-| **Kernel & Hypervisor** | `AF_HYPERV` Winsock (`SOCK_STREAM`) | `vid.sys` Clone Template & DirectMap IOCTLs, `ntoskrnl.exe` SLAT extension (`vmmem` CoW fork), `hvsocketcontrol.sys`, `NtCreateCrossVmEvent` / Cross-VM WNF, `dxgkrnl.sys` GPU-PV / VAIL syscalls & `vpcivsp.sys` |
+| **Kernel & Hypervisor** | `AF_HYPERV` Winsock (`SOCK_STREAM`), `WinHvPlatform.dll` (WHP) | `hvix64.exe` / `hvax64.exe` (306-slot Ring -1 hypercall table & VMCALL/VMMCALL templates), `vid.dll` / `vid.sys` (215 exports, 154 IOCTLs, `\Device\VidExo`, Ring-3 Hypercall Doorbell Page, `VidKmIf`), `winhvr.sys` / `winhv.sys` private hypercalls, `ntoskrnl.exe` `VmpHostInterface` SLAT extension (`vmmem` CoW fork) & Cross-VM extension hosts (`NtCreateCrossVmEvent`/`Mutant`), `securekernel.exe` / `skci.dll` / `iumdll.dll` / `vertdll.dll` (VSM / VTL1 & VBS Enclaves), `vmms.exe` / `vmsp.exe` / `vmsif.dll` / `VmsProxy.sys`, `hvservice.sys`, `vmbusproxy.sys`, `hvsocketcontrol.sys`, `dxgkrnl.sys` GPU-PV / VAIL syscalls & `vpcivsp.sys` |
 
 ---
 
@@ -84,9 +84,16 @@ Windows Sandbox relies heavily on **undocumented Microsoft-internal interfaces**
 | **[docs/internals.md](docs/internals.md)** | Architecture overview: AppX frontend, `.wsb` schema, WinRT broker, `CmService`, HCS, and guest agents |
 | **[docs/subsystems.md](docs/subsystems.md)** | Subsystems & IPC reference: WCIFS, BindFlt `.bcf`, UnionFS, Container Manager RPC, `sandbox.proto`, `wcsetupagent`, `VmComputeAgent`, `vmsmb`, `gpupvdev`, and Synthetic RDP |
 | **[docs/lower_layers.md](docs/lower_layers.md)** | Kernel, hypervisor & formats: `vid.sys` (Clone Templates / DirectMap / NT SLAT), `dxgkrnl.sys` (GPU-PV / VAIL), `vpcivsp`/`vpci`, `vmbus`/`vmbusr`, `hvsocket`, `vmickrnl`, `storvsp`, `vhdmp`, `vmswitch`/`hostnetsvc`, `wcimage`, `.vmgs`, and `.vmrs` |
-| **[decompiled/c/](decompiled/c/)** | **1,996** Hex-Rays decompiled C/C++ files across **52** native binaries and drivers (plus `_functions.txt` & `_rpc_opnums.txt`) |
+| **[docs/hypervisor_apis.md](docs/hypervisor_apis.md)** | Private Windows hypervisor & virtualization APIs: full `vid.dll`/`vid.sys` 154-IOCTL & `VidKmIf` reference, `\Device\VidExo` & Ring-3 Hypercall Doorbell Pages (`WinHvPlatform.dll`), `winhvr.sys`/`winhv.sys` hypercall table, `ntoskrnl.exe` 33-slot `VmpHostInterface` & Cross-VM/Hvl/Vsl/Partition syscalls, `hvservice.sys`, `vmbusproxy.sys`, private HCS & VAIL syscalls |
+| **[docs/hypervisor_core.md](docs/hypervisor_core.md)** | Ring -1 Hyper-V hypervisor core (`hvix64.exe` & `hvax64.exe`): Intel VT-x vs. AMD-V comparison, 306-slot 24-byte hypercall dispatch table (`0x0000..0x0131`), dispatcher validation & `StatsIndex` taxonomy, 54-byte `vmcall`/`vmmcall` code page templates, partition properties, synthetic CPUID (`0x40000000..0x4000000C`) & MSRs (`0x40000000..0x40001096`), 53-entry saved-state table, and 55 boot parameters |
+| **[docs/vsm_securekernel.md](docs/vsm_securekernel.md)** | VSM / VTL1 Secure Kernel & VBS Enclaves: `securekernel.exe` VTL0->VTL1 `IumInvokeSecureService` & Limited-Mode call tables, `SkCallNormalMode` & `ntoskrnl!PsDispatchIumService` 52-opcode reverse-call table, 154 `Vsl*` callers, VTL1 IDT, `iumdll.dll`/`iumbase.dll` `SkiSecureServiceTable` (`0x08000000..0x08000019`), `IumCrypto`, `vertdll.dll` enclaves, `skci.dll`, `Shvl*` hypercalls, and `vmsvcext.sys` |
+| **[docs/vmms_vdevs.md](docs/vmms_vdevs.md)** | VMMS, VMSP, VDEV stack & guest/auxiliary drivers: `vmms.exe` (82 COM servers, 310 WMI classes), `vmmsprox.dll` (15 DCOM IIDs), `vmwpctrl.dll`, `vmsp.exe` & `vmtpm.dll` vTPM RPC, `vmbusvdev`/`vmvpci`/`vpcievdev`/`vmicvdev`, `vmvirtio`/`vmflexio`/`vmdynmem`/`vmsynthstor`/`VmSynthNic`/`vmpmem`/`vmserial`/`vmdebug`/`kdhvcom`/`VmCrashDump`, `vmhgs`/`vmprox`/`VmComputeProxy`/`vmsif`/`vmsifcore`/`VmsProxy`/`VmsProxyHNic`, `cimfs`/`storvsc`/`vmstorfl`/`vhdparser`/`vmgencounter`/`VMBusHID`/`vms3cap`/`hnswfpdriver`/`wc_storage`, `hvcrash`, `vmgid`, `dmvsc`, and `HyperVideo` |
+| **[docs/boot_firmware.md](docs/boot_firmware.md)** | Boot, hypervisor launch, firmware & saved-state engines: `winload.efi`, `hvloader.dll`, `tcblaunch.exe`, `ci.dll`, `iumcrypt.dll`, `IumSdk.dll`, `drivers\vmsvc.dll`, IGVM v1 Paravisor (`vmfirmwarehcl.dll`), Gen-2 UEFI/ACPI (`vmfirmware.dll`), Gen-1 PCAT (`vmfirmwarepcat.dll`), `.vmrs` engine (`VmDataStore.dll`), and Hyper-V Device Host (`vmdevicehost.dll`, 18 `Hdv*` exports) |
+| **[include/](include/)** | Self-contained, C11/C++17-verified private header definitions: [`vid_private.h`](include/vid_private.h), [`winhv_hypercalls.h`](include/winhv_hypercalls.h), [`nt_vsm_private.h`](include/nt_vsm_private.h), [`hv_drivers_private.h`](include/hv_drivers_private.h), and [`wsb_formats.h`](include/wsb_formats.h) |
+| **[tools/](tools/)** | Companion inspection utilities: [`wsb_inspect.py`](tools/wsb_inspect.py) (offline `.vmgs` / `.vmrs` / `.bcf` / IGVM v1 / WCI reparse inspector) and [`hv_cpuid.c`](tools/hv_cpuid.c) (live Hyper-V synthetic CPUID `0x40000000..0x4000000C` dumper) |
+| **[decompiled/c/](decompiled/c/)** | **2,072** Hex-Rays decompiled C/C++ files across **119** native binaries and drivers (plus `_functions.txt` & `_rpc_opnums.txt`) |
 | **[decompiled/cs/](decompiled/cs/)** | **412** ILSpy decompiled C# files across all 6 Store AppX `.NET 9` assemblies + [`sandbox.proto`](decompiled/cs/SandboxGrpc/Protos/sandbox.proto) |
-| **[docs/binaries.md](docs/binaries.md)** | Generated binary & symbol manifest: Microsoft Symbol Server (`msdl.microsoft.com`) PE/PDB links and SHA-256 hashes for all 60 OS binaries/drivers + Store AppX |
+| **[docs/binaries.md](docs/binaries.md)** | Generated binary & symbol manifest: Microsoft Symbol Server (`msdl.microsoft.com`) PE/PDB links and SHA-256 hashes for all 126 OS binaries/drivers + Store AppX |
 | **[scripts/](scripts/)** | [`binaries.jsonc`](scripts/binaries.jsonc) manifest + [`fetch_binaries.py`](scripts/fetch_binaries.py) to download/verify binaries & PDBs and regenerate `docs/binaries.md` |
 
 ---
@@ -94,5 +101,5 @@ Windows Sandbox relies heavily on **undocumented Microsoft-internal interfaces**
 ## License
 
 - **Documentation** (`README.md`, `docs/`): [CC BY 4.0](LICENSE)
-- **Scripts & manifest** (`scripts/`): [MIT License](scripts/LICENSE)
+- **Scripts, headers, tools & manifest** (`scripts/`, `include/`, `tools/`): [MIT License](scripts/LICENSE)
 - **Decompiled artifacts** (`decompiled/`): derived from Microsoft Windows binaries for research and educational reference; copyright remains with Microsoft Corporation.

@@ -1,6 +1,6 @@
 # Architecture Overview
 
-> [README](../README.md) · **Architecture** · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Binaries](binaries.md)
+> [README](../README.md) · **Architecture** · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [VMMS & VDEVs](vmms_vdevs.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
 
 End-to-end architecture of **Windows Sandbox** on Windows 11 (`10.0.26300.10251`, Store AppX `v0.8.114.0`, x64), from the WinUI 3 / CLI frontend down to the Hyper-V Utility VM and guest agents.
 

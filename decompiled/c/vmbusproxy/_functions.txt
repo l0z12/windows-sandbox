@@ -1,0 +1,188 @@
+0x1c0001008 _tlgWriteTransfer_EtwWriteTransfer
+0x1c00010c0 __report_gsfailure
+0x1c00010cd __C_specific_handler_0
+0x1c00010f0 __cpu_features_init
+0x1c00011b8 ??$copy@$$CBW4byte@gsl@@$0?0W412@$0?0@gsl@@YAXV?$span@$$CBW4byte@gsl@@$0?0@0@V?$span@W4byte@gsl@@$0?0@0@@Z
+0x1c0001238 ??1?$unique_ptr@$$BY0A@V?$unique_ptr@U_MDL@@U?$function_deleter@P6AXPEAU_MDL@@@Z$1?UnlockAndFreeMdl@@YAX0@Z@wil@@@wistd@@U?$default_delete@$$BY0A@V?$unique_ptr@U_MDL@@U?$function_deleter@P6AXPEAU_MDL@@@Z$1?UnlockAndFreeMdl@@YAX0@Z@wil@@@wistd@@@2@@wistd@@QEAA@XZ
+0x1c00012a4 ??1?$unique_ptr@U_MDL@@U?$function_deleter@P6AXPEAU_MDL@@@Z$1?UnlockAndFreeMdl@@YAX0@Z@wil@@@wistd@@QEAA@XZ
+0x1c00012e4 ??1Gpadl@@QEAA@XZ
+0x1c0001390 ?AddGpadl@GpadlSet@@QEAAJV?$unique_ptr@UGpadl@@U?$default_delete@UGpadl@@@wistd@@@wistd@@@Z
+0x1c0001504 ?CommitMapping@LockedGpadl@@QEAAJAEAVCompletedIrps@@@Z
+0x1c0001570 ?Create@Gpadl@@SAJIIV?$span@$$CBW4byte@gsl@@$0?0@gsl@@PEAV?$unique_ptr@UGpadl@@U?$default_delete@UGpadl@@@wistd@@@wistd@@@Z
+0x1c00019fc ?DeleteGpadl@GpadlSet@@QEAAJIPEAU_IRP@@AEAVCompletedIrps@@@Z
+0x1c0001bb4 ?FindGpadl@GpadlSet@@AEAAPEAUGpadl@@AEBUGpadlKey@@@Z
+0x1c0001c14 ?LockGpadl@GpadlSet@@QEAAJAEBUGpadlKey@@PEAVLockedGpadl@@@Z
+0x1c0001d94 ?Release@kspin_lock_saved_irql@details@wil@@SAXAEBU123@@Z
+0x1c0001db8 ?RemoveGpadlIfUnreferenced@GpadlSet@@AEAA_NAEAUGpadl@@AEAVCompletedIrps@@@Z
+0x1c0001e24 ?UnlockGpadl@GpadlSet@@AEAA_NAEAUGpadl@@AEAVCompletedIrps@@@Z
+0x1c0001f30 ?UnmapAllGpadls@GpadlSet@@QEAAXAEAVCompletedIrps@@@Z
+0x1c0002140 ?default_terminate_handler@details@gsl@@YAXXZ
+0x1c0002144 nullsub_1
+0x1c000214c ?reset@LockedGpadl@@QEAAXXZ
+0x1c0002198 ?terminate@details@gsl@@YAXXZ
+0x1c00021b4 ??$?0$00X@?$unique_ptr@U_MDL@@U?$function_deleter@P6AXPEAU_MDL@@@Z$1?UnlockAndFreeMdl@@YAX0@Z@wil@@@wistd@@QEAA@XZ
+0x1c00021c4 <lambda_305d4803163db7a4809cf44b16b40368>::operator()<NoType,VMBUS_PROXY_NEXT_ACTION_OUTPUT *>
+0x1c00022c8 <lambda_e079101f3cc2ee249c4adfbda6baa925>::operator()<NoType,_VMBUS_GET_NUMA_NODE_MAP_OUTPUT_PARAMETERS *,gsl::span<unsigned int,-1>,unsigned __int64 *>
+0x1c00023cc <lambda_4501a69042029aa06c84f308c71f00ba>::operator()<NoType,_VMBUS_GET_VM_NAME_OUTPUT_PARAMETERS *,gsl::span<unsigned short,-1>,unsigned __int64 *>
+0x1c000251c <lambda_d37032be05a81cbc0febac5b1628d321>::operator()<NoType,_VMBUS_QUERY_SERVER_OPEN_CHANNEL_OUTPUT_PARAMETERS *>
+0x1c00026b4 <lambda_5cd53e81c4e19984027c507a00544d2d>::operator()<NoType,_VMBUS_WAIT_FOR_ACTION_OUTPUT_PARAMETERS *>
+0x1c0002824 <lambda_2534b7c851bf1eb982eb495919bcf656>::operator()<VMBUS_PROXY_CLOSE_CHANNEL_INPUT,NoType *>
+0x1c0002a44 <lambda_534c481228def1137ccbf02780086789>::operator()<VMBUS_PROXY_DELETE_GPADL_INPUT,NoType *>
+0x1c0002b84 <lambda_708f653bac9273f243cdb8e8799c810c>::operator()<VMBUS_PROXY_RELEASE_CHANNEL_INPUT,NoType *>
+0x1c0002cac <lambda_c12b423d71a5f7bb004a4b40fec0c8b9>::operator()<VMBUS_PROXY_SET_MEMORY_INPUT,NoType *>
+0x1c0002e24 <lambda_c5b71ad1e55191db30ad3e5708db9c67>::operator()<VMBUS_PROXY_SET_TOPOLOGY_INPUT,NoType *>
+0x1c0002fec HandleIoctl<NoType,VMBUS_PROXY_NEXT_ACTION_OUTPUT,<lambda_305d4803163db7a4809cf44b16b40368> >
+0x1c000313c HandleIoctl<NoType,_VMBUS_GET_NUMA_NODE_MAP_OUTPUT_PARAMETERS,unsigned int,8,<lambda_e079101f3cc2ee249c4adfbda6baa925> >
+0x1c0003214 HandleIoctl<NoType,_VMBUS_GET_VM_NAME_OUTPUT_PARAMETERS,unsigned short,20,<lambda_4501a69042029aa06c84f308c71f00ba> >
+0x1c00032ec HandleIoctl<NoType,_VMBUS_QUERY_SERVER_OPEN_CHANNEL_OUTPUT_PARAMETERS,<lambda_d37032be05a81cbc0febac5b1628d321> >
+0x1c00033a8 HandleIoctl<VMBUS_PROXY_CREATE_GPADL_INPUT,NoType,<lambda_37a5d9f66724ef97eeae3c943e8c43d2> >
+0x1c00034a0 HandleIoctl<VMBUS_PROXY_OPEN_CHANNEL_INPUT,VMBUS_PROXY_OPEN_CHANNEL_OUTPUT,<lambda_4ea790c742a4f2601e266a1c389fc768> >
+0x1c0003604 HandleIoctl<VMBUS_PROXY_RUN_CHANNEL_INPUT,NoType,<lambda_da8b075cbd03c62461b6f689aff894a4> >
+0x1c000373c HandleIoctl<VMBUS_PROXY_SET_VM_NAME_INPUT,NoType,<lambda_8630579025adb04943fa9b7c0f223baf> >
+0x1c0003830 HandleIoctl<_VMBUS_COMPLETE_OPEN_INPUT_PARAMETERS,NoType,<lambda_266c19f7299a8c70ad99e567673af273> >
+0x1c0003914 HandleIoctl<_VMBUS_MAP_GPADL_VIEW_INPUT_PARAMS,_VMBUS_MAP_GPADL_VIEW_OUTPUT_PARAMS,<lambda_0fa6f7ba3f2f0cb0949b870cfcf3bb61> >
+0x1c0003a1c HandleIoctl<_VMBUS_OFFER_CHANNEL_INPUT_PARAMETERS,NoType,<lambda_a534ac22b97e81815e4ec8c29d7e7ce5> >
+0x1c0003b80 HandleIoctl<_VMBUS_SET_INTERRUPT_PREFERRED_PROCESSOR_INPUT_PARAMETERS,NoType,<lambda_a997a0f262bd63ad5f730d7aa05bd13c> >
+0x1c0003cb4 HandleIoctl<_VMBUS_UNMAP_GPADL_VIEW_INPUT_PARAMS,NoType,<lambda_5eb3ed8726deee6e74edad3136cfa3d7> >
+0x1c0003e00 ??$HandleIrp@$1?HandleIrpCleanup@@YAJPEAU_IRP@@@Z@@YAJPEAU_DEVICE_OBJECT@@PEAU_IRP@@@Z
+0x1c0003e50 ??$HandleIrp@$1?HandleIrpClose@@YAJPEAU_IRP@@@Z@@YAJPEAU_DEVICE_OBJECT@@PEAU_IRP@@@Z
+0x1c0003ea0 ??$HandleIrp@$1?HandleIrpCreate@@YAJPEAU_IRP@@@Z@@YAJPEAU_DEVICE_OBJECT@@PEAU_IRP@@@Z
+0x1c0003ef0 ??$HandleIrp@$1?HandleIrpIoctl@@YAJPEAU_IRP@@@Z@@YAJPEAU_DEVICE_OBJECT@@PEAU_IRP@@@Z
+0x1c0003f40 ??$HandleIrp@$1?HandleIrpPnp@@YAJPEAU_IRP@@@Z@@YAJPEAU_DEVICE_OBJECT@@PEAU_IRP@@@Z
+0x1c0003f88 ??$ReferenceObObject@U_EPROCESS@@@@YA?AV?$unique_ptr@U_EPROCESS@@U?$function_deleter@P6A_JPEAX@Z$1?ObfDereferenceObject@@YA_J0@Z@wil@@@wistd@@PEAU_EPROCESS@@@Z
+0x1c0003fc0 ??$copy@_K$0?0_K$0?0@gsl@@YAXV?$span@_K$0?0@0@0@Z
+0x1c0004040 wil::scope_exit<<lambda_33518dc734835b711a9e7f6f385320da> >
+0x1c0004058 wil::details::lambda_call<<lambda_ff71274176b5d6cd7a946c61720e63be> >::~lambda_call<<lambda_ff71274176b5d6cd7a946c61720e63be> >
+0x1c00040c8 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_EX_PUSH_LOCK@@P6AXPEAU1@@Z$1?ReleaseExclusiveLock@util@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x1c00040fc ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_EX_PUSH_LOCK@@P6AXPEAU1@@Z$1?ReleaseSharedLock@util@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x1c0004130 ??1?$unique_ptr@UVirtualMachineFile@@U?$default_delete@UVirtualMachineFile@@@wistd@@@wistd@@QEAA@XZ
+0x1c00041a8 ??1VirtualMachine@@QEAA@XZ
+0x1c000421c ?AcquireExclusiveLock@util@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_EX_PUSH_LOCK@@P6AXPEAU1@@Z$1?ReleaseExclusiveLock@util@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@PEAU_EX_PUSH_LOCK@@@Z
+0x1c0004264 ?AcquireSharedLock@util@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_EX_PUSH_LOCK@@P6AXPEAU1@@Z$1?ReleaseSharedLock@util@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@PEAU_EX_PUSH_LOCK@@@Z
+0x1c00042ac ?AllocateRingBufferPartialMdl@@YAJPEAU_MDL@@IPEAV?$unique_ptr@U_MDL@@U?$function_deleter@P6AXPEAU_MDL@@@Z$1?IoFreeMdl@@YAX0@Z@wil@@@wistd@@@Z
+0x1c00045f0 ChCancelInterrupt
+0x1c0004600 ChCloseChannel
+0x1c00046e0 ChCreateWorkItem
+0x1c00047c0 ChDequeueWorkItem
+0x1c00048a0 ChDestroyWorkItem
+0x1c00048e0 ChGetLockChildPagesParams
+0x1c0004900 ChGetNumaNodeMap
+0x1c0004980 ChGetVaBackingProcess
+0x1c00049d0 ChGetVmName
+0x1c0004a90 ChLockChildPages
+0x1c0004b00 ChMapChildMmioSpace
+0x1c0004b50 ChMapChildVaSpace
+0x1c0004ba0 ChMapGpadlView
+0x1c0004cc0 ChOpenChannel
+0x1c0004eb0 ChOpenResult
+0x1c0004fa0 ChQueueWorkItem
+0x1c00050b0 ChRegisterIsr
+0x1c00051b0 ChSendInterrupt
+0x1c00051d0 ChSetInterruptPreferredProcessor
+0x1c0005320 ChUnlockChildPages
+0x1c0005360 ChUnmapChildMmioSpace
+0x1c00053b0 ChUnmapGpadlView
+0x1c00054a0 ChUnregisterIsr
+0x1c00055dc ?DeviceGetTopology@@YAIAEAUVirtualMachineFile@@V?$span@I$0?0@gsl@@PEAI@Z
+0x1c00056e8 ?DeviceIoctlMapGpadl@@YAJAEAUVirtualMachineFile@@AEAUChannel@@DAEBU_VMBUS_MAP_GPADL_VIEW_INPUT_PARAMS@@PEAU_VMBUS_MAP_GPADL_VIEW_OUTPUT_PARAMS@@@Z
+0x1c0005948 ?DeviceIoctlRdmaCopyChildPages@@YAJAEAUVirtualMachineFile@@PEAU_IRP@@@Z
+0x1c0005b10 ?DeviceSignalEventDpcRoutine@@YAXPEAU_KDPC@@PEAX11@Z
+0x1c0005cd0 ?DriverUnload@@YAXPEAU_DRIVER_OBJECT@@@Z
+0x1c0005d24 ?HandleIrpCleanup@@YAJPEAU_IRP@@@Z
+0x1c0005dcc ?HandleIrpClose@@YAJPEAU_IRP@@@Z
+0x1c0005f98 ?HandleIrpCreate@@YAJPEAU_IRP@@@Z
+0x1c000628c ?HandleIrpIoctl@@YAJPEAU_IRP@@@Z
+0x1c00068cc ?HandleIrpPnp@@YAJPEAU_IRP@@@Z
+0x1c0006bf0 LockChildPages
+0x1c0006d0c ?LockGuestMemory@@YAJAEAUVirtualMachineFile@@PEAU_GPA_RANGE@@PEAU_MDL@@I@Z
+0x1c0006f48 ?MapLockedGpadl@@YAJAEAUVirtualMachineFile@@AEAVLockedGpadl@@I@Z
+0x1c000733c ?SignalVmm@@YA_NAEAUChannel@@@Z
+0x1c00073a8 UnlockChildPages
+0x1c00073f0 ?VmbusInterfaceDereference@@YAXPEAX@Z
+0x1c0007410 ?VmbusInterfaceReference@@YAXPEAX@Z
+0x1c0007430 DriverEntry
+0x1c00075e4 _tlgDefineProvider_annotation__Tlgg_VmbusCommonTraceProviderProv
+0x1c00075f0 ??1CancellableIrp@@QEAA@XZ
+0x1c0007644 ??1CompletedIrps@@QEAA@XZ
+0x1c0007690 ??1MdlMapping@@QEAA@XZ
+0x1c00076c4 ??2@YAPEAX_K0@Z
+0x1c00076f0 ??2@YAPEAX_K@Z
+0x1c000771c ??3@YAXPEAX@Z
+0x1c0007740 ?CancelRoutine@CancellableIrp@@CAXPEAU_DEVICE_OBJECT@@PEAU_IRP@@@Z
+0x1c00077a8 ?Map@MdlMapping@@QEAAJPEAU_MDL@@DKPEAPEAX@Z
+0x1c00078fc ?OnFailure@@YAXAEBUErrorSite@@JZZ
+0x1c0007ab8 ?Push@CompletedIrps@@QEAAXPEAU_IRP@@J@Z
+0x1c0007aec ?Set@CancellableIrp@@QEAAJPEAU_IRP@@@Z
+0x1c0007bc8 ?Take@CancellableIrp@@QEAAPEAU_IRP@@XZ
+0x1c0007bf8 ?Unmap@MdlMapping@@QEAAXXZ
+0x1c0007c94 ??$make_unique@UChannel@@$$V@@YA?AV?$unique_ptr@UChannel@@U?$default_delete@UChannel@@@wistd@@@wistd@@XZ
+0x1c0007dbc ??1Channel@@QEAA@XZ
+0x1c0007ed8 ?DeleteChannel@VirtualMachine@@AEAAXAEAUChannel@@@Z
+0x1c0007f28 ?DeviceCloseChannel@VirtualMachine@@QEAAJAEAUChannel@@AEAVCompletedIrps@@@Z
+0x1c0008038 ?DeviceCloseFile@VirtualMachine@@QEAAXAEAUChannel@@AEAVCompletedIrps@@@Z
+0x1c000815c ?DeviceCompleteOpen@VirtualMachine@@QEAAJAEAUChannel@@JAEAVCompletedIrps@@@Z
+0x1c0008270 ?DeviceCreateChannel@VirtualMachine@@QEAAJPEAPEAUChannel@@@Z
+0x1c0008440 ?DeviceIoctlOffer@VirtualMachine@@QEAAJAEAUChannel@@PEAU_IRP@@AEBU_VMBUS_OFFER_CHANNEL_INPUT_PARAMETERS@@AEAVCompletedIrps@@@Z
+0x1c0008868 ?FillNextActionIrp@VirtualMachine@@AEAA_NPEAUVMBUS_PROXY_NEXT_ACTION_OUTPUT@@PEAJ@Z
+0x1c0008914 ?FillOfferAction@@YAJAEAUChannel@@PEAUVMBUS_PROXY_NEXT_ACTION_OUTPUT@@@Z
+0x1c0008b14 ?ReleaseEvents@VirtualMachine@@AEAAXAEAUChannel@@@Z
+0x1c0008b68 ?VmmCleanupFile@VirtualMachine@@QEAAXAEAVCompletedIrps@@@Z
+0x1c0008da0 ?VmmCloseChannel@VirtualMachine@@QEAAXAEAUChannel@@AEAVCompletedIrps@@@Z
+0x1c0008e30 ?VmmIoctlCreateGpadl@VirtualMachine@@QEAAJAEBUVMBUS_PROXY_CREATE_GPADL_INPUT@@V?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1c00090c0 ?VmmIoctlOpenChannel@VirtualMachine@@QEAAJPEAU_IRP@@AEBUVMBUS_PROXY_OPEN_CHANNEL_INPUT@@PEAUVMBUS_PROXY_OPEN_CHANNEL_OUTPUT@@AEAVCompletedIrps@@@Z
+0x1c00094e0 ?VmmIoctlSetVmName@VirtualMachine@@QEAAJAEBUVMBUS_PROXY_SET_VM_NAME_INPUT@@V?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1c0009734 ?WakeVmm@VirtualMachine@@AEAAXAEAVCompletedIrps@@@Z
+0x1c00097f8 ??1WorkItem@@QEAA@XZ
+0x1c0009860 ?Dereference@WorkQueue@@SAXPEAV1@@Z
+0x1c00098e8 ?Run@WorkQueue@@QEAAJXZ
+0x1c0009b04 ?Rundown@WorkQueue@@QEAAXXZ
+0x1c0009b8c WdmlibRtlInitUnicodeStringEx
+0x1c0009bd8 ?ReadFromUser@@YAJV?$span@W4byte@gsl@@$0?0@gsl@@PEDX@Z
+0x1c0009c44 ?WriteToUser@@YAJPECXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1c0009cb0 VmbusRdmaCopyChildPages
+0x1c0009f8c PkParseGpaRanges
+0x1c000a0a0 _guard_check_icall_nop
+0x1c000a0b8 __GSHandlerCheck
+0x1c000a0dc __GSHandlerCheckCommon
+0x1c000a144 __GSHandlerCheck_SEH
+0x1c000a1e0 __security_check_cookie
+0x1c000a210 RtlCopyVolatileMemory
+0x1c000a220 RtlMoveVolatileMemory
+0x1c000a230 RtlSetVolatileMemory
+0x1c000a260 _guard_dispatch_icall
+0x1c000a290 _guard_dispatch_icall_nop
+0x1c000a2c0 _guard_xfg_dispatch_icall_nop
+0x1c000a340 memmove
+0x1c000a640 memset
+0x1c000a780 __memset_repmovs
+0x1c000a800 __memset_query
+0x1c000a880 __memset_spec_ermsb
+0x1c000a9c0 __memset_spec_ermsb_repmovsb
+0x1c000aa40 __memset_spec_plain
+0x1c000b010 _guard_dispatch_icall$thunk$10345483385596137414
+0x1c000b020 memset$thunk$772440563353939046
+0x1c0011010 _tlgEnableCallback
+0x1c001108c WdmlibIoCreateDeviceSecure
+0x1c0011180 IoDevObjCreateDeviceSecure
+0x1c0011314 IopDevObjApplyPostCreationSettings
+0x1c0011404 SeSddlSecurityDescriptorFromSDDL
+0x1c00114e4 SepSddlAddAceToAcl
+0x1c00115e4 SepSddlDaclFromSDDLString
+0x1c00116d0 SepSddlGetAclForString
+0x1c0011a98 SepSddlGetSidForString
+0x1c0011b6c SepSddlParseWideStringUlong
+0x1c0011c78 SepSddlSecurityDescriptorFromSDDLString
+0x1c0011e1c PiRegStateOpenClassKey
+0x1c0011fb8 PiRegStateReadStackCreationSettingsFromKey
+0x1c001217c PpRegStateReadCreateClassCreationSettings
+0x1c00122e0 PpRegStateUpdateStackCreationSettings
+0x1c0012448 SeUtilSecurityInfoFromSecurityDescriptor
+0x1c0012544 CmRegUtilCreateWstrKey
+0x1c0012614 CmRegUtilOpenExistingWstrKey
+0x1c00126a8 CmRegUtilUcValueGetFullBuffer
+0x1c0012824 CmRegUtilUcValueSetUcString
+0x1c0012970 CmRegUtilWstrValueGetDword
+0x1c0012a14 CmRegUtilWstrValueSetWstrString
+0x1c0012a70 VmbusRdmaCopyChildPagesParseInput
+0x1c0014010 GsDriverEntry
+0x1c0014044 __security_init_cookie

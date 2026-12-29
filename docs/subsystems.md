@@ -1,6 +1,6 @@
 # Subsystems & IPC Reference
 
-> [README](../README.md) · [Architecture](internals.md) · **Subsystems & IPC** · [Kernel & Formats](lower_layers.md) · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · **Subsystems & IPC** · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [VMMS & VDEVs](vmms_vdevs.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
 
 Detailed reference for Windows Sandbox's storage minifilters, Container Manager RPC interfaces, gRPC protobuf contract, guest agents, HCS cloning, vSMB, GPU-PV, and Synthetic RDP pipeline. See [`decompiled/c/`](../decompiled/c/) and [`decompiled/cs/`](../decompiled/cs/) for the underlying pseudocode.
 
