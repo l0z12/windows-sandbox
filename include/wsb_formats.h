@@ -242,6 +242,27 @@ typedef enum _VSMB_SHARE_OPTIONS {
     VsmbShareFilterEncryptionAttributes = 0x00800000u  /* 0x02000000 in VmusrvAddShare */
 } VSMB_SHARE_OPTIONS;
 
+/* =========================================================================
+ * 6. WSL NTFS Metadata Extended Attributes & Symlink Reparse (lxutil.dll)
+ * ========================================================================= */
+#define IO_REPARSE_TAG_LX_SYMLINK            0xA000001Du
+#define LX_SYMLINK_REPARSE_VERSION           2u
+#define LX_EA_NAME_UID                       "$LXUID"
+#define LX_EA_NAME_GID                       "$LXGID"
+#define LX_EA_NAME_MODE                      "$LXMOD"
+#define LX_EA_NAME_DEV                       "$LXDEV"
+#define LX_METADATA_EA_BUFFER_SIZE           0x54u /* 84 bytes */
+
+#pragma pack(push, 1)
+typedef struct _LX_SYMLINK_REPARSE_HEADER {
+    uint32_t ReparseTag;         /* +0x00: IO_REPARSE_TAG_LX_SYMLINK (0xA000001D) */
+    uint16_t ReparseDataLength;  /* +0x04: 4 + TargetUtf8Length */
+    uint16_t Reserved;           /* +0x06: 0 */
+    uint32_t Version;            /* +0x08: LX_SYMLINK_REPARSE_VERSION (2) */
+    /* Followed immediately by raw UTF-8 target bytes at +0x0C */
+} LX_SYMLINK_REPARSE_HEADER;     /* sizeof == 12 (0x0C) */
+#pragma pack(pop)
+
 #if defined(__STDC_VERSION__) && __STDC_VERSION__ >= 201112L
 _Static_assert(sizeof(WCI_REPARSE_BUFFER) == 0x1A, "WCI_REPARSE_BUFFER header must be 26 bytes");
 _Static_assert(sizeof(BCF_HEADER) == 4, "BCF_HEADER size");
@@ -253,6 +274,7 @@ _Static_assert(sizeof(VMRS_REGION_ENTRY) == 0x12, "VMRS_REGION_ENTRY must be 18 
 _Static_assert(sizeof(IGVM_FIXED_HEADER) == 0x18, "IGVM_FIXED_HEADER must be 24 bytes");
 _Static_assert(sizeof(IGVM_VARIABLE_HEADER) == 0x08, "IGVM_VARIABLE_HEADER must be 8 bytes");
 _Static_assert(sizeof(IGVM_VHS_SUPPORTED_PLATFORM) == 0x10, "IGVM_VHS_SUPPORTED_PLATFORM must be 16 bytes");
+_Static_assert(sizeof(LX_SYMLINK_REPARSE_HEADER) == 0x0C, "LX_SYMLINK_REPARSE_HEADER must be 12 bytes");
 #endif
 
 #ifdef __cplusplus

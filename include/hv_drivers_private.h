@@ -203,9 +203,165 @@ typedef enum _DM_VMBUS_MESSAGE_TYPE {
 #define VDEV_GPUP_GUID_STR                       "99dcd00c-fbd6-42d3-9dfd-1b5ad7058f61"
 #define VDEV_VMICKRNL_GUID_STR                   "ee503bb4-1c56-4806-b6f7-a9e8b8a84587"
 #define COMPUTE_BRIDGE_HVSOCKET_SERVICE_GUID_STR "acef5661-84a1-4e44-856b-6245e69f4620"
+#define VFP_EXTENSION_GUID_STR                   "f74f241b-440f-4433-bb28-00f89ead20d8"
+#define GNS_RPC_INTERFACE_UUID_STR               "c6fce9d4-0b0e-49aa-a7ba-a6b217b52d16"
+
+/* =========================================================================
+ * 6. Windows Trusted Runtime (WindowsTrustedRT.sys / TrEE, 0x56xxxx)
+ * ========================================================================= */
+#define IOCTL_TREE_GET_SERVICE_INFO              0x00560000u /* out >= 12 B */
+#define IOCTL_TREE_ENUMERATE_SERVICES            0x00560008u /* out: 16 * N GUID[] */
+#define IOCTL_TREE_EXECUTE_FUNCTION              0x00568004u /* in >= 48 B, out >= 16 B */
+#define IOCTL_SFFDISK_DEVICE_COMMAND             0x00071E8Cu /* RPMB plugin target IOCTL */
+
+typedef struct _TREE_SERVICE_CALL_INPUT {
+    uint64_t SessionOrContext;   /* +0x00 */
+    uint32_t FunctionCode;       /* +0x08 */
+    uint32_t Flags;              /* +0x0C */
+    void    *InputBuffer;        /* +0x10: probed & locked in caller context */
+    uint64_t InputBufferLength;  /* +0x18 */
+    void    *OutputBuffer;       /* +0x20: probed & locked in caller context */
+    uint64_t OutputBufferLength; /* +0x28 */
+} TREE_SERVICE_CALL_INPUT;       /* sizeof == 0x30 (48 bytes) */
+
+/* =========================================================================
+ * 7. Virtual Filtering Platform (vfpapi.dll -> vmswitch.sys -> vfpext.sys)
+ * ========================================================================= */
+#define IOCTL_VMSWITCH_FILTER_SEND               0x00223E00u
+#define VFP_FILTER_TARGET_ID                     256u
+#define VFP_CMD_INTERCEPT_EVENT                  0x0041u
+#define VFP_CMD_DEREGISTER_EVENT_EX              0x0048u
+#define VFP_CMD_LAYER_DELETE                     0x1101u
+#define VFP_CMD_LAYER_DELETE_ALL                 0x1103u
+#define VFP_CMD_LAYER_ADD                        0x1105u
+#define VFP_CMD_LAYER_REPLACE_FLOW_ADDRS         0x1188u
+#define VFP_CMD_GET_LAYER_METADATA_VALUE         0x11A0u
+#define VFP_CMD_DELETE_LAYER_METADATA_KEY        0x11A2u
+#define VFP_CMD_MONITORING_PING                  0x11B1u
+#define VFP_CMD_CLEAR_LAYER_ACTIVE_PINGS         0x11B2u
+#define VFP_CMD_PING_RESPONDER_CTRL              0x11B5u
+#define VFP_CMD_GROUP_REMOVE                     0x1201u
+#define VFP_CMD_GROUP_REMOVE_ALL                 0x1203u
+#define VFP_CMD_GROUP_SET_CONDITION              0x1207u
+#define VFP_CMD_GROUP_SET_OPTION                 0x1208u
+#define VFP_CMD_GROUP_REPLACE_WITH_RULES         0x1209u
+#define VFP_CMD_RULE_REMOVE                      0x1301u
+#define VFP_CMD_RULE_REMOVE_ALL                  0x1302u
+#define VFP_CMD_RULE_REPLACE                     0x1304u
+#define VFP_CMD_RULE_ADD                         0x1305u
+#define VFP_CMD_MATCH_TUPLE_AT_LAYER             0x1402u
+#define VFP_CMD_NAT_EVENT                        0x2103u
+#define VFP_CMD_NAT_LIST_PORT_BINDINGS           0x2104u
+#define VFP_CMD_NAT_WITHDRAW_RANGE               0x2201u
+#define VFP_CMD_CLEAN_NAT_RANGE_FLOWS            0x2204u
+#define VFP_CMD_MAPPING_EVENT                    0x3103u
+#define VFP_CMD_REMOVE_MAPPING                   0x3201u
+#define VFP_CMD_QOS_ADD                          0x3302u
+#define VFP_CMD_QOS_SET_INFO                     0x3303u
+#define VFP_CMD_QOS_REMOVE_QUEUE                 0x3304u
+#define VFP_CMD_SWITCH_SET_INFO                  0x4001u
+#define VFP_CMD_SERIALIZE_OBJECTS                0x4002u
+#define VFP_CMD_DESERIALIZE_OBJECTS              0x4003u
+#define VFP_CMD_SWITCH_GET_INFO                  0x4004u
+#define VFP_CMD_SET_DRIVER_GLOBAL_SETTINGS       0x5201u
+#define VFP_CMD_SET_GLOBAL_INFO                  0x5301u
+#define VFP_CMD_GET_PORT_INFO                    0x6000u
+#define VFP_CMD_DTLS_DEACTIVATE                  0xB001u
+#define VFP_CMD_REMOVE_VM_CONTEXT                0xB003u
+
+typedef struct _VMS_FILTER_CONTROL_BLOCK {
+    uint8_t  ExtensionGuid[16];  /* +0x000: {F74F241B-440F-4433-BB28-00F89EAD20D8} */
+    uint16_t SwitchName[128];    /* +0x010: NUL-terminated UTF-16LE switch name (256 B) */
+    uint16_t PortName[128];      /* +0x110: NUL-terminated UTF-16LE port name (256 B) */
+    uint16_t TargetId;           /* +0x210: VFP_FILTER_TARGET_ID (256) */
+    uint16_t CommandCode;        /* +0x212: VFP_CMD_* */
+    uint32_t Reserved;           /* +0x214: serialized payload follows at +0x218 */
+} VMS_FILTER_CONTROL_BLOCK;      /* sizeof == 0x218 (536 bytes) */
+
+/* =========================================================================
+ * 8. Virtual Hard Disk Miniport & RSVD (virtdisk.dll / pvhdparser.sys)
+ * ========================================================================= */
+#define FSCTL_SVHDX_SYNC_TUNNEL_REQUEST          0x00090304u
+#define FSCTL_SVHDX_ASYNC_TUNNEL_REQUEST         0x00090350u
+#define FSCTL_SVHDX_SET_INITIATOR_INFORMATION    0x00090364u
+
+#define IOCTL_VHDMP_GET_STORAGE_DEPENDENCY       0x002D118Cu
+#define IOCTL_VHDMP_ATTACH_VIRTUAL_DISK          0x002D191Cu
+#define IOCTL_VHDMP_DETACH_VIRTUAL_DISK          0x002D1920u
+#define IOCTL_VHDMP_CREATE_VIRTUAL_DISK          0x002D1924u
+#define IOCTL_VHDMP_GET_OPERATION_PROGRESS       0x002D1930u
+#define IOCTL_VHDMP_GET_PHYSICAL_PATH            0x002D1934u
+#define IOCTL_VHDMP_GET_INFORMATION              0x002D1940u
+#define IOCTL_VHDMP_SET_INFORMATION              0x002D1944u
+#define IOCTL_VHDMP_COMPACT_VIRTUAL_DISK         0x002D1948u
+#define IOCTL_VHDMP_MERGE_VIRTUAL_DISK           0x002D194Cu
+#define IOCTL_VHDMP_RESIZE_VIRTUAL_DISK          0x002D1950u
+#define IOCTL_VHDMP_FORK_VIRTUAL_DISK            0x002D1954u
+#define IOCTL_VHDMP_MIRROR_VIRTUAL_DISK          0x002D1958u
+#define IOCTL_VHDMP_BREAK_MIRROR_VIRTUAL_DISK    0x002D195Cu
+#define IOCTL_VHDMP_COMPLETE_FORK_VIRTUAL_DISK   0x002D1978u
+#define IOCTL_VHDMP_ENUMERATE_METADATA           0x002D19C2u
+#define IOCTL_VHDMP_GET_METADATA                 0x002D19C6u
+#define IOCTL_VHDMP_SET_METADATA                 0x002D19C9u
+#define IOCTL_VHDMP_DELETE_METADATA              0x002D19CCu
+#define IOCTL_VHDMP_READ_RAW_DATA                0x002D19D2u
+#define IOCTL_VHDMP_ADD_PARENT                   0x002D19D4u
+#define IOCTL_VHDMP_GET_ALL_ATTACHED_PATHS       0x002D19DCu
+#define IOCTL_VHDMP_QUERY_CHANGES                0x002D19E8u
+#define IOCTL_VHDMP_RAW_SCSI                     0x002D1A08u
+#define IOCTL_VHDMP_TAKE_SNAPSHOT_VHDSET         0x002D1A44u
+#define IOCTL_VHDMP_TAKE_SNAPSHOT_VHDSET_EX      0x002D1A48u
+#define IOCTL_VHDMP_DELETE_SNAPSHOT_VHDSET       0x002D1A4Cu
+#define IOCTL_VHDMP_CREATE_VHDSET                0x002D1A54u
+#define IOCTL_VHDMP_MODIFY_VHDSET                0x002D1A58u
+#define IOCTL_VHDMP_APPLY_SNAPSHOT_VHDSET        0x002D1A68u
+#define IOCTL_VHDMP_FIND_SHIM_FOR_FILE           0x002D592Cu
+
+/* =========================================================================
+ * 9. Guest Synthetic VMBus Wire Protocols (netvsc, hyperkbd, VMBusHID)
+ * ========================================================================= */
+typedef enum _NVSP_MESSAGE_TYPE {
+    NvspMsgTypeInit                          = 1,
+    NvspMsgTypeInitComplete                  = 2,
+    NvspMsg1TypeSendReceiveBufferComplete    = 102, /* 0x66 */
+    NvspMsg1TypeSendSendBufferComplete       = 105, /* 0x69 */
+    NvspMsg1TypeSendRndisPacket              = 107, /* 0x6B */
+    NvspMsg1TypeSendRndisPacketComplete      = 108, /* 0x6C */
+    NvspMsg4TypeSendVfAssociation            = 128, /* 0x80 */
+    NvspMsg4TypeSwitchDataPath               = 129, /* 0x81 */
+    NvspMsg5TypeOidQueryExComplete           = 132, /* 0x84 */
+    NvspMsg5TypeSubchannel                   = 133, /* 0x85 */
+    NvspMsg5TypeSendIndirectionTable         = 134, /* 0x86 */
+    NvspMsg6TypePdApi                        = 135  /* 0x87 */
+} NVSP_MESSAGE_TYPE;
+
+#define SYNTH_KBD_MSG_PROTOCOL_REQUEST           1u
+#define SYNTH_KBD_MSG_PROTOCOL_RESPONSE          2u
+#define SYNTH_KBD_MSG_KEYSTROKE                  3u
+#define SYNTH_KBD_FLAG_BREAK                     0x00000002u
+#define SYNTH_KBD_FLAG_E0                        0x00000004u
+#define SYNTH_KBD_FLAG_E1                        0x00000008u
+
+typedef struct _SYNTH_KBD_KEYSTROKE_MSG {
+    uint32_t MessageType; /* +0x00: SYNTH_KBD_MSG_KEYSTROKE (3) */
+    uint16_t MakeCode;    /* +0x04: PS/2 Set-1 scancode */
+    uint16_t Reserved;    /* +0x06 */
+    uint32_t Flags;       /* +0x08: SYNTH_KBD_FLAG_* */
+} SYNTH_KBD_KEYSTROKE_MSG; /* sizeof == 12 (0x0C) */
+
+typedef enum _SYNTH_HID_MESSAGE_TYPE {
+    SynthHidProtocolRequest                  = 0,
+    SynthHidProtocolResponse                 = 1,
+    SynthHidInitialDeviceInfo                = 2,
+    SynthHidInitialDeviceInfoAck             = 3,
+    SynthHidInputReport                      = 4
+} SYNTH_HID_MESSAGE_TYPE;
 
 #if defined(__STDC_VERSION__) && __STDC_VERSION__ >= 201112L
 _Static_assert(sizeof(HVSERVICE_MAP_STATS_INPUT) == 8, "HVSERVICE_MAP_STATS_INPUT size");
+_Static_assert(sizeof(TREE_SERVICE_CALL_INPUT) == 0x30, "TREE_SERVICE_CALL_INPUT must be 48 bytes");
+_Static_assert(sizeof(VMS_FILTER_CONTROL_BLOCK) == 0x218, "VMS_FILTER_CONTROL_BLOCK must be 536 bytes");
+_Static_assert(sizeof(SYNTH_KBD_KEYSTROKE_MSG) == 12, "SYNTH_KBD_KEYSTROKE_MSG must be 12 bytes");
 #endif
 
 #ifdef __cplusplus

@@ -1,0 +1,47 @@
+0x180001010 `dynamic initializer for 'g_ProviderRegistrationMicrosoft_Windows_Deplorch''
+0x180001030 `dynamic initializer for 's_ULogSynchronizer''
+0x180001060 pre_c_init
+0x18000109c _CRT_INIT
+0x1800012e0 _DllMainCRTStartup
+0x180001324 __DllMainCRTStartup
+0x180001546 _XcptFilter_0
+0x180001552 _amsg_exit_0
+0x180001560 _FindPESection
+0x1800015b0 _IsNonwritableInCurrentImage
+0x180001610 _ValidateImageBase
+0x180001644 __security_init_cookie
+0x180001723 _initterm_0
+0x18000172f __C_specific_handler_0
+0x180001748 _onexit_0
+0x1800017e0 atexit
+0x180001800 __raise_securityfailure
+0x180001840 __report_gsfailure
+0x1800019e4 _lock_0
+0x1800019f0 _unlock_0
+0x1800019fc __dllonexit_0
+0x180001a20 _guard_check_icall_nop
+0x180001a36 __CxxFrameHandler4_0
+0x180001a44 __std_terminate
+0x180001a58 ?ConstructPartialMsgW@@YAPEAUtagLOG_PARTIAL_MSG@@KPEBDZZ
+0x180001a90 ?SysprepSpecializeUtilityVm@@YAKXZ
+0x180001dc8 DllMain
+0x180001dd8 OrchestrateStartSystemServices
+0x180002188 AutoRegisterMicrosoft_Windows_Deplorch
+0x180002390 AutoUnregisterMicrosoft_Windows_Deplorch
+0x180002430 McGenControlCallback
+0x1800025c0 McGenControlCallbackV2
+0x180002700 McGenEventTracingRegister
+0x18000291c WaitForOpenEvent
+0x1800029d8 ?StringCchPrintfA@@YAJPEAD_KPEBDZZ
+0x180002a4c UnattendLogW
+0x180002a74 UnattendLogWV
+0x180002cc8 __GSHandlerCheck
+0x180002cec __GSHandlerCheckCommon
+0x180002d4d memset_0
+0x180002d80 __security_check_cookie
+0x180002dc0 _guard_dispatch_icall
+0x180002df0 _guard_dispatch_icall_nop
+0x180002e20 _guard_xfg_dispatch_icall_nop
+0x180003180 `dynamic atexit destructor for 'g_ProviderRegistrationMicrosoft_Windows_Deplorch''
+0x1800031b0 `dynamic atexit destructor for 's_ULogSynchronizer''
+0x180004010 _guard_dispatch_icall$thunk$10345483385596137414

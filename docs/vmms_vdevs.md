@@ -1,179 +1,163 @@
 # VMMS, VMSP, VDEV Stack & Auxiliary Hypervisor Drivers
 
-> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · **VMMS & VDEVs** · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · **VMMS & VDEVs** · [VFP & Emulation](vfp_emulation_drivers.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
 
-Reverse-engineered reference of the Hyper-V management control plane ([`vmms.exe`](../decompiled/c/vmms/), [`vmmsprox.dll`](../decompiled/c/vmmsprox/vmmsprox.c), [`vmwpctrl.dll`](../decompiled/c/vmwpctrl/vmwpctrl.c)), the VTL1/protected Virtual Machine Security Process ([`vmsp.exe`](../decompiled/c/vmsp/vmsp.c)), the core VDEV DLLs hosted inside `vmwp.exe` ([`vmbusvdev.dll`](../decompiled/c/vmbusvdev/vmbusvdev.c), [`vmvpci.dll`](../decompiled/c/vmvpci/vmvpci.c), [`vmtpm.dll`](../decompiled/c/vmtpm/vmtpm.c), [`vmicvdev.dll`](../decompiled/c/vmicvdev/vmicvdev.c)), the Virtual Switch interface & hitless-servicing proxy ([`vmsif.dll`](../decompiled/c/vmsif/vmsif.c), [`VmsProxy.sys`](../decompiled/c/VmsProxy/VmsProxy.c)), and auxiliary Hyper-V drivers ([`hvcrash.sys`](../decompiled/c/hvcrash/hvcrash.c), [`vmgid.sys`](../decompiled/c/vmgid/vmgid.c), [`dmvsc.sys`](../decompiled/c/dmvsc/dmvsc.c), [`HyperVideo.sys`](../decompiled/c/HyperVideo/HyperVideo.c)) on Windows 11 Build `10.0.26300.10251` (x64). Matching C11 constants live in [`include/hv_drivers_private.h`](../include/hv_drivers_private.h).
+End-to-end architecture of the Hyper-V management control plane (`vmms.exe`, `vmmsprox.dll`, `vmwpctrl.dll`), VTL1 vTPM & key-management isolation (`vmsp.exe` <-> `vmtpm.dll`), the modular `vmwp.exe` VDEV stack (VMBus, VPCI/DDA, VirtIO, FlexIOV, Dynamic Memory, vPMEM DAX, Synthetic Debug & Crash Dump, Integration Components), **hitless virtual-switch servicing (`VmsProxy.sys` + `VmsProxyHNic.sys` + `vmsif.dll`)**, **Composite Image File System (`cimfs.sys`)**, and auxiliary Hyper-V guest/host drivers on Windows 11 Build `10.0.26300.10251` (x64). Matching C11 constants live in [`include/hv_drivers_private.h`](../include/hv_drivers_private.h).
 
 ---
 
-## Control Plane, VDEV & Auxiliary Driver Topology
+## Control Plane, VDEV & Servicing Topology
 
 ```mermaid
 flowchart TB
     subgraph Mgmt["Hyper-V Management & Security Processes"]
         VMMS["vmms.exe (82 COM Servers, 310 Msvm_* WMI Classes)"]
-        PROX["vmmsprox.dll (15 DCOM Proxy/Stub IIDs)"]
-        WPCTRL["vmwpctrl.dll (AppContainer Token + Machine Global Object Table)"]
-        VMSP["vmsp.exe (VTL1/Protected vTPM & Key Management RPC Server)"]
+        PROX["vmmsprox.dll (15 DCOM IIDs) & vmprox.dll"]
+        WPCTRL["vmwpctrl.dll (Per-VM AppContainer Token + IMachineGlobalObjectTable)"]
+        VMSP["vmsp.exe (VTL1 vTPM & Key Management RPC Server)"]
         VMSIF["vmsif.dll (163 VmsIf* Exports -> 78 VmSwitch IOCTLs)"]
     end
 
-    subgraph Worker["VM Worker Process (vmwp.exe)"]
-        VMB["vmbusvdev.dll (VmbusVdev + VMBusUserModeTransport)"]
-        VPCI["vmvpci.dll (VpciBus + SectionBackedMmio + ConfigSpace)"]
-        VTPM["vmtpm.dll (VTpmDevice CRB + Persist Callback)"]
-        VMIC["vmicvdev.dll (KVP Exchange & VSS Integration VDEVs)"]
+    subgraph Worker["VM Worker Process (vmwp.exe — IVirtualDeviceRepository)"]
+        BUS["vmbusvdev.dll (VMBus) · vmvpci.dll / vpcievdev.dll (VPCI/DDA)"]
+        VIRT["vmvirtio.dll (VirtIO Infra) · vmflexio.dll (HDV Proxy) · vmserial.dll"]
+        RES["vmdynmem.dll · vmsynthstor.dll · VmSynthNic.dll · vmpmem.dll (DAX)"]
+        SEC["vmtpm.dll (CRB) · vmhgs.dll · vmicvdev.dll / vmiccore.dll · vmdebug.dll / VmCrashDump.dll"]
     end
 
-    subgraph Kernel["Host & Guest Auxiliary Drivers"]
-        VMSPROXY["VmsProxy.sys (\Device\VmSwitch PHU0 Hitless Proxy -> vmswitch.sys)"]
-        HVCRASH["hvcrash.sys (\Device\HvCrashDump -> Guest Crashdump Shim)"]
-        VMGID["vmgid.sys (\Device\VmGid -> 0x32C004 Reference Time Counter)"]
-        DMVSC["dmvsc.sys (Guest Dynamic Memory VMBus VSC)"]
-        HVIDEO["HyperVideo.sys (Guest SynthVid Display-Only WDDM Driver)"]
+    subgraph Kernel["Host & Guest Kernel Drivers"]
+        PHU["VmsProxy.sys (\Device\VmSwitch) + VmsProxyHNic.sys (PHU0 Hitless Proxy -> vmswitch.sys)"]
+        CIM["cimfs.sys (Immutable Composite FS) · vhdparser.sys · storvsc.sys · vmstorfl.sys"]
+        AUX["hvcrash.sys · kdhvcom.dll · vmgid.sys · vmgencounter.sys · dmvsc.sys · HyperVideo.sys"]
     end
 
     VMMS <-->|"DCOM"| PROX
     VMMS --> WPCTRL -->|"IMachineGlobalObjectTable"| Worker
-    VMMS --> VMSIF -->|"\\.\VmSwitch"| VMSPROXY
-    VTPM <-->|"ncalrpc a4b04892-... (10 opnums + callback)"| VMSP
-    VMMS -->|"ncalrpc 03a04892-... (4 opnums)"| VMSP
-    VMB <-->|"VMBus Channels"| DMVSC & HVIDEO & HVCRASH
+    VMMS --> VMSIF -->|"\\.\VmSwitch"| PHU
+    SEC <-->|"ncalrpc a4b04892-... (10 ops + callback)"| VMSP
+    VMMS -->|"ncalrpc 03a04892-... (4 ops)"| VMSP
+    BUS & RES & SEC <-->|"VMBus / HvSocket / Ring -1 Debug"| Kernel
 ```
 
 ---
 
-## 1. Hyper-V Virtual Machine Management Service (`vmms.exe`, `vmmsprox.dll`, `vmwpctrl.dll`)
+## 1. Hyper-V Management Control Plane (`vmms.exe`, `vmmsprox.dll`, `vmwpctrl.dll`)
 
-### `vmms.exe` Architecture (43,238 Functions)
+### How `vmms.exe` Orchestrates VMs vs. `vmcompute.exe`
 
-Unlike `vmcompute.exe` (which exposes a raw MIDL `ncalrpc` server), [`vmms.exe`](../decompiled/c/vmms/) is a **COM/DCOM + WMI server** hosting **82 `VmComClassObject` singleton factories** and **310 `Msvm_*` WMI classes** under `ROOT\Virtualization\v2`:
+Whereas HCS (`vmcompute.exe`) exposes a lightweight JSON-over-MIDL-RPC API optimized for Windows Sandbox and containers, [`vmms.exe`](../decompiled/c/vmms/) is a full **COM/DCOM + WMI server** hosting **82 `VmComClassObject` singleton factories** and **310 `Msvm_*` WMI classes** under `ROOT\Virtualization\v2`:
 
 | Subsystem | Key COM Classes in `vmms.exe` | Role |
 | :--- | :--- | :--- |
-| **WMI `ROOT\Virtualization\v2`** | `VmmsWmiInstanceAndMethodProvider`, `VmmsWmiEventProvider`, plus **22** `WmiMsvm*Resolver` classes (`WmiMsvmGpupResolver`, `WmiMsvmTpmResolver`, `WmiMsvmVpciResolver`, `WmiMsvmPmemControllerResolver`, `WmiMsvmFlexIoResolver`, `WmiMsvmRdvComponentResolver`, `WmiMsvmGuestServiceInterfaceComponentResolver`, etc.) | Implements WMI class enumeration, method invocation, and resource-setting resolution for Hyper-V Manager, PowerShell, and `hvc.exe` |
-| **Worker & VM Lifecycle** | `VmmsVirtualMachineManager`, `VmmsWorkerManagementServices`, `VmTaskManager`, `VmmsVmPhuManager` | Spawns/attaches `vmwp.exe`, tracks async `IVmTask` jobs, and coordinates Preserved Host Update (KSR / PHU) |
-| **Live Migration & Clustering** | `VmmsMigrationManager`, `VmmsVmMigrationLpMonitor`, `ComVmmsClusterManager`, `ClusterVirtualMachineManager` | Live VM migration transport and Failover Cluster integration |
-| **Hyper-V Replica** | `ComVmmsFailoverReplicationManager`, `ComFailoverReplicationBrokerManager`, `ComReplicationCoordinatorManager` | Asynchronous VM replication, CDP recovery points, and failback |
-| **Resource Pools & Switches** | `CpuResourcePool`, `DmMemoryPool`, `GpupResourcePool`, `VpciResourcePool`, `PmemControllerPool`, `Synth3dVideoResourcePool`, `VhdPool`, `IsoPool`, `VfdPool`, `VmEthernetSwitchManager`, `VmFcSwitchManager` | Host virtualization resource pool allocation |
-| **VMMS-Side VDEVs & EXDI** | `VDevVmmsDebugDevice`, `VDevVmmsRtcDevice`, `VDevVmmsVideoMonitorDevice`, `VDevVmmsVmbusDevice`, `ComVmmsExdiServerFactory` | VMMS-hosted video/VMConnect monitor, RTC/VMBus helpers, and EXDI kernel-debugger server |
+| **WMI `ROOT\Virtualization\v2`** | `VmmsWmiInstanceAndMethodProvider`, `VmmsWmiEventProvider`, plus **22** `WmiMsvm*Resolver` classes (`Gpup`, `Tpm`, `Vpci`, `PmemController`, `FlexIo`, `RdvComponent`, `GuestServiceInterfaceComponent`, etc.) | Drives Hyper-V Manager, PowerShell `Hyper-V` cmdlets, and `hvc.exe` |
+| **Worker Lifecycle & PHU** | `VmmsVirtualMachineManager`, `VmmsWorkerManagementServices`, `VmTaskManager`, `VmmsVmPhuManager` | Spawns/attaches `vmwp.exe`, tracks async `IVmTask` jobs, and coordinates Preserved Host Update (KSR / PHU) |
+| **Live Migration, Clustering & Replica** | `VmmsMigrationManager`, `ComVmmsClusterManager`, `ComVmmsFailoverReplicationManager`, `ComReplicationCoordinatorManager` | Live VM migration, Failover Clustering, and asynchronous Hyper-V Replica |
+| **Resource Pools & EXDI** | `{Cpu,DmMemory,Gpup,Vpci,PmemController,Synth3dVideo,Vhd,Iso,Vfd}ResourcePool`, `VmEthernetSwitchManager`, `ComVmmsExdiServerFactory` | Host virtualization resource pools, virtual switch management, and EXDI kernel debugging |
 
-### `vmmsprox.dll` (15 DCOM Proxy/Stub Interfaces)
-
-[`vmmsprox.dll`](../decompiled/c/vmmsprox/vmmsprox.c) registers DCOM marshaling stubs (`DllGetClassObject`) for **15** private VMMS COM interfaces grouped across **7** MIDL `ProxyFileInfo` tables:
-
-| Proxy File Table | Interface IIDs (with vtable method counts) |
-| :--- | :--- |
-| `vmtskitf_ProxyFileInfo` | `87aa1c09-4143-438b-902f-db0407953b50` (45), `ce28f3c6-648b-48c9-a5b3-1f5f94e9cd8d` (14), `3ad473fc-3626-4189-a609-5ff4962974ad` (6), `ba1b511d-b2b8-4aad-a576-6a83ea8410c5` (5), `ce28f3c7-648b-48c9-a5b3-1f5f94e9cd8d` (5) |
-| `vmmscluster_ProxyFileInfo` | `a7a14fe4-6a65-4b11-8760-d796dde7cd73` (32), `ce0cc634-a18c-4e7e-b2df-a6d8eb197673` (16), `7c83ab42-24ee-485a-872d-45b745994916` (11) |
-| `failoverreplicationbroker_ProxyFileInfo` | `207ed8c2-c173-4d12-9fe0-c4a901ddfff9` (19), `43485dee-927d-4b64-8c6b-ead97a9bb87d` (10) |
-| `failoverreplicationendpointprovider_ProxyFileInfo` | `81baa014-b599-4eea-bf7c-b9151d966075` (13) |
-| `replicationcoordinatoritf_ProxyFileInfo` | `d6c65d88-346a-4658-bfcf-86e0b686b4ef` (9) |
-| `failoverreplicationtask_ProxyFileInfo` | `f2b35c96-7954-426f-8d1f-5c95e93f28a6` (7), `42e217cd-07be-48b7-8475-ee2f8ae21d97` (4) |
-| `vmmsfailoverreplication_ProxyFileInfo` | `6b4c2910-47aa-11df-9879-0800200c9a66` (5) |
-
-### `vmwpctrl.dll` — Worker Process Security & Discovery Bridge (5 Exports)
-
-[`vmwpctrl.dll`](../decompiled/c/vmwpctrl/vmwpctrl.c) mediates process creation security and runtime lookup between `vmms.exe` / `vmcompute.exe` and `vmwp.exe`:
-- `CreateVmWorkerProcessToken(VmGuid, &TokenHandle)` — creates the restricted `NT VIRTUAL MACHINE\<VM-GUID>` primary token.
-- `AllocateVmWorkerProcessCapabilities` / `FreeWorkerProcessCapabilities` — constructs the per-VM AppContainer capability SID list (`SECURITY_CAPABILITIES`).
-- `GetAppContainerName(VmGuid, &Name)` — derives the per-VM AppContainer profile name from the VM GUID.
-- `GetVmWorkerProcess(VmGuid, IID, &Object)` — connects to a running `vmwp.exe` COM control object via **`IMachineGlobalObjectTable`** keyed by the VM GUID string.
+- **DCOM Marshaling ([`vmmsprox.dll`](../decompiled/c/vmmsprox/vmmsprox.c), [`vmprox.dll`](../decompiled/c/vmprox/vmprox.c), [`VmComputeProxy.dll`](../decompiled/c/VmComputeProxy/VmComputeProxy.c)):** `vmmsprox.dll` registers **15** private VMMS COM interface stubs across 7 MIDL `ProxyFileInfo` tables (`vmtskitf`, `vmmscluster`, `failoverreplication*`, `replicationcoordinatoritf`); `vmprox.dll` and `VmComputeProxy.dll` marshal VM/switch and HCS COM proxies.
+- **Worker Process Sandboxing & Discovery ([`vmwpctrl.dll`](../decompiled/c/vmwpctrl/vmwpctrl.c)):** Isolates every `vmwp.exe` instance inside its own per-VM identity and discovers running workers without maintaining a separate IPC broker:
+  1. `CreateVmWorkerProcessToken(VmGuid, &Token)` creates the restricted `NT VIRTUAL MACHINE\<VM-GUID>` primary token.
+  2. `AllocateVmWorkerProcessCapabilities` + `GetAppContainerName(VmGuid)` builds the per-VM AppContainer capability SID list.
+  3. `GetVmWorkerProcess(VmGuid, IID, &Obj)` connects directly to a running `vmwp.exe` COM server via **`IMachineGlobalObjectTable`** keyed by the VM GUID string.
 
 ---
 
-## 2. Virtual Machine Security Process (`vmsp.exe`) & vTPM VDEV (`vmtpm.dll`)
+## 2. VTL1 Virtual TPM & Key Isolation (`vmsp.exe` <-> `vmtpm.dll`)
 
-[`vmsp.exe`](../decompiled/c/vmsp/vmsp.c) isolates virtual TPM 2.0 cryptographic state and VM state-encryption keys from `vmwp.exe` (running as an IUM trustlet when VSM/Shielded VMs are active, calling `iumbase.dll!GetTpmBindingInfo` to bind vTPM keys to the host physical TPM via `IumCrypto` opcode `6`). It exposes **two `ncalrpc` MIDL RPC interfaces**:
+To keep virtual TPM 2.0 keys and VM state-encryption keys out of the untrusted `vmwp.exe` worker process, Hyper-V isolates the TPM 2.0 simulator and key-wrapping logic inside **[`vmsp.exe`](../decompiled/c/vmsp/vmsp.c)** (running as a VTL1 IUM trustlet when VSM/Shielded VMs are enabled, binding vTPM keys to the physical host TPM via `iumbase.dll!GetTpmBindingInfo` -> `IumCrypto` opcode `6`):
 
-### Interface 1: vTPM Execution & State (`a4b04892-b1e0-5ca3-a5e4-098751b2b4c2` v0.0)
+```mermaid
+sequenceDiagram
+    participant Guest as Guest OS (tpm.sys CRB MMIO)
+    participant VTPM as vmwp.exe (vmtpm.dll)
+    participant VMSP as vmsp.exe (VTL1 Trustlet)
+    participant VMGS as sandbox.vmgs / GuestStateFile
 
-| Opnum | Server Routine (`vmsp.exe`) | Role |
-| :---: | :--- | :--- |
-| `0` | `RpcVmspOpenSecureHandle` | Opens an authenticated per-VM secure vTPM session context (`RpcVmspSecurityCallback`) |
-| `1` | `RpcVmspCloseSecureHandle` | Closes the vTPM context (`RpcVmspFreeContext`) |
-| `2` | `RpcVTpmInitialize` | Cold-initializes or restores encrypted vTPM 2.0 runtime & NV state (`DecryptTpmState` / `DecryptTpmNvState`) |
-| `3` | `RpcVTpmShutdown` | Cleanly shuts down the vTPM instance |
-| `4` | `RpcVTpmExecuteCommand` | Executes a guest TPM 2.0 command buffer from `vmtpm.dll!VTpmDevice::TrustletExecuteCommand` |
-| `5` | `RpcVTpmGetRuntimeSize` | Queries serialized encrypted vTPM runtime state size |
-| `6` | `RpcVTpmGetRuntimeState` | Exports encrypted vTPM runtime state (`EncryptTpmState`) for `.vmgs`/`.vmrs` |
-| `7` | `RpcVTpmSetCancelFlag` | Signals cancellation of a long-running TPM 2.0 command |
-| `8` | *(internal / `TpmDataObject::Deserialize`)* | Reserved / deserialization slot |
-| `9` | `RpcVTpmCreateReport` | Produces a vTPM attestation report |
-| *Callback* | `vmtpm.dll!RpcPersistVTpmDataCallback` | **Bi-directional callback** hosted inside `vmtpm.dll` on the same interface UUID so `vmsp.exe` can persist updated encrypted vTPM NV state (`EncryptTpmNvState`) back into the VM's `.vmgs` file |
+    Guest->>VTPM: Write TPM 2.0 Command to CRB MMIO Aperture
+    VTPM->>VMSP: ncalrpc a4b04892-... Op 4: RpcVTpmExecuteCommand(CmdBuf)
+    VMSP->>VMSP: Execute TPM 2.0 command inside VTL1; update NV/PCR state
+    opt NV Index Modified (e.g., BitLocker / Key Creation)
+        VMSP->>VMSP: EncryptTpmNvState (sealed to VM transport key)
+        VMSP->>VTPM: Reverse Callback: RpcPersistVTpmDataCallback(EncryptedNvBlob)
+        VTPM->>VMGS: Atomic ping-pong commit to .vmgs
+    end
+    VMSP-->>VTPM: TPM 2.0 Response Buffer -> Write to CRB MMIO -> Interrupt Guest
+```
 
-### Interface 2: VM Key Management (`03a04892-b1e0-4ca3-a5e4-097751b2b4c1` v0.0)
+### `vmsp.exe` Two `ncalrpc` RPC Interfaces
 
-| Opnum | Server Routine (`vmsp.exe`) | Role |
-| :---: | :--- | :--- |
-| `0` / `1` | `RpcVmspOpenHandle` / `RpcVmspCloseHandle` | Opens / closes a VM key-management context |
-| `2` | `RpcKmSetEncryptionKeys` | Provisions VM state encryption / transport keys (`ProduceVTpmKeys`) |
-| `3` | `RpcKmEgressKeyForDecryption` | Exports wrapped decryption key material during authorized live migration |
+- **Interface 1 — vTPM Execution & State (`a4b04892-b1e0-5ca3-a5e4-098751b2b4c2` v0.0, 10 opnums + reverse callback):**
+  `0` `RpcVmspOpenSecureHandle` (`RpcVmspSecurityCallback`), `1` `RpcVmspCloseSecureHandle`, `2` `RpcVTpmInitialize` (`DecryptTpmState`/`DecryptTpmNvState`), `3` `RpcVTpmShutdown`, `4` `RpcVTpmExecuteCommand` (called by `vmtpm.dll!VTpmDevice::TrustletExecuteCommand`), `5` `RpcVTpmGetRuntimeSize`, `6` `RpcVTpmGetRuntimeState` (`EncryptTpmState` for `.vmgs`/`.vmrs`), `7` `RpcVTpmSetCancelFlag`, `8` *(deserialize slot)*, `9` `RpcVTpmCreateReport`, plus the **bi-directional callback** `vmtpm.dll!RpcPersistVTpmDataCallback` hosted in `vmwp.exe` on the same UUID.
+- **Interface 2 — VM Key Management (`03a04892-b1e0-4ca3-a5e4-097751b2b4c1` v0.0, 4 opnums):**
+  `0` `RpcVmspOpenHandle`, `1` `RpcVmspCloseHandle`, `2` `RpcKmSetEncryptionKeys` (`ProduceVTpmKeys`), `3` `RpcKmEgressKeyForDecryption` (authorized Live Migration key export). Partnered with [`vmhgs.dll`](../decompiled/c/vmhgs/vmhgs.c) (6 `Hgs*` key-protector client exports).
 
 ---
 
-## 3. Core `vmwp.exe` VDEV DLLs (`vmbusvdev.dll`, `vmvpci.dll`, `vmtpm.dll`, `vmicvdev.dll`)
+## 3. Modular `vmwp.exe` VDEV Stack
 
-Each VDEV DLL exposes standard COM registration exports (`DllGetClassObject`, `DllCanUnloadNow`, `DllRegisterServer`, `DllUnregisterServer`) wrapping `Vml::VmComClassObject<T>` and plugs into `vmwp.exe`'s `IVirtualDeviceRepository`:
+Every Hyper-V virtual device registers as a COM class (`Vml::VmComClassObject<T>`) inside `vmwp.exe`'s `IVirtualDeviceRepository`, consuming core host services (`IVmMemoryManagement`, `IVmPartitionServices`, `IVmHandleBrokerServices`, `ISecurityManager`):
 
-| VDEV DLL | COM Class(es) | Architecture & Internal Interfaces |
+- **Bus & Device-Assignment VDEVs:**
+  - **[`vmbusvdev.dll`](../decompiled/c/vmbusvdev/vmbusvdev.c) (`VmbusVdev`):** User-mode VMBus root controller (`VMBusUserModeTransport`, ring-buffer setup, `PowerOnCold`/`PowerOnRestore`/`VmmsFastRestoreOnLaunch`).
+  - **[`vmvpci.dll`](../decompiled/c/vmvpci/vmvpci.c) (`Vpci::Com::VpciBus`) & [`vpcievdev.dll`](../decompiled/c/vpcievdev/vpcievdev.c) (`VpciVdev`):** Emulate the Virtual PCIe root bus for GPU-PV (`gpupvdev.dll`) and Discrete Device Assignment (DDA) passthrough (`CreateSectionBackedMmioRange`, `IConfigSpaceEmulator`, `vpcivsp.sys` IOCTLs `0x00226064` & `0x0022C0A4`).
+- **VirtIO, FlexIOV & Serial VDEVs:**
+  - **[`vmvirtio.dll`](../decompiled/c/vmvirtio/vmvirtio.c) (22 `Virtio*` C exports):** Shared VirtIO infrastructure (`VirtioCreateInstance`, `Virtio{Enable,Disable,Pause,Resume,Save,Restore}Queues`, `VirtioMemoryStream*`, `Virtio{Read,Write}{ConfigSpace,InterceptedBar}`) backing VirtIO-PCI / VirtIO-FS / VirtIO-Serial.
+  - **[`vmflexio.dll`](../decompiled/c/vmflexio/vmflexio.c) (`FlexIoVDev`) & [`vmserial.dll`](../decompiled/c/vmserial/vmserial.c):** `FlexIOVEmulatorProxy` bridges `vmwp.exe` to out-of-process HDV device hosts ([`vmdevicehost.dll`](boot_firmware.md#host-device-virtualization-vmdevicehostdll--out-of-process-virtual-device-architecture)); `vmserial.dll` implements both legacy COM1/COM2 (`SerialControllerDevice`) and `VirtioSerialDevice`.
+- **Memory, Storage & Network Synthetic VDEVs:**
+  - **[`vmdynmem.dll`](../decompiled/c/vmdynmem/vmdynmem.c) (`DynMemDevice`) <-> [`dmvsc.sys`](../decompiled/c/dmvsc/dmvsc.c):** Exchanges Dynamic Memory VMBus messages (`6` Balloon, `8` Unballoon, `10` HotAdd, `12` Remove) over double-mapped ring buffers (`PkpDoubleMapBuffer`) and calls `vid.sys` (`VID_PAGE_RANGE`).
+  - **[`vmsynthstor.dll`](../decompiled/c/vmsynthstor/vmsynthstor.c) (`SynthStor`) & [`VmSynthNic.dll`](../decompiled/c/VmSynthNic/VmSynthNic.c) (`SynthNic`):** Coordinate `storvsp.sys` VHDX attachments (`ISNAPSHOTTABLE_LOGICAL_UNIT`) and `vmswitch.sys`/`vmsif.dll` port/VLAN/SR-IOV VF bindings.
+  - **[`vmpmem.dll`](../decompiled/c/vmpmem/vmpmem.c) (`VpmemController`):** Maps host DAX-backed persistent memory files directly into guest physical address space via `VidCreateDaxFileMemoryBlock` (`0x22102C`), supporting Address Range Scrubbing (`VPMEMArsErrorRange`) and VHD2 metadata items.
+- **Integration Components, Synthetic Kernel Debugging & Crash Collection:**
+  - **[`vmiccore.dll`](../decompiled/c/vmiccore/vmiccore.c) & [`vmicvdev.dll`](../decompiled/c/vmicvdev/vmicvdev.c):** Host the 6 Hyper-V Integration Components over VMBus/HvSocket — Guest File Copy (`ICGuestInterface`), Heartbeat (`ICHeartbeat`), Clean Shutdown (`ICShutdown`), Time Sync (`ICTimeSync`), KVP Exchange (`ICKvpExchange`), and VSS Backup (`ICVss`).
+  - **[`vmdebug.dll`](../decompiled/c/vmdebug/vmdebug.c) (`DebugDevice`) <-> [`kdhvcom.dll`](../decompiled/c/kdhvcom/kdhvcom.c):** Implements synthetic Hyper-V kernel debugging without a NIC or serial port. Inside the guest, `kdhvcom.dll` (`KdInitialize`, `KdSendPacket`, `KdReceivePacket`, `KdPower`, `KdSetHiberRange`) communicates directly with Ring -1 via hypercalls `0x0069`–`0x006B` (explicitly exempted from hypercall-page mapping checks in Ring -1!) and `vmdebug.dll` relays packets to WinDbg.
+  - **[`VmCrashDump.dll`](../decompiled/c/VmCrashDump/VmCrashDump.c) (`CrashDumpDevice`) <-> [`hvcrash.sys`](../decompiled/c/hvcrash/hvcrash.c):** Inside a Utility VM, `hvcrash.sys` (`\Device\HvCrashDump`) hooks `crashdmp.sys` via **`IOCTL 0x002D164B`** (`CrashdumpShim::GetDumpInfo`, supplying `HvCrashWriter::DumpPrepare`/`DumpWrite`/`DumpComplete` callbacks) to stream guest bugcheck dumps directly to host `VmCrashDump.dll` without requiring guest disk space.
+
+---
+
+## 4. Hitless Virtual Switch Servicing (PHU0: `VmsProxy.sys`, `VmsProxyHNic.sys`, `vmsif.dll`)
+
+Updating `vmswitch.sys` on a live Hyper-V/Azure host without disconnecting active VMs or invalidating open `\Device\VmSwitch` handles in `vmms.exe`, `hostnetsvc.dll`, and `vmwp.exe` requires decoupling the kernel device namespace from the switch driver itself:
+
+```mermaid
+sequenceDiagram
+    participant Caller as vmms.exe / hostnetsvc.dll (vmsif.dll)
+    participant Proxy as VmsProxy.sys (\Device\VmSwitch)
+    participant HNic as VmsProxyHNic.sys (\Device\VmsNicProxy)
+    participant Sw as vmswitch.sys (Old -> New)
+
+    Note over Proxy,Sw: Normal Operation
+    Sw->>Proxy: Kernel-Mode IOCTL 0x00220040 (VmsProxyVmswitchRegister: dispatch table)
+    Sw->>HNic: Kernel-Mode IOCTL 0x00220047 (VmsNicPxySwitchRegister)
+    Caller->>Proxy: \\.\VmSwitch (78 IOCTLs 0x22207C..0x2235D4) -> forward to vmswitch.sys
+
+    Note over Proxy,Sw: Hitless Servicing (PHU0)
+    Caller->>Proxy: VmsIfSwitchServicingStart -> VmsProxySetSwitchServicingState(Paused)
+    HNic->>HNic: VmsNicPxyConfigSave (preserve Host vNIC miniport state)
+    Caller->>Proxy: Concurrent IOCTLs park on KeWaitForSingleObject (except 0x2233FC Shutdown!)
+    Sw->>Sw: Old vmswitch.sys unloads; new vmswitch.sys loads & re-registers dispatch table
+    HNic->>HNic: VmsNicPxyConfigRestore -> Proxy signals wait event -> parked IRPs resume transparently!
+```
+
+- **[`VmsProxy.sys`](../decompiled/c/VmsProxy/VmsProxy.c):** Permanently owns `\Device\VmSwitch` and grants VM group/AppContainer ACLs (`VmsProxyGrantVmGroupAccessToDevice`). Only kernel-mode callers (`RequestorMode == 0`) may register via **`0x00220040`**, and only **`0x002233FC`** (`VmsIfSwitchShutdown`) bypasses the servicing pause gate.
+- **[`VmsProxyHNic.sys`](../decompiled/c/VmsProxyHNic/VmsProxyHNic.c):** Host vNIC miniport proxy counterpart registered strictly from kernel mode via **`0x00220047`** (`VmsNicPxySwitchRegister`), preserving host virtual NICs across switch reloads.
+- **[`vmsif.dll`](../decompiled/c/vmsif/vmsif.c) & [`vmsifcore.dll`](../decompiled/c/vmsifcore/vmsifcore.c):** Expose 163 `VmsIf*` exports (`VmsIfDriverOpen` via `0x22207C`, switch/port properties, VLANs, SR-IOV VF alloc/free, VMQ/VRSS, PHU begin/complete, profiler stats) packing versioned TLV buffers across **78** `0x0022xxxx` IOCTLs (`func = 0x81F..0xD75`).
+
+---
+
+## 5. Composite Image File System (`cimfs.sys`), Storage & Auxiliary Guest Drivers
+
+### `cimfs.sys` & `cimfs.dll` — Read-Only Composite Container Filesystem
+
+[`cimfs.sys`](../decompiled/c/cimfs/cimfs.c) + [`cimfs.dll`](../decompiled/c/cimfs_dll/cimfs.c) (21 `Cim*` exports) provide Windows' next-generation immutable container and boot image filesystem (natively mounted by `UnionFS.sys` and `vmusrv.dll`):
+- **Three-Device Dispatch Architecture (`CimFs::DispatchWrapper`):** Routes IRPs by `*(uint32_t *)(DeviceObject + 0x150)`: `0` = Control device (`DispatchControlIoctl`), `1` = Mounted CIM Volume (`DispatchVolume*`), `2` = Virtual Block Disk (`DispatchDisk*`).
+- **On-Disk & In-Memory Merged Format (`Cim::Format::*`):** Stores content across immutable `RegionSet` / `RegionOffset` data blobs, `FileTableDirectoryEntry` directories, `Stream` payloads, and **`PeImageMappingV1`** records for zero-copy executable mapping — supporting multi-layer in-memory merged mounts (`MergeMountVolumeInMemory`) via 5 control IOCTLs: **`0x00220004`** (Mount), **`0x00220008`** (Dismount), **`0x0022000C`**, **`0x00220010`** (MergeMount), and **`0x00220014`** (KmMergeMount).
+
+### Auxiliary Guest & Host Drivers
+
+| Driver / Library | Device / Transport | Concrete Mechanism |
 | :--- | :--- | :--- |
-| **[`vmbusvdev.dll`](../decompiled/c/vmbusvdev/vmbusvdev.c)** | `VmbusVdev` | User-mode VMBus controller inside `vmwp.exe` (`VMBusUserModeTransport`, `VMBus::InitializeRingBuffer`, `PowerOnCold`, `PowerOnRestore`, `VmmsFastRestoreOnLaunch`). Declares service dependencies on `ISecurityManager`, `IVmMemoryManagement`, `IVmPartitionServices`, and `IVmHandleBrokerServices`. |
-| **[`vmvpci.dll`](../decompiled/c/vmvpci/vmvpci.c)** | `Vpci::Com::VpciBus` | Emulates the Virtual PCI Express root bus for GPU-PV (`gpupvdev.dll`) and DDA devices. Implements `CreateSectionBackedMmioRange` / `DestroySectionBackedMmioRange`, `VirtualBusMmioHandler`, `IConfigSpaceEmulator`, `VmbusPacketTransport`, and JSON/VMRS saved-state marshaling (`VpciConfigSpaceEmulatorSavedState`, `VpciMmioRange`). |
-| **[`vmtpm.dll`](../decompiled/c/vmtpm/vmtpm.c)** | `VTpmDevice` | Emulates the guest TPM 2.0 Command Response Buffer (CRB) MMIO device (`MapSharedMemory`, `DefineNvIndex`, `WriteNvIndex`, `UndefineNvIndex`, `Tpm2Clear`, `Tpm2SetPcrBanks`, `RenewEkCert`), forwarding TPM commands to `vmsp.exe` via `RpcVTpmExecuteCommand` and serving `RpcPersistVTpmDataCallback`. |
-| **[`vmicvdev.dll`](../decompiled/c/vmicvdev/vmicvdev.c)** | `ICKvpExchangeVdevDevice`, `ICVssVdevDevice` | Hosts two Hyper-V Integration Component VDEVs over VMBus: **Key-Value Pair (KVP) Exchange** (bidirectional host/guest registry & IP metadata) and **Volume Shadow Copy Service (VSS)** (application-consistent guest backup snapshots). |
-| **[`vmiccore.dll`](../decompiled/c/vmiccore/vmiccore.c)** | `ICGuestInterfaceVdevDevice`, `ICHeartbeatVdevDevice`, `ICShutdownVdevDevice`, `ICTimeSyncVdevDevice` | Core Hyper-V Integration Components VDEV host: Guest File Copy (`ICGuestInterface`), Heartbeat, Clean Shutdown, and Time Synchronization over VMBus / HvSocket (`HVSOCKET_SERVICE_INFO`). |
-| **[`vmvirtio.dll`](../decompiled/c/vmvirtio/vmvirtio.c)** | *(22 `Virtio*` C exports)* | Hyper-V VirtIO Infrastructure library (`VirtioCreateInstance`, `VirtioEnableQueues`, `VirtioDisableQueues`, `VirtioSaveQueues`/`RestoreQueues`, `VirtioMemoryStream*`, `VirtioRead/WriteConfigSpace`, `VirtioRead/WriteInterceptedBar`) backing VirtIO-PCI / VirtIO-Serial / VirtIO-FS devices. |
-| **[`vmflexio.dll`](../decompiled/c/vmflexio/vmflexio.c)** | `FlexIoVDev` | Plugin / out-of-process device emulator proxy (`FlexIOVEmulatorProxy`) bridging `vmwp.exe` to HDV / plugin VDEV hosts (`vmdevicehost.dll`). |
-| **[`vmdynmem.dll`](../decompiled/c/vmdynmem/vmdynmem.c)** | `DynMemDevice` | Host Dynamic Memory VDEV (`DynMemProtocolHandler`) exchanging `DYNMEM_*` VMBus messages (balloon, unballoon, hot-add, remove, status) with guest `dmvsc.sys` and calling `vid.sys` (`VID_PAGE_RANGE`). |
-| **[`vmsynthstor.dll`](../decompiled/c/vmsynthstor/vmsynthstor.c)** | `SynthStor` | Host Synthetic SCSI controller VDEV coordinating `storvsp.sys`, VHDX attachments (`ISNAPSHOTTABLE_LOGICAL_UNIT`), and `DiskMetricDevice`. |
-| **[`VmSynthNic.dll`](../decompiled/c/VmSynthNic/VmSynthNic.c)** | `SynthNic` | Host Synthetic Network Adapter VDEV managing `vmswitch.sys` / `vmsif.dll` port bindings, VLANs, SR-IOV VF failover, and saved state. |
-| **[`vmpmem.dll`](../decompiled/c/vmpmem/vmpmem.c)** | `VpmemController` | Virtual Persistent Memory (vPMEM / DAX) controller VDEV (`IVpmemBackingStore`, `DEVICE_MEMORY_INFO`) mapping DAX-backed files into guest physical address space via `VidCreateDaxFileMemoryBlock` (`0x22102C`). |
-| **[`vmserial.dll`](../decompiled/c/vmserial/vmserial.c)** | `SerialControllerDevice`, `VirtioSerialDevice` | Dual legacy COM1/COM2 serial port emulator and **VirtIO-Serial** VDEV (linked directly to `vmvirtio.dll`, `VirtioSerialVdev`). |
-| **[`VmCrashDump.dll`](../decompiled/c/VmCrashDump/VmCrashDump.c)** | `CrashDumpDevice` | Host crash-dump collector VDEV (`CrashDumpTransport`, `GuestCrashService`) receiving guest crash dumps streamed from `hvcrash.sys`. |
-| **[`vmdebug.dll`](../decompiled/c/vmdebug/vmdebug.c)** & **[`kdhvcom.dll`](../decompiled/c/kdhvcom/kdhvcom.c)** | `DebugDevice` + 5 `Kd*` exports | Synthetic Hyper-V Kernel Debugger VDEV (`vmdebug.dll`) paired with guest transport [`kdhvcom.dll`](../decompiled/c/kdhvcom/kdhvcom.c) (`KdInitialize`, `KdSendPacket`, `KdReceivePacket`, `KdPower`, `KdSetHiberRange` -> Ring -1 `HvCall 0x0069..0x006B`). |
-| **[`vpcievdev.dll`](../decompiled/c/vpcievdev/vpcievdev.c)** | `VpciVdev` | Discrete Device Assignment (DDA) / VPCI passthrough device VDEV issuing `0x00226064` & `0x0022C0A4` IOCTLs to `vpcivsp.sys`. |
-| **[`vmhgs.dll`](../decompiled/c/vmhgs/vmhgs.c)** | *(6 `Hgs*` exports)* | Host Guardian Service & Key Protector client (`HgsCreateKeyProtector`, `HgsUnwrapKeyProtector`, `HgsEncryptDataWithKeyProtector`, `HgsDecryptDataWithKeyProtector`, `HgsIssueCertificate`, `HgsUsingLocalService`). |
-| **[`vmprox.dll`](../decompiled/c/vmprox/vmprox.c)**, **[`VmComputeProxy.dll`](../decompiled/c/VmComputeProxy/VmComputeProxy.c)** & **[`vmsifcore.dll`](../decompiled/c/vmsifcore/vmsifcore.c)** | DCOM Proxies & Core VMSIF | `vmprox.dll` (`VmVirtualMachineServices`, `VmEthernetSwitchConnection`, `CrmComResourcePoolHandler`, `VmErrInfo`), `VmComputeProxy.dll` (HCS COM proxy/stub), and `vmsifcore.dll` (18 core `VmsIf*` transport exports). |
-
----
-
-## 4. Virtual Switch User Interface (`vmsif.dll`) & Hitless Servicing Proxy (`VmsProxy.sys`)
-
-### `VmsProxy.sys` — Persistent `\Device\VmSwitch` Servicing Proxy
-
-[`VmsProxy.sys`](../decompiled/c/VmsProxy/VmsProxy.c) owns `\Device\VmSwitch` and `\DosDevices\VmSwitch` (`\\.\VmSwitch`) so that `vmswitch.sys` can undergo **hitless servicing (PHU0)** without invalidating open user-mode handles in `vmms.exe`, `hostnetsvc.dll`, or `vmwp.exe`:
-- **Kernel-Mode Registration (`0x00220040`, `RequestorMode == KernelMode`):** `VmsProxyVmswitchRegister` receives `vmswitch.sys`'s dispatch function table.
-- **Servicing Pause Gate (`VmsProxySetSwitchServicingState`):** While `vmswitch.sys` is unloading/updating, `VmsProxyDeviceControl` parks incoming user-mode IRPs on an internal wait event (`KeWaitForSingleObject`) and acquires a shared push-lock before forwarding — except for bypass IOCTL **`0x002233FC`** (`VmsIfSwitchShutdown`), which dispatches immediately without waiting.
-- **VM Group ACLs:** `VmsProxyAllocateVmGroupSid` / `VmsProxyAllocateVmWorkerProcessCapabilitySid` / `VmsProxyGrantVmGroupAccessToDevice` grant worker-process access to virtual switch device handles.
-
-### `vmsif.dll` — 163 `VmsIf*` Exports & 78 `\Device\VmSwitch` IOCTLs
-
-[`vmsif.dll`](../decompiled/c/vmsif/vmsif.c) opens `\\.\VmSwitch` (`VmsIfDriverOpen` -> `VmsIfDriverOpenRaw` with IOCTL `0x0022207C`) and packs versioned TLV records via `VmsIfIoPrepareEx` -> `LibIoctlDeviceIoControl` across **78 distinct `0x0022xxxx` IOCTLs** (`func = 0x81F..0xD75`):
-
-| Functional Area | IOCTL Range / Examples | Representative `vmsif.dll` Exports |
-| :--- | :--- | :--- |
-| **Init, Capabilities & Globals** | `0x22207C`, `0x223050`, `0x223494`/`98`, `0x2234D4` | `VmsIfDriverOpen`, `VmsIfCapsQueryCapabilities`, `VmsIfGlobalParameter{Set,Query}`, `VmsIfGetInitState` |
-| **Switch Lifecycle & Servicing** | `0x22305C`, `0x2233FC`, `0x223400`, `0x223408`/`0C`, `0x223468`/`6C`, `0x223560`/`68`, `0x223570`/`74` | `VmsIfSwitch{Create,Delete,Shutdown,SetInfo,GetStats}`, `VmsIfSwitch{Enable,Disable}Optimization`, `VmsIfSwitchServicing{Start,End}` |
-| **Switch & Port Properties** | `0x22341C`..`0x223444`, `0x223460`, `0x223474`..`7C`, `0x2234A4`..`AC`, `0x2234C8`..`D0`, `0x223540`, `0x223554` | `VmsIfPortCreateWithHandle`, `VmsIfPortProperty{Add,Update,Query,Remove,Enumerate}`, `VmsIfPort{Set,Get}VlanSettings`, `VmsIfPort{Set,Get}RequiredExtensions`, `VmsIfSwitchProperty*` |
-| **Synthetic NICs, SR-IOV VF & PHU** | `0x222808`/`1C`/`30`, `0x223440`/`4C`, `0x223464`, `0x223488`/`90`/`A0`/`C0`, `0x2234E0`..`0x22353C`, `0x223558`/`5C`, `0x223578`/`7C`, `0x2235D4` | `VmsIfNic{Suspend,Resume,Paused,Restore,EndSave}`, `VmsIfNic{Allocate,Free,Get}VF`, `VmsIfNicGetVmqInfo`, `VmsIfNicGetVrssInfo`, `VmsIfNicVmphu{Begin,Complete}`, `VmsIfNic{Initialize,Delete,Enable,Disable}Miniport[LW]` |
-| **Execution Monitor & Profiler** | `0x22348C`, `0x223584`/`88`/`94`, `0x2235A0` | `VmsIfProcGetStats`, `VmsIfProcClearProfilerStats`, `VmsIfExecMonitorConfig{Set,Get}`, `VmsIfExecMonitorReset` |
-
----
-
-## 5. Auxiliary Hyper-V Guest & Host Drivers (`hvcrash`, `vmgid`, `dmvsc`, `HyperVideo`)
-
-| Driver | Device / Transport | Protocol / IOCTL Interface |
-| :--- | :--- | :--- |
-| **[`hvcrash.sys`](../decompiled/c/hvcrash/hvcrash.c)** | `\Device\HvCrashDump` (KMDF) | Exposes a virtual disk-like crashdump target inside Utility VMs backed by host-side crashdump collection (`HvCrashControl`, `HvCrashWriter::DumpPrepare`/`DumpWrite`/`DumpComplete`). Handles 4 storage/dump IOCTLs in `HvCrashDeviceControl`: `0x00070048` (`IOCTL_DISK_GET_PARTITION_INFO_EX`), `0x000700A0` (`IOCTL_DISK_GET_DRIVE_GEOMETRY_EX`), **`0x002D164B`** (`CrashdumpShim::GetDumpInfo`, handing `HvCrashWriter` callbacks to `crashdmp.sys`), and `0x00560000` (`IOCTL_VOLUME_GET_VOLUME_DISK_EXTENTS`). |
-| **[`vmgid.sys`](../decompiled/c/vmgid/vmgid.c)** | `\Device\VmGid` / `\DosDevices\VmGid` (KMDF) | Minimal guest helper exposing a single IOCTL — **`0x0032C004`** (`IOCTL_VMGID_QUERY_REFERENCE_COUNTER`, supported on both `VmGidFastDeviceControl` FastIO and `VmGidDeviceControl` IRP paths) — returning the 8-byte Hyper-V partition reference counter via `winhv.sys!WinHvQueryReferenceCounter`. |
-| **[`dmvsc.sys`](../decompiled/c/dmvsc/dmvsc.c)** | VMBus Dynamic Memory VSC (KMDF) | Guest Dynamic Memory client (`DmcNegotiateProtocol`, `DmcEventLoop`) processing host memory-management VMBus messages: **`6`** (`DmcProcessBalloonRequest`), **`8`** (`DmcProcessUnballoonRequest`), **`10`** (`DmcProcessHotAddRequest`), and **`12`** (`DmcProcessRemoveRequest`), using double-mapped ring buffers (`PkpDoubleMapBuffer`). |
-| **[`HyperVideo.sys`](../decompiled/c/HyperVideo/HyperVideo.c)** | WDDM Display-Only Driver (`\Device\DxgKrnl`) + VMBus SynthVid | Guest synthetic framebuffer driver implementing `DxgkInitializeDisplayOnlyDriver` (`HvdDdiPresentDisplayOnly`, `HvdDdiCommitVidPn`, `HvdDdiSystemDisplayWrite` + `CrashHvdInitialize`/`CrashHvdSendMessage` for BSOD rendering) over the **SynthVid** VMBus protocol: Version (`1`), VRAM Location (`3`), Pointer Shape (`4`/`8`), Situation Update (`5`), Dirty Rectangles (`10`), BIOS Info (`11`), Supported Resolutions (`13`), and Capabilities (`15`). |
-| **[`cimfs.sys`](../decompiled/c/cimfs/cimfs.c)** & **[`cimfs.dll`](../decompiled/c/cimfs_dll/cimfs.c)** | Composite Image File System (`CimFs::DispatchControlIoctl`) | Read-only immutable container/boot filesystem natively mounted by `UnionFS.sys` and `vmusrv.dll`. `cimfs.dll` exposes 21 `Cim*` exports (`CimCreateImage[2]`, `CimMountImage`, `CimMergeMountImage`, `CimKmMergeMountImage`, `CimDismountImage`, `CimConvertBlockImage`) issuing 5 kernel control IOCTLs (`0x00220004` Mount, `0x00220008` Dismount, `0x0022000C`, `0x00220010` MergeMount, `0x00220014` KmMergeMount) plus `0x00560000` (`IOCTL_VOLUME_GET_VOLUME_DISK_EXTENTS`). |
-| **[`storvsc.sys`](../decompiled/c/storvsc/storvsc.c)** & **[`vmstorfl.sys`](../decompiled/c/vmstorfl/vmstorfl.c)** | Guest Synthetic SCSI VSC & Storage Filter | Guest-side Storport miniport (`storvsc.sys`) paired with host `storvsp.sys` over multi-channel VMBus, plus `vmstorfl.sys` (`StorFilterEvtProcessScsiIrp`) filtering SCSI SRBs inside Hyper-V guests. |
-| **[`vhdparser.sys`](../decompiled/c/vhdparser/vhdparser.c)** | Host VHD/VHDX SCSI Parser (`NVhdParser*`) | Bridges `storvsp.sys` virtual SCSI requests directly into `vhdmp.sys` via 19 private `0x002D191C`–`0x002D5A0C` (`IOCTL_STORAGE_BASE = 0x2D`) IOCTLs (`NVhdParserExecuteScsiRequestDisk`, `NVhdIoInvokeVhdmpIoctlForwardProgress`). |
-| **[`vmgencounter.sys`](../decompiled/c/vmgencounter/vmgencounter.c)** | `\Device\VmGenerationCounter` (KMDF + ACPI) | Guest VM Generation ID driver responding to ACPI `GenCounterAcpiNotification` events and serving **`0x0032C004`** (`IOCTL_VMGENCOUNTER_READ`, FastIO & IRP) returning the 16-byte VM Generation GUID. |
-| **[`VMBusHID.sys`](../decompiled/c/VMBusHID/VMBusHID.c)** & **[`vms3cap.sys`](../decompiled/c/vms3cap/vms3cap.c)** | Guest Synthetic HID & S3 Capability Drivers | `VMBusHID.sys` delivers synthetic mouse/touch HID descriptors & input reports (`OnInitialDeviceInfo`, `OnInputReport`) over VMBus; `vms3cap.sys` exposes Gen-1 S3 display capability (`S3CapEvtDeviceAdd`). |
-| **[`VmsProxyHNic.sys`](../decompiled/c/VmsProxyHNic/VmsProxyHNic.c)** | `\Device\VmsNicProxy` (NDIS Proxy) | Host Virtual NIC counterpart to `VmsProxy.sys`, preserving Host vNIC miniports across PHU0 `vmswitch.sys` servicing (`VmsNicPxyConfigSave`/`Restore`), registered via kernel-mode-only IOCTL **`0x00220047`** (`VmsNicPxySwitchRegister`). |
-| **[`hnswfpdriver.sys`](../decompiled/c/hnswfpdriver/hnswfpdriver.c)** | Windows Filtering Platform (WFP) Callout | Minimal HNS WFP callout driver (`OutboundCalloutConnectRedirectClassifyFn`) performing outbound connect redirection for container and sandbox networking. |
-| **[`wc_storage.dll`](../decompiled/c/wc_storage/wc_storage.c)** | Windows Container Storage (8 `Wc*` exports) | High-level container/sandbox storage layer API (`WcAttachFilterEx`, `WcDetachFilterEx`, `WcInitializeSandbox[Ex]`, `WcCreateSandboxStubFiles`, `WcDestroyLayer`, `WcExportLayerEx`, `WcImportLayerEx`). |
+| **[`HyperVideo.sys`](../decompiled/c/HyperVideo/HyperVideo.c)** | WDDM Display-Only Driver + VMBus SynthVid | Guest synthetic framebuffer (`DxgkInitializeDisplayOnlyDriver`: `HvdDdiPresentDisplayOnly`, `HvdDdiCommitVidPn`, plus `CrashHvdSendMessage` for BSOD rendering) using SynthVid VMBus messages: Version (`1`), VRAM Location (`3`), Pointer (`4`/`8`), Situation Update (`5`), Dirty Rects (`10`), BIOS Info (`11`), Resolutions (`13`), Capabilities (`15`) |
+| **[`storvsc.sys`](../decompiled/c/storvsc/storvsc.c)** & **[`vmstorfl.sys`](../decompiled/c/vmstorfl/vmstorfl.c)** | Guest Storport Miniport + SCSI Filter | Guest-side VStor VMBus multi-channel SCSI client (`StorChannelEnableSubChannels`, `StorChannelSendSrbRequest`, plus crashdump polling `CrashVscSendPacketSync`) paired with host `storvsp.sys`; `vmstorfl.sys` filters guest SCSI IRPs |
+| **[`vhdparser.sys`](../decompiled/c/vhdparser/vhdparser.c)** | Host VHD/VHDX SCSI Parser (`NVhdParser*`) | Bridges `storvsp.sys` virtual SCSI SRBs into `vhdmp.sys` across 19 private `0x002D191C`–`0x002D5A0C` IOCTLs (`NVhdIoInvokeVhdmpIoctlForwardProgress`) |
+| **[`vmgid.sys`](../decompiled/c/vmgid/vmgid.c)** & **[`vmgencounter.sys`](../decompiled/c/vmgencounter/vmgencounter.c)** | `\Device\VmGid` & `\Device\VmGenerationCounter` | Both expose FastIO + IRP IOCTL **`0x0032C004`**: `vmgid.sys` returns the 8-byte Hyper-V partition reference counter (`WinHvQueryReferenceCounter`); `vmgencounter.sys` listens to ACPI `GenCounterAcpiNotification` events and returns the 16-byte VM Generation GUID |
+| **[`vms3cap.sys`](../decompiled/c/vms3cap/vms3cap.c)**, **[`hnswfpdriver.sys`](../decompiled/c/hnswfpdriver/hnswfpdriver.c)** & **[`wc_storage.dll`](../decompiled/c/wc_storage/wc_storage.c)** | S3 Capability, HNS WFP & Container Storage | `vms3cap.sys` exposes Gen-1 S3 display capability (`S3CapEvtDeviceAdd`); `hnswfpdriver.sys` implements HNS outbound WFP connect redirection (`OutboundCalloutConnectRedirectClassifyFn`); `wc_storage.dll` exports 8 high-level sandbox/container storage wrappers (`WcInitializeSandbox[Ex]`, `WcCreateSandboxStubFiles`, `Wc{Attach,Detach}FilterEx`, `Wc{Destroy,Export,Import}Layer`) |

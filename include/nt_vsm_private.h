@@ -352,6 +352,56 @@ typedef enum _IUM_CRYPTO_OPCODE {
 
 #define IUM_CRYPTO_FLAG_PER_BOOT_KEY         0x00008000u
 
+/* =========================================================================
+ * VTL1 IUM Trustlet RPC Server Interface UUIDs (Build 10.0.26300.10251)
+ * ========================================================================= */
+#define TRUSTLET_RPC_NGCISO_UUID             "0f9719b5-6a85-4bad-abdf-d8a678600f9b" /* 94 ops (NgcIso) / 4 TPM-cb ops (NgcIsoCtnr) */
+#define TRUSTLET_RPC_BIOISO_UUID             "f02facbc-a48b-4de1-98ec-70025bd9b48e" /* 111 ops (BioIso) */
+#define TRUSTLET_RPC_FSISO_UUID              "e0606e56-2380-422f-a66f-ae6b71b85832" /* 8 ops (FsIso Frame Server MJPEG) */
+#define TRUSTLET_RPC_LSAISO_KERB_UUID        "9cfeead6-6135-4fcf-831a-fd3b236023f8" /* 37 ops (KerbIum) */
+#define TRUSTLET_RPC_LSAISO_BCRYPT_UUID      "57cce375-4430-47a6-bb96-2cad0d2fd140" /* 28 ops (BCryptIum) */
+#define TRUSTLET_RPC_LSAISO_NTLM_UUID        "45527ae0-2a7d-4cec-b214-739f4159c392" /* 21 ops (NtlmIum) */
+#define TRUSTLET_RPC_LSAISO_PROV_UUID        "a3e5af3e-8a33-4737-af6e-bc1f8ecee4bf" /* 6 ops (ProvIum) */
+#define TRUSTLET_RPC_LSAISO_CLOUDAP_UUID     "1707e621-44e3-4f54-bb7d-c537eabb55a5" /* 3 ops (CloudApIum) */
+#define TRUSTLET_RPC_LSAISO_CREDMAN_UUID     "39730ec4-82ea-4fdf-8a45-c408e393e212" /* 2 ops (CredManIum) */
+#define TRUSTLET_RPC_LSAISO_MGMT_UUID        "eda3c9e4-0d4c-4bb7-b612-0e89d4f0607d" /* 1 op  (LsaIsoMgmtIum) */
+
+/* =========================================================================
+ * VTL1 Secure VM Service (drivers\vmsvc.dll SvcCallTable @ 0x18000D068)
+ * Invoked via ntoskrnl!VslSvcEnterIumSecureMode (SkCall 0x0111)
+ * ========================================================================= */
+typedef enum _VMSVC_CALL_CODE {
+    VmsvcCallQueryPresence                   = 1,  /* in: 0x00, out: 0x01 */
+    VmsvcCallModifySpaPageOwnership          = 2,  /* rep: hdr 0x10, elem 0x08 */
+    VmsvcCallCreatePartition                 = 3,  /* in: 0x28 */
+    VmsvcCallDeletePartition                 = 4,  /* in: 0x08 */
+    VmsvcCallChangePartitionState            = 5,  /* in: 0x50 */
+    VmsvcCallImportVpRegister                = 6,  /* rep: hdr 0x10, elem 0x20 */
+    VmsvcCallImportGpaPage                   = 7,  /* rep: hdr 0x10, elem 0x18 */
+    VmsvcCallExportGpaPage                   = 8,  /* rep: hdr 0x10, elem 0x18 */
+    VmsvcCallCompleteIntercept               = 9,  /* in: 0x10 */
+    VmsvcCallResetGpaPages                   = 10, /* rep: hdr 0x10 */
+    VmsvcCallGetPartitionLuid                = 11, /* in: 0x08, out: 0x20 */
+    VmsvcCallGetMetadataPageSize             = 12, /* in: 0x08, out: 0x04 */
+    VmsvcCallCreateMetadataPage              = 13, /* rep: hdr 0x08, elem 0x08 */
+    VmsvcCallDeleteMetadataPage              = 14, /* rep: hdr 0x08, elem 0x08 */
+    VmsvcCallPersistPartition                = 15, /* in: 0x18 */
+    VmsvcCallUnpersistPartition              = 16, /* in: 0x08 */
+    VmsvcCallFreePersistedPartition          = 17, /* in: 0x08 */
+    VmsvcCallInflateIoSpaceMemory            = 18, /* in: 0x10 */
+    VmsvcCallDeflateIoSpaceMemory            = 19  /* in: 0x10 */
+} VMSVC_CALL_CODE;
+
+typedef struct _VMSVC_CALL_DESCRIPTOR {
+    uint64_t HandlerVa;          /* +0x00 */
+    uint32_t Opcode;             /* +0x08: VMSVC_CALL_CODE (1..19) */
+    uint32_t CallFlags;          /* +0x0C: bit 0 = IsRep, bits [17:16] = partition/access flags */
+    uint16_t FixedInputSize;     /* +0x10: fixed inline input bytes (max 0x50) */
+    uint16_t RepElementSize;     /* +0x12: per-element stride when IsRep == 1 */
+    uint16_t FixedOutputSize;    /* +0x14: fixed output bytes */
+    uint16_t Reserved;           /* +0x16 */
+} VMSVC_CALL_DESCRIPTOR;         /* sizeof == 24 (0x18) */
+
 /* 128-byte parameter block passed to IumCrypto (verified in vertdll.dll & securekernel.exe) */
 typedef struct _IUM_CRYPTO_PARAMETERS {
     uint16_t Opcode;             /* +0x00: IUM_CRYPTO_OPCODE */
@@ -380,6 +430,7 @@ typedef struct _IUM_CRYPTO_PARAMETERS {
 _Static_assert(sizeof(VMP_HOST_INTERFACE) == 0x108, "VMP_HOST_INTERFACE must be 33 pointers (0x108 bytes)");
 _Static_assert(sizeof(VSL_SECURE_CALL_HEADER) == 8, "VSL_SECURE_CALL_HEADER size");
 _Static_assert(sizeof(IUM_CRYPTO_PARAMETERS) == 0x80, "IUM_CRYPTO_PARAMETERS must be 128 bytes");
+_Static_assert(sizeof(VMSVC_CALL_DESCRIPTOR) == 0x18, "VMSVC_CALL_DESCRIPTOR must be 24 bytes");
 #endif
 
 #ifdef __cplusplus

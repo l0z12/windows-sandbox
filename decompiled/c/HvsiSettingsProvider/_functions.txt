@@ -1,0 +1,1313 @@
+0x180001008 TraceLoggingRegisterEx_EventRegister_EventSetInformation
+0x1800010d0 _tlgEnableCallback
+0x18000114c _tlgWriteTransfer_EventWriteTransfer
+0x1800011f0 ??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456@Z
+0x1800014a8 ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4@Z
+0x180001538 ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456@Z
+0x1800017dc ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z
+0x180001ad4 ??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U1@U?$_tlgWrapSz@D@@U2@U3@U3@U3@U2@U3@U3@U3@U3@U1@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@3AEBU?$_tlgWrapSz@D@@455545555353@Z
+0x180001db4 ??$Write@U?$_tlgWrapperByVal@$03@@U1@U1@U?$_tlgWrapperByVal@$01@@U?$_tlgWrapperByVal@$00@@U1@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$03@@33AEBU?$_tlgWrapperByVal@$01@@AEBU?$_tlgWrapperByVal@$00@@3AEBU?$_tlgWrapperByVal@$07@@@Z
+0x180001e7c ??$Write@U?$_tlgWrapSz@G@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByVal@$07@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@G@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByVal@$07@@@Z
+0x180001f70 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180001fb0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180001ff0 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x180002070 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180002090 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x1800020b0 `dynamic initializer for 'c_associationsFile''
+0x1800020f0 `dynamic initializer for 'c_associationsXMLHeader''
+0x180002130 `dynamic initializer for 'c_associationsXMLfooter''
+0x180002170 `dynamic initializer for 'c_capabilityRegistryPath''
+0x180002260 `dynamic initializer for 'c_classRegistryPath''
+0x1800022a0 `dynamic initializer for 'c_editVerb''
+0x1800022e0 `dynamic initializer for 'c_editcommandRegistryPath''
+0x1800023d0 `dynamic initializer for 'c_exeLocation''
+0x180002410 `dynamic initializer for 'c_executionFlag''
+0x180002450 `dynamic initializer for 'c_fileAssociationPath''
+0x180002540 `dynamic initializer for 'c_fileAssociationString''
+0x180002580 `dynamic initializer for 'c_mimeAssociationString''
+0x1800025c0 `dynamic initializer for 'c_openVerb''
+0x180002600 `dynamic initializer for 'c_opencommandRegistryPath''
+0x1800026f0 `dynamic initializer for 'c_progIdBase''
+0x180002730 `dynamic initializer for 'c_proxyAppName''
+0x180002770 `dynamic initializer for 'c_registeredApplicationsRegistryPath''
+0x1800027b0 `dynamic initializer for 'c_resource''
+0x1800027f0 `dynamic initializer for 'c_space''
+0x180002830 `dynamic initializer for 'c_urlAssociationPath''
+0x180002920 `dynamic initializer for 'c_urlAssociationString''
+0x180002960 `dynamic initializer for 'c_xmlAssociationPrefix''
+0x1800029a0 `dynamic initializer for 'c_xmlAssociationSubst1''
+0x1800029e0 `dynamic initializer for 'c_xmlAssociationSubst2''
+0x180002a20 `dynamic initializer for 'c_xmlAssociationSuffix''
+0x180002a60 `dynamic initializer for 'gAppHvsiCachedPolicyChanged''
+0x180002a70 `dynamic initializer for 'gAppHvsiEdgeCachedPolicyChanged''
+0x180002a80 `dynamic initializer for 'gAppHvsiEdgePolicyChanged''
+0x180002a90 `dynamic initializer for 'gAppHvsiPolicyChanged''
+0x180002aa0 `dynamic initializer for 'gAuditPolChanged''
+0x180002ab0 `dynamic initializer for 'gCCAProxyAppAssociation''
+0x180002ac0 `dynamic initializer for 'gHvsiCursorSettings''
+0x180002ad0 `dynamic initializer for 'gHvsiDiskChk''
+0x180002ae0 `dynamic initializer for 'gHvsiEdgeMachinePolicies''
+0x180002af0 `dynamic initializer for 'gHvsiIsolatedWindowSettings''
+0x180002b00 `dynamic initializer for 'gHvsiLocationConsent''
+0x180002b10 `dynamic initializer for 'gHvsiLocationData''
+0x180002b20 `dynamic initializer for 'gHvsiMicrophoneConsent''
+0x180002b30 `dynamic initializer for 'gHvsiNetworkSettings''
+0x180002b40 `dynamic initializer for 'gHvsiPersistenceValidation''
+0x180002b50 `dynamic initializer for 'gHvsiPreLogonSettings''
+0x180002b60 `dynamic initializer for 'gHvsiPreShutdownSettings''
+0x180002b70 `dynamic initializer for 'gHvsiShellNamespaceRestrictor''
+0x180002b80 `dynamic initializer for 'gHvsiShellUserSettings''
+0x180002b90 `dynamic initializer for 'gHvsiUserPolicies''
+0x180002ba0 `dynamic initializer for 'gHvsiWebcamConsent''
+0x180002bb0 `dynamic initializer for 'gHvsiWnfGeo''
+0x180002bc0 `dynamic initializer for 'gHvsiWnfLocale''
+0x180002bd0 `dynamic initializer for 'gHvsiWnfTimezone''
+0x180002be0 `dynamic initializer for 'gHvsiWnfUiLang''
+0x180002bf0 `dynamic initializer for 'c_associationsFile''_0
+0x180002c30 `dynamic initializer for 'c_associationsXMLHeader''_0
+0x180002c70 `dynamic initializer for 'c_associationsXMLfooter''_0
+0x180002cb0 `dynamic initializer for 'c_capabilityRegistryPath''_0
+0x180002da0 `dynamic initializer for 'c_classRegistryPath''_0
+0x180002de0 `dynamic initializer for 'c_editVerb''_0
+0x180002e20 `dynamic initializer for 'c_editcommandRegistryPath''_0
+0x180002f10 `dynamic initializer for 'c_exeLocation''_0
+0x180002f50 `dynamic initializer for 'c_executionFlag''_0
+0x180002f90 `dynamic initializer for 'c_fileAssociationPath''_0
+0x180003080 `dynamic initializer for 'c_fileAssociationString''_0
+0x1800030c0 `dynamic initializer for 'c_mimeAssociationString''_0
+0x180003100 `dynamic initializer for 'c_openVerb''_0
+0x180003140 `dynamic initializer for 'c_opencommandRegistryPath''_0
+0x180003230 `dynamic initializer for 'c_progIdBase''_0
+0x180003270 `dynamic initializer for 'c_proxyAppName''_0
+0x1800032b0 `dynamic initializer for 'c_registeredApplicationsRegistryPath''_0
+0x1800032f0 `dynamic initializer for 'c_resource''_0
+0x180003330 `dynamic initializer for 'c_space''_0
+0x180003370 `dynamic initializer for 'c_urlAssociationPath''_0
+0x180003460 `dynamic initializer for 'c_urlAssociationString''_0
+0x1800034a0 `dynamic initializer for 'c_xmlAssociationPrefix''_0
+0x1800034e0 `dynamic initializer for 'c_xmlAssociationSubst1''_0
+0x180003520 `dynamic initializer for 'c_xmlAssociationSubst2''_0
+0x180003560 `dynamic initializer for 'c_xmlAssociationSuffix''_0
+0x1800035a0 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x1800035c0 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x180003660 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x1800036c0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x1800036e0 `dynamic initializer for 'g_hvsiLock''
+0x180003720 `dynamic initializer for 'HvsiIsolatedWindowSettings::m_messageBuffer''
+0x180003740 `dynamic initializer for 'HvsiLocationData::s_GeovisitMonitor''
+0x180003760 `dynamic initializer for 'gDpsDocumentsKeysUser''
+0x1800039d0 `dynamic initializer for 'gEdgeDownloadKeysUser''
+0x180003cb0 `dynamic initializer for 'g_hvsiLock''_0
+0x180003cf0 `dynamic initializer for 'g_containerIdStr''
+0x180003d10 `dynamic initializer for 'g_hvsiLock''_1
+0x180003d50 `dynamic initializer for 'g_header_init_StagingEventsInitialize''
+0x180003d70 std::`dynamic initializer for 'initlocks''
+0x180003da0 std::`dynamic initializer for 'classic_locale''
+0x180003dc0 std::`dynamic atexit destructor for '_Fac_tidy_reg''
+0x180003de0 std::`dynamic initializer for 'initlocks''_0
+0x180003e10 `dynamic atexit destructor for 'init_atexit''
+0x180003e30 `dynamic initializer for 'CHvsiUserHive::sHiveLock''
+0x180003e50 initialize_legacy_wide_specifiers
+0x180003e74 __local_stdio_printf_options
+0x180003e84 __local_stdio_scanf_options
+0x180003ea0 initialize_msvcrt_compatibility
+0x180003ed0 dllmain_crt_dispatch
+0x180003f28 dllmain_crt_process_attach
+0x180004040 dllmain_crt_process_detach
+0x1800040c8 dllmain_dispatch
+0x180004200 _DllMainCRTStartup
+0x180004250 __security_check_cookie
+0x180004274 ??_V@YAXPEAX_K@Z
+0x180004280 ??_M@YAXPEAX_K1P6AX0@Z@Z
+0x1800042f0 ?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z
+0x180004358 __scrt_acquire_startup_lock
+0x180004398 __scrt_dllmain_after_initialize_c
+0x1800043d4 __scrt_dllmain_before_initialize_c
+0x1800043f0 __scrt_dllmain_crt_thread_attach
+0x180004420 __scrt_dllmain_crt_thread_detach
+0x18000443c __scrt_dllmain_exception_filter
+0x1800044a4 __scrt_dllmain_uninitialize_c
+0x1800044dc __scrt_dllmain_uninitialize_critical
+0x1800044f8 __scrt_initialize_crt
+0x180004538 __scrt_initialize_onexit_tables
+0x1800045cc __scrt_is_nonwritable_in_current_image
+0x18000466c __scrt_release_startup_lock
+0x180004698 __scrt_uninitialize_crt
+0x1800046c8 _onexit
+0x180004708 atexit
+0x180004728 ??3@YAXPEAX_K@Z
+0x180004740 ??_Gtype_info@@UEAAPEAXI@Z
+0x180004770 __scrt_initialize_thread_safe_statics
+0x180004850 __scrt_uninitialize_thread_safe_statics
+0x180004880 _Init_thread_abort
+0x1800048b8 _Init_thread_footer
+0x180004920 _Init_thread_header
+0x180004988 _Init_thread_notify
+0x1800049d0 _Init_thread_wait_v2
+0x180004a34 ?__scrt_initialize_type_info@@YAXXZ
+0x180004a48 ?__scrt_uninitialize_type_info@@YAXXZ
+0x180004a5c ??2@YAPEAX_K@Z
+0x180004aa0 __security_init_cookie
+0x180004b58 __scrt_initialize_default_local_stdio_options
+0x180004b7c __scrt_get_dyn_tls_init_callback
+0x180004b8c __crt_debugger_hook
+0x180004b9c __scrt_fastfail
+0x180004d04 _RTC_Initialize
+0x180004d48 _RTC_Terminate
+0x180004d98 __raise_securityfailure
+0x180004de0 __report_gsfailure
+0x180004eb8 capture_previous_context
+0x180004f44 __isa_available_init
+0x1800050f8 _get_startup_argv_mode
+0x180005104 __scrt_is_ucrt_dll_in_use
+0x180005118 ??3@YAXPEAX@Z
+0x180005130 _guard_check_icall_nop
+0x180005146 _initterm_0
+0x180005152 _initterm_e_0
+0x18000515e __CxxFrameHandler4_0
+0x18000516a __std_terminate_0
+0x180005176 ___lc_codepage_func
+0x180005182 _o____lc_locale_name_func_0
+0x18000518e _o____mb_cur_max_func_0
+0x18000519a _o___pctype_func_0
+0x1800051a6 _o___std_exception_copy_0
+0x1800051b2 _o___std_exception_destroy_0
+0x1800051be __std_type_info_destroy_list
+0x1800051ca __std_type_info_name
+0x1800051d6 _o___stdio_common_vswprintf_0
+0x1800051e2 _o__callnewh_0
+0x1800051ee _calloc_base
+0x1800051fa _o__cexit_0
+0x180005206 _o__configure_narrow_argv_0
+0x180005212 _crt_atexit
+0x18000521e _o__errno_0
+0x18000522a _execute_onexit_table
+0x180005236 _initialize_narrow_environment
+0x180005242 _initialize_onexit_table
+0x18000524e _invalid_parameter_noinfo
+0x180005260 _purecall
+0x18000526c _o__register_onexit_function_0
+0x180005278 _o__seh_filter_dll_0
+0x180005284 _wcsdup
+0x180005290 abort
+0x18000529c free
+0x1800052a8 _o_malloc_0
+0x1800052b4 memcpy_s
+0x1800052c0 _o_setlocale_0
+0x1800052cc _o_terminate_0
+0x1800052d8 __C_specific_handler_0
+0x1800052e4 __current_exception_0
+0x1800052f0 __current_exception_context_0
+0x1800052fc memset_0
+0x180005308 _CxxThrowException_0
+0x180005314 _vsnwprintf
+0x18000537c _vscwprintf
+0x1800053c3 __tailMerge_rpcrt4_dll
+0x180005442 __imp_load_RpcBindingFree
+0x18000544e __tailMerge_ext_ms_win_core_iuri_l1_1_0_dll
+0x1800054cd __imp_load_CreateUri
+0x1800054e0 ??_U@YAPEAX_K@Z
+0x1800054ec ??_U@YAPEAX_KAEBUnothrow_t@std@@@Z
+0x1800054f8 ??2@YAPEAX_KAEBUnothrow_t@std@@@Z
+0x18000551a __CxxFrameHandler3_0
+0x180005526 __imp_load_RpcStringBindingComposeW
+0x180005538 __imp_load_I_RpcMapWin32Status
+0x18000554a __imp_load_RpcBindingFromStringBindingW
+0x18000555c __imp_load_RpcExceptionFilter
+0x18000556e __imp_load_RpcStringFreeW
+0x180005580 __imp_load_NdrClientCall3
+0x180005594 __scrt_stub_for_acrt_uninitialize_critical
+0x1800055a0 __scrt_stub_for_is_c_termination_complete
+0x1800055ac ??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1800055b8 ??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180005600 ??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180005638 ??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z
+0x1800056bc ??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z
+0x180005788 ??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z
+0x1800057e0 ??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z
+0x180005844 ??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z
+0x1800058a4 ??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180005b38 ??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180005df8 ??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180005f20 ??$TraceFailureFromSettingsProvider@VHvsiSettingsTraceLoggingProvider@@@@YAXAEBUFailureInfo@wil@@@Z
+0x180006124 ??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z
+0x1800061ac ??$verify_hresult@J@wil@@YAJJ@Z
+0x1800061b8 ??0ResultException@wil@@QEAA@AEBUFailureInfo@1@@Z
+0x18000620c ??0ResultException@wil@@QEAA@AEBV01@@Z
+0x180006320 ??0exception@std@@QEAA@AEBV01@@Z
+0x18000635c ??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ
+0x1800063d8 ??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ
+0x18000645c ??1ResultException@wil@@UEAA@XZ
+0x1800064e4 ??1SemaphoreValue@details_abi@wil@@QEAA@XZ
+0x18000654c ??1StoredFailureInfo@wil@@QEAA@XZ
+0x1800065bc ??1ThreadLocalData@details_abi@wil@@QEAA@XZ
+0x180006680 ??_GResultException@wil@@UEAAPEAXI@Z
+0x1800066c0 ??_Glength_error@std@@UEAAPEAXI@Z
+0x18000670c ?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x180006b00 ?CreateFromPointer@SemaphoreValue@details_abi@wil@@QEAAJPEBGPEAX@Z
+0x180006cd0 ?DebugBreak@details@wil@@YAXXZ
+0x180006ce4 ?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180006d10 ?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z
+0x180006d90 ?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z
+0x180006dc0 ?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z
+0x180006f40 ?GetCurrentModuleName@details@wil@@YAPEBDXZ
+0x180006f84 ?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z
+0x18000724c ?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z
+0x1800072b8 ?GetLastErrorFailHr@details@wil@@YAJXZ
+0x180007314 ?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z
+0x1800073d0 ?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z
+0x180007514 ?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z
+0x18000760c ?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z
+0x1800076d8 ?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z
+0x180007860 ?HrToNtStatus@details@wil@@YAJJ@Z
+0x180007a30 ?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z
+0x180007d48 ?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ
+0x180007dd0 ?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z
+0x180007ef0 ?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z
+0x180007fb0 ?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z
+0x180007ffc ?RecordException@details@wil@@YAHJ@Z
+0x180008020 ?RecordFailFast@details@wil@@YAHJ@Z
+0x180008034 ?RecordLog@details@wil@@YAHJ@Z
+0x180008054 ?RecordReturn@details@wil@@YAHJ@Z
+0x180008074 ?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x180008210 ?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z
+0x180008310 ?Rethrow@details@wil@@YAXXZ
+0x180008324 ?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x180008344 ?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x180008370 ?RtlDllShutdownInProgress@details@wil@@YAEXZ
+0x1800083f0 ?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z
+0x180008470 ?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z
+0x180008684 ?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z
+0x180008bb4 ?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z
+0x180008cb8 ?StringCchCatW@@YAJPEAG_KPEBG@Z
+0x180008d60 ?StringCchPrintfW@@YAJPEAG_KPEBGZZ
+0x180008dd4 ?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z
+0x180008e00 ?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x180008e2c ?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z
+0x180009120 ?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x18000918c ?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x180009240 ?WilInternalTelAssertUM@details@wil@@YAXPEBDPEBX@Z
+0x1800092f8 ?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x180009324 ?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ
+0x18000932b nullsub_1
+0x180009334 ?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180009350 ?create@shared_buffer@details@wil@@QEAA_N_K@Z
+0x18000944c ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x1800094d0 ?what@ResultException@wil@@UEBAPEBDXZ
+0x1800095e0 ?what@exception@std@@UEBAPEBDXZ
+0x1800095fc DllMain
+0x180009780 MIDL_user_allocate
+0x1800097a0 MIDL_user_free
+0x1800097c0 WppControlCallback
+0x180009858 _tlgDefineProvider_annotation__Tlgg_hSettingsTraceLoggingProviderProv
+0x180009864 memcpy_s_0
+0x180009900 ??$RegisterSubProvider@VAppHvsiCachedPolicyChanged@@@IHvsiSubProvider@@KAJXZ
+0x180009a28 ??$RegisterSubProvider@VAppHvsiEdgeCachedPolicyChanged@@@IHvsiSubProvider@@KAJXZ
+0x180009b50 ??$RegisterSubProvider@VAppHvsiEdgePolicyChanged@@@IHvsiSubProvider@@KAJXZ
+0x180009c78 ??$RegisterSubProvider@VAppHvsiPolicyChanged@@@IHvsiSubProvider@@KAJXZ
+0x180009da0 ??$RegisterSubProvider@VAuditPolChanged@@@IHvsiSubProvider@@KAJXZ
+0x180009ec8 ??$RegisterSubProvider@VCCAProxyAppAssociation@@@IHvsiSubProvider@@KAJXZ
+0x180009fe8 ??$RegisterSubProvider@VHvsiCursorSettings@@@IHvsiSubProvider@@KAJXZ
+0x18000a108 ??$RegisterSubProvider@VHvsiDiskChk@@@IHvsiSubProvider@@KAJXZ
+0x18000a220 ??$RegisterSubProvider@VHvsiEdgeMachinePolicies@@@IHvsiSubProvider@@KAJXZ
+0x18000a338 ??$RegisterSubProvider@VHvsiIsolatedWindowSettings@@@IHvsiSubProvider@@KAJXZ
+0x18000a460 ??$RegisterSubProvider@VHvsiLocationConsent@@@IHvsiSubProvider@@KAJXZ
+0x18000a590 ??$RegisterSubProvider@VHvsiLocationData@@@IHvsiSubProvider@@KAJXZ
+0x18000a6b8 ??$RegisterSubProvider@VHvsiMicrophoneConsent@@@IHvsiSubProvider@@KAJXZ
+0x18000a7e8 ??$RegisterSubProvider@VHvsiNetworkSettings@@@IHvsiSubProvider@@KAJXZ
+0x18000a900 ??$RegisterSubProvider@VHvsiPersistenceValidation@@@IHvsiSubProvider@@KAJXZ
+0x18000aa18 ??$RegisterSubProvider@VHvsiPreLogonSettings@@@IHvsiSubProvider@@KAJXZ
+0x18000ab38 ??$RegisterSubProvider@VHvsiPreShutdownSettings@@@IHvsiSubProvider@@KAJXZ
+0x18000ac50 ??$RegisterSubProvider@VHvsiShellNamespaceRestrictor@@@IHvsiSubProvider@@KAJXZ
+0x18000ad68 ??$RegisterSubProvider@VHvsiShellUserSettings@@@IHvsiSubProvider@@KAJXZ
+0x18000ae80 ??$RegisterSubProvider@VHvsiUserPolicies@@@IHvsiSubProvider@@KAJXZ
+0x18000afa0 ??$RegisterSubProvider@VHvsiWebcamConsent@@@IHvsiSubProvider@@KAJXZ
+0x18000b0d0 ??$RegisterSubProvider@VHvsiWnfGeo@@@IHvsiSubProvider@@KAJXZ
+0x18000b1f8 ??$RegisterSubProvider@VHvsiWnfLocale@@@IHvsiSubProvider@@KAJXZ
+0x18000b320 ??$RegisterSubProvider@VHvsiWnfTimezone@@@IHvsiSubProvider@@KAJXZ
+0x18000b448 ??$RegisterSubProvider@VHvsiWnfUiLang@@@IHvsiSubProvider@@KAJXZ
+0x18000b570 ??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x18000b59c ??$ReportFailure_CaughtException@$00@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z
+0x18000b6e4 ??$ReportFailure_Hr@$0A@@details@wil@@YAXPEAXIPEBD110J@Z
+0x18000b740 ??$ReportFailure_HrMsg@$00@details@wil@@YAXPEAXIPEBD110J1PEAD@Z
+0x18000b7ac ??$ReportFailure_Msg@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z
+0x18000b84c ??$ReportFailure_NoReturn@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x18000bb10 ??$ReportFailure_NtStatusMsg@$00@details@wil@@YAJPEAXIPEBD110J1PEAD@Z
+0x18000bbac ??$_Allocate_for_capacity@$0A@@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@CAPEAGAEAV?$allocator@G@1@AEA_K@Z
+0x18000bc2c ??$_Construct@$00PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z
+0x18000bcf8 ??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@PEAX@1@@Z
+0x18000bd6c ??$_Erase_tree@V?$allocator@U?$_Tree_node@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@PEAX@std@@@std@@@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@std@@@std@@QEAAXAEAV?$allocator@U?$_Tree_node@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@PEAX@std@@@1@PEAU?$_Tree_node@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@PEAX@1@@Z
+0x18000bdc8 ??$_Find_hint@W4SubProviderAttribute@@@?$_Tree@V?$_Tmap_traits@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@$0A@@std@@@std@@IEBA?AU?$_Tree_find_hint_result@PEAU?$_Tree_node@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@PEAX@std@@@1@QEAU?$_Tree_node@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@PEAX@1@AEBW4SubProviderAttribute@@@Z
+0x18000c004 ??$_Find_lower_bound@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@?$_Tree@V?$_Tmap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@2@$0A@@std@@@std@@IEBA?AU?$_Tree_find_result@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@PEAX@std@@@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@@Z
+0x18000c0c0 ??$_Reallocate_grow_by@V<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@Z
+0x18000c21c ??$insert@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@$0A@@?$map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@2@@std@@QEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@std@@@std@@@std@@_N@1@$$QEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@1@@Z
+0x18000c3a0 ??$make_unique_string_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBG_K@Z
+0x18000c4cc ??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@U_String_constructor_concat_tag@1@AEBV01@QEBG_K23@Z
+0x18000c5ac ??0?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@QEAA@V?$initializer_list@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@1@@Z
+0x18000c6d0 ??0HvsiSettingsProvider@@QEAA@XZ
+0x18000c6ec ??0bad_alloc@std@@QEAA@AEBV01@@Z
+0x18000c730 ??0bad_array_new_length@std@@QEAA@AEBV01@@Z
+0x18000c774 ??0bad_array_new_length@std@@QEAA@XZ
+0x18000c79c ??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x18000c7c0 ??1?$_Alloc_construct_ptr@V?$allocator@U?$_Tree_node@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@PEAX@std@@@std@@@std@@QEAA@XZ
+0x18000c7e4 ??1?$_Tree@V?$_Tmap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@2@$0A@@std@@@std@@QEAA@XZ
+0x18000c854 ??1?$_Tree@V?$_Tmap_traits@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@$0A@@std@@@std@@QEAA@XZ
+0x18000c8ac ??1?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@XZ
+0x18000c91c ??1?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@QEAA@XZ
+0x18000c928 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x18000c94c ??1?$unique_ptr@VIHvsiSubProvider@@U?$default_delete@VIHvsiSubProvider@@@std@@@std@@QEAA@XZ
+0x18000c980 ??1HvsiSettingsProvider@@UEAA@XZ
+0x18000c994 ??1bad_cast@std@@UEAA@XZ
+0x18000c9b0 ??_EHvsiSettingsProvider@@UEAAPEAXI@Z
+0x18000ca40 ??_GHvsiShellNamespaceRestrictor@@UEAAPEAXI@Z
+0x18000ca80 ?AddRef@HvsiSettingsProvider@@UEAAKXZ
+0x18000caa0 ?sync@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAAHXZ
+0x18000cab0 ?ApplySubProviderSettings@@YAJPEBGPEAXKPEAE@Z
+0x18000cc38 ?CallNotificationCallback@IHvsiSubProvider@@KAJPEBG0PEAX@Z
+0x18000cd70 ?CreateInstance@?$HvsiSubProvider@VAuditPolChanged@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cda0 ?CreateInstance@?$HvsiSubProvider@VCCAProxyAppAssociation@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cdd0 ?CreateInstance@?$HvsiSubProvider@VHvsiCursorSettings@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000ce00 ?CreateInstance@?$HvsiSubProvider@VHvsiDiskChk@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000ce30 ?CreateInstance@?$HvsiSubProvider@VHvsiEdgeMachinePolicies@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000ce60 ?CreateInstance@?$HvsiSubProvider@VHvsiIsolatedWindowSettings@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000ce90 ?CreateInstance@?$HvsiSubProvider@VHvsiLocationConsent@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cec0 ?CreateInstance@?$HvsiSubProvider@VHvsiLocationData@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cef0 ?CreateInstance@?$HvsiSubProvider@VHvsiMicrophoneConsent@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cf20 ?CreateInstance@?$HvsiSubProvider@VHvsiNetworkSettings@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cf50 ?CreateInstance@?$HvsiSubProvider@VHvsiPersistenceValidation@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cf80 ?CreateInstance@?$HvsiSubProvider@VHvsiPreLogonSettings@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cfb0 ?CreateInstance@?$HvsiSubProvider@VHvsiPreShutdownSettings@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000cfe0 ?CreateInstance@?$HvsiSubProvider@VHvsiShellNamespaceRestrictor@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000d010 ?CreateInstance@?$HvsiSubProvider@VHvsiShellUserSettings@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000d040 ?CreateInstance@?$HvsiSubProvider@VHvsiUserPolicies@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000d070 ?CreateInstance@?$HvsiSubProvider@VHvsiWebcamConsent@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000d0a0 ?CreateInstance@?$HvsiSubProvider@VHvsiWnfGeo@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000d0d0 ?CreateInstance@?$HvsiSubProvider@VHvsiWnfLocale@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000d100 ?CreateInstance@?$HvsiSubProvider@VHvsiWnfTimezone@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000d130 ?CreateInstance@?$HvsiSubProvider@VHvsiWnfUiLang@@@@SAPEAVIHvsiSubProvider@@XZ
+0x18000d154 ?CreateInstance@IHvsiSubProvider@@SAPEAV1@PEBG@Z
+0x18000d200 ?CreateSettingsProvider@@YAJPEAPEAVIHvsiSettingsProvider@@@Z
+0x18000d270 ?GatherSubProviderSettings@@YAJPEBGPEAX_NPEAKPEAPEAE@Z
+0x18000d340 ?GetAttributesMap@CCAProxyAppAssociation@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ
+0x18000d3e0 ?GetAttributesMap@HvsiCursorSettings@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ
+0x18000d490 ?GetAttributesMap@HvsiLocationConsent@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ
+0x18000d540 ?GetAttributesMap@HvsiMicrophoneConsent@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ
+0x18000d5f0 ?GetAttributesMap@HvsiPreLogonSettings@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ
+0x18000d6a0 ?GetAttributesMap@HvsiUserPolicies@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ
+0x18000d750 ?GetAttributesMap@HvsiWebcamConsent@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ
+0x18000d800 ?GetSettings@HvsiSettingsProvider@@UEAAJPEAXPEAKPEAPEAE1@Z
+0x18000d810 ?GetSubProviderAttribute@@YAJPEBGW4SubProviderAttribute@@PEAPEAG@Z
+0x18000d958 ?GetSubproviderMap@IHvsiSubProvider@@KAAEAV?$map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@2@@std@@XZ
+0x18000d9f0 ?NtStatusToHr@details@wil@@YAJJ@Z
+0x18000da50 ?OnWnfNotification@?$HvsiSubProvider@VAppHvsiCachedPolicyChanged@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000dad0 ?OnWnfNotification@?$HvsiSubProvider@VAppHvsiEdgeCachedPolicyChanged@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000db50 ?OnWnfNotification@?$HvsiSubProvider@VAppHvsiEdgePolicyChanged@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000dbd0 ?OnWnfNotification@?$HvsiSubProvider@VAppHvsiPolicyChanged@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000dc50 ?OnWnfNotification@?$HvsiSubProvider@VAuditPolChanged@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000dd30 ?OnWnfNotification@?$HvsiSubProvider@VHvsiLocationConsent@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000ddb0 ?OnWnfNotification@?$HvsiSubProvider@VHvsiMicrophoneConsent@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000de30 ?OnWnfNotification@?$HvsiSubProvider@VHvsiWebcamConsent@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000deb0 ?OnWnfNotification@?$HvsiSubProvider@VHvsiWnfGeo@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000df30 ?OnWnfNotification@?$HvsiSubProvider@VHvsiWnfLocale@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000dfb0 ?OnWnfNotification@?$HvsiSubProvider@VHvsiWnfTimezone@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000e030 ?OnWnfNotification@?$HvsiSubProvider@VHvsiWnfUiLang@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18000e0ac ?PrintLoggingMessage@details@wil@@YAXPEAG_KPEBDPEAD@Z
+0x18000e150 ?QueryInterface@HvsiSettingsProvider@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x18000e1e0 ?RegisterChangeNotifications@@YAJPEBGP6AJ0PEAX@Z@Z
+0x18000e300 ?Release@HvsiSettingsProvider@@UEAAKXZ
+0x18000e32c ?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x18000e34c ?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ
+0x18000e384 ?Return_NtStatusMsg@in1diag3@details@wil@@YAJPEAXIPEBDJ1ZZ
+0x18000e3c0 ?StartChangeNotification@AppHvsiCachedPolicyChanged@@SAJXZ
+0x18000e4c0 ?StartChangeNotification@AppHvsiEdgeCachedPolicyChanged@@SAJXZ
+0x18000e5c0 ?StartChangeNotification@AppHvsiEdgePolicyChanged@@SAJXZ
+0x18000e6c0 ?StartChangeNotification@AppHvsiPolicyChanged@@SAJXZ
+0x18000e7c0 ?StartChangeNotification@AuditPolChanged@@SAJXZ
+0x18000e8c0 ?StartChangeNotification@HvsiLocationConsent@@SAJXZ
+0x18000e9c0 ?StartChangeNotification@HvsiMicrophoneConsent@@SAJXZ
+0x18000eac0 ?StartChangeNotification@HvsiWebcamConsent@@SAJXZ
+0x18000ebc0 ?StartChangeNotification@HvsiWnfGeo@@SAJXZ
+0x18000ecc0 ?StartChangeNotification@HvsiWnfLocale@@SAJXZ
+0x18000edc0 ?StartChangeNotification@HvsiWnfTimezone@@SAJXZ
+0x18000eec0 ?StartChangeNotification@HvsiWnfUiLang@@SAJXZ
+0x18000efc0 ?StopChangeNotification@AppHvsiCachedPolicyChanged@@SAJXZ
+0x18000f000 ?StopChangeNotification@AppHvsiEdgeCachedPolicyChanged@@SAJXZ
+0x18000f040 ?StopChangeNotification@AppHvsiEdgePolicyChanged@@SAJXZ
+0x18000f080 ?StopChangeNotification@AppHvsiPolicyChanged@@SAJXZ
+0x18000f0c0 ?StopChangeNotification@AuditPolChanged@@SAJXZ
+0x18000f100 ?StopChangeNotification@HvsiLocationConsent@@SAJXZ
+0x18000f140 ?StopChangeNotification@HvsiMicrophoneConsent@@SAJXZ
+0x18000f180 ?StopChangeNotification@HvsiWebcamConsent@@SAJXZ
+0x18000f1c0 ?StopChangeNotification@HvsiWnfGeo@@SAJXZ
+0x18000f200 ?StopChangeNotification@HvsiWnfLocale@@SAJXZ
+0x18000f240 ?StopChangeNotification@HvsiWnfTimezone@@SAJXZ
+0x18000f280 ?StopChangeNotification@HvsiWnfUiLang@@SAJXZ
+0x18000f2c0 ?UnregisterChangeNotifications@@YAJPEBG@Z
+0x18000f3b0 ?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x18000f3cc ?_Insert_node@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@std@@@std@@QEAAPEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@PEAX@2@U?$_Tree_id@PEAU?$_Tree_node@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@PEAX@std@@@2@QEAU32@@Z
+0x18000f5fc ?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18000f62c ?_Throw_NullAlloc@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x18000f65c ?__scrt_throw_std_bad_array_new_length@@YAXXZ
+0x18000f684 ?_Throw_tree_length_error@std@@YAXXZ
+0x18000f69c ?_Xlen_string@std@@YAXXZ
+0x18000f6b4 ?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@AEBV12@@Z
+0x18000f740 ?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG@Z
+0x18000f7d4 ?find@?$_Tree@V?$_Tmap_traits@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@2@$0A@@std@@@std@@QEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@std@@@std@@@2@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@@Z
+0x18000f87c ??$_Reallocate_for@V<lambda_05cef1f6fdf474c9f3ed207deba0f73b>@@PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_05cef1f6fdf474c9f3ed207deba0f73b>@@PEBG@Z
+0x18000f980 ?SetDVCCallbackInformation@@YAJPEBG_KK@Z
+0x18000fa30 ?VirtualChannelGetInstance@@YAJAEBU_GUID@@PEAKPEAPEAX@Z
+0x18000fb58 ??0bad_alloc@std@@QEAA@XZ
+0x18000fb80 ??0invalid_argument@std@@QEAA@AEBV01@@Z
+0x18000fbc4 ??0invalid_argument@std@@QEAA@PEBD@Z
+0x18000fc20 ??0length_error@std@@QEAA@AEBV01@@Z
+0x18000fc64 ??0length_error@std@@QEAA@PEBD@Z
+0x18000fcc0 ??0logic_error@std@@QEAA@AEBV01@@Z
+0x18000fd04 ??0out_of_range@std@@QEAA@AEBV01@@Z
+0x18000fd48 ??0out_of_range@std@@QEAA@PEBD@Z
+0x18000fda4 ??0runtime_error@std@@QEAA@AEBV01@@Z
+0x18000fde8 ??0runtime_error@std@@QEAA@PEBD@Z
+0x18000fe4c ?_Xbad_alloc@std@@YAXXZ
+0x18000fe74 ?_Xinvalid_argument@std@@YAXPEBD@Z
+0x18000fea0 ?_Xlength_error@std@@YAXPEBD@Z
+0x18000fecc ?_Xout_of_range@std@@YAXPEBD@Z
+0x18000fef8 ?_Xruntime_error@std@@YAXPEBD@Z
+0x18000ff20 ?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z
+0x18000ff50 ?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z
+0x18000ff80 ?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x180010000 ?<lambda_invoker_cdecl>@<lambda_b54bb136c288c02b7541b508b68619dc>@@CA@XZ
+0x180010080 ?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x180010120 ?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CA@PEAX@Z
+0x18001012c ??$ReportFailure_Win32@$00@details@wil@@YAJPEAXIPEBD110K@Z
+0x180010198 ??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z
+0x1800102b4 ??$_Destroy_range@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@YAXPEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@0@QEAV10@AEAV?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@0@@Z
+0x1800102ec ??$_Emplace_reallocate@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAPEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@QEAV21@$$QEAV21@@Z
+0x180010548 ??$_Reallocate_grow_by@V<lambda_3fdb14453883e86a37ebade6a7a0ebb0>@@G@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_3fdb14453883e86a37ebade6a7a0ebb0>@@G@Z
+0x180010680 ??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z
+0x180010810 ??$_tlgWriteActivityAutoStop@$0EAAAAAAAAAAA@$04@@YAXPEBU_tlgProvider_t@@PEBU_GUID@@@Z
+0x180010884 ??$getline@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@YAAEAV?$basic_istream@GU?$char_traits@G@std@@@0@$$QEAV10@AEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@0@G@Z
+0x180010a88 ??$use_facet@V?$ctype@G@std@@@std@@YAAEBV?$ctype@G@0@AEBVlocale@0@@Z
+0x180010bac ??0?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@PEBD_N@Z
+0x180010c70 ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@AEBV01@@Z
+0x180010d9c ??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z
+0x180010e64 ??0?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@H@Z
+0x180011220 ??0ThreadFailureCallbackHolder@details@wil@@QEAA@PEAUIFailureCallback@12@PEAUCallContextInfo@2@_N@Z
+0x18001128c ??0UsageIndexes@details_abi@wil@@QEAA@XZ
+0x18001134c ??0_Locinfo@std@@QEAA@PEBD@Z
+0x180011418 ??0_System_error@std@@IEAA@Verror_code@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@@Z
+0x1800115c0 ??0_System_error@std@@QEAA@AEBV01@@Z
+0x180011618 ??0bad_cast@std@@QEAA@AEBV01@@Z
+0x18001165c ??0bad_cast@std@@QEAA@XZ
+0x180011684 ??0failure@ios_base@std@@QEAA@AEBV012@@Z
+0x1800116e4 ??0failure@ios_base@std@@QEAA@PEBDAEBVerror_code@2@@Z
+0x180011784 ??0system_error@std@@QEAA@AEBV01@@Z
+0x1800117e4 ??1?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ
+0x180011858 ??1?$ActivityData@VHvsiSettingsTraceLoggingProvider@@U_TlgReflectorTag_Param0IsProviderType@@@?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAA@XZ
+0x1800118e0 ??1?$_Yarn@D@std@@QEAA@XZ
+0x180011910 ??1?$basic_ios@GU?$char_traits@G@std@@@std@@UEAA@XZ
+0x180011928 ??1?$basic_iostream@GU?$char_traits@G@std@@@std@@UEAA@XZ
+0x1800119a0 ??1?$basic_streambuf@GU?$char_traits@G@std@@@std@@UEAA@XZ
+0x180011a00 ??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ
+0x180011a6c ??1?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UEAA@XZ
+0x180011b98 ??1?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UEAA@XZ
+0x180011c84 ??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ
+0x180011cac ??1?$out_param_t@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@QEAA@XZ
+0x180011d20 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHKEY__@@P6AJPEAU1@@Z$1?RegCloseKey@@YAJ0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180011d44 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180011d68 ??1?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ
+0x180011e00 ??1ApplyCrossContainerActivationSettings@HvsiSettingsTraceLoggingProvider@@QEAA@XZ
+0x180011e2c ??1EnabledStateManager@details@wil@@QEAA@XZ
+0x180011f78 ??1FeatureStateData@details_abi@wil@@QEAA@XZ
+0x180012060 ??1FeatureStateManager@details@wil@@QEAA@XZ
+0x180012240 ??1RawUsageIndex@details_abi@wil@@QEAA@XZ
+0x180012284 ??1ThreadFailureCallbackHolder@details@wil@@QEAA@XZ
+0x1800122f8 ??1UsageIndexes@details_abi@wil@@QEAA@XZ
+0x1800123a8 ??1_Locinfo@std@@QEAA@XZ
+0x180012470 ??1_Sentry_base@?$basic_istream@GU?$char_traits@G@std@@@std@@QEAA@XZ
+0x1800124a4 ??1ios_base@std@@UEAA@XZ
+0x180012594 ??1locale@std@@QEAA@XZ
+0x1800125d4 ??1sentry@?$basic_istream@GU?$char_traits@G@std@@@std@@QEAA@XZ
+0x180012608 ??1sentry@?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAA@XZ
+0x180012660 ??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z
+0x1800126c8 ??_D?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXXZ
+0x180012700 ??_E?$basic_iostream@GU?$char_traits@G@std@@@std@@$4PPPPPPPM@A@EAAPEAXI@Z
+0x180012720 ??_E?$basic_istream@GU?$char_traits@G@std@@@std@@$4PPPPPPPM@A@EAAPEAXI@Z
+0x180012740 ??_E?$basic_ostream@GU?$char_traits@G@std@@@std@@$4PPPPPPPM@A@EAAPEAXI@Z
+0x180012760 ??_E?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$4PPPPPPPM@A@EAAPEAXI@Z
+0x180012780 ??_G?$__base@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAPEAXI@Z
+0x1800127c0 ??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z
+0x180012800 ??_E?$basic_ios@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x180012848 ??_G?$basic_iostream@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x180012900 ??_G?$basic_istream@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x18001296c ??_G?$basic_ostream@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x1800129e0 ??_E?$basic_streambuf@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x180012a70 ??_E?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UEAAPEAXI@Z
+0x180012aac ??_E?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UEAAPEAXI@Z
+0x180012b10 ??_E?$ctype@G@std@@MEAAPEAXI@Z
+0x180012b90 ??_GHvsiSettingsTraceLoggingProvider@@UEAAPEAXI@Z
+0x180012c00 ??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z
+0x180012c70 ??_G_Facet_base@std@@UEAAPEAXI@Z
+0x180012cb0 ??_E_Iostream_error_category2@std@@UEAAPEAXI@Z
+0x180012ce0 ??_G_System_error@std@@UEAAPEAXI@Z
+0x180012d30 ??_Gios_base@std@@UEAAPEAXI@Z
+0x180012d6c ?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x180013180 ?ApplySettings@CCAProxyAppAssociation@@UEAAJPEAXKPEAE@Z
+0x180013d7c ?CreateAssociationKeys@CCAProxyAppAssociation@@QEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x180013fa0 ?Destroy@?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@IEAAXXZ
+0x1800140b8 ?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ
+0x180014198 ?EnsureSubscribedToFeatureConfigurationChanges@details@wil@@YAIXZ
+0x18001426c ?EnsureTimerUnderLock@FeatureStateManager@details@wil@@AEAAXXZ
+0x18001431c ?EnsureWatchingCurrentThread@?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@IEAAXXZ
+0x1800143a0 ?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z
+0x18001467c ?IgnoreCurrentThread@?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ
+0x180014700 ?destroy@?$__func@V<lambda_3c5443da8944fb56a42636272907f714>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ
+0x18001470c ?IsFeatureConfigured@details@wil@@YA_NPEAUwil_FeatureState@@I_NW4wil_FeatureStore@@PEAH@Z
+0x1800147e8 ?LockExclusive@?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@AEAA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@XZ
+0x1800148a0 ?NotifyFailure@?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@UEAA_NAEBUFailureInfo@2@@Z
+0x180014c10 ?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z
+0x180014c50 ?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z
+0x180014c8c ?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z
+0x180014db0 ?OnStateChange@EnabledStateManager@details@wil@@QEAAXXZ
+0x180014e44 ?ProcessShutdown@EnabledStateManager@details@wil@@QEAAXXZ
+0x180014ef8 ?Provider@HvsiSettingsTraceLoggingProvider@@SAPEBU_tlgProvider_t@@XZ
+0x180014ff0 ?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z
+0x180015138 ?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z
+0x180015264 ?Record@UsageIndexes@details_abi@wil@@QEAAXXZ
+0x180015374 ?RecordCachedUsageUnderLock@EnabledStateManager@details@wil@@AEAAXAEBV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_RTL_SRWLOCK@@P6AXPEAU1@@Z$1?ReleaseSRWLockExclusive@@YAX0@ZU?$integral_constant@_K$00@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@3@@Z
+0x180015548 ?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z
+0x1800156a0 ?RecordSRUMFeatureUsage@details@wil@@YAXIII@Z
+0x1800156d4 ?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z
+0x18001570c ?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z
+0x180015744 ?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ
+0x1800157e8 ?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z
+0x180015960 ?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z
+0x180015d54 ?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z
+0x180016118 ?RegisterCapabilityAssociation@CCAProxyAppAssociation@@QEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V23@@Z
+0x180016464 ?RegisterProgId@CCAProxyAppAssociation@@QEAAJAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@0_N@Z
+0x1800169f0 ?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x180016c10 ?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z
+0x180016d74 ?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z
+0x180016edc ?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z
+0x180016f04 ?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z
+0x180017038 ?StartActivity@ApplyCrossContainerActivationSettings@HvsiSettingsTraceLoggingProvider@@QEAAXXZ
+0x180017154 ?Stop@?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXJ@Z
+0x1800172a0 ?StopActivity@ApplyCrossContainerActivationSettings@HvsiSettingsTraceLoggingProvider@@MEAAXXZ
+0x18001752c ?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z
+0x1800175d4 ?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x1800176e4 ?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z
+0x180017808 ?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x1800178a0 ?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z
+0x180017994 ?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z
+0x180017a08 ?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z
+0x180017ab0 ?WasAlreadyReportedToTelemetry@ApplyShellUserSettings@HvsiSettingsTraceLoggingProvider@@MEAA_NJ@Z
+0x180017ad0 ?WilApiImpl_GetFeatureEnabledState@details@wil@@YA?AW4FEATURE_ENABLED_STATE@@IW4FEATURE_CHANGE_TIME@@PEAH@Z
+0x180017b40 ?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z
+0x180017c80 ?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x180017cc0 ?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z
+0x180017d18 ?WilApi_RecordFeatureUsageReports@details@wil@@YAXPEAU__WIL_RTL_FEATURE_USAGE_DATA@@_K@Z
+0x180017d78 ?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z
+0x180017e84 ?_Change_array@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAXQEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@_K1@Z
+0x180017f50 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
+0x180017f68 ?_Getcat@?$ctype@G@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
+0x180018050 ?_Getctype@_Locinfo@std@@QEBA?AU_Ctypevec@@XZ
+0x180018150 ?_Incref@facet@locale@std@@UEAAXXZ
+0x18001815c ?_Ipfx@?$basic_istream@GU?$char_traits@G@std@@@std@@QEAA_N_N@Z
+0x1800181b4 ?_Osfx@?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAAXXZ
+0x18001820c ?_Throw_bad_cast@std@@YAXXZ
+0x180018234 ?_Xlength@?$vector@UValue@Keys@@V?$allocator@UValue@Keys@@@std@@@std@@CAXXZ
+0x180018250 ?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z
+0x180018274 ?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@@Z
+0x180018308 ?deallocate@?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@QEAAXQEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@_K@Z
+0x180018360 ?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z
+0x180018380 ?do_is@?$ctype@G@std@@MEBAPEBGPEBG0PEAF@Z
+0x1800183b0 ?do_is@?$ctype@G@std@@MEBA_NFG@Z
+0x180018410 ?do_narrow@?$ctype@G@std@@MEBADGD@Z
+0x180018460 ?do_narrow@?$ctype@G@std@@MEBAPEBGPEBG0DPEAD@Z
+0x1800184f0 ?do_scan_is@?$ctype@G@std@@MEBAPEBGFPEBG0@Z
+0x180018560 ?do_scan_not@?$ctype@G@std@@MEBAPEBGFPEBG0@Z
+0x1800185d0 ?do_tolower@?$ctype@G@std@@MEBAGG@Z
+0x1800185f0 ?do_tolower@?$ctype@G@std@@MEBAPEBGPEAGPEBG@Z
+0x180018640 ?do_toupper@?$ctype@G@std@@MEBAGG@Z
+0x180018660 ?do_toupper@?$ctype@G@std@@MEBAPEBGPEAGPEBG@Z
+0x1800186b0 ?do_widen@?$ctype@G@std@@MEBAGD@Z
+0x180018700 ?do_widen@?$ctype@G@std@@MEBAPEBDPEBD0PEAG@Z
+0x180018790 ?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z
+0x1800187c0 ?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z
+0x180018808 ?flush@?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAAAEAV12@XZ
+0x180018914 ?make_error_code@std@@YA?AVerror_code@1@W4io_errc@1@@Z
+0x180018930 ?message@_Iostream_error_category2@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z
+0x1800189c0 ?name@_Iostream_error_category2@std@@UEBAPEBDXZ
+0x1800189d0 ?overflow@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAAGG@Z
+0x1800189e0 ?overflow@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAAGG@Z
+0x180018c30 ?pbackfail@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAAGG@Z
+0x180018c94 ?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z
+0x180018d38 ?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z
+0x180018e28 ?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z
+0x180018ec0 ?seekpos@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAA?AV?$fpos@U_Mbstatet@@@2@V32@H@Z
+0x180018ee0 ?seekoff@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAA?AV?$fpos@U_Mbstatet@@@2@_JHH@Z
+0x180019090 ?seekpos@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAA?AV?$fpos@U_Mbstatet@@@2@V32@H@Z
+0x1800191d0 ?setbuf@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAAPEAV12@PEAG_J@Z
+0x1800191dc ?setstate@?$basic_ios@GU?$char_traits@G@std@@@std@@QEAAXH_N@Z
+0x180019274 ?snextc@?$basic_streambuf@GU?$char_traits@G@std@@@std@@QEAAGXZ
+0x180019320 ?uflow@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAAGXZ
+0x180019370 ?underflow@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAAGXZ
+0x1800193e8 ?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z
+0x1800195e0 ?xsgetn@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAA_JPEAG_J@Z
+0x1800196c0 ?xsputn@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAA_JPEBG_J@Z
+0x1800197a0 ?zInternalStart@?$ActivityBase@VHvsiSettingsTraceLoggingProvider@@$00$0EAAAAAAAAAAA@$04$0BAAAAAA@U_TlgReflectorTag_Param0IsProviderType@@@wil@@QEAAXXZ
+0x18001982c WPP_SF_
+0x180019858 wil_QueryFeatureState
+0x1800199d0 wil_StagingConfig_LogStagedFeatureUsage
+0x180019a74 wil_details_NtQueryWnfStateData
+0x180019b1c wil_details_NtUpdateWnfStateData
+0x180019bd8 ??1?$ComPtr@UICapabilityConsentManagerStatics@Management@CapabilityAccess@Internal@Windows@@@WRL@Microsoft@@QEAA@XZ
+0x180019c04 ??1ApplyContainerCursorSettings@HvsiSettingsTraceLoggingProvider@@QEAA@XZ
+0x180019c30 ??1RoInitializeWrapper@Wrappers@WRL@Microsoft@@QEAA@XZ
+0x180019c54 ?ApplyAccessibilityCursorSettings@HvsiCursorSettings@@AEAAJPEAVCursorScheme@@@Z
+0x180019fdc ?ApplyCurrentVersionCursorScheme@HvsiCursorSettings@@AEAAJKPEBG@Z
+0x18001a2a0 ?ApplyCursorSchemeInContainer@HvsiCursorSettings@@AEAAJPEAVCursorScheme@@@Z
+0x18001a5ec ?ApplyDefaultCursorScheme@HvsiCursorSettings@@AEAAJXZ
+0x18001a840 ?ApplySettings@HvsiCursorSettings@@UEAAJPEAXKPEAE@Z
+0x18001a9d0 ?ApplySpecifiedCursorScheme@HvsiCursorSettings@@AEAAJPEAUHKEY__@@PEBG@Z
+0x18001acf0 ?GatherSettings@HvsiCursorSettings@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001adf4 ?ReadAccessibilityCursorSettings@HvsiCursorSettings@@AEAAJAEAVCursorScheme@@@Z
+0x18001b2ec ?ReadCursorSchemeOnHost@HvsiCursorSettings@@AEAAJAEAVCursorScheme@@@Z
+0x18001b52c ?StartActivity@ApplyContainerCursorSettings@HvsiSettingsTraceLoggingProvider@@QEAAXXZ
+0x18001b650 ?StopActivity@ApplyContainerCursorSettings@HvsiSettingsTraceLoggingProvider@@MEAAXXZ
+0x18001b8e0 ?ApplySettings@HvsiMicrophoneConsent@@UEAAJPEAXKPEAE@Z
+0x18001b9d0 ?ApplySettings@HvsiWebcamConsent@@UEAAJPEAXKPEAE@Z
+0x18001bac0 ?GatherSettings@HvsiMicrophoneConsent@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001bbb0 ?GatherSettings@HvsiWebcamConsent@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001bca0 ?ApplySettings@HvsiDiskChk@@UEAAJPEAXKPEAE@Z
+0x18001bec4 ??$_Destroy_range@V?$allocator@V?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@@std@@@std@@YAXPEAV?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@0@QEAV10@AEAV?$allocator@V?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@@0@@Z
+0x18001bf04 ??$_Emplace_reallocate@V?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@@?$vector@V?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@V?$allocator@V?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@@2@@std@@AEAAPEAV?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@1@QEAV21@$$QEAV21@@Z
+0x18001c12c ??0CAtlException@ATL@@QEAA@J@Z
+0x18001c13c ??1?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@QEAA@XZ
+0x18001c15c ??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ
+0x18001c1c4 ??1?$vector@V?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@V?$allocator@V?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@@2@@std@@QEAA@XZ
+0x18001c264 ??1RegistryStore@@QEAA@XZ
+0x18001c280 ?ApplySettings@HvsiEdgeMachinePolicies@@UEAAJPEAXKPEAE@Z
+0x18001c538 ?AtlThrowImpl@ATL@@YAXJ@Z
+0x18001c560 ?GatherSettings@HvsiEdgeMachinePolicies@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001cbf0 ?Init@CComCriticalSection@ATL@@QEAAJXZ
+0x18001cc20 ?Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18001cc4c ?deallocate@?$allocator@E@std@@QEAAXQEAE_K@Z
+0x18001cc98 ?deallocate@?$allocator@V?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@@std@@QEAAXQEAV?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@2@_K@Z
+0x18001cce8 ??$_Emplace_reallocate@AEAPEAG@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAPEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@QEAV21@AEAPEAG@Z
+0x18001cf60 ?ApplySettings@HvsiIsolatedWindowSettings@@UEAAJPEAXKPEAE@Z
+0x18001d1b4 ?DecodeWindowSettingsMessage@HvsiIsolatedWindowSettings@@AEAAJPEBGAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAH222AEAI@Z
+0x18001d470 ?GatherSettings@HvsiIsolatedWindowSettings@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001d6a4 ?GetWindowSettingsMessage@HvsiIsolatedWindowSettings@@SAJAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x18001d75c ?OnNotification@HvsiIsolatedWindowSettings@@SAJPEBXK@Z
+0x18001d8f0 ?OnWnfNotification@?$HvsiSubProvider@VHvsiIsolatedWindowSettings@@@@KAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z
+0x18001d930 ?SetWindowSettingsMessage@HvsiIsolatedWindowSettings@@SAJPEBG@Z
+0x18001da20 ?StartChangeNotification@HvsiIsolatedWindowSettings@@SAJXZ
+0x18001db20 ?StopChangeNotification@HvsiIsolatedWindowSettings@@SAJXZ
+0x18001db58 ?SubscribeWnfNotification@?$HvsiSubProvider@VHvsiIsolatedWindowSettings@@@@KAJU_WNF_STATE_NAME@@@Z
+0x18001dc50 ?stoi@std@@YAHAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@PEA_KH@Z
+0x18001dcd8 WPP_SF_S
+0x18001dd40 WPP_SF_dS
+0x18001ddd4 ??1?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x18001de00 ?ApplySettings@HvsiWnfGeo@@UEAAJPEAXKPEAE@Z
+0x18001df80 ?ApplySettings@HvsiWnfLocale@@UEAAJPEAXKPEAE@Z
+0x18001e220 ?ApplySettings@HvsiWnfTimezone@@UEAAJPEAXKPEAE@Z
+0x18001e620 ?ApplySettings@HvsiWnfUiLang@@UEAAJPEAXKPEAE@Z
+0x18001e920 ?GatherSettings@HvsiWnfGeo@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001ea20 ?GatherSettings@HvsiWnfLocale@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001ebf0 ?GatherSettings@HvsiWnfTimezone@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001edd0 ?GatherSettings@HvsiWnfUiLang@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x18001ef68 ?StartActivity@ApplyWnfGeoSettings@HvsiSettingsTraceLoggingProvider@@QEAAXXZ
+0x18001f084 ?StartActivity@ApplyWnfLocaleSettings@HvsiSettingsTraceLoggingProvider@@QEAAXXZ
+0x18001f1a0 ?StartActivity@ApplyWnfTimezoneSettings@HvsiSettingsTraceLoggingProvider@@QEAAXXZ
+0x18001f2bc ?StartActivity@ApplyWnfUiLangSettings@HvsiSettingsTraceLoggingProvider@@QEAAXXZ
+0x18001f3e0 ?StopActivity@ApplyWnfGeoSettings@HvsiSettingsTraceLoggingProvider@@MEAAXXZ
+0x18001f670 ?StopActivity@ApplyWnfLocaleSettings@HvsiSettingsTraceLoggingProvider@@MEAAXXZ
+0x18001f900 ?StopActivity@ApplyWnfTimezoneSettings@HvsiSettingsTraceLoggingProvider@@MEAAXXZ
+0x18001fb90 ?StopActivity@ApplyWnfUiLangSettings@HvsiSettingsTraceLoggingProvider@@MEAAXXZ
+0x18001fe1c WPP_SF_SS
+0x18001fecc WPP_SF_SSD
+0x18001ff90 ??0?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@QEAA@XZ
+0x1800200c4 ??1?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAA@XZ
+0x180020110 wil::details::lambda_call<<lambda_fecebef8b3a7cf0c0735b7ba56a1326c> >::~lambda_call<<lambda_fecebef8b3a7cf0c0735b7ba56a1326c> >
+0x180020158 ??1HStringReference@Wrappers@WRL@Microsoft@@QEAA@XZ
+0x180020170 Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::Devices::Geolocation::GeovisitMonitor *,Windows::Devices::Geolocation::IGeovisitMonitor *>,Windows::Foundation::Internal::AggregateType<Windows::Devices::Geolocation::GeovisitStateChangedEventArgs *,Windows::Devices::Geolocation::IGeovisitStateChangedEventArgs *> >::*)(Windows::Devices::Geolocation::IGeovisitMonitor *,Windows::Devices::Geolocation::IGeovisitStateChangedEventArgs *)>::DelegateInvokeHelper<Windows::Foundation::ITypedEventHandler<Windows::Devices::Geolocation::GeovisitMonitor *,Windows::Devices::Geolocation::GeovisitStateChangedEventArgs *>,<lambda_e4182e43019271726d3e31ff5950124e>,-1,Windows::Devices::Geolocation::IGeovisitMonitor *,Windows::Devices::Geolocation::IGeovisitStateChangedEventArgs *>::`scalar deleting destructor'
+0x1800201a0 ??_E?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@UEAAPEAXI@Z
+0x180020200 ??_E?$RuntimeClass@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@WRL@Microsoft@@@WRL@Microsoft@@UEAAPEAXI@Z
+0x180020240 ??_GCHvsiDvcListenerCallback@@UEAAPEAXI@Z
+0x180020270 ??_EWeakReferenceImpl@Details@WRL@Microsoft@@UEAAPEAXI@Z
+0x1800202b0 ?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ
+0x180020310 ?AddRef@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@W7EAAKXZ
+0x180020320 ?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@WBA@EAAKXZ
+0x180020330 ?AddRef@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWTSListenerCallback@@@Details@WRL@Microsoft@@UEAAKXZ
+0x180020360 ?ApplySettings@HvsiLocationConsent@@UEAAJPEAXKPEAE@Z
+0x180020450 ?ApplySettings@HvsiLocationData@@UEAAJPEAXKPEAE@Z
+0x1800207b0 ?DisconnectObject@FtmBase@WRL@Microsoft@@UEAAJK@Z
+0x1800207d4 ?EnsureStackSnapshot@?$DelegateTraits@$0?0@WRL@Microsoft@@SAXJ@Z
+0x180020830 ?GatherSettings@HvsiLocationConsent@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x180020920 ?GatherSettings@HvsiLocationData@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x180020ac0 ?GetIids@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@UEAAJPEAKPEAPEAU_GUID@@@Z
+0x180020ad0 ?GetIids@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJPEAKPEAPEAU_GUID@@@Z
+0x180020b40 ?GetInitialLocation@HvsiLocationData@@CAJXZ
+0x180020f60 ?GetMarshalSizeMax@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAK@Z
+0x180020fc0 ?GetRuntimeClassName@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@UEAAJPEAPEAUHSTRING__@@@Z
+0x180020ff0 ?GetRuntimeClassName@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJPEAPEAUHSTRING__@@@Z
+0x180021020 ?GetTrustLevel@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@UEAAJPEAW4TrustLevel@@@Z
+0x180021030 ?GetTrustLevel@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJPEAW4TrustLevel@@@Z
+0x180021060 ?GetUnmarshalClass@FtmBase@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAXK1KPEAU4@@Z
+0x1800210c0 ?GetWeakReference@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJPEAPEAUIWeakReference@@@Z
+0x18002122c ?HandleLocationCallback@HvsiLocationData@@CAJPEAUIGeoposition@Geolocation@Devices@Windows@@@Z
+0x180021650 Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::IAsyncOperationCompletedHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::Devices::Geolocation::Geoposition *,Windows::Devices::Geolocation::IGeoposition *> >::*)(Windows::Foundation::IAsyncOperation<Windows::Devices::Geolocation::Geoposition *> *,enum ABI::Windows::Foundation::AsyncStatus)>::DelegateInvokeHelper<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Devices::Geolocation::Geoposition *>,<lambda_e88540072d29f33c4a6c39a7045c5442>,-1,Windows::Foundation::IAsyncOperation<Windows::Devices::Geolocation::Geoposition *> *,enum ABI::Windows::Foundation::AsyncStatus>::Invoke
+0x180021810 Microsoft::WRL::Details::DelegateArgTraits<long (__cdecl Windows::Foundation::ITypedEventHandler_impl<Windows::Foundation::Internal::AggregateType<Windows::Devices::Geolocation::GeovisitMonitor *,Windows::Devices::Geolocation::IGeovisitMonitor *>,Windows::Foundation::Internal::AggregateType<Windows::Devices::Geolocation::GeovisitStateChangedEventArgs *,Windows::Devices::Geolocation::IGeovisitStateChangedEventArgs *> >::*)(Windows::Devices::Geolocation::IGeovisitMonitor *,Windows::Devices::Geolocation::IGeovisitStateChangedEventArgs *)>::DelegateInvokeHelper<Windows::Foundation::ITypedEventHandler<Windows::Devices::Geolocation::GeovisitMonitor *,Windows::Devices::Geolocation::GeovisitStateChangedEventArgs *>,<lambda_e4182e43019271726d3e31ff5950124e>,-1,Windows::Devices::Geolocation::IGeovisitMonitor *,Windows::Devices::Geolocation::IGeovisitStateChangedEventArgs *>::Invoke
+0x18002183c ?LocationChangedCallback@HvsiLocationData@@CAJPEAUIGeovisitMonitor@Geolocation@Devices@Windows@@PEAUIGeovisitStateChangedEventArgs@345@@Z
+0x180021af0 ?MarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAXK2K@Z
+0x180021b50 ?QueryInterface@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x180021b60 ?QueryInterface@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@W7EAAJAEBU_GUID@@PEAPEAX@Z
+0x180021b70 ?QueryInterface@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z
+0x180021b80 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x180021ce0 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAJAEBU_GUID@@PEAPEAX@Z
+0x180021cf0 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@WBA@EAAJAEBU_GUID@@PEAPEAX@Z
+0x180021d00 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$IAsyncOperationCompletedHandler@PEAVGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x180021d80 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@U?$ITypedEventHandler@PEAVGeovisitMonitor@Geolocation@Devices@Windows@@PEAVGeovisitStateChangedEventArgs@234@@Foundation@Windows@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x180021e00 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWeakReference@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x180021e7c ?RaiseException@Details@WRL@Microsoft@@YAXJK@Z
+0x180021ea0 ?Release@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@UEAAKXZ
+0x180021eb0 ?Release@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@W7EAAKXZ
+0x180021ec0 ?Release@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@WBA@EAAKXZ
+0x180021ed0 ?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@UEAAKXZ
+0x180021f70 ?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@W7EAAKXZ
+0x180021f80 ?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$00@WRL@Microsoft@@$00$00$0A@U?$IReference@UBasicGeoposition@Geolocation@Devices@Windows@@@Foundation@Windows@@VFtmBase@23@@Details@WRL@Microsoft@@WBA@EAAKXZ
+0x180021f90 ?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWTSListenerCallback@@@Details@WRL@Microsoft@@UEAAKXZ
+0x180022000 ?ReleaseMarshalData@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@@Z
+0x180022030 ?Resolve@WeakReferenceImpl@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAUIInspectable@@@Z
+0x1800220a0 ?StartChangeNotification@HvsiLocationData@@SAJXZ
+0x1800223a0 ?StopChangeNotification@HvsiLocationData@@SAJXZ
+0x180022490 ?UnmarshalInterface@FtmBase@WRL@Microsoft@@UEAAJPEAUIStream@@AEBU_GUID@@PEAPEAX@Z
+0x1800224c0 ?get_Value@?$Nullable@UBasicGeoposition@Geolocation@Devices@Windows@@@@UEAAJPEAUBasicGeoposition@Geolocation@Devices@Windows@@@Z
+0x18002250c WPP_SF_d
+0x180022554 ??$ReportFailure_Win32@$01@details@wil@@YAJPEAXIPEBD110K@Z
+0x1800225c8 ??0?$vector@UKeys@@V?$allocator@UKeys@@@std@@@std@@QEAA@V?$initializer_list@UKeys@@@1@AEBV?$allocator@UKeys@@@1@@Z
+0x180022760 ??0?$vector@UValue@Keys@@V?$allocator@UValue@Keys@@@std@@@std@@QEAA@V?$initializer_list@UValue@Keys@@@1@AEBV?$allocator@UValue@Keys@@@1@@Z
+0x1800227f0 ??1?$_Tidy_guard@V?$vector@UKeys@@V?$allocator@UKeys@@@std@@@std@@@std@@QEAA@XZ
+0x180022810 ??1?$_Tidy_guard@V?$vector@UValue@Keys@@V?$allocator@UValue@Keys@@@std@@@std@@@std@@QEAA@XZ
+0x180022880 ??1?$_Uninitialized_backout_al@V?$allocator@UKeys@@@std@@@std@@QEAA@XZ
+0x1800228b8 wil::details::lambda_call<<lambda_631914a4ff3a256100517dcf12182385> >::~lambda_call<<lambda_631914a4ff3a256100517dcf12182385> >
+0x18002297c ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x1800229a0 ??1?$vector@UValue@Keys@@V?$allocator@UValue@Keys@@@std@@@std@@QEAA@XZ
+0x180022a10 ??1Keys@@QEAA@XZ
+0x180022a20 ?ApplySettings@HvsiShellNamespaceRestrictor@@UEAAJPEAXKPEAE@Z
+0x1800234e0 ?GatherSettings@HvsiShellNamespaceRestrictor@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x1800234f0 ?InitializeMessage@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBGPEAD@Z
+0x180023608 ?InitializeResMessage@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEAUHINSTANCE__@@HZZ
+0x18002371c SetKeys
+0x18002387c ?_Buy_nonzero@?$vector@UValue@Keys@@V?$allocator@UValue@Keys@@@std@@@std@@AEAAX_K@Z
+0x180023914 ?_EnsureCapacity@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJ_K@Z
+0x180023a2c ?_Initialize@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@AEAAJPEBG_K@Z
+0x180023b3c ?_Log_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z
+0x180023b64 ?_Tidy@?$vector@UKeys@@V?$allocator@UKeys@@@std@@@std@@AEAAXXZ
+0x180023bfc ??1?$out_param_t@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_MIB_IPINTERFACE_TABLE@@P6AXPEAX@Z$1?FreeMibTable@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@QEAA@XZ
+0x180023c70 ?ApplySettings@HvsiNetworkSettings@@UEAAJPEAXKPEAE@Z
+0x180023dfc ??1?$TraceLoggingThreadActivity@$1?g_hSettingsTraceLoggingProvider@@3QEBU_tlgProvider_t@@EB$0EAAAAAAAAAAA@$04U_TlgReflectorTag_Param0IsHProvider@@@@QEAA@XZ
+0x180023e50 ?ApplySettings@HvsiPersistenceValidation@@UEAAJPEAXKPEAE@Z
+0x180024120 ?CheckForTempFolders@HvsiPersistenceValidation@@AEAAJAEA_N@Z
+0x1800242cc ?VerifyUserSID@HvsiPersistenceValidation@@AEAAJPEAXAEA_N@Z
+0x180024498 ??$AdaptFixedSizeToAllocatedResult@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@$0BAA@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@V?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@@Z
+0x1800246e4 ??$ReportFailure_Win32Msg@$01@details@wil@@YAJPEAXIPEBD110K1PEAD@Z
+0x1800247b4 ??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z
+0x180024840 ??R?$__func@V<lambda_3c5443da8944fb56a42636272907f714>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z
+0x1800248b0 ??R?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEBAJPEAG_KPEA_K@Z
+0x180024900 ??_G?$__func@V<lambda_3c5443da8944fb56a42636272907f714>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAPEAXI@Z
+0x180024940 ?ApplySettings@HvsiPreLogonSettings@@UEAAJPEAXKPEAE@Z
+0x1800249e8 ?CleanupAutoRun@HvsiPreLogonSettings@@AEAAJXZ
+0x180024c68 ?CleanupInUserProfileFoler@HvsiPreLogonSettings@@AEAAJPEBG@Z
+0x180024e04 ?CleanupInUserRegistry@HvsiPreLogonSettings@@AEAAJXZ
+0x180024fc0 ?Log_IfWin32ErrorMsg@in1diag3@details@wil@@YAKPEAXIPEBDK1ZZ
+0x180025004 ?RemoveDirectoryRecursiveNoThrow@wil@@YAJPEBGW4RemoveDirectoryOptions@1@PEAX@Z
+0x1800256e0 ?TryCreateFileCanRecurseIntoDirectory@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@1@PEBGPEAU_WIN32_FIND_DATAW@@KK@Z
+0x1800257f0 ?__clone@?$__func@V<lambda_3c5443da8944fb56a42636272907f714>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z
+0x180025810 ?ApplySettings@HvsiPreShutdownSettings@@UEAAJPEAXKPEAE@Z
+0x1800258c0 ?GatherSettings@HvsiPreShutdownSettings@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x180025940 ?ApplySettings@HvsiShellUserSettings@@UEAAJPEAXKPEAE@Z
+0x180025ae0 ?GatherSettings@HvsiShellUserSettings@@UEAAJPEAX_NPEAKPEAPEAE@Z
+0x180025c3c ?StartActivity@ApplyShellUserSettings@HvsiSettingsTraceLoggingProvider@@QEAAXXZ
+0x180025d60 ?StopActivity@ApplyShellUserSettings@HvsiSettingsTraceLoggingProvider@@MEAAXXZ
+0x180025ff0 ?ApplySettings@HvsiUserPolicies@@UEAAJPEAXKPEAE@Z
+0x1800261a0 ?<lambda_invoker_cdecl>@<lambda_0374aa0a5d1201b2358c6bce99369c58>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x180026200 ?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CA@PEAX@Z
+0x180026260 ??$MakeAndInitialize@VHvsiDvcPlugin@@V1@$$V@Details@WRL@Microsoft@@YAJV?$ComPtrRef@V?$ComPtr@VHvsiDvcPlugin@@@WRL@Microsoft@@@012@@Z
+0x180026320 ??$ReportFailure_GetLastError@$01@details@wil@@YAKPEAXIPEBD110@Z
+0x180026400 ??1?$CComPtr@UIUri@@@ATL@@QEAA@XZ
+0x180026428 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAG@Z$1?SysFreeString@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x18002644c ??1?$unique_ptr@$$BY0A@GU?$default_delete@$$BY0A@G@wistd@@@wistd@@QEAA@XZ
+0x180026470 ??1CHvsiRdpRpcClient@@QEAA@XZ
+0x1800264a0 ??_ECHvsiDvcCallback@@UEAAPEAXI@Z
+0x1800264fc HvsiMgrUtilsPrivate::ConvertToPunycode
+0x18002668c ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_WdagARM64Support@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x180026800 ?Initialize@HvsiDvcPlugin@@UEAAJPEAUIWTSVirtualChannelManager@@@Z
+0x1800269d8 ?IsHVSITrusted@@YA_NPEBGPEAW4HVSI_UNTRUSTED_REASON@@@Z
+0x180026c6c ?IsHVSITrustedHost@@YA_NPEBGPEAW4HVSI_UNTRUSTED_REASON@@@Z
+0x180026e00 HvsiMgrUtilsPrivate::NetworkIsolationGetEnterpriseIdSyncCallback
+0x180026e40 ?OnClose@CHvsiDvcCallback@@UEAAJXZ
+0x180026e60 ?OnDataReceived@CHvsiDvcCallback@@UEAAJKPEAE@Z
+0x1800272b0 ?OnNewChannelConnection@CHvsiDvcListenerCallback@@UEAAJPEAUIWTSVirtualChannel@@PEAGPEAHPEAPEAUIWTSVirtualChannelCallback@@@Z
+0x180027420 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWTSListenerCallback@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x1800274a0 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWTSPlugin@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x180027520 ?QueryInterface@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWTSVirtualChannelCallback@@@Details@WRL@Microsoft@@UEAAJAEBU_GUID@@PEAPEAX@Z
+0x1800275a0 ?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z
+0x180027710 ?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWTSPlugin@@@Details@WRL@Microsoft@@UEAAKXZ
+0x180027780 ?Release@?$RuntimeClassImpl@U?$RuntimeClassFlags@$01@WRL@Microsoft@@$00$0A@$0A@UIWTSVirtualChannelCallback@@@Details@WRL@Microsoft@@UEAAKXZ
+0x1800277e8 ?ReportUsageToService@details@wil@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z
+0x180027934 ?ReportUsageToServiceDirect@details@wil@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_KE@Z
+0x180027b04 ?_Log_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180027b24 wil_details_FeatureReporting_RecordUsageInCache
+0x180027e0c ?HandlePostEncodedVectorBuffer@@YAJKPEAEAEAVCHvsiRdpRpcClient@@@Z
+0x180027ee0 ?<lambda_invoker_cdecl>@<lambda_02cd3f08fb01f043a1e444c90e659e79>@@CA@XZ
+0x180027f40 ?<lambda_invoker_cdecl>@<lambda_120d0c6b51dc644cb63ed5c7fc62f6c3>@@CA@XZ
+0x180027fa0 ?<lambda_invoker_cdecl>@<lambda_26ba034ff601ba33eca72057f0976eee>@@CA@XZ
+0x180027ffc ??$?0PEBG@HStringReference@Wrappers@WRL@Microsoft@@QEAA@AEBQEBGUDummy@Details@23@@Z
+0x18002807c ??$?RAEA_N@output_archive@tson@@QEAAAEAV01@AEA_N@Z
+0x18002812c ??$?RV?$nvp@AEAE@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAE@1@@Z
+0x1800281f0 ??$?RV?$nvp@AEAU_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@@tson@@@input_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAU_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@@1@@Z
+0x1800283e4 ??$?RV?$nvp@AEAU_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@@tson@@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAU_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@@1@@Z
+0x1800285b8 ??$?RV?$nvp@AEAV?$vector_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@output_archive@tson@@QEAAAEAV01@$$QEAV?$nvp@AEAV?$vector_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z
+0x180028700 ??$AdaptFixedSizeToAllocatedResult@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@$0IA@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@V?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@@Z
+0x180028948 IsPendingMigration<<lambda_8ae475174ef77ae8879de97baf49958a> >
+0x180028af8 ??$K32GetModuleFileNameExW@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@$0IA@@wil@@YAJPEAXPEAUHINSTANCE__@@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@@Z
+0x180028b5c LogAppDefaultMessage<<lambda_baf5d6d1cf956a8c951be3cc9f691ba9> >
+0x180028c4c SetProgIdAndHash<<lambda_8ae475174ef77ae8879de97baf49958a> >
+0x1800293ac SetProgIdAndHashUCC<<lambda_8ae475174ef77ae8879de97baf49958a> >
+0x180029800 SetUserChoice<<lambda_baf5d6d1cf956a8c951be3cc9f691ba9> >
+0x180029a10 SetUserChoiceAndHash<<lambda_8ae475174ef77ae8879de97baf49958a> >
+0x18002a248 ??$SetUserChoiceBeforeMigration@AEAPEBG@DefaultAssocTelemetry@@SAXAEAPEBG@Z
+0x18002a334 WriteRotationHashToSubKey<<lambda_8ae475174ef77ae8879de97baf49958a> >
+0x18002a62c _SetUserChoiceAndHashUCCOverlay<<lambda_8ae475174ef77ae8879de97baf49958a> >
+0x18002aae4 _SetUserChoiceAndHashUCLOverlay<<lambda_8ae475174ef77ae8879de97baf49958a> >
+0x18002ace4 ??$make_unique_string_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBG_K@Z
+0x18002ade4 ??$process@V?$nvp@AEAG@tson@@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAG@1@@Z
+0x18002ae7c ??$process@V?$nvp@AEAJ@tson@@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAJ@1@@Z
+0x18002af14 ??$process@V?$nvp@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@tson@@@input_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@1@@Z
+0x18002b040 ??$process@V?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@tson@@V?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@2@@output_archive@tson@@AEAAX$$QEAV?$nvp@AEAV?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@@1@$$QEAV?$nvp@AEAV?$vector_nothrow@Utest_flag@tip2@@@tip2@@@1@@Z
+0x18002b238 ??$start_and_watch_errors@V?$tip_test@V?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@@tip2@@@tip2@@YA?A_PXZ
+0x18002b308 ??$str_printf_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBGZZ
+0x18002b488 ??$tip_make_shared_nothrow@V?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@$$V@details@tip2@@YA?AV?$com_ptr_t@V?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@Uerr_returncode_policy@wil@@@wil@@XZ
+0x18002b594 ??0?$shared_data@$0A@$0A@$0A@@details@tip2@@QEAA@AEAUtest_data_interface@12@AEBUtest_info@2@@Z
+0x18002b658 ??0output_archive@tson@@QEAA@AEAVwrite_buffer@1@E@Z
+0x18002b774 wil::details::lambda_call<<lambda_4020e82ab1836580fb83188fd9f4769b> >::~lambda_call<<lambda_4020e82ab1836580fb83188fd9f4769b> >
+0x18002b7ec ??1?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@QEAA@XZ
+0x18002b888 ??1?$shared_data@$0A@$0A@$0A@@details@tip2@@QEAA@XZ
+0x18002b8f4 ??1?$test_data_control@V?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@@tip2@@QEAA@XZ
+0x18002b988 ??1?$vector_nothrow@Utest_flag@tip2@@@tip2@@QEAA@XZ
+0x18002ba20 ??1?$vector_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@tip2@@QEAA@XZ
+0x18002baac ??1?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAA@XZ
+0x18002bb3c ??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z
+0x18002bbc4 <lambda_380d7a8d76dac5769888ea79356a31bf>::operator()
+0x18002be00 ??R?$__func@V<lambda_21f43f16d02b49269b53009b18da9143>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z
+0x18002bed0 ??_E?$__func@V<lambda_21f43f16d02b49269b53009b18da9143>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAPEAXI@Z
+0x18002bf00 ??_EDefaultAssocLogging@@UEAAPEAXI@Z
+0x18002bf60 ?FeatureLoggingHook@details@wil@@YAXIPEBUFEATURE_LOGGED_TRAITS@@PEBUFEATURE_ERROR@@HPEBW4wil_ReportingKind@@PEBW4wil_VariantReportingKind@@E_K@Z
+0x18002c460 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_61772660@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002c548 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_62049188@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002c630 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotation@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002c718 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationRollbackV2ToV1@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002c800 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationUpdateHashes@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002c9b0 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationV1ToV2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002ca98 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultSkipVerifyBeforeMigration@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002cb80 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_26_11_NonSec@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002ccf4 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002cea4 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddUsedFeatureStates@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002d054 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPLimitErrorWatcherAccumulation@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002d204 ?GetCachedFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@XZ
+0x18002d2ec ?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_61772660@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z
+0x18002d450 ?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_62049188@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z
+0x18002d550 ?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotation@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z
+0x18002d650 ?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationRollbackV2ToV1@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z
+0x18002d750 ?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationV1ToV2@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z
+0x18002d868 ?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultSkipVerifyBeforeMigration@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z
+0x18002d980 ?GetCurrentFeatureEnabledState@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@AEAA?ATwil_details_FeatureStateCache@@PEAH@Z
+0x18002da80 `anonymous namespace'::GetEffectiveUserSid
+0x18002db1c ?GetSystemTimeFromRegKey@@YAJPEAUHKEY__@@PEBGPEAU_SYSTEMTIME@@@Z
+0x18002dcc4 ?GetTruncatedSystemTimeFromRegKey@@YAJPEAUHKEY__@@PEBGPEAU_SYSTEMTIME@@@Z
+0x18002de70 ?HasProtectedUserChoice@@YA_NXZ
+0x18002df5c ?Instance@DefaultAssocTelemetry@@KAPEAV1@XZ
+0x18002e03c ?Instance@FeatureLogging@details@wil@@KAPEAV123@XZ
+0x18002e130 ?Lock@CShellProtectedRegLock@@QEAAXXZ
+0x18002e368 ?LogAppDefaultInfo@@YAJPEBGZZ
+0x18002e45c ?LogAppDefaultInfoNoFail@@YAXPEBGZZ
+0x18002e570 wil::details::ThreadFailureCallbackFn<<lambda_380d7a8d76dac5769888ea79356a31bf> >::NotifyFailure
+0x18002e580 ?NotifyFailure@?$test_watcher@V?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@@tip2@@EEAA_NAEBUFailureInfo@wil@@@Z
+0x18002e5a0 ?Provider@DefaultAssocLogging@@SAPEBU_tlgProvider_t@@XZ
+0x18002e698 `anonymous namespace'::ReadMigrationMarkerFromUserKey
+0x18002e7f4 ?ReadMigrationStateFromUserKey@HashRotationV2@AppDefaults@@YAJPEAUHKEY__@@PEAW4MarkerState@12@PEAK@Z
+0x18002e908 ?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_61772660@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z
+0x18002e9a4 ?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationUpdateHashes@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z
+0x18002ea40 ?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationV1ToV2@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z
+0x18002eadc ?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultSkipVerifyBeforeMigration@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z
+0x18002eb78 ?SHRegSetString@@YAJPEAUHKEY__@@PEBG11@Z
+0x18002ec84 ?SHSetProtectedValue@@YAKPEAUHKEY__@@PEBG1KPEBXK@Z
+0x18002eda4 ?SetUserAssoc@@YAJW4UASET@@PEBG1W4ASSOC_MAKE_DEFAULT_FLAGS@@@Z
+0x18002ef68 ?UccSetTipResult_@DefaultAssocTelemetry@@QEAAXI_KPEBD0PEBG2I_N@Z
+0x18002f14c ?Unlock@CShellProtectedRegLock@@QEAAXXZ
+0x18002f28c ?_SetUserChoice@@YAJPEBG0PEAUHKEY__@@@Z
+0x18002f310 ?_SetUserChoiceAndHash@@YAJPEBG0W4ASSOC_MAKE_DEFAULT_FLAGS@@PEAUHKEY__@@0@Z
+0x18002f610 ?__clone@?$__func@V<lambda_21f43f16d02b49269b53009b18da9143>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z
+0x18002f62c ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_61772660@@@details@wil@@QEAA_NW4ReportingKind@3@@Z
+0x18002f690 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_61772660@@@details@wil@@QEAA_NXZ
+0x18002f6f4 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_62049188@@@details@wil@@QEAA_NW4ReportingKind@3@@Z
+0x18002f7bc ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotation@@@details@wil@@QEAA_NXZ
+0x18002f888 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationRollbackV2ToV1@@@details@wil@@QEAA_NXZ
+0x18002f954 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationUpdateHashes@@@details@wil@@QEAA_NW4ReportingKind@3@@Z
+0x18002f9b8 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationUpdateHashes@@@details@wil@@QEAA_NXZ
+0x18002fa1c ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationV1ToV2@@@details@wil@@QEAA_NW4ReportingKind@3@@Z
+0x18002fa80 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultHashRotationV1ToV2@@@details@wil@@QEAA_NXZ
+0x18002fae4 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultSkipVerifyBeforeMigration@@@details@wil@@QEAA_NW4ReportingKind@3@@Z
+0x18002fb48 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_AppDefaultSkipVerifyBeforeMigration@@@details@wil@@QEAA_NXZ
+0x18002fbac ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Standalone_Future@@@details@wil@@QEAA_NW4ReportingKind@3@@Z
+0x18002fc74 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPAddUsedFeatureStates@@@details@wil@@QEAA_NXZ
+0x18002fd40 ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_TIPLimitErrorWatcherAccumulation@@@details@wil@@QEAA_NXZ
+0x18002fe0c ?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_UxAccOptimization@@@details@wil@@QEAA_NW4ReportingKind@3@@Z
+0x18002fed4 ?complete_helper@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXW4TestQueryOptions@@@Z
+0x180030010 ?deserialize@?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@EEAAXAEAVinput_archive@tson@@@Z
+0x180030058 ?end_update@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXXZ
+0x180030230 ?evaluate@?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@EEAAXXZ
+0x180030344 ?evaluate_and_report@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAX_J@Z
+0x180030704 ?evaluate_flags@details@tip2@@YA_NAEBVtest_state@2@PEBUtest_requirement@2@11@Z
+0x18003085c ?finishNode@output_archive@tson@@QEAAXXZ
+0x180030ab4 ?loadValue@input_archive@tson@@QEAAXAEAUstring_tag@2@@Z
+0x180030be4 ?log_failure@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAXAEBUFailureInfo@wil@@@Z
+0x180030eb0 ?on_result@?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@EEAAXAEBUTipReportingInfo@@@Z
+0x180030f6c ?push_back@write_buffer@tson@@QEAA_NPEBX_K@Z
+0x180030fe0 ?reserve@?$vector_nothrow@VStoredFailureInfo@wil@@@tip2@@QEAA_N_K@Z
+0x180031160 ?reserve@write_buffer@tson@@AEAA_N_K@Z
+0x180031248 ?saveValue@output_archive@tson@@QEAAXUansistring_tag@2@@Z
+0x1800312e4 ?saveValue@output_archive@tson@@QEAAXUstring_tag@2@@Z
+0x180031380 ?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAUtest_flag@tip2@@@Z
+0x180031938 ?save_nothrow@tson@@YAXAEAVoutput_archive@1@AEAVStoredFailureInfo@wil@@@Z
+0x180031bfc ?search@input_archive@tson@@AEAA_NXZ
+0x180031d00 ?serialize@?$merged_data@U_tip_HashRotationSetTipTest@UserChoiceConsumerTipTests@@U12@@details@tip2@@EEAAXAEAVoutput_archive@tson@@W4serialize_options@23@@Z
+0x180031db4 ?serialize_data@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAAPEBDAEAVwrite_buffer@tson@@W4serialize_options@23@@Z
+0x18003203c ?start@?$shared_data@$0A@$0A@$0A@@details@tip2@@AEAA?AU_GUID@@XZ
+0x180032240 ?startNode@input_archive@tson@@QEAAXXZ
+0x1800322cc ?write_name@output_archive@tson@@AEAA_N_N@Z
+0x1800324ec ?write_string_bytes@output_archive@tson@@AEAAX_KPEAX0@Z
+0x180032638 CreatePerUserExtensionIdentifier
+0x1800327c4 CreatePerUserProtocolIdentifier
+0x180032898 McGenEventWrite_EventWriteTransfer
+0x180032900 TestClose
+0x180032974 UserAssocSet
+0x1800329b4 ??$ConsumerWriteResult@AEAPEBGAEAPEBGAEAJ@DefaultAssocTelemetry@@SAXAEAPEBG0AEAJ@Z
+0x180032a68 ??$str_build_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@1@PEAPEBG_K@Z
+0x180032c90 ?CoAllocString@@YAJPEBGPEAPEAG@Z
+0x180032d28 ?Compress@@YAJPEBG_KPEAPEAG@Z
+0x180032fa4 ?Compress@CSimple256Compressor@inverted@@AEAAXPEBIIPEAI@Z
+0x18003426c ?CompressRemainder@CSimple256Compressor@inverted@@AEAAXPEBII@Z
+0x180035084 ?ComputeHashFromString@@YAJAEBV?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@PEAPEAG@Z
+0x18003517c ?Concat@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAAJPEBG@Z
+0x18003528c ?GetMachineID@@YAJPEAPEAG@Z
+0x1800353bc ?GetMachineIDFromKey@@YAJPEAUHKEY__@@PEAPEAG@Z
+0x1800355a4 ?HashAssociation@@YAJPEBG00AEBU_SYSTEMTIME@@PEAPEAG@Z
+0x1800357a0 ?HashAssociationRotation@@YAJIPEBG000AEBU_SYSTEMTIME@@PEAPEAG@Z
+0x180035af8 ?RegSetVolatileString@@YAJPEAUHKEY__@@PEBG11@Z
+0x180035be8 ?StringCchCopyNExW@@YAJPEAG_KPEBG1PEAPEAGPEA_KK@Z
+0x180035d08 ?TrimStart@?$NativeString@V?$CoTaskMemPolicy@G@Internal@Windows@@@Internal@Windows@@QEAA_NPEBG@Z
+0x180035dd4 ?reserve@?$vector_nothrow@_K@inverted@@QEAAX_K@Z
+0x180035ecc ?BuildHashStrings@PatentHashBase@HashAlgorithms@@QEAAJPEBXIPEAUHASH_RESULT@2@1@Z
+0x180036090 ?CreateBase64String@PatentHashBase@HashAlgorithms@@IEAAJPEBXIPEAUHASH_RESULT@2@@Z
+0x1800361ec MD5Update_DUP
+0x1800362d4 MD5_Transform
+0x180036bc0 ?BuildPatentHash@PatentHash@HashAlgorithms@@EEAAJPEBXIPEBIPEAUHASH_BUFFER@2@@Z
+0x180036db0 ?CS64_Reversible@PatentHash@HashAlgorithms@@AEAA_NPEBII0PEAI@Z
+0x180036fb0 __delayLoadHelper2
+0x180036ff4 _Mbrtowc
+0x1800371a4 ??0_Init_locks@std@@QEAA@XZ
+0x180037200 ??1_Init_locks@std@@QEAA@XZ
+0x18003724c ??1_Lockit@std@@QEAA@XZ
+0x180037294 ??1_Locimp@locale@std@@MEAA@XZ
+0x180037354 ??4?$_Yarn@D@std@@QEAAAEAV01@PEBD@Z
+0x1800373e0 ??_G_Locimp@locale@std@@MEAAPEAXI@Z
+0x18003741c ?_Facet_Register@std@@YAXPEAV_Facet_base@1@@Z
+0x180037458 ?_Init@locale@std@@CAPEAV_Locimp@12@_N@Z
+0x1800374f0 ?_New_Locimp@_Locimp@locale@std@@CAPEAV123@_N@Z
+0x180037550 ?_Setgloballocale@locale@std@@CAXPEAX@Z
+0x1800375c0 tidy_global
+0x180037628 _Towlower
+0x1800376a4 _Getcvt
+0x180037744 _Wcrtomb
+0x180037810 _Towupper
+0x180037890 __crtLCMapStringW
+0x18003792c ?Log_Win32@in1diag3@details@wil@@YAKPEAXIPEBDK@Z
+0x180037960 ?ReadBool@HvsiRegistry@@SA_NPEBG_N@Z
+0x1800379f0 ??$_Insert_counted_range@PEAE@?$vector@EV?$allocator@E@std@@@std@@AEAAXV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@1@PEAE_K@Z
+0x180037c78 ??$_Move_unchecked@PEAEPEAE@std@@YAPEAEPEAE00@Z
+0x180037cb0 ?Create@HvsiValue@@SAPEAU1@PEAUHKEY__@@W4HvsiRegistryAction@@KPEBG2KPEBE@Z
+0x180037dd0 ?SerializeValueObject@@YAJAEBV?$unique_ptr@UHvsiValue@@U?$default_delete@UHvsiValue@@@std@@@std@@AEAV?$vector@EV?$allocator@E@std@@@2@@Z
+0x180037e58 ??$ReportFailure_Win32Msg@$00@details@wil@@YAJPEAXIPEBD110K1PEAD@Z
+0x180037ed8 ?GetFullRegKeyPath@RegistryStore@@AEAAXPEBGAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x180037f8c ?Return_Win32Msg@in1diag3@details@wil@@YAJPEAXIPEBDK1ZZ
+0x180037fc4 ?SetRegistryValue@RegistryStore@@QEAAJPEAUHvsiValue@@@Z
+0x180038368 ??$?0PEAG@HStringReference@Wrappers@WRL@Microsoft@@QEAA@AEBQEAGUDummy@Details@23@@Z
+0x1800383e8 ?ApplyConsentSettings@HvsiCamHelper@@QEAAJPEAXKPEAE@Z
+0x1800384ec ?GatherConsentSettings@HvsiCamHelper@@QEAAJPEAXPEAKPEAPEAE@Z
+0x1800386ec ?GetConsentValue@HvsiCamHelper@@QEAAJPEAXPEAW4CapabilityConsentValue@Management@CapabilityAccess@Internal@Windows@@@Z
+0x180038f7c ?SetConsentValue@HvsiCamHelper@@QEAAJPEAXPEAW4CapabilityConsentValue@Management@CapabilityAccess@Internal@Windows@@@Z
+0x1800394f0 ?Append@CComBSTR@ATL@@QEAAJPEBG@Z
+0x180039670 ?Initialize@CHvsiRdpRpcClient@@QEAAJPEBG_K@Z
+0x180039a18 ?RpcOpenBrowserOnHost@CHvsiRdpRpcClient@@QEAAJPEBGHHU_GUID@@@Z
+0x180039aa8 ?RpcOpenHostHvsiDownloadsFolder@CHvsiRdpRpcClient@@QEAAJXZ
+0x180039b14 ?RpcSendSafeArray@CHvsiRdpRpcClient@@QEAAJKPEAE@Z
+0x180039b88 WPP_SF_D
+0x180039bd0 ??$SHQueryToken@U_TOKEN_USER@@@@YAJPEAXW4_TOKEN_INFORMATION_CLASS@@HPEAPEAU_TOKEN_USER@@@Z
+0x180039d30 ?SHOpenEffectiveToken@@YAJKHPEAPEAX@Z
+0x180039df0 SHGetUserSid
+0x180039e80 ??1?$unique_ptr@EU?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@@wistd@@QEAA@XZ
+0x180039eac ?GetCurrentUserSid@@YAJPEAPEAX@Z
+0x180039f74 ?GetUserSid@@YAJPEAXPEAPEAX@Z
+0x18003a118 __GSHandlerCheck
+0x18003a13c __GSHandlerCheckCommon
+0x18003a1a0 __GSHandlerCheck_EH4
+0x18003a230 _alloca_probe
+0x18003a284 wcscmp_0
+0x18003a290 __C_specific_handler_noexcept_0
+0x18003a29c memcmp_0
+0x18003a2a8 memcpy_0
+0x18003a2b4 memmove_0
+0x18003a2e0 _guard_dispatch_icall
+0x18003a300 _guard_dispatch_icall_nop
+0x18003a320 _guard_xfg_dispatch_icall_nop
+0x18003a46d `operator new'::`1'::catch$0
+0x18003a48e `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x18003a4f3 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x18003a517 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x18003a580 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x18003a5f3 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x18003a64b `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x18003a6b4 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x18003a727 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x18003a79a `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::_Osfx'::`1'::catch$0
+0x18003a7be `IHvsiSubProvider::RegisterSubProvider<HvsiWnfUiLang>'::`1'::dtor$0
+0x18003a7d0 `IHvsiSubProvider::RegisterSubProvider<HvsiWnfUiLang>'::`1'::catch$5
+0x18003a80f `std::map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,IHvsiSubProvider::Instantiator,std::less<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,IHvsiSubProvider::Instantiator> > >::insert<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,IHvsiSubProvider::Instantiator>,0>'::`1'::dtor$2
+0x18003a821 `std::map<enum SubProviderAttribute,unsigned short const *,std::less<enum SubProviderAttribute>,std::allocator<std::pair<enum SubProviderAttribute const ,unsigned short const *> > >::map<enum SubProviderAttribute,unsigned short const *,std::less<enum SubProviderAttribute>,std::allocator<std::pair<enum SubProviderAttribute const ,unsigned short const *> > >'::`1'::dtor$0
+0x18003a833 `std::map<enum SubProviderAttribute,unsigned short const *,std::less<enum SubProviderAttribute>,std::allocator<std::pair<enum SubProviderAttribute const ,unsigned short const *> > >::map<enum SubProviderAttribute,unsigned short const *,std::less<enum SubProviderAttribute>,std::allocator<std::pair<enum SubProviderAttribute const ,unsigned short const *> > >'::`1'::dtor$3
+0x18003a845 ``dynamic initializer for 'c_urlAssociationPath'''::`1'::dtor$0
+0x18003a857 `GatherSubProviderSettings'::`1'::dtor$0
+0x18003a869 `IHvsiSubProvider::CallNotificationCallback'::`1'::catch$3
+0x18003a8a5 `CCAProxyAppAssociation::GetAttributesMap'::`1'::dtor$0
+0x18003a8b7 `HvsiCursorSettings::GetAttributesMap'::`1'::dtor$0
+0x18003a8c9 `HvsiLocationConsent::GetAttributesMap'::`1'::dtor$0
+0x18003a8db `HvsiMicrophoneConsent::GetAttributesMap'::`1'::dtor$0
+0x18003a8ed `HvsiPreLogonSettings::GetAttributesMap'::`1'::dtor$0
+0x18003a8ff `HvsiUserPolicies::GetAttributesMap'::`1'::dtor$0
+0x18003a911 `HvsiWebcamConsent::GetAttributesMap'::`1'::dtor$0
+0x18003a923 `GetSubProviderAttribute'::`1'::dtor$5
+0x18003a950 `IHvsiSubProvider::GetSubproviderMap'::`1'::dtor$0
+0x18003a962 `SetDVCCallbackInformation'::`1'::catch$0
+0x18003a99e `CHvsiDvcListenerCallback::OnNewChannelConnection'::`1'::dtor$0
+0x18003a9b0 `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$12
+0x18003a9ea `std::getline<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$0
+0x18003a9fc `std::getline<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$1
+0x18003aa0e `std::getline<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::catch$4
+0x18003aa71 `std::use_facet<std::ctype<unsigned short> >'::`1'::dtor$0
+0x18003aa83 `std::use_facet<std::ctype<unsigned short> >'::`1'::dtor$1
+0x18003aa95 `std::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$0
+0x18003aacf `std::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$1
+0x18003aae5 `std::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$8
+0x18003aaf7 `std::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$10
+0x18003ab09 `std::_Locinfo::_Locinfo'::`1'::dtor$0
+0x18003ab1b `std::_Locinfo::_Locinfo'::`1'::dtor$1
+0x18003ab31 `std::_Locinfo::_Locinfo'::`1'::dtor$2
+0x18003ab47 `std::_Locinfo::_Locinfo'::`1'::dtor$3
+0x18003ab5d `std::_Locinfo::_Locinfo'::`1'::dtor$4
+0x18003ab73 `std::_Locinfo::_Locinfo'::`1'::dtor$5
+0x18003ab89 `std::_Locinfo::_Locinfo'::`1'::dtor$6
+0x18003ab9f `std::_System_error::_System_error'::`1'::dtor$3
+0x18003abb1 `std::_System_error::_System_error'::`1'::dtor$4
+0x18003abc3 `std::ios_base::failure::failure'::`1'::dtor$1
+0x18003abd5 `CCAProxyAppAssociation::ApplySettings'::`1'::dtor$0
+0x18003abe7 `CCAProxyAppAssociation::ApplySettings'::`1'::dtor$5
+0x18003abf9 `CCAProxyAppAssociation::ApplySettings'::`1'::dtor$2
+0x18003ac0b `CCAProxyAppAssociation::ApplySettings'::`1'::dtor$3
+0x18003ac1d `CCAProxyAppAssociation::ApplySettings'::`1'::dtor$4
+0x18003ac2f `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$5
+0x18003ac41 `CCAProxyAppAssociation::ApplySettings'::`1'::catch$43
+0x18003ac80 `RegistryStore::SetRegistryValue'::`1'::dtor$0
+0x18003ac92 `RegistryStore::SetRegistryValue'::`1'::dtor$1
+0x18003aca4 `wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$1
+0x18003acb6 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x18003acc8 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x18003acda `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$1
+0x18003acec `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$3
+0x18003acfe `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$6
+0x18003ad10 `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$7
+0x18003ad22 `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$8
+0x18003ad34 `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$9
+0x18003ad46 `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$10
+0x18003ad58 `HvsiUserPolicies::ApplySettings'::`1'::dtor$1
+0x18003ad6a `CCAProxyAppAssociation::RegisterProgId'::`1'::dtor$12
+0x18003ad7c `std::ctype<unsigned short>::_Getcat'::`1'::dtor$0
+0x18003ada3 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::flush'::`1'::dtor$0
+0x18003adb5 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::flush'::`1'::dtor$1
+0x18003adc7 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::flush'::`1'::catch$4
+0x18003ae27 `HvsiCursorSettings::ApplyCurrentVersionCursorScheme'::`1'::dtor$0
+0x18003ae39 `HvsiCursorSettings::ApplyAccessibilityCursorSettings'::`1'::dtor$2
+0x18003ae4b `HvsiCamHelper::SetConsentValue'::`1'::dtor$2
+0x18003ae5d `HvsiCursorSettings::ApplyCurrentVersionCursorScheme'::`1'::dtor$2
+0x18003ae6f `HvsiCursorSettings::ApplySettings'::`1'::dtor$0
+0x18003ae81 `HvsiMicrophoneConsent::GatherSettings'::`1'::catch$0
+0x18003aebd `HvsiWebcamConsent::GatherSettings'::`1'::catch$0
+0x18003aef9 `std::vector<std::unique_ptr<HvsiValue,std::default_delete<HvsiValue> >,std::allocator<std::unique_ptr<HvsiValue,std::default_delete<HvsiValue> > > >::_Emplace_reallocate<std::unique_ptr<HvsiValue,std::default_delete<HvsiValue> > >'::`1'::catch$0
+0x18003af33 `HvsiEdgeMachinePolicies::ApplySettings'::`1'::dtor$0
+0x18003af45 `HvsiEdgeMachinePolicies::ApplySettings'::`1'::dtor$1
+0x18003af5b `HvsiEdgeMachinePolicies::ApplySettings'::`1'::catch$9
+0x18003af97 `HvsiEdgeMachinePolicies::GatherSettings'::`1'::dtor$0
+0x18003afa9 `HvsiEdgeMachinePolicies::GatherSettings'::`1'::dtor$2
+0x18003afbb `HvsiEdgeMachinePolicies::GatherSettings'::`1'::dtor$3
+0x18003afcd `HvsiEdgeMachinePolicies::GatherSettings'::`1'::catch$5
+0x18003b00c `ATL::CComCriticalSection::Init'::`1'::filt$0
+0x18003b032 `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<unsigned short * &>'::`1'::catch$11
+0x18003b072 `HvsiIsolatedWindowSettings::ApplySettings'::`1'::dtor$0
+0x18003b084 `HvsiIsolatedWindowSettings::ApplySettings'::`1'::catch$7
+0x18003b0c3 `HvsiIsolatedWindowSettings::DecodeWindowSettingsMessage'::`1'::dtor$0
+0x18003b0d5 `HvsiIsolatedWindowSettings::DecodeWindowSettingsMessage'::`1'::catch$3
+0x18003b114 `HvsiIsolatedWindowSettings::GatherSettings'::`1'::dtor$0
+0x18003b126 `HvsiIsolatedWindowSettings::GatherSettings'::`1'::catch$5
+0x18003b162 `HvsiIsolatedWindowSettings::GetWindowSettingsMessage'::`1'::dtor$0
+0x18003b174 `HvsiIsolatedWindowSettings::GetWindowSettingsMessage'::`1'::catch$5
+0x18003b1b0 `HvsiIsolatedWindowSettings::OnNotification'::`1'::catch$0
+0x18003b1ec `HvsiIsolatedWindowSettings::SetWindowSettingsMessage'::`1'::dtor$0
+0x18003b1fe `HvsiIsolatedWindowSettings::SetWindowSettingsMessage'::`1'::catch$5
+0x18003b23a `HvsiIsolatedWindowSettings::StartChangeNotification'::`1'::catch$0
+0x18003b276 `HvsiIsolatedWindowSettings::StopChangeNotification'::`1'::catch$0
+0x18003b2b2 `HvsiLocationData::ApplySettings'::`1'::dtor$0
+0x18003b2c4 `HvsiLocationData::StartChangeNotification'::`1'::dtor$1
+0x18003b2d6 `HvsiLocationData::ApplySettings'::`1'::catch$19
+0x18003b315 `HvsiLocationConsent::GatherSettings'::`1'::catch$0
+0x18003b351 `HvsiCamHelper::SetConsentValue'::`1'::dtor$1
+0x18003b363 `HvsiLocationData::GetInitialLocation'::`1'::dtor$2
+0x18003b375 `HvsiCamHelper::GetConsentValue'::`1'::dtor$3
+0x18003b387 `HvsiDvcPlugin::Initialize'::`1'::dtor$0
+0x18003b399 `HvsiLocationData::HandleLocationCallback'::`1'::dtor$1
+0x18003b3ab `HvsiLocationData::HandleLocationCallback'::`1'::dtor$2
+0x18003b3bd `HvsiLocationData::StartChangeNotification'::`1'::dtor$0
+0x18003b3cf `std::vector<Keys,std::allocator<Keys> >::vector<Keys,std::allocator<Keys> >'::`1'::dtor$0
+0x18003b3e1 `std::vector<Keys,std::allocator<Keys> >::vector<Keys,std::allocator<Keys> >'::`1'::dtor$1
+0x18003b3f3 ``dynamic initializer for 'gDpsDocumentsKeysUser'''::`1'::dtor$1
+0x18003b405 ``dynamic initializer for 'gDpsDocumentsKeysUser'''::`1'::dtor$3
+0x18003b417 ``dynamic initializer for 'gDpsDocumentsKeysUser'''::`1'::dtor$5
+0x18003b429 ``dynamic initializer for 'gDpsDocumentsKeysUser'''::`1'::dtor$8
+0x18003b45d ``dynamic initializer for 'gEdgeDownloadKeysUser'''::`1'::dtor$1
+0x18003b46f ``dynamic initializer for 'gEdgeDownloadKeysUser'''::`1'::dtor$3
+0x18003b481 ``dynamic initializer for 'gEdgeDownloadKeysUser'''::`1'::dtor$6
+0x18003b4b5 `HvsiShellNamespaceRestrictor::ApplySettings'::`1'::dtor$0
+0x18003b4c7 `HvsiShellNamespaceRestrictor::ApplySettings'::`1'::dtor$1
+0x18003b4d9 `HvsiShellNamespaceRestrictor::ApplySettings'::`1'::dtor$2
+0x18003b4eb `HvsiShellNamespaceRestrictor::ApplySettings'::`1'::dtor$3
+0x18003b4fd `HvsiShellNamespaceRestrictor::ApplySettings'::`1'::dtor$4
+0x18003b50f `HvsiShellNamespaceRestrictor::ApplySettings'::`1'::dtor$5
+0x18003b521 `HvsiShellNamespaceRestrictor::ApplySettings'::`1'::dtor$6
+0x18003b533 `HvsiShellNamespaceRestrictor::ApplySettings'::`1'::dtor$8
+0x18003b545 `HvsiPersistenceValidation::ApplySettings'::`1'::dtor$0
+0x18003b557 `HvsiPersistenceValidation::CheckForTempFolders'::`1'::catch$6
+0x18003b596 `HvsiCamHelper::GatherConsentSettings'::`1'::dtor$0
+0x18003b5a8 `HvsiPersistenceValidation::VerifyUserSID'::`1'::catch$9
+0x18003b5e4 `HvsiPreLogonSettings::CleanupAutoRun'::`1'::dtor$0
+0x18003b5f6 `HvsiPreLogonSettings::CleanupInUserRegistry'::`1'::dtor$0
+0x18003b608 `HvsiShellUserSettings::ApplySettings'::`1'::catch$3
+0x18003b647 `HvsiUserPolicies::ApplySettings'::`1'::dtor$0
+0x18003b659 `HvsiDvcPlugin::Initialize'::`1'::dtor$1
+0x18003b66b `IsHVSITrusted'::`1'::dtor$0
+0x18003b67d `IsHVSITrusted'::`1'::dtor$1
+0x18003b68f `CHvsiDvcCallback::OnDataReceived'::`1'::dtor$0
+0x18003b6a1 `CHvsiDvcCallback::OnDataReceived'::`1'::dtor$1
+0x18003b6b3 `std::locale::_Init'::`1'::dtor$0
+0x18003b6c5 `std::vector<unsigned char,std::allocator<unsigned char> >::_Insert_counted_range<unsigned char *>'::`1'::catch$0
+0x18003b6f2 `std::vector<unsigned char,std::allocator<unsigned char> >::_Insert_counted_range<unsigned char *>'::`1'::catch$3
+0x18003b71a `std::vector<unsigned char,std::allocator<unsigned char> >::_Insert_counted_range<unsigned char *>'::`1'::catch$2
+0x18003b770 `std::vector<unsigned char,std::allocator<unsigned char> >::_Insert_counted_range<unsigned char *>'::`1'::catch$4
+0x18003b7ad `SerializeValueObject'::`1'::catch$0
+0x18003b7e9 `HvsiCamHelper::GatherConsentSettings'::`1'::catch$3
+0x18003b825 `HvsiCamHelper::GetConsentValue'::`1'::dtor$0
+0x18003b837 `HvsiCamHelper::GetConsentValue'::`1'::dtor$7
+0x18003b849 `HvsiCamHelper::GetConsentValue'::`1'::dtor$8
+0x18003b85b `HvsiCamHelper::GetConsentValue'::`1'::catch$54
+0x18003b89a `HvsiCamHelper::SetConsentValue'::`1'::dtor$0
+0x18003b8ac `HvsiCamHelper::SetConsentValue'::`1'::dtor$6
+0x18003b8be `HvsiCamHelper::SetConsentValue'::`1'::dtor$7
+0x18003b8d0 `HvsiCamHelper::SetConsentValue'::`1'::catch$32
+0x18003b987 `GetCurrentUserSid'::`1'::dtor$0
+0x18003b999 `GetUserSid'::`1'::dtor$0
+0x18003b9ab `GetUserSid'::`1'::dtor$1
+0x18003b9c0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x18003b9f0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x18003ba10 `dynamic atexit destructor for 'c_associationsFile''
+0x18003ba30 `dynamic atexit destructor for 'c_associationsXMLHeader''
+0x18003ba50 `dynamic atexit destructor for 'c_associationsXMLfooter''
+0x18003ba70 `dynamic atexit destructor for 'c_capabilityRegistryPath''
+0x18003ba90 `dynamic atexit destructor for 'c_classRegistryPath''
+0x18003bab0 `dynamic atexit destructor for 'c_editVerb''
+0x18003bad0 `dynamic atexit destructor for 'c_editcommandRegistryPath''
+0x18003baf0 `dynamic atexit destructor for 'c_exeLocation''
+0x18003bb10 `dynamic atexit destructor for 'c_executionFlag''
+0x18003bb30 `dynamic atexit destructor for 'c_fileAssociationPath''
+0x18003bb50 `dynamic atexit destructor for 'c_fileAssociationString''
+0x18003bb70 `dynamic atexit destructor for 'c_mimeAssociationString''
+0x18003bb90 `dynamic atexit destructor for 'c_openVerb''
+0x18003bbb0 `dynamic atexit destructor for 'c_opencommandRegistryPath''
+0x18003bbd0 `dynamic atexit destructor for 'c_progIdBase''
+0x18003bbf0 `dynamic atexit destructor for 'c_proxyAppName''
+0x18003bc10 `dynamic atexit destructor for 'c_registeredApplicationsRegistryPath''
+0x18003bc30 `dynamic atexit destructor for 'c_resource''
+0x18003bc50 `dynamic atexit destructor for 'c_space''
+0x18003bc70 `dynamic atexit destructor for 'c_urlAssociationPath''
+0x18003bc90 `dynamic atexit destructor for 'c_urlAssociationString''
+0x18003bcb0 `dynamic atexit destructor for 'c_xmlAssociationPrefix''
+0x18003bcd0 `dynamic atexit destructor for 'c_xmlAssociationSubst1''
+0x18003bcf0 `dynamic atexit destructor for 'c_xmlAssociationSubst2''
+0x18003bd10 `dynamic atexit destructor for 'c_xmlAssociationSuffix''
+0x18003bd30 ??__FsAttributes@?1??GetAttributesMap@CCAProxyAppAssociation@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ@YAXXZ
+0x18003bd90 ??__FsAttributes@?1??GetAttributesMap@HvsiCursorSettings@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ@YAXXZ
+0x18003bdf0 ??__FsAttributes@?1??GetAttributesMap@HvsiLocationConsent@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ@YAXXZ
+0x18003be50 ??__FsAttributes@?1??GetAttributesMap@HvsiMicrophoneConsent@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ@YAXXZ
+0x18003beb0 ??__FsAttributes@?1??GetAttributesMap@HvsiPreLogonSettings@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ@YAXXZ
+0x18003bf10 ??__FsAttributes@?1??GetAttributesMap@HvsiUserPolicies@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ@YAXXZ
+0x18003bf70 ??__FsAttributes@?1??GetAttributesMap@HvsiWebcamConsent@@SAAEBV?$map@W4SubProviderAttribute@@PEBGU?$less@W4SubProviderAttribute@@@std@@V?$allocator@U?$pair@$$CBW4SubProviderAttribute@@PEBG@std@@@3@@std@@XZ@YAXXZ
+0x18003bfd0 ??__FsubProviderMap@?1??GetSubproviderMap@IHvsiSubProvider@@KAAEAV?$map@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@U?$less@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UInstantiator@IHvsiSubProvider@@@std@@@2@@std@@XZ@YAXXZ
+0x18003bff0 `dynamic atexit destructor for 'c_associationsFile''_0
+0x18003c010 `dynamic atexit destructor for 'c_associationsXMLHeader''_0
+0x18003c030 `dynamic atexit destructor for 'c_associationsXMLfooter''_0
+0x18003c050 `dynamic atexit destructor for 'c_capabilityRegistryPath''_0
+0x18003c070 `dynamic atexit destructor for 'c_classRegistryPath''_0
+0x18003c090 `dynamic atexit destructor for 'c_editVerb''_0
+0x18003c0b0 `dynamic atexit destructor for 'c_editcommandRegistryPath''_0
+0x18003c0d0 `dynamic atexit destructor for 'c_exeLocation''_0
+0x18003c0f0 `dynamic atexit destructor for 'c_executionFlag''_0
+0x18003c110 `dynamic atexit destructor for 'c_fileAssociationPath''_0
+0x18003c130 `dynamic atexit destructor for 'c_fileAssociationString''_0
+0x18003c150 `dynamic atexit destructor for 'c_mimeAssociationString''_0
+0x18003c170 `dynamic atexit destructor for 'c_openVerb''_0
+0x18003c190 `dynamic atexit destructor for 'c_opencommandRegistryPath''_0
+0x18003c1b0 `dynamic atexit destructor for 'c_progIdBase''_0
+0x18003c1d0 `dynamic atexit destructor for 'c_proxyAppName''_0
+0x18003c1f0 `dynamic atexit destructor for 'c_registeredApplicationsRegistryPath''_0
+0x18003c210 `dynamic atexit destructor for 'c_resource''_0
+0x18003c230 `dynamic atexit destructor for 'c_space''_0
+0x18003c250 `dynamic atexit destructor for 'c_urlAssociationPath''_0
+0x18003c270 `dynamic atexit destructor for 'c_urlAssociationString''_0
+0x18003c290 `dynamic atexit destructor for 'c_xmlAssociationPrefix''_0
+0x18003c2b0 `dynamic atexit destructor for 'c_xmlAssociationSubst1''_0
+0x18003c2d0 `dynamic atexit destructor for 'c_xmlAssociationSubst2''_0
+0x18003c2f0 `dynamic atexit destructor for 'c_xmlAssociationSuffix''_0
+0x18003c310 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x18003c360 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x18003c3c0 `dynamic atexit destructor for 'g_hvsiLock''
+0x18003c3e0 `dynamic atexit destructor for 'HvsiIsolatedWindowSettings::m_messageBuffer''
+0x18003c400 `dynamic atexit destructor for 'HvsiLocationData::s_GeovisitMonitor''
+0x18003c440 `dynamic atexit destructor for 'gDpsDocumentsKeysUser''
+0x18003c460 `dynamic atexit destructor for 'gEdgeDownloadKeysUser''
+0x18003c480 `dynamic atexit destructor for 'g_hvsiLock''_0
+0x18003c4a0 `dynamic atexit destructor for 'g_containerIdStr''
+0x18003c4c0 `dynamic atexit destructor for 'g_hvsiLock''_1
+0x18003c4e0 std::`dynamic atexit destructor for 'initlocks''
+0x18003c500 std::`dynamic atexit destructor for '_Fac_tidy_reg''_0
+0x18003c560 std::`dynamic atexit destructor for 'classic_locale''
+0x18003c5b0 `dynamic atexit destructor for 'init_atexit''_0
+0x18003c600 std::`dynamic atexit destructor for 'initlocks''_0
+0x18003c620 `dynamic atexit destructor for 'CHvsiUserHive::sHiveLock''
+0x18003d010 _guard_dispatch_icall$thunk$10345483385596137414

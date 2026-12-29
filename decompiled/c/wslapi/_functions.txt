@@ -1,0 +1,517 @@
+0x180001008 ??$Write@U?$_tlgWrapSz@D@@U1@U?$_tlgWrapperByVal@$03@@U2@U2@U?$_tlgWrapSz@G@@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@3AEBU?$_tlgWrapperByVal@$03@@44AEBU?$_tlgWrapSz@G@@3@Z
+0x18000116c _tlgWriteTransfer_EventWriteTransfer
+0x180001210 ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U?$_tlgWrapperByVal@$00@@U?$_tlgWrapperByRef@$0BA@@@U_tlgWrapperBinary@@U1@U3@U5@U1@U3@U5@U1@U3@U5@U1@U3@U5@U1@U3@U5@U1@U3@U5@U1@U3@U5@U1@U3@U5@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@4AEBU?$_tlgWrapperByVal@$00@@AEBU?$_tlgWrapperByRef@$0BA@@@AEBU_tlgWrapperBinary@@35735735735735735735735745@Z
+0x18000164c TraceLoggingRegisterEx_EventRegister_EventSetInformation
+0x180001710 _tlgEnableCallback
+0x180001790 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x1800017d0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180001810 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x180001870 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180001890 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x1800018b0 `dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''
+0x1800018d0 `dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''
+0x1800018f0 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem_SuppressPrivateApiUse''
+0x180001930 std::`dynamic initializer for 'initlocks''
+0x180001990 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_CppWinRT''
+0x1800019b0 initialize_legacy_wide_specifiers
+0x1800019d4 __local_stdio_printf_options
+0x1800019e4 __local_stdio_scanf_options
+0x180001a00 initialize_msvcrt_compatibility
+0x180001a30 dllmain_crt_dispatch
+0x180001a88 dllmain_crt_process_attach
+0x180001ba0 dllmain_crt_process_detach
+0x180001c28 dllmain_dispatch
+0x180001d60 _DllMainCRTStartup
+0x180001db0 __security_check_cookie
+0x180001dd4 __scrt_acquire_startup_lock
+0x180001e14 __scrt_dllmain_after_initialize_c
+0x180001e50 __scrt_dllmain_before_initialize_c
+0x180001e6c __scrt_dllmain_crt_thread_attach
+0x180001e9c __scrt_dllmain_crt_thread_detach
+0x180001eb8 __scrt_dllmain_exception_filter
+0x180001f20 __scrt_dllmain_uninitialize_c
+0x180001f58 __scrt_dllmain_uninitialize_critical
+0x180001f74 __scrt_initialize_crt
+0x180001fb4 __scrt_initialize_onexit_tables
+0x180002048 __scrt_is_nonwritable_in_current_image
+0x1800020e8 __scrt_release_startup_lock
+0x180002114 __scrt_uninitialize_crt
+0x180002144 _onexit
+0x180002184 atexit
+0x1800021a4 ??3@YAXPEAXAEBUnothrow_t@std@@@Z
+0x1800021b0 ??_Gtype_info@@UEAAPEAXI@Z
+0x1800021e0 __scrt_initialize_thread_safe_statics
+0x1800022c0 __scrt_uninitialize_thread_safe_statics
+0x1800022f0 _Init_thread_footer
+0x180002358 _Init_thread_header
+0x1800023c0 _Init_thread_notify
+0x180002408 _Init_thread_wait_v2
+0x18000246c ??2@YAPEAX_KAEBUnothrow_t@std@@@Z
+0x180002490 ??2@YAPEAX_K@Z
+0x1800024d4 ??3@YAXPEAX@Z
+0x1800024e0 __security_init_cookie
+0x180002598 ?__scrt_initialize_type_info@@YAXXZ
+0x1800025ac ?__scrt_uninitialize_type_info@@YAXXZ
+0x1800025c0 __scrt_initialize_default_local_stdio_options
+0x1800025e4 __scrt_get_dyn_tls_init_callback
+0x1800025f4 __crt_debugger_hook
+0x180002604 __scrt_fastfail
+0x18000276c _RTC_Initialize
+0x1800027b0 _RTC_Terminate
+0x1800027f8 __raise_securityfailure
+0x180002840 __report_gsfailure
+0x180002918 capture_previous_context
+0x1800029a4 __isa_available_init
+0x180002b58 _get_startup_argv_mode
+0x180002b64 __scrt_is_ucrt_dll_in_use
+0x180002b78 ?__scrt_throw_std_bad_alloc@@YAXXZ
+0x180002ba0 ?__scrt_throw_std_bad_array_new_length@@YAXXZ
+0x180002bd0 _guard_check_icall_nop
+0x180002be6 _initterm_0
+0x180002bf2 _initterm_e_0
+0x180002bfe __CxxFrameHandler4_0
+0x180002c0a __std_terminate_0
+0x180002c16 _o___std_exception_copy_0
+0x180002c22 _o___std_exception_destroy_0
+0x180002c2e __std_type_info_destroy_list
+0x180002c3a _o___stdio_common_vswprintf_0
+0x180002c46 _o__callnewh_0
+0x180002c52 _o__cexit_0
+0x180002c5e _o__configure_narrow_argv_0
+0x180002c6a _crt_atexit
+0x180002c76 _execute_onexit_table
+0x180002c82 _initialize_narrow_environment
+0x180002c8e _initialize_onexit_table
+0x180002c9a _invalid_parameter_noinfo
+0x180002ca6 _o__invalid_parameter_noinfo_noreturn_0
+0x180002cc0 _purecall
+0x180002ccc _o__register_onexit_function_0
+0x180002cd8 _o__seh_filter_dll_0
+0x180002ce4 abort
+0x180002cf0 free
+0x180002cfc _o_malloc_0
+0x180002d08 __C_specific_handler_0
+0x180002d14 __CxxFrameHandler3_0
+0x180002d20 memset_0
+0x180002d2c _CxxThrowException_0
+0x180002d38 _vsnwprintf
+0x180002da0 WINRT_IMPL_HeapFree
+0x180002dac FormatMessageW_0
+0x180002db8 WINRT_IMPL_HeapAlloc
+0x180002dc4 WINRT_IMPL_GetProcessHeap
+0x180002dd0 __scrt_stub_for_acrt_uninitialize_critical
+0x180002ddc __scrt_stub_for_is_c_termination_complete
+0x180002de5 SetErrorInfo_0
+0x180002df1 SysStringLen_0
+0x180002dfd WINRT_IMPL_SysFreeString
+0x180002e0c ??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180002e18 ??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180002e60 ??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180002e98 ??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z
+0x180002f10 ??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z
+0x180002fac ??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z
+0x180003004 ??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z
+0x180003068 ??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z
+0x1800030bc ??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003170 ??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003264 ??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003380 ??$WriteResultString@PEBD@details@wil@@YAPEAEPEAE0PEBDPEAPEBD@Z
+0x1800033f4 ??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z
+0x18000347c ??0ResultException@wil@@QEAA@AEBV01@@Z
+0x18000355c ??0scheduler_resource_allocation_error@Concurrency@@QEAA@PEBDJ@Z
+0x180003598 ??0last_error_context@wil@@QEAA@XZ
+0x1800035c4 ??1?$ProcessLocalStorage@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ
+0x1800035e4 ??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ
+0x180003614 ??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ
+0x180003690 ??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ
+0x180003714 ??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x180003734 ??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x180003754 ??1ResultException@wil@@UEAA@XZ
+0x180003794 ??1SemaphoreValue@details_abi@wil@@QEAA@XZ
+0x1800037bc ??1last_error_context@wil@@QEAA@XZ
+0x1800037e0 ??_GResultException@wil@@UEAAPEAXI@Z
+0x180003820 ??_Glength_error@std@@UEAAPEAXI@Z
+0x18000386c ?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x180003a2c ?Clear@ThreadLocalData@details_abi@wil@@QEAAXXZ
+0x180003ae0 ?CloseHandle@details@wil@@YAXPEAX@Z
+0x180003b18 ?CreateFromValueInternal@SemaphoreValue@details_abi@wil@@AEAAJPEBG_N_K@Z
+0x180003c30 ?DebugBreak@details@wil@@YAXXZ
+0x180003c44 ?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180003c70 ?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z
+0x180003cd0 ?FreeProcessHeap@details@wil@@YAXPEAX@Z
+0x180003d04 ?GetContextAndNotifyFailure@ThreadFailureCallbackHolder@details@wil@@SAXPEAUFailureInfo@3@PEAD_K@Z
+0x180003de0 ?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z
+0x180003e60 ?GetCurrentModuleName@details@wil@@YAPEBDXZ
+0x180003ea4 ?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z
+0x18000416c ?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z
+0x1800041d8 ?GetLastErrorFailHr@details@wil@@YAJXZ
+0x18000420c ?GetLocal@?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAPEAVThreadFailureCallbackHolder@details@3@_N@Z
+0x18000426c ?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z
+0x1800043b0 ?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z
+0x1800044a8 ?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z
+0x180004574 ?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z
+0x180004718 ?HrToNtStatus@details@wil@@YAJJ@Z
+0x1800048e8 ?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z
+0x180004bfc ?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ
+0x180004c80 ?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z
+0x180004dc8 ?MaybeGetExceptionString@details@wil@@YAXAEBVResultException@2@PEAG_K@Z
+0x180004df4 ?MaybeGetExceptionString@details@wil@@YAXAEBVexception@std@@PEAG_K@Z
+0x180004e40 ?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z
+0x180004f7c ?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z
+0x18000503c ?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z
+0x180005084 ?RecordException@details@wil@@YAHJ@Z
+0x1800050b0 ?RecordFailFast@details@wil@@YAHJ@Z
+0x1800050c4 ?RecordLog@details@wil@@YAHJ@Z
+0x1800050e4 ?RecordReturn@details@wil@@YAHJ@Z
+0x180005104 ?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x180005204 ?ReleaseMutex@details@wil@@YAXPEAX@Z
+0x180005240 ?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z
+0x18000533c ?ResultStringSize@details@wil@@YA_KPEBD@Z
+0x180005368 ?ResultStringSize@details@wil@@YA_KPEBG@Z
+0x1800053a0 ?Rethrow@details@wil@@YAXXZ
+0x1800053b4 ?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x1800053d4 ?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x180005400 ?RtlDllShutdownInProgress@details@wil@@YAEXZ
+0x180005444 ?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z
+0x18000559c ?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z
+0x18000580c ?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z
+0x1800058fc ?StringCchCatW@@YAJPEAG_KPEBG@Z
+0x180005968 ?StringCchPrintfW@@YAJPEAG_KPEBGZZ
+0x1800059d4 StringCopyWorkerW
+0x180005a30 StringVPrintfWorkerW
+0x180005a90 ?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z
+0x180005ac0 ?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x180005b18 ?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z
+0x180005d00 ?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x180005d6c ?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x180005e1c ?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x180005e48 ?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ
+0x180005e4f nullsub_1
+0x180005e58 ?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180005e74 ?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z
+0x180005ed4 ?assign@shared_buffer@details@wil@@AEAAXPEAJ_K@Z
+0x180005f18 ?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@PEA_N@Z
+0x180005f88 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x180005fdc ?reset@shared_buffer@details@wil@@QEAAXXZ
+0x180006040 ?what@ResultException@wil@@UEBAPEBDXZ
+0x1800061a0 ?what@exception@std@@UEBAPEBDXZ
+0x1800061bc ?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ
+0x1800061f4 ?wil_details_GetNtDllProcedureAddress@@YAP6A_JXZPEBD@Z
+0x180006220 memcpy_s
+0x1800062c0 ?<lambda_invoker_cdecl>@<lambda_5f1dd388c03885d19ee806198d2ac5ef>@@CAHPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z
+0x1800062e4 ??$GetClassObject@$00@Details@WRL@Microsoft@@YAJPEAVModuleBase@012@PEBGAEBU_GUID@@2PEAPEAX@Z
+0x1800063b0 ??$ReportFailure_CaughtException@$01@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z
+0x180006454 ??$ReportFailure_CaughtExceptionCommon@$01@details@wil@@YA?AUResultStatus@01@PEAXIPEBD110PEAG_KW4SupportedExceptions@1@@Z
+0x180006568 ??$emplace@V?$lambda_call_log@P6AXXZ@details@wil@@@?$optional@V?$lambda_call_log@P6AXXZ@details@wil@@@std@@QEAAAEAV?$lambda_call_log@P6AXXZ@details@wil@@$$QEAV234@@Z
+0x1800065cc ??1?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAA@XZ
+0x1800065f8 ??1?$StaticStorage@V?$DefaultModule@$00@Details@WRL@Microsoft@@$0A@H@Details@WRL@Microsoft@@QEAA@XZ
+0x180006628 ??1?$_Optional_destruct_base@V?$lambda_call_log@P6AXXZ@details@wil@@$0A@@std@@QEAA@XZ
+0x180006650 ??_G?$DefaultModule@$00@Details@WRL@Microsoft@@UEAAPEAXI@Z
+0x18000668c ?Create@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@SAAEAV?$DefaultModule@$00@Details@23@XZ
+0x1800066d0 ?DecrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ
+0x1800066e8 ?GetCacheEntry@Details@WRL@Microsoft@@YAJPEAVModuleBase@123@PEAIAEBU_GUID@@PEBUCreatorMap@123@PEAPEAUIUnknown@@@Z
+0x1800068c0 ?GetFirstEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ
+0x1800068d0 ?GetLastEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ
+0x1800068e0 ?GetLock@ModuleBase@Details@WRL@Microsoft@@UEBAPEAU_RTL_SRWLOCK@@XZ
+0x1800068f0 ?GetMidEntryPointer@ModuleBase@Details@WRL@Microsoft@@UEBAPEAPEBUCreatorMap@234@XZ
+0x180006900 ?GetObjectCount@ModuleBase@Details@WRL@Microsoft@@UEBAKXZ
+0x180006910 ?IncrementObjectCount@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAKXZ
+0x180006928 ?LockExclusive@SRWLock@Wrappers@WRL@Microsoft@@SA?AVSyncLockExclusive@Details@234@PEAU_RTL_SRWLOCK@@@Z
+0x180006960 ?UnregisterCOMObject@?$Module@$00V?$DefaultModule@$00@Details@WRL@Microsoft@@@WRL@Microsoft@@UEAAJPEBGPEAKI@Z
+0x180006988 ?TerminateMap@Details@WRL@Microsoft@@YA_NPEAVModuleBase@123@PEBG_N@Z
+0x180006ae0 ?reset@?$_Optional_destruct_base@V?$lambda_call_log@P6AXXZ@details@wil@@$0A@@std@@QEAAXXZ
+0x180006b0c ?reset@?$lambda_call_log@P6AXXZ@details@wil@@QEAAXXZ
+0x180006b40 DllCanUnloadNow
+0x180006b70 DllGetClassObject
+0x180006bc0 DllMain
+0x180006c74 CreateThreadFromLambda<<lambda_30c9907fbca49ad387fb0dd3a4426001> >
+0x180006d1c CreateThreadFromLambda<<lambda_a36406807b7b7f438664203591e8456f> >
+0x180006de0 LambdaWrapper<<lambda_30c9907fbca49ad387fb0dd3a4426001> >
+0x180006e40 LambdaWrapper<<lambda_a36406807b7b7f438664203591e8456f> >
+0x180006e94 ??1?$com_ptr_t@UIApplicationDataStatics@Storage@Windows@@Uerr_returncode_policy@wil@@@wil@@QEAA@XZ
+0x180006ebc ??1?$unique_any_t@V?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180006ec8 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180006ed4 ??1?$unique_call@P6AXXZ$1?CoUninitialize@@YAXXZ$00@wil@@QEAA@XZ
+0x180006ee0 wistd::unique_ptr<<lambda_30c9907fbca49ad387fb0dd3a4426001>,wistd::default_delete<<lambda_30c9907fbca49ad387fb0dd3a4426001> > >::~unique_ptr<<lambda_30c9907fbca49ad387fb0dd3a4426001>,wistd::default_delete<<lambda_30c9907fbca49ad387fb0dd3a4426001> > >
+0x180006f0c wistd::unique_ptr<<lambda_a36406807b7b7f438664203591e8456f>,wistd::default_delete<<lambda_a36406807b7b7f438664203591e8456f> > >::~unique_ptr<<lambda_a36406807b7b7f438664203591e8456f>,wistd::default_delete<<lambda_a36406807b7b7f438664203591e8456f> > >
+0x180006f38 ??1?$unique_ptr@VWslSession@@U?$default_delete@VWslSession@@@wistd@@@wistd@@QEAA@XZ
+0x180006f48 ??1?$unique_storage@U?$handle_invalid_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@QEAA@XZ
+0x180006f74 ??1?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x180006f98 ??1WslSession@@QEAA@XZ
+0x180006fc8 <lambda_30c9907fbca49ad387fb0dd3a4426001>::operator()
+0x180007078 <lambda_a36406807b7b7f438664203591e8456f>::operator()
+0x180007154 ?_FailFast_NullAlloc@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x180007178 ?_Log_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x1800071a8 ?reset@?$unique_call@P6AXXZ$1?CoUninitialize@@YAXXZ$00@wil@@QEAAXXZ
+0x1800071d0 ?reset@?$unique_ptr@VWslSession@@U?$default_delete@VWslSession@@@wistd@@@wistd@@QEAAXPEAVWslSession@@@Z
+0x180007210 WslConfigureDistribution
+0x1800072c0 WslGetDistributionConfiguration
+0x180007378 CreateThreadFromLambda<<lambda_4e29967ac626feff930376ab7442d83b> >
+0x180007420 CreateThreadFromLambda<<lambda_7bf3746375bd781d413dd6232729d7c6> >
+0x1800074c0 CreateThreadFromLambda<<lambda_9e18749395fb31002599b6510f759e9a> >
+0x180007560 LambdaWrapper<<lambda_4e29967ac626feff930376ab7442d83b> >
+0x1800075c0 LambdaWrapper<<lambda_7bf3746375bd781d413dd6232729d7c6> >
+0x180007660 LambdaWrapper<<lambda_9e18749395fb31002599b6510f759e9a> >
+0x1800076b4 ??$reset_array@U?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@@?$unique_any_array_ptr@PEADU?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@U?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@2@_K@wil@@AEAAXAEBU?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@1@@Z
+0x18000771c ??$size_address@K@?$unique_any_array_ptr@PEADU?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@U?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@2@_K@wil@@QEAA?AU?$size_address_ptr@K@01@XZ
+0x180007734 ??0?$unique_any_array_ptr@PEADU?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@U?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@2@_K@wil@@QEAA@XZ
+0x180007748 ??1?$size_address_ptr@K@?$unique_any_array_ptr@PEADU?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@U?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@2@_K@wil@@QEAA@XZ
+0x180007760 ??1?$unique_any_array_ptr@PEADU?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@U?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@2@_K@wil@@QEAA@XZ
+0x18000776c ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180007778 wistd::unique_ptr<<lambda_4e29967ac626feff930376ab7442d83b>,wistd::default_delete<<lambda_4e29967ac626feff930376ab7442d83b> > >::~unique_ptr<<lambda_4e29967ac626feff930376ab7442d83b>,wistd::default_delete<<lambda_4e29967ac626feff930376ab7442d83b> > >
+0x1800077a4 wistd::unique_ptr<<lambda_9e18749395fb31002599b6510f759e9a>,wistd::default_delete<<lambda_9e18749395fb31002599b6510f759e9a> > >::~unique_ptr<<lambda_9e18749395fb31002599b6510f759e9a>,wistd::default_delete<<lambda_9e18749395fb31002599b6510f759e9a> > >
+0x1800077d0 ??1?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x1800077f4 ??I?$unique_any_array_ptr@PEADU?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@U?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@2@_K@wil@@QEAAPEAPEAPEADXZ
+0x180007814 <lambda_4e29967ac626feff930376ab7442d83b>::operator()
+0x1800078ac <lambda_9e18749395fb31002599b6510f759e9a>::operator()
+0x180007940 ?IsDistributionRegistered@WslSession@@QEBAHXZ
+0x180007a24 ?RegisterDistribution@WslSession@@QEBAJPEBG@Z
+0x180007c00 ?reset@?$unique_any_array_ptr@PEADU?$function_deleter@P6AXPEAX@Z$1?CoTaskMemFree@@YAX0@Z@wil@@U?$unique_any_array_deleter@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEADP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEADPEAD$0A@$$T@details@wil@@@details@wil@@@wil@@@details@2@_K@wil@@QEAAXXZ
+0x180007c3c ?reset@?$unique_storage@U?$resource_policy@PEAGP6APEAXPEAX@Z$1?LocalFree@@YAPEAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z
+0x180007ca0 WslIsDistributionRegistered
+0x180007d30 WslRegisterDistribution
+0x180007dd0 WslUnregisterDistribution
+0x180007e58 CreateThreadFromLambda<<lambda_3f888ffeeb51c4c77808cd545df17201> >
+0x180007f08 CreateThreadFromLambda<<lambda_d4251f4926f6295bfcc87f753188dddd> >
+0x180007fc0 LambdaWrapper<<lambda_3f888ffeeb51c4c77808cd545df17201> >
+0x180008020 LambdaWrapper<<lambda_d4251f4926f6295bfcc87f753188dddd> >
+0x180008074 wistd::unique_ptr<<lambda_3f888ffeeb51c4c77808cd545df17201>,wistd::default_delete<<lambda_3f888ffeeb51c4c77808cd545df17201> > >::~unique_ptr<<lambda_3f888ffeeb51c4c77808cd545df17201>,wistd::default_delete<<lambda_3f888ffeeb51c4c77808cd545df17201> > >
+0x1800080a0 wistd::unique_ptr<<lambda_d4251f4926f6295bfcc87f753188dddd>,wistd::default_delete<<lambda_d4251f4926f6295bfcc87f753188dddd> > >::~unique_ptr<<lambda_d4251f4926f6295bfcc87f753188dddd>,wistd::default_delete<<lambda_d4251f4926f6295bfcc87f753188dddd> > >
+0x1800080cc <lambda_3f888ffeeb51c4c77808cd545df17201>::operator()
+0x180008174 <lambda_d4251f4926f6295bfcc87f753188dddd>::operator()
+0x180008240 ?Launch@WslSession@@QEBAJPEBGHPEAX11PEAPEAX@Z
+0x180008388 ?LaunchInteractive@WslSession@@QEBAJPEBGHPEAK@Z
+0x1800084b0 WslLaunch
+0x180008580 WslLaunchInteractive
+0x180008628 ??$?0V<lambda_6d4307e70eb9f58fdc917dfa7a16f5a5>@@X@?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@V<lambda_6d4307e70eb9f58fdc917dfa7a16f5a5>@@@Z
+0x180008648 ??$AdaptFixedSizeToAllocatedResult@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@$0BAA@@wil@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@V?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@@Z
+0x1800087cc ??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1800087f8 ??$ReportFailure_GetLastError@$0A@@details@wil@@YAKPEAXIPEBD110@Z
+0x180008868 ??$ReportFailure_NoReturn@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180008964 ??$ReportFailure_Win32@$00@details@wil@@YAJPEAXIPEBD110K@Z
+0x1800089e0 std::thread::_Invoke<std::tuple<<lambda_25dc389d42412cd7d23f9c912d598c10> >,0>
+0x180008a68 std::thread::_Start<<lambda_25dc389d42412cd7d23f9c912d598c10> >
+0x180008b0c std::call_once<<lambda_b894b750922b24af698ed0680de9ee57> >
+0x180008b9c ??$make_unique_string_nothrow@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@wil@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@0@PEBG_K@Z
+0x180008cc0 ??1?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEAA@XZ
+0x180008ce8 ??1?$out_param_ptr_t@PEAGV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@QEAA@XZ
+0x180008d0c ??1?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@QEAA@XZ
+0x180008d18 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x180008d24 std::unique_ptr<std::tuple<<lambda_25dc389d42412cd7d23f9c912d598c10> >,std::default_delete<std::tuple<<lambda_25dc389d42412cd7d23f9c912d598c10> > > >::~unique_ptr<std::tuple<<lambda_25dc389d42412cd7d23f9c912d598c10> >,std::default_delete<std::tuple<<lambda_25dc389d42412cd7d23f9c912d598c10> > > >
+0x180008d48 ??1?$unique_storage@U?$resource_policy@PEAUHINSTANCE__@@P6AHPEAU1@@Z$1?FreeLibrary@@YAH0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x180008d6c ??1HString@Wrappers@WRL@Microsoft@@QEAA@XZ
+0x180008d98 ??1RoInitializeWrapper@Wrappers@WRL@Microsoft@@QEAA@XZ
+0x180008dbc ??1_Init_once_completer@std@@QEAA@XZ
+0x180008dec ??1thread@std@@QEAA@XZ
+0x180008e10 ??4?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAAAEAV01@$$QEAV01@@Z
+0x180008e48 <lambda_b894b750922b24af698ed0680de9ee57>::operator()
+0x180008fb0 ??R?$__func@V<lambda_b184ef8228511dea446194ec32405fe9>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAJ$$QEAPEAG$$QEA_K$$QEAPEA_K@Z
+0x180009018 ??R?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@QEBAJPEAG_KPEA_K@Z
+0x180009080 ??_G?$__base@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAPEAXI@Z
+0x1800090c0 ??_E?$__func@V<lambda_6d4307e70eb9f58fdc917dfa7a16f5a5>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAPEAXI@Z
+0x1800090f4 ?CoInitializeEx_failfast@wil@@YA?AV?$unique_call@P6AXXZ$1?CoUninitialize@@YAXXZ$00@1@K@Z
+0x180009134 ?Return_Win32@in1diag3@details@wil@@YAJPEAXIPEBDK@Z
+0x18000915c ?SetEvent@details@wil@@YAXPEAX@Z
+0x180009194 ?Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x1800091bc ?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x1800091e8 ?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x18000920c ?_GetCallingExePath@@YAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z
+0x1800093b0 _GetStoreInstallPath
+0x1800096a8 ?_Initialize@WslSession@@AEAAJPEBG@Z
+0x18000987c ?_Throw_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x1800098a0 ?__move@?$__func@V<lambda_6d4307e70eb9f58fdc917dfa7a16f5a5>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z
+0x1800098c0 ?destroy@?$__func@V<lambda_6d4307e70eb9f58fdc917dfa7a16f5a5>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEAAXXZ
+0x1800098cc ?make@?$string_maker@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@details@wil@@QEAAJPEBG_K@Z
+0x180009910 ?make_cotaskmem_string_failfast@wil@@YA@PEBG_K@Z
+0x180009950 ?reset@?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@QEAAXPEAG@Z
+0x1800099b0 ?s_Create@WslSession@@SAJPEBGAEAV?$unique_ptr@VWslSession@@U?$default_delete@VWslSession@@@wistd@@@wistd@@@Z
+0x180009a80 ?s_GetCommandLineForDistro@WslSession@@CAJPEBG0HAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z
+0x180009be0 ?s_GetDistroPackagePath@WslSession@@CAJAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z
+0x180009ce8 ??$_Allocate@$0BA@U_Default_allocate_traits@std@@$0A@@std@@YAPEAX_K@Z
+0x180009d44 ??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z
+0x180009df0 ??$_Deallocate@$0BA@$0A@@std@@YAXPEAX_K@Z
+0x180009e2c ??$_Reallocate_grow_by@V<lambda_1>@?1??append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV34@QEBD_K@Z@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_1>@?1??append@01@QEAAAEAV01@QEBD0@Z@PEBD_K@Z
+0x180009f18 ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@AEBV01@@Z
+0x180009fd0 ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@QEBD@Z
+0x18000a00c ??0_System_error@std@@IEAA@Verror_code@1@AEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@1@@Z
+0x18000a0c0 ??0_System_error@std@@QEAA@AEBV01@@Z
+0x18000a100 ??0bad_alloc@std@@QEAA@AEBV01@@Z
+0x18000a128 ??0bad_array_new_length@std@@QEAA@AEBV01@@Z
+0x18000a150 ??0bad_array_new_length@std@@QEAA@XZ
+0x18000a178 ??0exception@std@@QEAA@QEBD@Z
+0x18000a1cc ??0runtime_error@std@@QEAA@AEBV01@@Z
+0x18000a1f4 ??0system_error@std@@QEAA@AEBV01@@Z
+0x18000a23c ??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ
+0x18000a278 ??1out_of_range@std@@UEAA@XZ
+0x18000a2a0 ??_E_Generic_error_category@std@@UEAAPEAXI@Z
+0x18000a2d0 ??_G_System_error@std@@UEAAPEAXI@Z
+0x18000a31c ?_Calculate_growth@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBA_K_K@Z
+0x18000a360 ?_Makestr@_System_error@std@@CA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@Verror_code@2@V32@@Z
+0x18000a448 ?_Throw_Cpp_error@std@@YAXH@Z
+0x18000a4e4 ?_Throw_bad_array_new_length@std@@YAXXZ
+0x18000a520 ?_Xlen_string@std@@YAXXZ
+0x18000a55c ?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z
+0x18000a5e0 ?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z
+0x18000a600 ?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z
+0x18000a630 ?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z
+0x18000a680 ?message@_Generic_error_category@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z
+0x18000a6d0 ?name@_Generic_error_category@std@@UEBAPEBDXZ
+0x18000a6e0 _Cnd_do_broadcast_at_thread_exit
+0x18000a7c0 ??0bad_alloc@std@@QEAA@XZ
+0x18000a7e8 ??0invalid_argument@std@@QEAA@AEBV01@@Z
+0x18000a810 ??0invalid_argument@std@@QEAA@PEBD@Z
+0x18000a840 ??0length_error@std@@QEAA@AEBV01@@Z
+0x18000a868 ??0logic_error@std@@QEAA@AEBV01@@Z
+0x18000a890 ??0logic_error@std@@QEAA@PEBD@Z
+0x18000a8b8 ??0out_of_range@std@@QEAA@AEBV01@@Z
+0x18000a8e0 _Mtx_unlock
+0x18000a90c ??1_Init_locks@std@@QEAA@XZ
+0x18000a958 ??$?HGU?$char_traits@G@std@@V?$allocator@G@1@@std@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@0@$$QEAV10@QEBG@Z
+0x18000a9c8 ??$AdaptFixedSizeToAllocatedResult@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$0BAA@@wil@@YAJAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$function@$$A6AJPEAG_KPEA_K@Z@wistd@@@Z
+0x18000ac14 ??$ReportFailure_CaughtException@$00@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z
+0x18000acb8 ??$ReportFailure_CaughtExceptionCommon@$00@details@wil@@YA?AUResultStatus@01@PEAXIPEBD110PEAG_KW4SupportedExceptions@1@@Z
+0x18000adc4 ??$ReportFailure_Hr@$0A@@details@wil@@YAXPEAXIPEBD110J@Z
+0x18000ae18 ??$_Construct@$00PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z
+0x18000aee8 ??$_Construct@$0A@G@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXG_K@Z
+0x18000afa8 ??$_Reallocate_grow_by@V<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@Z
+0x18000b0b0 ??1?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@XZ
+0x18000b0bc ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_PROC_THREAD_ATTRIBUTE_LIST@@P6AXPEAU1@@Z$1?DeleteProcThreadAttributeList@util@wsl@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x18000b0c8 ??1?$unique_storage@U?$resource_policy@PEAU_PROC_THREAD_ATTRIBUTE_LIST@@P6AXPEAU1@@Z$1?DeleteProcThreadAttributeList@util@wsl@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x18000b0e8 ??1?$unique_struct@U_PROCESS_INFORMATION@@P6AXPEAU1@@Z$1?CloseProcessInformation@details@wil@@YAX0@Z$$T$0A@@wil@@QEAA@XZ
+0x18000b0f4 ??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z
+0x18000b144 ?CloseProcessInformation@details@wil@@YAXPEAU_PROCESS_INFORMATION@@@Z
+0x18000b178 ?CreateProcThreadAttributeList@util@wsl@@YA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_PROC_THREAD_ATTRIBUTE_LIST@@P6AXPEAU1@@Z$1?DeleteProcThreadAttributeList@util@wsl@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@K@Z
+0x18000b264 ?DeleteProcThreadAttributeList@util@wsl@@YAXPEAU_PROC_THREAD_ATTRIBUTE_LIST@@@Z
+0x18000b294 ?OpenInstallMutex@util@wsl@@YA?AV?$unique_any_t@V?$unique_storage@U?$handle_null_resource_policy@P6AHPEAX@Z$1?CloseHandle@@YAH0@Z@details@wil@@@details@wil@@@wil@@XZ
+0x18000b308 ?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x18000b334 ?TryLaunchLiftedWslInstall@util@wsl@@YAJXZ
+0x18000b744 ?_Calculate_growth@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBA_K_K@Z
+0x18000b788 ?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x18000b7a8 ?_Tidy_deallocate@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXXZ
+0x18000b7f0 ?__clone@?$__func@V<lambda_b184ef8228511dea446194ec32405fe9>@@$$A6AJPEAG_KPEA_K@Z@__function@wistd@@UEBAXPEAV?$__base@$$A6AJPEAG_KPEA_K@Z@23@@Z
+0x18000b804 ?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG_K@Z
+0x18000b87c ?make@?$string_maker@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@details@wil@@QEAAJPEBG_K@Z
+0x18000b91c ??0hstring@winrt@@QEAA@PEBGI@Z
+0x18000b9b8 ?MaybeGetExceptionString@details@wil@@YAXAEBUhresult_error@winrt@@PEAG_K@Z
+0x18000ba50 ?ResultFromCaughtException_CppWinRt@details@wil@@YAJPEAG_KPEA_N@Z
+0x18000bac4 ?close@?$handle_type@Ubstr_traits@impl@winrt@@@winrt@@QEAAXXZ
+0x18000baec ?close@?$handle_type@Uheap_traits@impl@winrt@@@winrt@@QEAAXXZ
+0x18000bb2c ?message@hresult_error@winrt@@QEBA?AUhstring@2@XZ
+0x18000bca4 ?precreate_hstring_on_heap@impl@winrt@@YAPEAUshared_hstring_header@12@I@Z
+0x18000bd68 ?to_abi@hresult_error@winrt@@QEBA?AUhresult@2@XZ
+0x18000be00 ?trim_hresult_message@impl@winrt@@YA?AUhstring@2@QEBGI@Z
+0x18000be74 ?unconditional_release_ref@?$com_ptr@UIErrorInfo@impl@winrt@@@winrt@@AEAAXXZ
+0x18000be90 <lambda_d000fb7581377cdc8a85fa03b78b1dab>::<lambda_invoker_cdecl>
+0x18000bea0 ??$scope_exit_log@P6AXXZ@wil@@YA?A_PAEBUDiagnosticsInfo@0@$$QEAP6AXXZ@Z
+0x18000becc <lambda_d000fb7581377cdc8a85fa03b78b1dab>::operator()
+0x18000c068 ?LxssTraceLoggingInitialize@@YA?AV?$lambda_call_log@P6AXXZ@details@wil@@XZ
+0x18000c0e0 ?LxssTraceLoggingUninitialize@@YAXXZ
+0x18000c0f4 _tlgDefineProvider_annotation__TlgTlgAggregateInternalProviderProv
+0x18000c100 CancelTimerCallbacksAndDeleteTimer
+0x18000c16c ComputeFlushPeriod
+0x18000c218 CreateTlgAggregateSession
+0x18000c2f4 DestroyAggregateSession
+0x18000c334 DestroyEventEntry
+0x18000c370 EnableFlushTimer
+0x18000c3d0 FlattenEventEntryTree
+0x18000c418 FlushEventEntryList
+0x18000c4b8 FlushLookUpTableBucket
+0x18000c550 FlushTimerCallbackUserMode
+0x18000c5a0 LookUpTableFlushComplete
+0x18000c94c LookUpTableFlushPartial
+0x18000c9c4 RunningHash
+0x18000ca00 ?TlgAggregateInternalProviderCallback@@YAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z
+0x18000ca70 ?TlgAggregateInternalRegisteredProviderEtwCallback@@YAXPEBU_GUID@@KE_K1PEAU_EVENT_FILTER_DESCRIPTOR@@PEAX@Z
+0x18000caec UpdateInternalStatsOnFlush
+0x18000cb38 TlgRegisterAggregateProviderEx
+0x18000cc50 TlgUnregisterAggregateProvider
+0x18000cd74 __GSHandlerCheck
+0x18000cd98 __GSHandlerCheckCommon
+0x18000cdfc __GSHandlerCheck_EH4
+0x18000ce90 _alloca_probe
+0x18000cee4 memcpy_0
+0x18000cef0 memmove_0
+0x18000cf20 _guard_dispatch_icall
+0x18000cf40 _guard_dispatch_icall_nop
+0x18000cf60 _guard_xfg_dispatch_icall_nop
+0x18000d016 `operator new'::`1'::catch$0
+0x18000d037 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x18000d07c `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x18000d0a0 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x18000d103 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x18000d156 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x18000d1ae `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x18000d211 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x18000d264 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x18000d2b7 `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$12
+0x18000d2db `wil::details::lambda_call_log<void (__cdecl*)(void)>::reset'::`1'::catch$0
+0x18000d31d `LambdaWrapper<<lambda_30c9907fbca49ad387fb0dd3a4426001> >'::`1'::dtor$0
+0x18000d32f `LambdaWrapper<<lambda_a36406807b7b7f438664203591e8456f> >'::`1'::dtor$0
+0x18000d341 `<lambda_30c9907fbca49ad387fb0dd3a4426001>::operator()'::`1'::dtor$0
+0x18000d353 `<lambda_d4251f4926f6295bfcc87f753188dddd>::operator()'::`1'::dtor$0
+0x18000d365 `LambdaWrapper<<lambda_4e29967ac626feff930376ab7442d83b> >'::`1'::dtor$0
+0x18000d377 `LambdaWrapper<<lambda_7bf3746375bd781d413dd6232729d7c6> >'::`1'::dtor$0
+0x18000d389 `<lambda_3f888ffeeb51c4c77808cd545df17201>::operator()'::`1'::dtor$0
+0x18000d39b `LambdaWrapper<<lambda_9e18749395fb31002599b6510f759e9a> >'::`1'::dtor$0
+0x18000d3ad `WslSession::IsDistributionRegistered'::`1'::dtor$0
+0x18000d3bf `WslSession::IsDistributionRegistered'::`1'::dtor$1
+0x18000d3d1 `WslSession::RegisterDistribution'::`1'::dtor$0
+0x18000d3e3 `WslSession::RegisterDistribution'::`1'::dtor$1
+0x18000d3f5 `WslSession::RegisterDistribution'::`1'::dtor$2
+0x18000d407 `WslSession::RegisterDistribution'::`1'::dtor$3
+0x18000d419 `LambdaWrapper<<lambda_3f888ffeeb51c4c77808cd545df17201> >'::`1'::dtor$0
+0x18000d42b `LambdaWrapper<<lambda_d4251f4926f6295bfcc87f753188dddd> >'::`1'::dtor$0
+0x18000d43d `std::thread::_Start<<lambda_25dc389d42412cd7d23f9c912d598c10> >'::`1'::dtor$0
+0x18000d44f `std::call_once<<lambda_b894b750922b24af698ed0680de9ee57> >'::`1'::dtor$0
+0x18000d461 `<lambda_b894b750922b24af698ed0680de9ee57>::operator()'::`1'::dtor$0
+0x18000d473 `<lambda_b894b750922b24af698ed0680de9ee57>::operator()'::`1'::dtor$1
+0x18000d485 `<lambda_b894b750922b24af698ed0680de9ee57>::operator()'::`1'::dtor$2
+0x18000d497 `<lambda_b894b750922b24af698ed0680de9ee57>::operator()'::`1'::dtor$6
+0x18000d4a9 `_GetStoreInstallPath'::`1'::dtor$0
+0x18000d4bb `_GetStoreInstallPath'::`1'::dtor$1
+0x18000d4cd `_GetStoreInstallPath'::`1'::dtor$3
+0x18000d4df `_GetStoreInstallPath'::`1'::dtor$4
+0x18000d4f1 `_GetStoreInstallPath'::`1'::dtor$5
+0x18000d503 `_GetStoreInstallPath'::`1'::dtor$6
+0x18000d515 `WslSession::_Initialize'::`1'::dtor$0
+0x18000d527 `WslSession::s_Create'::`1'::dtor$1
+0x18000d54d `WslSession::s_Create'::`1'::dtor$3
+0x18000d55f `WslSession::s_Create'::`1'::dtor$4
+0x18000d575 `WslSession::s_Create'::`1'::dtor$5
+0x18000d58b `std::_System_error::_Makestr'::`1'::dtor$0
+0x18000d59d `std::_System_error::_Makestr'::`1'::dtor$1
+0x18000d5af `std::_Throw_Cpp_error'::`1'::dtor$0
+0x18000d5c1 `wsl::util::CreateProcThreadAttributeList'::`1'::dtor$0
+0x18000d5ee `wsl::util::OpenInstallMutex'::`1'::dtor$0
+0x18000d61b `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$0
+0x18000d62d `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$1
+0x18000d63f `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$2
+0x18000d651 `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$3
+0x18000d663 `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$4
+0x18000d675 `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$5
+0x18000d687 `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$6
+0x18000d699 `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$7
+0x18000d6ab `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$8
+0x18000d6bd `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$9
+0x18000d6cf `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$10
+0x18000d6e1 `wsl::util::TryLaunchLiftedWslInstall'::`1'::dtor$11
+0x18000d6f3 `wsl::util::TryLaunchLiftedWslInstall'::`1'::catch$32
+0x18000d729 `wil::details::string_maker<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >::make'::`1'::dtor$0
+0x18000d756 `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$0
+0x18000d7bb `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$1
+0x18000d80e `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$2
+0x18000d84a `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$3
+0x18000d886 `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$4
+0x18000d8c2 `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$5
+0x18000d90f `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$6
+0x18000d974 `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$7
+0x18000d9c7 `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$8
+0x18000da03 `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$9
+0x18000da3f `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$10
+0x18000da7b `wil::details::ResultFromCaughtException_CppWinRt'::`1'::catch$11
+0x18000daf0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x18000db10 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x18000db30 `dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''
+0x18000db50 `DllMain'::`2'::`dynamic atexit destructor for 'cleanupLogging''
+0x18000db70 std::`dynamic atexit destructor for 'initlocks''
+0x18000e010 _guard_dispatch_icall$thunk$10345483385596137414

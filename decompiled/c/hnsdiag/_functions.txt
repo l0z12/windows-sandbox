@@ -1,0 +1,960 @@
+0x140001008 ??$Write@U?$_tlgWrapSz@D@@U?$_tlgWrapperByVal@$03@@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapSz@D@@AEBU?$_tlgWrapperByVal@$03@@@Z
+0x1400010b0 ??$Write@U?$_tlgWrapperByVal@$07@@U1@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@3AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456@Z
+0x140001368 ??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@D@@U2@U3@U2@U?$_tlgWrapSz@G@@U2@U3@U2@U3@U4@U2@U3@U4@U2@U2@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@D@@454AEBU?$_tlgWrapSz@G@@45456456445@Z
+0x140001668 TraceLoggingRegisterEx_EventRegister_EventSetInformation
+0x140001730 _tlgEnableCallback
+0x1400017ac _tlgWriteTransfer_EventWriteTransfer
+0x140001850 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x1400018f0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x140001930 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x140001970 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x1400019b0 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x140001a20 wil::details::`dynamic initializer for 'g_processLocalData''
+0x140001a40 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x140001a60 std::`dynamic initializer for 'initlocks''
+0x140001a90 std::`dynamic initializer for 'classic_locale''
+0x140001ab0 std::`dynamic atexit destructor for '_Fac_tidy_reg''
+0x140001ad0 std::`dynamic initializer for 'initlocks''_0
+0x140001b00 `dynamic atexit destructor for 'init_atexit''
+0x140001b20 `dynamic initializer for 'g_HnsLoggingProvider''
+0x140001b30 `dynamic initializer for 'IpAddress::Any''
+0x140001b90 `dynamic initializer for 'IpAddress::IPv6Any''
+0x140001be0 `dynamic initializer for 'g_HnsLoggingProvider''_0
+0x140001bf0 `dynamic initializer for 'g_HnsLoggingProvider''_1
+0x140001c00 `dynamic initializer for 'g_HnsLoggingProvider''_2
+0x140001c10 initialize_legacy_wide_specifiers
+0x140001c34 __local_stdio_printf_options
+0x140001c44 __local_stdio_scanf_options
+0x140001c60 initialize_msvcrt_compatibility
+0x140001c90 pre_c_initialization
+0x140001d40 post_pgo_initialization
+0x140001d60 pre_cpp_initialization
+0x140001d80 __scrt_common_main_seh
+0x140001f10 wmainCRTStartup
+0x140001f40 __security_check_cookie
+0x140001f64 ??2@YAPEAX_K@Z
+0x140001fa8 __scrt_acquire_startup_lock
+0x140001fe8 __scrt_initialize_crt
+0x140002028 __scrt_initialize_onexit_tables
+0x1400020bc __scrt_is_nonwritable_in_current_image
+0x14000215c __scrt_release_startup_lock
+0x140002188 __scrt_uninitialize_crt
+0x1400021b8 _onexit
+0x1400021f8 atexit
+0x140002218 ??3@YAXPEAX_K@Z
+0x140002230 ??_Gtype_info@@UEAAPEAXI@Z
+0x14000225c ??_M@YAXPEAX_K1P6AX0@Z@Z
+0x1400022cc ?__ArrayUnwind@@YAXPEAX_K1P6AX0@Z@Z
+0x140002334 sprintf_s
+0x14000238c __raise_securityfailure
+0x1400023d0 __report_gsfailure
+0x1400024a8 capture_previous_context
+0x140002534 ??3@YAXPEAX@Z
+0x140002540 __isa_available_init
+0x1400026f4 __security_init_cookie
+0x1400027ac _get_startup_argv_mode
+0x1400027b8 __scrt_initialize_winrt
+0x1400027c4 _get_startup_file_mode
+0x1400027d0 ?__scrt_initialize_type_info@@YAXXZ
+0x1400027e4 __scrt_stub_for_acrt_uninitialize
+0x1400027f0 _guard_check_icall_nop
+0x1400027fc __scrt_initialize_default_local_stdio_options
+0x140002820 __scrt_get_dyn_tls_init_callback
+0x140002830 __scrt_get_dyn_tls_dtor_callback
+0x140002840 __crt_debugger_hook
+0x140002850 __scrt_fastfail
+0x1400029b8 __scrt_initialize_mta
+0x1400029c4 __scrt_is_managed_app
+0x140002a1c __scrt_set_unhandled_exception_filter
+0x140002a30 __scrt_unhandled_exception_filter
+0x140002a94 _RTC_Initialize
+0x140002ae0 _RTC_Terminate
+0x140002b28 __scrt_is_ucrt_dll_in_use
+0x140002b3c __GSHandlerCheck
+0x140002b60 __GSHandlerCheckCommon
+0x140002bc6 _initterm_0
+0x140002bd2 _initterm_e_0
+0x140002bde _c_exit_0
+0x140002bea _register_thread_local_exe_atexit_callback_0
+0x140002bf6 __CxxFrameHandler3_0
+0x140002c02 ___lc_codepage_func
+0x140002c0e _o____lc_locale_name_func_0
+0x140002c1a _o____mb_cur_max_func_0
+0x140002c26 _o___acrt_iob_func_0
+0x140002c32 __p___argc
+0x140002c3e __p___wargv
+0x140002c4a __p__commode
+0x140002c56 _o___pctype_func_0
+0x140002c62 _o___std_exception_copy_0
+0x140002c6e _o___std_exception_destroy_0
+0x140002c7a _o___stdio_common_vfprintf_0
+0x140002c86 __stdio_common_vfwprintf
+0x140002c92 _o___stdio_common_vsprintf_s_0
+0x140002c9e _o___stdio_common_vswprintf_0
+0x140002caa _o__callnewh_0
+0x140002cb6 _calloc_base
+0x140002cc2 _o__cexit_0
+0x140002cce _configthreadlocale
+0x140002cda _o__configure_wide_argv_0
+0x140002ce6 _crt_atexit
+0x140002cf2 _dclass
+0x140002cfe _o__errno_0
+0x140002d0a _o__exit_0
+0x140002d16 _get_initial_wide_environment
+0x140002d22 _initialize_onexit_table
+0x140002d2e _o__initialize_wide_environment_0
+0x140002d3a _invalid_parameter_noinfo
+0x140002d46 _o__ldclass_0
+0x140002d60 _purecall
+0x140002d6c _o__register_onexit_function_0
+0x140002d78 _seh_filter_exe
+0x140002d84 _set_app_type
+0x140002d90 _o__set_fmode_0
+0x140002d9c _o__set_new_mode_0
+0x140002da8 _wcsdup
+0x140002db4 abort
+0x140002dc0 _o_exit_0
+0x140002dcc free
+0x140002dd8 _o_malloc_0
+0x140002de4 _o_setlocale_0
+0x140002df0 __std_terminate
+0x140002dfc __C_specific_handler_0
+0x140002e08 __current_exception_0
+0x140002e14 __current_exception_context_0
+0x140002e20 memset_0
+0x140002e2c _CxxThrowException_0
+0x140002e38 fwprintf
+0x140002e84 _vsnwprintf
+0x140002eec printf
+0x140002f40 ?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CA@PEAX@Z
+0x140002f70 ?<lambda_invoker_cdecl>@<lambda_1ad7ecfab602a777ecf020873216a663>@@CA@PEAX@Z
+0x140002fa0 ?<lambda_invoker_cdecl>@<lambda_5035b992506f4af81a770c5842624510>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x140003020 ?<lambda_invoker_cdecl>@<lambda_d51448ba32f8ef42e59400edd4566183>@@CA@PEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z
+0x1400030c0 ??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1400030cc ??$ReportFailure_Base@$01$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x140003110 ??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x14000313c ??$ReportFailure_GetLastError@$02@details@wil@@YAKPEAXIPEBD110@Z
+0x1400031bc ??$ReportFailure_GetLastErrorHr@$00@details@wil@@YAJPEAXIPEBD110@Z
+0x14000327c ??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z
+0x1400032d0 ??$ReportFailure_Hr@$01@details@wil@@YAXPEAXIPEBD110J@Z
+0x140003330 ??$ReportFailure_Hr@$02@details@wil@@YAXPEAXIPEBD110J@Z
+0x14000338c ??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x140003614 ??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1400038d0 ??$ReportFailure_Return@$01@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1400039ec ??$WriteResultString@PEBG@details@wil@@YAPEAEPEAE0PEBGPEAPEBG@Z
+0x140003a74 ??$_Allocate_for_capacity@$0A@@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@CAPEAGAEAV?$allocator@G@1@AEA_K@Z
+0x140003af4 ??$_Construct@$00PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAXQEBG_K@Z
+0x140003bc0 ??$_Emplace_reallocate@AEBU_GUID@@@?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAAPEAU_GUID@@QEAU2@AEBU2@@Z
+0x140003d3c ??$verify_hresult@J@wil@@YAJJ@Z
+0x140003d48 ??0ResultException@wil@@QEAA@AEBUFailureInfo@1@@Z
+0x140003d9c ??0ResultException@wil@@QEAA@AEBV01@@Z
+0x140003eb0 ??0UsageIndexes@details_abi@wil@@QEAA@XZ
+0x140003f70 ??0bad_alloc@std@@QEAA@AEBV01@@Z
+0x140003fb4 ??0bad_array_new_length@std@@QEAA@AEBV01@@Z
+0x140003ff8 ??0bad_array_new_length@std@@QEAA@XZ
+0x140004020 ??0exception@std@@QEAA@AEBV01@@Z
+0x14000405c ??1?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAA@XZ
+0x1400040d8 ??1?$ThreadLocalStorage@UThreadLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ
+0x14000415c ??1?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@XZ
+0x1400041cc ??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ
+0x1400041f4 ??1?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@QEAA@XZ
+0x140004260 ??1FeatureStateData@details_abi@wil@@QEAA@XZ
+0x1400042e4 ??1FeatureStateManager@details@wil@@QEAA@XZ
+0x1400044cc ??1RawUsageIndex@details_abi@wil@@QEAA@XZ
+0x140004510 ??1ResultException@wil@@UEAA@XZ
+0x140004598 ??1SemaphoreValue@details_abi@wil@@QEAA@XZ
+0x140004600 ??1StoredFailureInfo@wil@@QEAA@XZ
+0x140004670 ??1ThreadLocalData@details_abi@wil@@QEAA@XZ
+0x140004730 ??1UsageIndexes@details_abi@wil@@QEAA@XZ
+0x1400047e0 ??1bad_cast@std@@UEAA@XZ
+0x140004800 ??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z
+0x140004870 ??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z
+0x1400048b0 ??_E?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z
+0x1400048f0 ??_GResultException@wil@@UEAAPEAXI@Z
+0x140004930 ??_Glength_error@std@@UEAAPEAXI@Z
+0x14000497c ?Acquire@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x140004d40 ?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z
+0x140005118 CompareCaseInsensitiveStrings
+0x140005154 ?CreateFromPointer@SemaphoreValue@details_abi@wil@@QEAAJPEBGPEAX@Z
+0x140005310 ?DebugBreak@details@wil@@YAXXZ
+0x140005324 ?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ
+0x140005404 ?EnsureTimerUnderLock@FeatureStateManager@details@wil@@AEAAXXZ
+0x1400054b4 ?FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x1400054ec ?FindInsertionPointOrIncrement@RawUsageIndex@details_abi@wil@@AEAAPEAEAEAUUsageIndexProperty@23@PEAEPEAX_KI@Z
+0x1400057d0 ?FormatNtStatusMsg@details@wil@@YAXJPEAGK@Z
+0x140005850 ?FromResult@ResultStatus@details@wil@@SA?AU123@J@Z
+0x140005880 ?GetContextAndNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@PEAD_K@Z
+0x140005a00 ?GetCurrentModuleName@details@wil@@YAPEBDXZ
+0x140005a44 ?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z
+0x140005d18 ?GetLastErrorFail@details@wil@@YAKPEAXIPEBD110@Z
+0x140005d90 ?GetLastErrorFailHr@details@wil@@YAJXZ
+0x140005df4 ?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z
+0x140005f38 ?GetThreadContext@ThreadFailureCallbackHolder@details@wil@@SA_NPEAUFailureInfo@3@PEAV123@PEAD_K@Z
+0x140006030 ?GetThreadLocalDataCache@details_abi@wil@@YAPEAUThreadLocalData@12@_N@Z
+0x1400060fc ?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z
+0x140006274 ?HrToNtStatus@details@wil@@YAJJ@Z
+0x140006444 ?LogFailure@details@wil@@YAXPEAXIPEBD110W4FailureType@2@AEBUResultStatus@12@PEBG_NPEAG_KPEAD7PEAUFailureInfo@2@@Z
+0x140006764 ?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ
+0x1400067f0 ?MicrosoftInternalNotifyFailure@details@wil@@YAXPEAUFailureInfo@2@@Z
+0x14000691c ?NtStatusToHr@details@wil@@YAJJ@Z
+0x140006984 ?OnSignaled@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@@Z
+0x140006ab0 ?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z
+0x140006b78 ?ProcessShutdown@FeatureStateData@details_abi@wil@@QEAAXXZ
+0x140006c08 ?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z
+0x140006d58 ?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z
+0x140006e84 ?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z
+0x140006ed8 ?Record@UsageIndexes@details_abi@wil@@QEAAXXZ
+0x140006fe8 ?RecordException@details@wil@@YAHJ@Z
+0x140007010 ?RecordFailFast@details@wil@@YAHJ@Z
+0x140007024 ?RecordFeatureUsage@FeatureStateManager@details@wil@@QEAAXIW4wil_details_ServiceReportingKind@@_K@Z
+0x140007178 ?RecordLog@details@wil@@YAHJ@Z
+0x140007198 ?RecordReturn@details@wil@@YAHJ@Z
+0x1400071b8 ?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$01@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z
+0x1400071f0 ?RecordUsage@?$UsageIndex@W4wil_details_ServiceReportingKind@@I$0A@@details_abi@wil@@QEAA_NW4wil_details_ServiceReportingKind@@II@Z
+0x140007228 ?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ
+0x1400072d4 ?RecordUsage@RawUsageIndex@details_abi@wil@@QEAA_NPEAX_K01I@Z
+0x14000744c ?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z
+0x140007840 ?RecordWnfUsageIndex@details_abi@wil@@YAXPEBU__WIL__WNF_STATE_NAME@@_KAEBVRawUsageIndex@12@@Z
+0x140007c10 ?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x140007da0 ?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ
+0x140007f40 ?ResultFromCaughtException@wil@@YAJXZ
+0x140007fa0 ?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z
+0x1400080a0 ?Rethrow@details@wil@@YAXXZ
+0x1400080b4 ?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x1400080e0 ?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x140008110 ?RtlDllShutdownInProgress@details@wil@@YAEXZ
+0x140008190 ?RtlNtStatusToDosErrorNoTeb@details@wil@@YAKJ@Z
+0x14000821c ?Set@ThreadLocalFailureInfo@details_abi@wil@@QEAAXAEBUFailureInfo@3@I@Z
+0x140008430 ?SetBuffer@RawUsageIndex@details_abi@wil@@QEAAXPEAX_K1@Z
+0x140008558 ?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z
+0x140008a88 ?SetLastError@ThreadLocalData@details_abi@wil@@QEAAXAEBUFailureInfo@3@@Z
+0x140008b8c ?StringCchCatW@@YAJPEAG_KPEBG@Z
+0x140008c34 ?StringCchPrintfW@@YAJPEAG_KPEBGZZ
+0x140008ca8 ?SubscribeToEnabledStateChanges@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x140008db8 ?SubscribeToUsageFlush@FeatureStateManager@details@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z@Z
+0x140008edc ?SubscribeUnderLock@SubscriptionList@details_abi@wil@@QEAAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x140008f74 ?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z
+0x140009068 ?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z
+0x140009090 ?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x1400090bc ?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z
+0x140009384 ?UnregisterWilFeatureConfigurationChange@details@wil@@YAXPEAX@Z
+0x1400093f8 ?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z
+0x140009498 ValidatePath
+0x1400095c0 ?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z
+0x140009700 ?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z
+0x140009740 ?WilApiImpl_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z
+0x1400097a0 ?WilDynamicLoadRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x14000980c ?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x1400098bc ?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x1400098e8 ?Write@UsageIndexProperty@details_abi@wil@@QEBA_NAEAPEAEPEAE@Z
+0x1400099f4 ?_Change_array@?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAAXQEAU_GUID@@_K1@Z
+0x140009a90 ?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ
+0x140009a97 nullsub_1
+0x140009aa0 ?_FailFast_GetLastError@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x140009ac4 ?_FailFast_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x140009af8 ?_FailFast_Unexpected@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x140009b30 ?__scrt_throw_std_bad_array_new_length@@YAXXZ
+0x140009b58 ?_Xlen_string@std@@YAXXZ
+0x140009b70 ?_Xlength@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@CAXXZ
+0x140009b90 ?__move@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXPEAV?$__base@$$A6A_NPEAX_K01I@Z@23@@Z
+0x140009bb4 ?create@shared_buffer@details@wil@@QEAA_N_K@Z
+0x140009cb0 ?deallocate@?$allocator@U_GUID@@@std@@QEAAXQEAU_GUID@@_K@Z
+0x140009d00 ?destroy@?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAXXZ
+0x140009d0c ?push_back@heap_buffer@details_abi@wil@@QEAA_NPEBX_K@Z
+0x140009db0 ?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z
+0x140009ea0 ?reset@?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@QEAAXPEAU_TP_TIMER@@@Z
+0x140009f38 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x140009fc0 ?what@ResultException@wil@@UEBAPEBDXZ
+0x14000a0d0 ?what@exception@std@@UEBAPEBDXZ
+0x14000a0ec ?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z
+0x14000a2e0 memcpy_s
+0x14000a37c wil_details_NtQueryWnfStateData
+0x14000a424 wil_details_NtUpdateWnfStateData
+0x14000a4e0 wmain
+0x14000aab4 ??$?0PEAG$0A@@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@PEAG0AEBV?$allocator@G@1@@Z
+0x14000abb0 ??$?0_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@$0A@@?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@QEAA@AEB_NAEBV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@1@@Z
+0x14000ac74 ??$?6GU?$char_traits@G@std@@@std@@YAAEAV?$basic_ostream@GU?$char_traits@G@std@@@0@AEAV10@PEBG@Z
+0x14000ae78 ??$?9GU?$char_traits@G@std@@V?$allocator@G@1@@std@@YA_NAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@0@QEBG@Z
+0x14000aecc ??$?HGU?$char_traits@G@std@@V?$allocator@G@1@@std@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@0@QEBG$$QEAV10@@Z
+0x14000b000 ??$FormatString@$0CA@@Details@Marshal@@YAXAEAY0CA@GPEBGZZ
+0x14000b048 ??$FormatString@$0CH@@Details@Marshal@@YAXAEAY0CH@GPEBGZZ
+0x14000b090 ??$FromJson@UGuestNetworkService@Schema@HNS@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@AEAVJsonParser@0@PEAUGuestNetworkService@Schema@HNS@@W4UnmarshalFlags@0@@Z
+0x14000b240 ??$FromJson@UHNSEndpoint@HNS@Containers@Config@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@AEAVJsonParser@0@PEAUHNSEndpoint@HNS@Containers@Config@@W4UnmarshalFlags@0@@Z
+0x14000b3f0 ??$FromJson@UHNSNamespace@HNS@Containers@Config@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@AEAVJsonParser@0@PEAUHNSNamespace@HNS@Containers@Config@@W4UnmarshalFlags@0@@Z
+0x14000b52c ??$FromJson@UHNSNetwork@HNS@Containers@Config@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@AEAVJsonParser@0@PEAUHNSNetwork@HNS@Containers@Config@@W4UnmarshalFlags@0@@Z
+0x14000b6dc ??$FromJson@UPolicyList@v2@HNS@Network@Config@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@AEAVJsonParser@0@PEAUPolicyList@v2@HNS@Network@Config@@W4UnmarshalFlags@0@@Z
+0x14000b88c ??$FromJson@V?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@AEAVJsonParser@0@PEAV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@2@W4UnmarshalFlags@0@@Z
+0x14000b9c8 ??$FromJson@V?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@$$V@Marshal@@YA?AU?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@PEBGPEAV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@2@W4UnmarshalFlags@0@@Z
+0x14000ba78 ??$FromJsonGeneric@E$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAEAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x14000bad0 ??$FromJsonGeneric@G$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAGAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x14000bb28 ??$FromJsonGeneric@I$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAIAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x14000bb80 ??$FromJsonGeneric@U_GUID@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAU_GUID@@AEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x14000bc30 ??$FromJsonGeneric@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBVUnmarshalContext@1@U?$integral_constant@_N$00@4@@Z
+0x14000bce0 ??$FromJsonGeneric@W4GuestNetworkServiceFlags@Guest@Schema@HNS@@UAsUncheckedInteger@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAW4GuestNetworkServiceFlags@Guest@Schema@HNS@@AEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@UAsUncheckedInteger@1@@Z
+0x14000bd10 ??$FromJsonGeneric@W4GuestNetworkServiceNotificationType@Guest@Schema@HNS@@UAsUncheckedInteger@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAW4GuestNetworkServiceNotificationType@Guest@Schema@HNS@@AEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@UAsUncheckedInteger@1@@Z
+0x14000bd40 ??$FromJsonGeneric@W4PolicyType@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAW4PolicyType@Containers@Config@@AEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x14000bdfc ??$FromJsonGeneric@W4RpcEndpointType@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAW4RpcEndpointType@Schema@HNS@@AEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x14000beb8 ??$FromJsonGeneric@_K$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEA_KAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x14000beec ??$FromJsonGeneric@_N$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEA_NAEBVUnmarshalContext@1@U?$integral_constant@_N$00@std@@@Z
+0x14000bf54 ??$FromJsonValue@UGuestNetworkServiceInterface@Guest@Schema@HNS@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUGuestNetworkServiceInterface@Guest@Schema@HNS@@AEBVUnmarshalContext@0@@Z
+0x14000bfcc ??$FromJsonValue@UHNSNamespace@HNS@Containers@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUHNSNamespace@HNS@Containers@Config@@AEBVUnmarshalContext@0@@Z
+0x14000c044 ??$FromJsonValue@UHNSNamespaceResource@HNS@Containers@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUHNSNamespaceResource@HNS@Containers@Config@@AEBVUnmarshalContext@0@@Z
+0x14000c0bc ??$FromJsonValue@UHNSNamespaceResource@HNS@Containers@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAV?$vector@UHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@AEBVUnmarshalContext@0@U?$ModifierList@$$V@0@@Z
+0x14000c2ac ??$FromJsonValue@UHNSNetworkSwitchExtension@HNS@Containers@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUHNSNetworkSwitchExtension@HNS@Containers@Config@@AEBVUnmarshalContext@0@@Z
+0x14000c324 ??$FromJsonValue@UMacPool@Containers@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUMacPool@Containers@Config@@AEBVUnmarshalContext@0@@Z
+0x14000c39c ??$FromJsonValue@UPolicy@Containers@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUPolicy@Containers@Config@@AEBVUnmarshalContext@0@@Z
+0x14000c414 ??$FromJsonValue@URpcConnectionInformation@Schema@HNS@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAU?$optional@URpcConnectionInformation@Schema@HNS@@@vmstd@@AEBVUnmarshalContext@0@U?$ModifierList@$$V@0@@Z
+0x14000c5f0 ??$FromJsonValue@USubnet@Containers@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAUSubnet@Containers@Config@@AEBVUnmarshalContext@0@@Z
+0x14000c668 ??$FromJsonValue@USubnet@Containers@Config@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAV?$vector@USubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@AEBVUnmarshalContext@0@U?$ModifierList@$$V@0@@Z
+0x14000c880 ??$FromJsonValue@U_GUID@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBVUnmarshalContext@0@U?$ModifierList@$$V@0@@Z
+0x14000c9dc ??$FromJsonValue@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@$$V@Marshal@@YA_NAEAVJsonParser@0@PEAV?$vector@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@AEBVUnmarshalContext@0@U?$ModifierList@$$V@0@@Z
+0x14000cbc0 ??$FromJsonVoid@E$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cbd0 ??$FromJsonVoid@G$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cbe0 ??$FromJsonVoid@I$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cbf0 ??$FromJsonVoid@U?$optional@URpcConnectionInformation@Schema@HNS@@@vmstd@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cc00 ??$FromJsonVoid@U?$optional@U_GUID@@@vmstd@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cc90 ??$FromJsonVoid@U?$optional@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@vmstd@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cd70 ??$FromJsonVoid@UExtraParams@Network@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cdf0 ??$FromJsonVoid@UGuestNetworkServiceInterface@Guest@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000ce00 ??$FromJsonVoid@UHNSInterfaceConstraint@HNS@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000ce80 ??$FromJsonVoid@UHNSNamespace@HNS@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000ce90 ??$FromJsonVoid@UHNSNamespaceResource@HNS@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cea0 ??$FromJsonVoid@UHNSNetworkSwitchExtension@HNS@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000ceb0 ??$FromJsonVoid@UHealth@Common@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cf30 ??$FromJsonVoid@UHealth@Network@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cfb0 ??$FromJsonVoid@UMacPool@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cfc0 ??$FromJsonVoid@UPolicy@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cfd0 ??$FromJsonVoid@USubnet@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000cfe0 ??$FromJsonVoid@UTelemetry@Common@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d060 ??$FromJsonVoid@UVersion@Global@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d0e0 ??$FromJsonVoid@U_GUID@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d0f0 ??$FromJsonVoid@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d110 ??$FromJsonVoid@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d120 ??$FromJsonVoid@V?$vector@UGuestNetworkServiceInterface@Guest@Schema@HNS@@V?$allocator@UGuestNetworkServiceInterface@Guest@Schema@HNS@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d2b0 ??$FromJsonVoid@V?$vector@UHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d2c0 ??$FromJsonVoid@V?$vector@UHNSNetworkSwitchExtension@HNS@Containers@Config@@V?$allocator@UHNSNetworkSwitchExtension@HNS@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d460 ??$FromJsonVoid@V?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d5b0 ??$FromJsonVoid@V?$vector@UPolicy@Containers@Config@@V?$allocator@UPolicy@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d750 ??$FromJsonVoid@V?$vector@USubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d760 ??$FromJsonVoid@V?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d770 ??$FromJsonVoid@V?$vector@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d780 ??$FromJsonVoid@V?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d930 ??$FromJsonVoid@W4HostComputeQueryFlags@Common@Schema@HNS@@UAsUncheckedInteger@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d950 ??$FromJsonVoid@W4NetworkFlags@HNS@Containers@Config@@UAsUncheckedInteger@Marshal@@@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d970 ??$FromJsonVoid@W4PolicyType@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d980 ??$FromJsonVoid@W4RpcEndpointType@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d990 ??$FromJsonVoid@_K$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d9a0 ??$FromJsonVoid@_N$$V@Details@Marshal@@YA_NAEAVJsonParser@1@PEAXAEBVUnmarshalContext@1@@Z
+0x14000d9ac ??$HexToUInt@G@Details@Marshal@@YA_NPEBGPEAG@Z
+0x14000da70 ??$IsDefaultVoid@E@Details@Marshal@@YA_NPEBX_K@Z
+0x14000da80 ??$IsDefaultVoid@G@Details@Marshal@@YA_NPEBX_K@Z
+0x14000da90 ??$IsDefaultVoid@W4PolicyType@Containers@Config@@@Details@Marshal@@YA_NPEBX_K@Z
+0x14000daa0 ??$IsDefaultVoid@U?$optional@URpcConnectionInformation@Schema@HNS@@@vmstd@@@Details@Marshal@@YA_NPEBX_K@Z
+0x14000dad0 ??$IsDefaultVoid@U?$optional@U_GUID@@@vmstd@@@Details@Marshal@@YA_NPEBX_K@Z
+0x14000db00 ??$IsDefaultVoid@U?$optional@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@vmstd@@@Details@Marshal@@YA_NPEBX_K@Z
+0x14000db30 ??$IsDefaultVoid@UExtraParams@Common@Schema@HNS@@@Details@Marshal@@YA_NPEBX_K@Z
+0x14000db50 ??$IsDefaultVoid@U_GUID@@@Details@Marshal@@YA_NPEBX_K@Z
+0x14000dbc0 ??$IsDefaultVoid@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Details@Marshal@@YA_NPEBX_K@Z
+0x14000dc30 ??$IsDefaultVoid@V?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@@Details@Marshal@@YA_NPEBX_K@Z
+0x14000dc60 ??$IsDefaultVoid@_K@Details@Marshal@@YA_NPEBX_K@Z
+0x14000dc70 ??$IsDefaultVoid@_N@Details@Marshal@@YA_NPEBX_K@Z
+0x14000dc84 ??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x14000dcb0 ??$ReportFailure_Hr@$0A@@details@wil@@YAXPEAXIPEBD110J@Z
+0x14000dd0c ??$ReportFailure_NoReturn@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x14000dfe0 ??$SetDefaultVoid@E@Details@Marshal@@YAXPEAX_K@Z
+0x14000dff0 ??$SetDefaultVoid@G@Details@Marshal@@YAXPEAX_K@Z
+0x14000e000 ??$SetDefaultVoid@W4PolicyType@Containers@Config@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e010 ??$SetDefaultVoid@U?$optional@URpcConnectionInformation@Schema@HNS@@@vmstd@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e160 ??$SetDefaultVoid@U?$optional@U_GUID@@@vmstd@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e190 ??$SetDefaultVoid@U?$optional@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@vmstd@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e220 ??$SetDefaultVoid@UExtraParams@Common@Schema@HNS@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e2a0 ??$SetDefaultVoid@UHNSInterfaceConstraint@HNS@Containers@Config@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e320 ??$SetDefaultVoid@UHNSNamespace@HNS@Containers@Config@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e3a0 ??$SetDefaultVoid@UHealth@Common@Schema@HNS@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e420 ??$SetDefaultVoid@UHealth@Network@Config@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e4a0 ??$SetDefaultVoid@UTelemetry@Common@Schema@HNS@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e520 ??$SetDefaultVoid@UVersion@Global@Schema@HNS@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e5a0 ??$SetDefaultVoid@U_GUID@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e5d0 ??$SetDefaultVoid@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e720 ??$SetDefaultVoid@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e750 ??$SetDefaultVoid@V?$vector@UGuestNetworkServiceInterface@Guest@Schema@HNS@@V?$allocator@UGuestNetworkServiceInterface@Guest@Schema@HNS@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e810 ??$SetDefaultVoid@V?$vector@UHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e870 ??$SetDefaultVoid@V?$vector@UHNSNetworkSwitchExtension@HNS@Containers@Config@@V?$allocator@UHNSNetworkSwitchExtension@HNS@Containers@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e930 ??$SetDefaultVoid@V?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e990 ??$SetDefaultVoid@V?$vector@UPolicy@Containers@Config@@V?$allocator@UPolicy@Containers@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000e9f0 ??$SetDefaultVoid@V?$vector@USubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000ea50 ??$SetDefaultVoid@V?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000eaf0 ??$SetDefaultVoid@V?$vector@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000eb50 ??$SetDefaultVoid@V?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@@Details@Marshal@@YAXPEAX_K@Z
+0x14000ebb0 ??$SetDefaultVoid@_K@Details@Marshal@@YAXPEAX_K@Z
+0x14000ebc0 ??$SetDefaultVoid@_N@Details@Marshal@@YAXPEAX_K@Z
+0x14000ebd0 ??$ToJson@AEAV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@$$V@Marshal@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@0@W4MarshalFlags@0@@Z
+0x14000ec38 ??$ToJsonValue@U_GUID@@$$V@Marshal@@YA_NAEAVJsonWriter@0@AEBU_GUID@@AEBVMarshalContext@0@@Z
+0x14000ed70 ??$ToJsonValue@X@Marshal@@YA_NAEAVJsonWriter@0@AEBV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@0@AEBVMarshalContext@0@@Z
+0x14000edd0 ??$ToJsonVoid@E$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000ee00 ??$ToJsonVoid@G$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000ee30 ??$ToJsonVoid@W4NetworkFlags@HNS@Containers@Config@@UAsUncheckedInteger@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000ee60 ??$ToJsonVoid@U?$optional@URpcConnectionInformation@Schema@HNS@@@vmstd@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000ef10 ??$ToJsonVoid@U?$optional@U_GUID@@@vmstd@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000ef50 ??$ToJsonVoid@U?$optional@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@vmstd@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000ef90 ??$ToJsonVoid@UExtraParams@Common@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f020 ??$ToJsonVoid@UGuestNetworkServiceInterface@Guest@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f0b0 ??$ToJsonVoid@UHNSInterfaceConstraint@HNS@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f140 ??$ToJsonVoid@UHNSNamespace@HNS@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f1d0 ??$ToJsonVoid@UHNSNamespaceResource@HNS@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f260 ??$ToJsonVoid@UHNSNetworkSwitchExtension@HNS@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f2f0 ??$ToJsonVoid@UHealth@Common@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f380 ??$ToJsonVoid@UHealth@Network@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f410 ??$ToJsonVoid@UMacPool@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f4a0 ??$ToJsonVoid@UPolicy@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f530 ??$ToJsonVoid@USubnet@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f5c0 ??$ToJsonVoid@UTelemetry@Common@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f650 ??$ToJsonVoid@UVersion@Global@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f6e0 ??$ToJsonVoid@U_GUID@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f6f0 ??$ToJsonVoid@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f700 ??$ToJsonVoid@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f720 ??$ToJsonVoid@V?$vector@UGuestNetworkServiceInterface@Guest@Schema@HNS@@V?$allocator@UGuestNetworkServiceInterface@Guest@Schema@HNS@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f770 ??$ToJsonVoid@V?$vector@UHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f7c0 ??$ToJsonVoid@V?$vector@UHNSNetworkSwitchExtension@HNS@Containers@Config@@V?$allocator@UHNSNetworkSwitchExtension@HNS@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f810 ??$ToJsonVoid@V?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f850 ??$ToJsonVoid@V?$vector@UPolicy@Containers@Config@@V?$allocator@UPolicy@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f8a0 ??$ToJsonVoid@V?$vector@USubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f8f0 ??$ToJsonVoid@V?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f930 ??$ToJsonVoid@V?$vector@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f970 ??$ToJsonVoid@V?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@U?$ModifierList@$$V@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f9b0 ??$ToJsonVoid@W4GuestNetworkServiceInterfaceState@Guest@Schema@HNS@@UAsUncheckedInteger@Marshal@@@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000f9e0 ??$ToJsonVoid@W4PolicyType@Containers@Config@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000fa80 ??$ToJsonVoid@W4RpcEndpointType@Schema@HNS@@$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000fb20 ??$ToJsonVoid@_K$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000fb50 ??$ToJsonVoid@_N$$V@Details@Marshal@@YA_NAEAVJsonWriter@1@PEBXAEBVMarshalContext@1@@Z
+0x14000fb84 ??$WriteJson@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Details@Marshal@@YAXAEAVJsonWriter@1@AEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x14000fbc4 ??$WriteJson@_J@Details@Marshal@@YAXAEAVJsonWriter@1@AEB_J@Z
+0x14000fc18 ??$WriteJson@_K@Details@Marshal@@YAXAEAVJsonWriter@1@AEB_K@Z
+0x14000fc6c ??$_Construct@$00PEBD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAXQEBD_K@Z
+0x14000fd88 ??$_Destroy_range@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@@std@@YAXPEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@0@QEAU10@AEAV?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@0@@Z
+0x14000fdc0 ??$_Destroy_range@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@YAXPEAUHNSNamespaceResource@HNS@Containers@Config@@QEAU1234@AEAV?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@0@@Z
+0x14000fe04 ??$_Destroy_range@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@YAXPEAUMacPool@Containers@Config@@QEAU123@AEAV?$allocator@UMacPool@Containers@Config@@@0@@Z
+0x14000fe48 ??$_Destroy_range@V?$allocator@USubnet@Containers@Config@@@std@@@std@@YAXPEAUSubnet@Containers@Config@@QEAU123@AEAV?$allocator@USubnet@Containers@Config@@@0@@Z
+0x14000fea0 ??$_Destroy_range@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@YAXPEAV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@QEAV12@AEAV?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@0@@Z
+0x14000fed8 ??$_Destroy_range@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@@std@@YAXPEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@0@QEAV10@AEAV?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@0@@Z
+0x14000ff10 ??$_Emplace_reallocate@$$V@?$vector@UGuestNetworkServiceInterface@Guest@Schema@HNS@@V?$allocator@UGuestNetworkServiceInterface@Guest@Schema@HNS@@@std@@@std@@AEAAPEAUGuestNetworkServiceInterface@Guest@Schema@HNS@@QEAU2345@@Z
+0x1400100bc ??$_Emplace_reallocate@$$V@?$vector@UHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@AEAAPEAUHNSNamespaceResource@HNS@Containers@Config@@QEAU2345@@Z
+0x1400102dc ??$_Emplace_reallocate@$$V@?$vector@UHNSNetworkSwitchExtension@HNS@Containers@Config@@V?$allocator@UHNSNetworkSwitchExtension@HNS@Containers@Config@@@std@@@std@@AEAAPEAUHNSNetworkSwitchExtension@HNS@Containers@Config@@QEAU2345@@Z
+0x14001049c ??$_Emplace_reallocate@$$V@?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@AEAAPEAUMacPool@Containers@Config@@QEAU234@@Z
+0x14001065c ??$_Emplace_reallocate@$$V@?$vector@UPolicy@Containers@Config@@V?$allocator@UPolicy@Containers@Config@@@std@@@std@@AEAAPEAUPolicy@Containers@Config@@QEAU234@@Z
+0x140010820 ??$_Emplace_reallocate@$$V@?$vector@USubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@AEAAPEAUSubnet@Containers@Config@@QEAU234@@Z
+0x140010a14 ??$_Emplace_reallocate@$$V@?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAAPEAU_GUID@@QEAU2@@Z
+0x140010b7c ??$_Emplace_reallocate@$$V@?$vector@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@AEAAPEAV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@QEAV23@@Z
+0x140010d40 ??$_Emplace_reallocate@$$V@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAPEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@QEAV21@@Z
+0x140010f7c ??$_Emplace_reallocate@AEAV?$basic_string_view@GU?$char_traits@G@std@@@std@@AEAW4UnmarshalError@Marshal@@@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAPEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@1@QEAU21@AEAV?$basic_string_view@GU?$char_traits@G@std@@@1@AEAW4UnmarshalError@Marshal@@@Z
+0x1400112dc ??$_Emplace_reallocate@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAPEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@1@QEAV21@$$QEAV21@@Z
+0x140011544 ??$_Fput_v3@$0A@@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@AEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@1@V21@AEAVios_base@1@GPEBD_K_N@Z
+0x140011934 ??$_Maklocstr@D@std@@YAPEADPEBDPEADAEBU_Cvtvec@@@Z
+0x1400119a8 ??$_Maklocstr@G@std@@YAPEAGPEBDPEAGAEBU_Cvtvec@@@Z
+0x140011a8c ??$_Reallocate_for@V<lambda_05cef1f6fdf474c9f3ed207deba0f73b>@@PEBG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_05cef1f6fdf474c9f3ed207deba0f73b>@@PEBG@Z
+0x140011b88 ??$_Reallocate_grow_by@V<lambda_156f8c05752017390d6185e99ef4c093>@@_KPEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_156f8c05752017390d6185e99ef4c093>@@_KPEBG2@Z
+0x140011cd0 ??$_Reallocate_grow_by@V<lambda_3fdb14453883e86a37ebade6a7a0ebb0>@@G@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_3fdb14453883e86a37ebade6a7a0ebb0>@@G@Z
+0x140011e08 ??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z
+0x140011f98 ??$_Reallocate_grow_by@V<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_7030d12a21dba11210293044e97fe9c7>@@PEBG_K@Z
+0x1400120f4 ??$_Reallocate_grow_by@V<lambda_9a2017f333e4665a2f587aa8c7c709b8>@@_K_KG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_9a2017f333e4665a2f587aa8c7c709b8>@@_K2G@Z
+0x140012280 ??$_Reallocate_grow_by@V<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEAAAEAV01@_KV<lambda_b70241e9b5ebaad244db3e52d52cab17>@@_KG@Z
+0x1400123cc ??$_Reallocate_grow_by@V<lambda_e1befb086ad3257e3f042a63030725f7>@@_KD@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEAAAEAV01@_KV<lambda_e1befb086ad3257e3f042a63030725f7>@@_KD@Z
+0x140012560 ??$_Resize_reallocate@I@?$vector@IV?$allocator@I@std@@@std@@AEAAX_KAEBI@Z
+0x140012710 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UGuestNetworkServiceInterface@Guest@Schema@HNS@@V?$allocator@UGuestNetworkServiceInterface@Guest@Schema@HNS@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x140012880 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x1400129dc ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UHNSNetworkSwitchExtension@HNS@Containers@Config@@V?$allocator@UHNSNetworkSwitchExtension@HNS@Containers@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x140012b48 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x140012d04 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@UPolicy@Containers@Config@@V?$allocator@UPolicy@Containers@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x140012e6c ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@USubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x140012fac ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x1400130ec ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x140013298 ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x140013420 ??$_Uninitialized_move@PEAUHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@YAPEAUHNSNamespaceResource@HNS@Containers@Config@@QEAU1234@0PEAU1234@AEAV?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@0@@Z
+0x140013508 ??$_Uninitialized_move@PEAUMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@YAPEAUMacPool@Containers@Config@@QEAU123@0PEAU123@AEAV?$allocator@UMacPool@Containers@Config@@@0@@Z
+0x1400135a0 ??$_Uninitialized_move@PEAUSubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@YAPEAUSubnet@Containers@Config@@QEAU123@0PEAU123@AEAV?$allocator@USubnet@Containers@Config@@@0@@Z
+0x1400136b8 ??$_Uninitialized_move@PEAV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@YAPEAV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@QEAV12@0PEAV12@AEAV?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@0@@Z
+0x140013768 ??$_Uninitialized_value_construct_n@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@YAPEAUHNSNamespaceResource@HNS@Containers@Config@@PEAU1234@_KAEAV?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@0@@Z
+0x140013800 ??$_Uninitialized_value_construct_n@V?$allocator@USubnet@Containers@Config@@@std@@@std@@YAPEAUSubnet@Containers@Config@@PEAU123@_KAEAV?$allocator@USubnet@Containers@Config@@@0@@Z
+0x1400138b0 ??$use_facet@V?$ctype@G@std@@@std@@YAAEBV?$ctype@G@0@AEBVlocale@0@@Z
+0x1400139dc ??$use_facet@V?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@@std@@YAAEBV?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@0@AEBVlocale@0@@Z
+0x140013b08 ??$use_facet@V?$numpunct@G@std@@@std@@YAAEBV?$numpunct@G@0@AEBVlocale@0@@Z
+0x140013c34 ??0?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@AEBV01@@Z
+0x140013d60 ??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@AEBV01@@Z
+0x140013e28 ??0?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@_KG@Z
+0x140013f00 ??0?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAA@XZ
+0x1400141dc ??0?$numpunct@G@std@@QEAA@AEBV_Locinfo@1@_K_N@Z
+0x140014324 ??0?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@QEAA@V?$initializer_list@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@1@AEBV?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@1@@Z
+0x1400143e0 ??0?$vector@_NV?$allocator@_N@std@@@std@@QEAA@_KAEBV?$allocator@_N@1@@Z
+0x140014534 ??0HNSEndpoint@HNS@Containers@Config@@QEAA@XZ
+0x140014784 ??0HNSNetwork@HNS@Containers@Config@@QEAA@XZ
+0x1400149c0 ??0JsonParser@Marshal@@QEAA@V?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z
+0x140014a5c ??0_Locinfo@std@@QEAA@PEBD@Z
+0x140014b30 ??0_System_error@std@@QEAA@AEBV01@@Z
+0x140014b88 ??0bad_cast@std@@QEAA@AEBV01@@Z
+0x140014bcc ??0bad_cast@std@@QEAA@XZ
+0x140014bf4 ??0failure@ios_base@std@@QEAA@AEBV012@@Z
+0x140014c54 ??0failure@ios_base@std@@QEAA@PEBDAEBVerror_code@2@@Z
+0x140014e30 ??0runtime_error@std@@QEAA@AEBV01@@Z
+0x140014e74 ??0sentry@?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAA@AEAV12@@Z
+0x140014f0c ??0system_error@std@@QEAA@AEBV01@@Z
+0x140014f6c ??1?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@QEAA@XZ
+0x14001504c ??1?$_Tidy_guard@V?$numpunct@G@std@@@std@@QEAA@XZ
+0x140015098 ??1?$_Tidy_guard@V?$vector@IV?$allocator@I@std@@@std@@@std@@QEAA@XZ
+0x140015108 ??1?$_Tidy_guard@V?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@QEAA@XZ
+0x140015128 ??1?$_Uninitialized_backout_al@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@@std@@QEAA@XZ
+0x140015160 ??1?$vector@_NV?$allocator@_N@std@@@std@@QEAA@XZ
+0x14001516c ??1?$_Yarn@D@std@@QEAA@XZ
+0x14001519c ??1?$basic_ios@GU?$char_traits@G@std@@@std@@UEAA@XZ
+0x1400151b4 ??1?$basic_iostream@GU?$char_traits@G@std@@@std@@UEAA@XZ
+0x14001522c ??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ
+0x140015298 ??1?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UEAA@XZ
+0x1400153c4 ??1?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UEAA@XZ
+0x1400154b0 ??1RpcConnectionInformation@Schema@HNS@@QEAA@XZ
+0x1400154e0 ??1?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@QEAA@XZ
+0x1400154ec ??1?$pair@_NV?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@@std@@QEAA@XZ
+0x1400154fc ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAG$$A6AXPEAG@Z$1?RpcStringFreeHelper@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x140015524 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x140015548 ??1?$unique_ptr@U_IP_ADAPTER_ADDRESSES_LH@@UAutoFree@@@std@@QEAA@XZ
+0x140015570 ??1?$unique_ptr@V_Facet_base@std@@U?$default_delete@V_Facet_base@std@@@2@@std@@QEAA@XZ
+0x140015598 ??1?$vector@IV?$allocator@I@std@@@std@@QEAA@XZ
+0x140015604 ??1?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@QEAA@XZ
+0x140015610 ??1?$vector@UGuestNetworkServiceInterface@Guest@Schema@HNS@@V?$allocator@UGuestNetworkServiceInterface@Guest@Schema@HNS@@@std@@@std@@QEAA@XZ
+0x140015690 ??1?$vector@UHNSNetworkSwitchExtension@HNS@Containers@Config@@V?$allocator@UHNSNetworkSwitchExtension@HNS@Containers@Config@@@std@@@std@@QEAA@XZ
+0x140015710 ??1?$vector@UPolicy@Containers@Config@@V?$allocator@UPolicy@Containers@Config@@@std@@@std@@QEAA@XZ
+0x14001571c ??1?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@QEAA@XZ
+0x140015728 ??1Base@Common@Schema@HNS@@QEAA@XZ
+0x14001579c ??1Base@Network@Config@@QEAA@XZ
+0x140015810 ??1GuestNetworkService@Schema@HNS@@QEAA@XZ
+0x14001585c ??1HNSEndpoint@HNS@Containers@Config@@QEAA@XZ
+0x140015930 ??1HNSNamespace@HNS@Containers@Config@@QEAA@XZ
+0x140015958 ??1HNSNamespaceResource@HNS@Containers@Config@@QEAA@XZ
+0x140015980 ??1HNSNetwork@HNS@Containers@Config@@QEAA@XZ
+0x140015a60 ??1HostComputeQuery@Common@Schema@HNS@@QEAA@XZ
+0x140015a70 ??1JsonParser@Marshal@@QEAA@XZ
+0x140015a98 ??1PolicyList@v2@HNS@Network@Config@@QEAA@XZ
+0x140015ad8 ??1_Locinfo@std@@QEAA@XZ
+0x140015ba0 ??1_Sentry_base@?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAA@XZ
+0x140015bdc ??1facet@locale@std@@MEAA@XZ
+0x140015bf0 ??1ios_base@std@@UEAA@XZ
+0x140015cec ??1locale@std@@QEAA@XZ
+0x140015d2c ??1sentry@?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAA@XZ
+0x140015d88 ??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@$$QEAV01@@Z
+0x140015e28 ??4?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV01@QEBG@Z
+0x140015ea8 ??4RpcConnectionInformation@Schema@HNS@@QEAAAEAU012@$$QEAU012@@Z
+0x140015f74 ??6?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAAAEAV01@I@Z
+0x1400160f4 <lambda_04ab4ea901b128cb59180d1369687e17>::operator()
+0x140016180 ??_D?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAXXZ
+0x1400161c0 ??_E?$basic_iostream@GU?$char_traits@G@std@@@std@@$4PPPPPPPM@A@EAAPEAXI@Z
+0x1400161e0 ??_E?$basic_istream@GU?$char_traits@G@std@@@std@@$4PPPPPPPM@A@EAAPEAXI@Z
+0x140016200 ??_E?$basic_ostream@GU?$char_traits@G@std@@@std@@$4PPPPPPPM@A@EAAPEAXI@Z
+0x140016220 ??_E?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@$4PPPPPPPM@A@EAAPEAXI@Z
+0x140016240 ??_E?$_Ref_count_obj2@$$CBURawJson@Marshal@@@std@@UEAAPEAXI@Z
+0x140016280 ??_E?$basic_ios@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x1400162c8 ??_G?$basic_iostream@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x140016380 ??_G?$basic_istream@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x1400163ec ??_G?$basic_ostream@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x140016460 ??_E?$basic_streambuf@GU?$char_traits@G@std@@@std@@UEAAPEAXI@Z
+0x1400164f0 ??_E?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UEAAPEAXI@Z
+0x14001652c ??_E?$basic_stringstream@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@UEAAPEAXI@Z
+0x140016590 ??_E?$ctype@G@std@@MEAAPEAXI@Z
+0x140016610 ??_E?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEAAPEAXI@Z
+0x140016650 ??_G?$numpunct@G@std@@MEAAPEAXI@Z
+0x1400166d0 ??_G_Facet_base@std@@UEAAPEAXI@Z
+0x140016710 ??_E_Iostream_error_category2@std@@UEAAPEAXI@Z
+0x140016740 ??_G_System_error@std@@UEAAPEAXI@Z
+0x140016790 ??_Gios_base@std@@UEAAPEAXI@Z
+0x1400167d0 ?AppendKeySuffix@UnmarshalFieldContext@Details@Marshal@@MEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x140016888 ?ArrayToJson@Details@Marshal@@YA_NAEAVJsonWriter@2@PEBX_KAEBVMarshalContext@2@PEBUBaseTypeData@12@PEBUJsonTypeData@12@2@Z
+0x1400169c8 ?BeginAggregate@JsonParser@Marshal@@AEAA_NDDW4ParseError@12@@Z
+0x140016aec ?EnumIndexFromString@Details@Marshal@@YA?AU?$optional@I@vmstd@@V?$basic_string_view@GU?$char_traits@G@std@@@std@@AEBVUnmarshalContext@2@AEBUEnumData@2@@Z
+0x140016c50 ?EnumerateEndpoints@@YAXAEBQEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z
+0x140016d20 ?EnumerateGuestNetworkServices@@YAXAEBQEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z
+0x140016df0 ?EnumerateLoadBalancers@@YAXAEBQEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z
+0x140016ec0 ?EnumerateNamespaces@@YAXAEBQEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z
+0x140016f90 ?EnumerateNetworks@@YAXAEBQEBGAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@@Z
+0x140017060 ?FailFast@Details@Marshal@@YAXXZ
+0x140017067 nullsub_2
+0x140017070 ?FindField@Details@Marshal@@YAIAEBUClassData@2@V?$basic_string_view@GU?$char_traits@G@std@@@std@@AEBVUnmarshalContext@2@@Z
+0x140017290 FormatJson
+0x1400173f0 ?FormatPortReservationType@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@I@Z
+0x140017678 GenerateQuery
+0x1400177bc ?GetKey@UnmarshalContext@Marshal@@AEBAXAEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@Z
+0x140017810 ?GetMetrics@@YAXPEBGH@Z
+0x1400178cc ?GuidToString@@YA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@AEBU_GUID@@@Z
+0x140017970 ?HexToArray@Details@Marshal@@YA_NPEBGPEAE_K@Z
+0x140017a1c ?ListAdapters@@YAXXZ
+0x140017cc8 ?ListEndpoints@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x140017e40 ?ListFsePortRanges@@YAXXZ
+0x1400180f4 ?ListGuestNetworkServices@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x14001826c ?ListHelperEndpoint@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@PEBG@Z
+0x140018458 ?ListHelperGuestNetworkService@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@PEBG@Z
+0x140018644 ?ListHelperLoadBalancer@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@PEBG@Z
+0x140018830 ?ListHelperNamespace@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@PEBG@Z
+0x140018a1c ?ListHelperNetwork@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEAV?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@2@PEBG@Z
+0x140018c08 ?ListLoadBalancers@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x140018d80 ?ListNamespaces@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x140018ef8 ?ListNetworks@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x140019070 ?NextElement@JsonParser@Marshal@@AEAA_NDW4ParseError@12@@Z
+0x14001911c ?ObjectFromJson@Details@Marshal@@YA_NAEAVJsonParser@2@PEAXAEBVUnmarshalContext@2@AEBUClassData@2@V?$ArrayView@PEBUBaseTypeData@Details@Marshal@@@12@V?$ArrayView@PEBUJsonTypeData@Details@Marshal@@@12@@Z
+0x140019548 ?ObjectToJson@Details@Marshal@@YA_NAEAVJsonWriter@2@PEBXAEBVMarshalContext@2@V?$ArrayView@UFieldData@Marshal@@@12@V?$ArrayView@PEBUBaseTypeData@Details@Marshal@@@12@V?$ArrayView@PEBUJsonTypeData@Details@Marshal@@@12@@Z
+0x140019778 ?ParseBoolean@JsonParser@Marshal@@QEAA_NXZ
+0x140019940 ?ParseJsonSimple@Details@Marshal@@YA_JAEAVJsonParser@2@U?$Tag@_J@12@@Z
+0x1400199e0 ?ParseJsonSimple@Details@Marshal@@YA_KAEAVJsonParser@2@U?$Tag@_K@12@@Z
+0x140019a74 ?ParseNull@JsonParser@Marshal@@QEAAXXZ
+0x140019b44 ?ParseNumber@JsonParser@Marshal@@QEAA?AUNumber@12@XZ
+0x140019f64 ?ParseObjectKey@JsonParser@Marshal@@AEAAXXZ
+0x14001a064 ?ParseSizeCheckedGuid@Details@Marshal@@YA_NPEBGPEAU_GUID@@@Z
+0x14001a19c ?ParseString@JsonParser@Marshal@@QEAAAEBV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@XZ
+0x14001a54c ?PeekValueType@JsonParser@Marshal@@QEAA?AW4ValueType@12@XZ
+0x14001a5dc PrintEndpoint
+0x14001a7d4 PrintGuestNetworkService
+0x14001abe4 PrintLoadBalancer
+0x14001b418 PrintNamespace
+0x14001b76c PrintNetwork
+0x14001ba80 ?ReadData@?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@QEAA_NAEAVJsonParser@2@AEBVUnmarshalContext@2@@Z
+0x14001bd10 ?RemoveEndpoint@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x14001be40 ?RemoveLoadBalancer@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x14001bf70 ?RemoveNamespace@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x14001c0a0 ?RemoveNetwork@@YAXAEBV?$vector@U_GUID@@V?$allocator@U_GUID@@@std@@@std@@AEBH@Z
+0x14001c1d0 ?ReportError@UnmarshalContext@Marshal@@QEBAXW4UnmarshalError@2@@Z
+0x14001c2ec ?RpcStringFreeHelper@@YAXPEAG@Z
+0x14001c314 ?SkipValue@JsonParser@Marshal@@QEAA?AV?$basic_string_view@GU?$char_traits@G@std@@@std@@XZ
+0x14001c5a4 ?StringCompareCaseInsensitive@Details@Marshal@@YAHV?$basic_string_view@GU?$char_traits@G@std@@@std@@0@Z
+0x14001c64c ?StringEqual@Details@Marshal@@YA_NV?$basic_string_view@GU?$char_traits@G@std@@@std@@0AEBVUnmarshalContext@2@@Z
+0x14001c714 ?Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x14001c734 ?Usage@@YAXXZ
+0x14001c7d4 ?WriteRaw@DelayedJsonTraits@Details@Marshal@@SA_NAEBUWriteState@123@AEBURawJson@3@AEBVMarshalContext@3@@Z
+0x14001c910 ?WriteValue@JsonWriter@Marshal@@QEAAXV?$basic_string_view@GU?$char_traits@G@std@@@std@@@Z
+0x14001cb94 ?_Buy_nonzero@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAX_K@Z
+0x14001cc34 ?_Change_array@?$vector@UGuestNetworkServiceInterface@Guest@Schema@HNS@@V?$allocator@UGuestNetworkServiceInterface@Guest@Schema@HNS@@@std@@@std@@AEAAXQEAUGuestNetworkServiceInterface@Guest@Schema@HNS@@_K1@Z
+0x14001ccec ?_Change_array@?$vector@UHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@AEAAXQEAUHNSNamespaceResource@HNS@Containers@Config@@_K1@Z
+0x14001cdd0 ?_Change_array@?$vector@UHNSNetworkSwitchExtension@HNS@Containers@Config@@V?$allocator@UHNSNetworkSwitchExtension@HNS@Containers@Config@@@std@@@std@@AEAAXQEAUHNSNetworkSwitchExtension@HNS@Containers@Config@@_K1@Z
+0x14001ce88 ?_Change_array@?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@AEAAXQEAUMacPool@Containers@Config@@_K1@Z
+0x14001cf50 ?_Change_array@?$vector@UPolicy@Containers@Config@@V?$allocator@UPolicy@Containers@Config@@@std@@@std@@AEAAXQEAUPolicy@Containers@Config@@_K1@Z
+0x14001d008 ?_Change_array@?$vector@USubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@AEAAXQEAUSubnet@Containers@Config@@_K1@Z
+0x14001d0f4 ?_Change_array@?$vector@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@AEAAXQEAV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@_K1@Z
+0x14001d1b4 ?_Change_array@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAXQEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@_K1@Z
+0x14001d280 ?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
+0x14001d2a0 ?_Delete_this@?$_Ref_count_obj2@$$CBURawJson@Marshal@@@std@@EEAAXXZ
+0x14001d2d0 ?sync@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAAHXZ
+0x14001d2dc ?_Getcat@?$ctype@G@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
+0x14001d3d0 ?_Getcat@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
+0x14001d478 ?_Getcat@?$numpunct@G@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
+0x14001d52c ?_Getctype@_Locinfo@std@@QEBA?AU_Ctypevec@@XZ
+0x14001d624 ?_Ifmt@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@AEBAPEADPEADPEBDH@Z
+0x14001d6b0 ?_Incref@facet@locale@std@@UEAAXXZ
+0x14001d6bc ?_Insert_n@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@_KAEB_N@Z
+0x14001d9c4 ?_Iput@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@AEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@GPEAD_K@Z
+0x14001dd2c ?_Osfx@?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAAXXZ
+0x14001dd90 ?_Put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@AEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@PEBG_K@Z
+0x14001de50 ?_Rep@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@AEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@G_K@Z
+0x14001df08 ?_Throw_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x14001df34 ?_Throw_bad_cast@std@@YAXXZ
+0x14001df5c ?_Tidy@?$vector@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@V?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@2@@std@@AEAAXXZ
+0x14001e00c ?_Tidy@?$vector@UHNSNamespaceResource@HNS@Containers@Config@@V?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@@std@@AEAAXXZ
+0x14001e0c4 ?_Tidy@?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@AEAAXXZ
+0x14001e164 ?_Tidy@?$vector@UPolicy@Containers@Config@@V?$allocator@UPolicy@Containers@Config@@@std@@@std@@AEAAXXZ
+0x14001e1e4 ?_Tidy@?$vector@USubnet@Containers@Config@@V?$allocator@USubnet@Containers@Config@@@std@@@std@@AEAAXXZ
+0x14001e2ac ?_Tidy@?$vector@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@V?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@@std@@AEAAXXZ
+0x14001e344 ?_Tidy@?$vector@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@V?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@2@@std@@AEAAXXZ
+0x14001e3dc ?_Xlen@?$vector@_NV?$allocator@_N@std@@@std@@SAXXZ
+0x14001e3f4 ?_Xran@?$_String_val@U?$_Simple_types@G@std@@@std@@SAXXZ
+0x14001e40c ?append@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@AEBV12@@Z
+0x14001e4a0 ?append@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@QEBG@Z
+0x14001e534 ?deallocate@?$allocator@I@std@@QEAAXQEAI_K@Z
+0x14001e584 ?deallocate@?$allocator@U?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@std@@@std@@QEAAXQEAU?$pair@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@W4UnmarshalError@Marshal@@@2@_K@Z
+0x14001e5d4 ?deallocate@?$allocator@UHNSNamespaceResource@HNS@Containers@Config@@@std@@QEAAXQEAUHNSNamespaceResource@HNS@Containers@Config@@_K@Z
+0x14001e624 ?deallocate@?$allocator@UHNSNetworkSwitchExtension@HNS@Containers@Config@@@std@@QEAAXQEAUHNSNetworkSwitchExtension@HNS@Containers@Config@@_K@Z
+0x14001e674 ?deallocate@?$allocator@V?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@@std@@QEAAXQEAV?$DelayedBase@XUDelayedJsonTraits@Details@Marshal@@@Marshal@@_K@Z
+0x14001e6c4 ?deallocate@?$allocator@UPolicy@Containers@Config@@@std@@QEAAXQEAUPolicy@Containers@Config@@_K@Z
+0x14001e714 ?deallocate@?$allocator@USubnet@Containers@Config@@@std@@QEAAXQEAUSubnet@Containers@Config@@_K@Z
+0x14001e760 ?deallocate@?$allocator@V?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@@std@@QEAAXQEAV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@_K@Z
+0x14001e7b0 ?default_error_condition@error_category@std@@UEBA?AVerror_condition@2@H@Z
+0x14001e7d0 ?do_decimal_point@?$numpunct@G@std@@MEBAGXZ
+0x14001e7e0 ?do_falsename@?$numpunct@G@std@@MEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@XZ
+0x14001e830 ?do_grouping@?$numpunct@G@std@@MEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@XZ
+0x14001e880 ?do_is@?$ctype@G@std@@MEBAPEBGPEBG0PEAF@Z
+0x14001e8b0 ?do_is@?$ctype@G@std@@MEBA_NFG@Z
+0x14001e910 ?do_narrow@?$ctype@G@std@@MEBADGD@Z
+0x14001e960 ?do_narrow@?$ctype@G@std@@MEBAPEBGPEBG0DPEAD@Z
+0x14001e9f0 ?do_put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@GJ@Z
+0x14001eab0 ?do_put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@GK@Z
+0x14001eb70 ?do_put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@GN@Z
+0x14001edb0 ?do_put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@GO@Z
+0x14001eff0 ?do_put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@GPEBX@Z
+0x14001f0a0 ?do_put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@G_J@Z
+0x14001f160 ?do_put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@G_K@Z
+0x14001f220 ?do_put@?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@MEBA?AV?$ostreambuf_iterator@GU?$char_traits@G@std@@@2@V32@AEAVios_base@2@G_N@Z
+0x14001f410 ?do_scan_is@?$ctype@G@std@@MEBAPEBGFPEBG0@Z
+0x14001f480 ?do_scan_not@?$ctype@G@std@@MEBAPEBGFPEBG0@Z
+0x14001f4f0 ?do_thousands_sep@?$numpunct@G@std@@MEBAGXZ
+0x14001f500 ?do_tolower@?$ctype@G@std@@MEBAGG@Z
+0x14001f520 ?do_tolower@?$ctype@G@std@@MEBAPEBGPEAGPEBG@Z
+0x14001f570 ?do_toupper@?$ctype@G@std@@MEBAGG@Z
+0x14001f590 ?do_toupper@?$ctype@G@std@@MEBAPEBGPEAGPEBG@Z
+0x14001f5e0 ?do_truename@?$numpunct@G@std@@MEBA?AV?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@2@XZ
+0x14001f630 ?do_widen@?$ctype@G@std@@MEBAGD@Z
+0x14001f680 ?do_widen@?$ctype@G@std@@MEBAPEBDPEBD0PEAG@Z
+0x14001f70c ?end@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@XZ
+0x14001f790 ?equivalent@error_category@std@@UEBA_NAEBVerror_code@2@H@Z
+0x14001f7c0 ?equivalent@error_category@std@@UEBA_NHAEBVerror_condition@2@@Z
+0x14001f808 ?erase@?$vector@_NV?$allocator@_N@std@@@std@@QEAA?AV?$_Vb_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@V?$_Vb_const_iterator@U?$_Wrap_alloc@V?$allocator@I@std@@@std@@@2@@Z
+0x14001fa98 ?flush@?$basic_ostream@GU?$char_traits@G@std@@@std@@QEAAAEAV12@XZ
+0x14001fb70 ?get@?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAGP6AXPEAX@Z$1?CoTaskMemFree@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAGPEAG$0A@$$T@details@wil@@@details@wil@@@wil@@QEBAPEAGXZ
+0x14001fb7c ?hex@std@@YAAEAVios_base@1@AEAV21@@Z
+0x14001fb98 ?insert@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAAEAV12@_K0G@Z
+0x14001fc4c ?make_error_code@std@@YA?AVerror_code@1@W4io_errc@1@@Z
+0x14001fc70 ?message@_Iostream_error_category2@std@@UEBA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@H@Z
+0x14001fd00 ?name@_Iostream_error_category2@std@@UEBAPEBDXZ
+0x14001fd10 ?overflow@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAAGG@Z
+0x14001fd20 ?overflow@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAAGG@Z
+0x14001ff70 ?pbackfail@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAAGG@Z
+0x14001ffd4 ?resize@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAX_KD@Z
+0x140020058 ?resize@?$basic_string@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@QEAAX_KG@Z
+0x1400200dc ?resize@?$vector@UMacPool@Containers@Config@@V?$allocator@UMacPool@Containers@Config@@@std@@@std@@QEAAX_K@Z
+0x1400201d0 ?seekpos@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAA?AV?$fpos@U_Mbstatet@@@2@V32@H@Z
+0x1400201f0 ?seekoff@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAA?AV?$fpos@U_Mbstatet@@@2@_JHH@Z
+0x1400203a0 ?seekpos@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAA?AV?$fpos@U_Mbstatet@@@2@V32@H@Z
+0x1400204e0 ?setbuf@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAAPEAV12@PEAG_J@Z
+0x1400204ec ?setstate@?$basic_ios@GU?$char_traits@G@std@@@std@@QEAAXH_N@Z
+0x140020590 ?uflow@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAAGXZ
+0x1400205e0 ?underflow@?$basic_stringbuf@GU?$char_traits@G@std@@V?$allocator@G@2@@std@@MEAAGXZ
+0x140020660 ?xsgetn@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAA_JPEAG_J@Z
+0x140020740 ?xsputn@?$basic_streambuf@GU?$char_traits@G@std@@@std@@MEAA_JPEBG_J@Z
+0x140020820 ??$ReportFailure_Win32@$0A@@details@wil@@YAJPEAXIPEBD110K@Z
+0x140020888 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_FSE_UM_NIC_PAIRS@@P6AXPEAU1@@Z$1?FseFreeNicPairs@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x1400208b0 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?FseCloseHandle@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x1400208d0 ?ListFseNicPairs@@YAXXZ
+0x140020a6c ?ListFsePartitions@@YAXXZ
+0x140020c44 ?ListFsePortPolicies@@YAXXZ
+0x140020e10 ?OpenDeviceHandle@@YAXPEAPEAX@Z
+0x140020f6c ?_Throw_Win32@in1diag3@details@wil@@YAXPEAXIPEBDK@Z
+0x140020f8c ??0bad_alloc@std@@QEAA@XZ
+0x140020fb4 ??0invalid_argument@std@@QEAA@AEBV01@@Z
+0x140020ff8 ??0invalid_argument@std@@QEAA@PEBD@Z
+0x14002105c ??0length_error@std@@QEAA@AEBV01@@Z
+0x1400210a0 ??0length_error@std@@QEAA@PEBD@Z
+0x1400210fc ??0logic_error@std@@QEAA@AEBV01@@Z
+0x140021140 ??0out_of_range@std@@QEAA@AEBV01@@Z
+0x140021184 ??0out_of_range@std@@QEAA@PEBD@Z
+0x1400211e0 ??0runtime_error@std@@QEAA@PEBD@Z
+0x140021244 ?_Xbad_alloc@std@@YAXXZ
+0x14002126c ?_Xinvalid_argument@std@@YAXPEBD@Z
+0x140021294 ?_Xlength_error@std@@YAXPEBD@Z
+0x1400212c0 ?_Xout_of_range@std@@YAXPEBD@Z
+0x1400212ec ?_Xruntime_error@std@@YAXPEBD@Z
+0x140021314 _Mbrtowc
+0x1400214c4 ??0_Init_locks@std@@QEAA@XZ
+0x140021520 ??1_Init_locks@std@@QEAA@XZ
+0x14002156c ??1_Lockit@std@@QEAA@XZ
+0x1400215b4 ??1_Locimp@locale@std@@MEAA@XZ
+0x140021674 ??4?$_Yarn@D@std@@QEAAAEAV01@PEBD@Z
+0x140021700 ??_G_Locimp@locale@std@@MEAAPEAXI@Z
+0x14002173c ?_Facet_Register@std@@YAXPEAV_Facet_base@1@@Z
+0x140021778 ?_Init@locale@std@@CAPEAV_Locimp@12@_N@Z
+0x140021818 ?_New_Locimp@_Locimp@locale@std@@CAPEAV123@_N@Z
+0x140021878 ?_Setgloballocale@locale@std@@CAXPEAX@Z
+0x1400218f0 tidy_global
+0x140021958 _Towlower
+0x1400219d4 _Getcvt
+0x140021a74 _Wcrtomb
+0x140021b40 _Towupper
+0x140021bc0 __crtLCMapStringW
+0x140021c60 ?<lambda_invoker_cdecl>@<lambda_470e07e7bdc901da7de44f12b72f3c0f>@@CA@XZ
+0x140021cc0 ??_EHNSTraceProvider@@UEAAPEAXI@Z
+0x140021d30 ??_GIpAddress@@UEAAPEAXI@Z
+0x140021d60 ??_ETraceLoggingProvider@wil@@MEAAPEAXI@Z
+0x140021dc4 ?GetAdapterAddresses@IPHelper@@SA?AV?$unique_ptr@U_IP_ADAPTER_ADDRESSES_LH@@UAutoFree@@@std@@KK@Z
+0x140021f10 ?NotifyFailure@TraceLoggingProvider@wil@@EEAA_NAEBUFailureInfo@2@@Z
+0x140021f50 ?OnErrorReported@TraceLoggingProvider@wil@@MEAAX_NAEBUFailureInfo@2@@Z
+0x140021f8c ?Provider@HNSTraceProvider@@SAPEBU_tlgProvider_t@@XZ
+0x140022084 ?ReportTelemetryFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z
+0x1400221e4 ?ReportTraceLoggingFailure@TraceLoggingProvider@wil@@IEAAXAEBUFailureInfo@2@@Z
+0x14002234c ?TraceEnter@HNSTraceProvider@@SAXPEBDI@Z
+0x1400223a4 ?TraceSuccess@HNSTraceProvider@@SAXPEBDI@Z
+0x14002247c ?_Throw_NullAlloc@in1diag3@details@wil@@YAXPEAXIPEBD@Z
+0x1400224a8 FseCloseHandle
+0x1400224f0 FseFreePortPolicies
+0x140022524 FseQueryNicPairs
+0x1400228c4 FseQueryPartitions
+0x140022c84 FseQueryPortPolicies
+0x140023020 InitializeTraceLogging
+0x140023044 _tlgDefineProvider_annotation__Tlgg_FseTraceLoggingProviderProv
+0x140023050 __GSHandlerCheck_EH
+0x1400230e0 _alloca_probe
+0x140023134 memcmp_0
+0x140023140 memcpy_0
+0x14002314c memmove_0
+0x140023180 _guard_dispatch_icall
+0x1400231a0 _guard_dispatch_icall_nop
+0x1400231c0 _guard_xfg_dispatch_icall_nop
+0x1400232a5 `std::vector<_GUID,std::allocator<_GUID> >::_Emplace_reallocate<_GUID const &>'::`1'::catch$0
+0x1400232cf `wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0
+0x1400232e1 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x14002333d `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x14002335e `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x140023370 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x140023382 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x1400233e2 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x14002344c `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x140023498 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x1400234f8 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x140023562 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x1400235cc `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6
+0x1400235ed wmain$catch$18
+0x14002369c `ListNetworks'::`1'::dtor$0
+0x1400236ae `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >'::`1'::dtor$0
+0x1400236c0 `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >'::`1'::dtor$1
+0x1400236d2 `std::operator<<<unsigned short,std::char_traits<unsigned short> >'::`1'::catch$3
+0x14002372f `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::flush'::`1'::dtor$0
+0x140023741 `Marshal::FromJson<HNS::Schema::GuestNetworkService>'::`1'::catch$11
+0x14002380c `Marshal::FromJson<Config::Network::HNS::v2::PolicyList>'::`1'::dtor$0
+0x14002381e `Marshal::FromJson<Config::Network::HNS::v2::PolicyList>'::`1'::dtor$2
+0x14002384b `Marshal::FromJson<Config::Network::HNS::v2::PolicyList>'::`1'::dtor$4
+0x14002387f `Marshal::FromJson<Config::Network::HNS::v2::PolicyList>'::`1'::dtor$5
+0x140023891 `Marshal::FromJson<Config::Containers::HNS::HNSEndpoint>'::`1'::catch$11
+0x14002395c `Marshal::FromJson<Config::Containers::HNS::HNSNamespace>'::`1'::catch$11
+0x140023a30 `Marshal::FromJson<std::vector<_GUID,std::allocator<_GUID> > >'::`1'::dtor$0
+0x140023a42 `Marshal::FromJson<std::vector<_GUID,std::allocator<_GUID> > >'::`1'::dtor$2
+0x140023a6f `Marshal::FromJson<std::vector<_GUID,std::allocator<_GUID> > >'::`1'::dtor$4
+0x140023aa3 `Marshal::FromJson<std::vector<_GUID,std::allocator<_GUID> > >'::`1'::dtor$5
+0x140023ab5 `Marshal::FromJson<Config::Containers::HNS::HNSNetwork>'::`1'::catch$11
+0x140023b80 `Marshal::FromJson<Config::Network::HNS::v2::PolicyList>'::`1'::catch$11
+0x140023c4b `Marshal::FromJson<std::vector<_GUID,std::allocator<_GUID> > >'::`1'::catch$11
+0x140023d1f `Marshal::FromJson<std::vector<_GUID,std::allocator<_GUID> > >'::`1'::dtor$0_0
+0x140023d31 `Marshal::Details::FromJsonGeneric<unsigned char>'::`1'::catch$0
+0x140023d5f `Marshal::Details::FromJsonGeneric<unsigned short>'::`1'::catch$0
+0x140023d8d `Marshal::Details::FromJsonGeneric<unsigned int>'::`1'::catch$0
+0x140023dbb `Marshal::Details::FromJsonGeneric<_GUID>'::`1'::catch$0
+0x140023de9 `Marshal::Details::FromJsonGeneric<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$0
+0x140023e17 `Marshal::Details::FromJsonGeneric<enum HNS::Schema::Common::HostComputeQueryFlags,Marshal::AsUncheckedInteger>'::`1'::catch$0
+0x140023e45 `Marshal::Details::FromJsonGeneric<enum Config::Containers::HNS::NetworkFlags,Marshal::AsUncheckedInteger>'::`1'::catch$0
+0x140023e73 `Marshal::Details::FromJsonGeneric<enum Config::Containers::PolicyType>'::`1'::catch$0
+0x140023ea4 `Marshal::Details::FromJsonGeneric<enum HNS::Schema::RpcEndpointType>'::`1'::catch$0
+0x140023ed5 `Marshal::Details::FromJsonGeneric<unsigned __int64>'::`1'::catch$0
+0x140023f03 `Marshal::Details::FromJsonGeneric<bool>'::`1'::catch$0
+0x140023f31 `Marshal::FromJsonValue<HNS::Schema::RpcConnectionInformation>'::`1'::dtor$2
+0x140023f43 `Marshal::Details::SetDefaultVoid<vmstd::optional<HNS::Schema::RpcConnectionInformation> >'::`1'::dtor$0
+0x140023f55 `Marshal::Details::SetDefaultVoid<vmstd::optional<HNS::Schema::RpcConnectionInformation> >'::`1'::dtor$12
+0x140023f67 `Marshal::Details::SetDefaultVoid<vmstd::optional<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >'::`1'::dtor$0
+0x140023f79 `Marshal::ToJson<Marshal::DelayedBase<void,Marshal::Details::DelayedJsonTraits> &>'::`1'::dtor$0
+0x140023fa6 `Marshal::ToJsonValue<_GUID>'::`1'::dtor$0
+0x140023fb8 `Marshal::Details::ToJsonVoid<enum HNS::Schema::RpcEndpointType>'::`1'::dtor$0
+0x140023fca `std::vector<HNS::Schema::Guest::GuestNetworkServiceInterface,std::allocator<HNS::Schema::Guest::GuestNetworkServiceInterface> >::_Emplace_reallocate<>'::`1'::catch$0
+0x140023ff4 `std::vector<Config::Containers::HNS::HNSNamespaceResource,std::allocator<Config::Containers::HNS::HNSNamespaceResource> >::_Emplace_reallocate<>'::`1'::catch$4
+0x140024034 `std::vector<Config::Containers::HNS::HNSNetworkSwitchExtension,std::allocator<Config::Containers::HNS::HNSNetworkSwitchExtension> >::_Emplace_reallocate<>'::`1'::catch$0
+0x14002405e `std::vector<Config::Containers::MacPool,std::allocator<Config::Containers::MacPool> >::_Emplace_reallocate<>'::`1'::catch$7
+0x140024098 `std::vector<Config::Containers::Policy,std::allocator<Config::Containers::Policy> >::_Emplace_reallocate<>'::`1'::catch$0
+0x1400240c2 `std::vector<Config::Containers::Subnet,std::allocator<Config::Containers::Subnet> >::_Emplace_reallocate<>'::`1'::catch$9
+0x1400240ff `std::vector<_GUID,std::allocator<_GUID> >::_Emplace_reallocate<>'::`1'::catch$0
+0x140024129 `std::vector<Marshal::DelayedBase<void,Marshal::Details::DelayedJsonTraits>,std::allocator<Marshal::DelayedBase<void,Marshal::Details::DelayedJsonTraits> > >::_Emplace_reallocate<>'::`1'::catch$1
+0x140024163 `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<>'::`1'::catch$12
+0x1400241a0 `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::_Emplace_reallocate<std::basic_string_view<unsigned short,std::char_traits<unsigned short> > &,enum Marshal::UnmarshalError &>'::`1'::catch$19
+0x1400241dd `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$12
+0x140024217 `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::_Fput_v3<0>'::`1'::dtor$2
+0x140024229 `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::_Fput_v3<0>'::`1'::dtor$1
+0x14002423b `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::_Fput_v3<0>'::`1'::dtor$3
+0x14002424d `std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$0
+0x140024277 `std::vector<HNS::Schema::Guest::GuestNetworkServiceInterface,std::allocator<HNS::Schema::Guest::GuestNetworkServiceInterface> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x1400242a1 `std::vector<Config::Containers::HNS::HNSNamespaceResource,std::allocator<Config::Containers::HNS::HNSNamespaceResource> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x1400242d8 `std::vector<Config::Containers::HNS::HNSNetworkSwitchExtension,std::allocator<Config::Containers::HNS::HNSNetworkSwitchExtension> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x140024302 `std::vector<Config::Containers::MacPool,std::allocator<Config::Containers::MacPool> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$8
+0x14002433c `std::vector<Config::Containers::Policy,std::allocator<Config::Containers::Policy> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x140024366 `std::vector<Config::Containers::Subnet,std::allocator<Config::Containers::Subnet> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x14002439d `std::vector<_GUID,std::allocator<_GUID> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x1400243c7 `std::vector<Marshal::DelayedBase<void,Marshal::Details::DelayedJsonTraits>,std::allocator<Marshal::DelayedBase<void,Marshal::Details::DelayedJsonTraits> > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$1
+0x140024404 `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$6
+0x14002443b `std::use_facet<std::numpunct<unsigned short> >'::`1'::dtor$0
+0x14002444d `std::use_facet<std::numpunct<unsigned short> >'::`1'::dtor$1
+0x14002445f `std::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$0
+0x14002449c `std::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$1
+0x1400244b2 `std::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_stringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$8
+0x1400244c4 `std::numpunct<unsigned short>::numpunct<unsigned short>'::`1'::dtor$0
+0x1400244d6 `std::numpunct<unsigned short>::numpunct<unsigned short>'::`1'::dtor$2
+0x1400244e8 `std::vector<bool,std::allocator<bool> >::vector<bool,std::allocator<bool> >'::`1'::dtor$0
+0x1400244fa `std::_Locinfo::_Locinfo'::`1'::dtor$0
+0x14002450c `std::_Locinfo::_Locinfo'::`1'::dtor$1
+0x140024522 `std::_Locinfo::_Locinfo'::`1'::dtor$2
+0x140024538 `std::_Locinfo::_Locinfo'::`1'::dtor$3
+0x14002454e `std::_Locinfo::_Locinfo'::`1'::dtor$4
+0x140024564 `std::_Locinfo::_Locinfo'::`1'::dtor$5
+0x14002457a `std::_Locinfo::_Locinfo'::`1'::dtor$6
+0x140024590 `std::ios_base::failure::failure'::`1'::dtor$1
+0x1400245a2 `std::ios_base::failure::failure'::`1'::dtor$8
+0x1400245b4 `std::ios_base::failure::failure'::`1'::dtor$9
+0x1400245c6 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::sentry::sentry'::`1'::dtor$0
+0x1400245d8 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::operator<<'::`1'::catch$5
+0x140024638 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::operator<<'::`1'::dtor$0
+0x14002464a `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::operator<<'::`1'::dtor$1
+0x14002465c `EnumerateNetworks'::`1'::dtor$0
+0x14002466e `FormatJson'::`1'::dtor$0
+0x14002469e `FormatPortReservationType'::`1'::dtor$1
+0x1400246b0 `FormatPortReservationType'::`1'::dtor$2
+0x1400246c2 `FormatPortReservationType'::`1'::dtor$10
+0x1400246f2 `GenerateQuery'::`1'::dtor$0
+0x140024704 `GenerateQuery'::`1'::dtor$6
+0x140024731 `GetMetrics'::`1'::dtor$0
+0x140024743 `GetMetrics'::`1'::dtor$1
+0x140024755 `GuidToString'::`1'::dtor$0
+0x140024767 `ListAdapters'::`1'::dtor$0
+0x140024779 `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::do_put'::`1'::dtor$1
+0x14002478b `RemoveNetwork'::`1'::dtor$6
+0x14002479d `ListNetworks'::`1'::dtor$3
+0x1400247af `ListNetworks'::`1'::dtor$4
+0x1400247c1 `ListNetworks'::`1'::dtor$5
+0x1400247d3 `ListFsePortRanges'::`1'::dtor$0
+0x1400247e5 `ListFsePortRanges'::`1'::dtor$1
+0x1400247f7 `ListHelperNetwork'::`1'::dtor$0
+0x140024809 `PrintEndpoint'::`1'::dtor$3
+0x14002481b `Marshal::Details::ObjectFromJson'::`1'::dtor$0
+0x14002482d `Marshal::JsonParser::ParseNumber'::`1'::catch$0
+0x140024858 `PrintEndpoint'::`1'::dtor$0
+0x14002486a `PrintEndpoint'::`1'::dtor$5
+0x14002487c `PrintGuestNetworkService'::`1'::dtor$0
+0x14002488e `PrintGuestNetworkService'::`1'::dtor$27
+0x1400248a0 `PrintLoadBalancer'::`1'::dtor$0
+0x1400248b2 `PrintLoadBalancer'::`1'::dtor$3
+0x1400248c4 `PrintLoadBalancer'::`1'::dtor$4
+0x1400248d6 `PrintNamespace'::`1'::dtor$5
+0x1400248e8 `PrintLoadBalancer'::`1'::dtor$6
+0x1400248fa `PrintLoadBalancer'::`1'::dtor$7
+0x14002490c `PrintLoadBalancer'::`1'::dtor$8
+0x14002491e `PrintLoadBalancer'::`1'::dtor$27
+0x140024930 `PrintNamespace'::`1'::dtor$0
+0x140024942 `PrintNamespace'::`1'::dtor$3
+0x140024954 `PrintNamespace'::`1'::dtor$4
+0x140024966 `PrintNamespace'::`1'::dtor$7
+0x140024978 `PrintNetwork'::`1'::dtor$0
+0x14002498a `PrintNetwork'::`1'::dtor$3
+0x14002499c `PrintNetwork'::`1'::dtor$7
+0x1400249ae `PrintNetwork'::`1'::dtor$8
+0x1400249c4 `PrintNetwork'::`1'::dtor$9
+0x1400249da `Marshal::DelayedBase<void,Marshal::Details::DelayedJsonTraits>::ReadData'::`1'::dtor$0
+0x1400249ec `RemoveNetwork'::`1'::dtor$0
+0x1400249fe `Marshal::UnmarshalContext::ReportError'::`1'::dtor$0
+0x140024a10 `Marshal::JsonParser::SkipValue'::`1'::dtor$0
+0x140024a22 `std::ctype<unsigned short>::_Getcat'::`1'::dtor$0
+0x140024a49 `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::_Getcat'::`1'::dtor$0
+0x140024a70 `std::numpunct<unsigned short>::_Getcat'::`1'::dtor$0
+0x140024a97 `std::numpunct<unsigned short>::_Getcat'::`1'::dtor$1
+0x140024aca `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::do_put'::`1'::dtor$0
+0x140024adc `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::_Iput'::`1'::dtor$1
+0x140024aee `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::_Iput'::`1'::dtor$3
+0x140024b00 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::_Osfx'::`1'::catch$0
+0x140024b21 `std::num_put<unsigned short,std::ostreambuf_iterator<unsigned short,std::char_traits<unsigned short> > >::do_put'::`1'::dtor$0_0
+0x140024b33 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::flush'::`1'::catch$3
+0x140024b90 `ListFsePortPolicies'::`1'::dtor$0
+0x140024ba2 `ListFsePortPolicies'::`1'::dtor$1
+0x140024bb4 `std::locale::_Init'::`1'::dtor$0
+0x140024bc6 `IPHelper::GetAdapterAddresses'::`1'::dtor$0
+0x140024c00 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x140024c60 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x140024c90 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x140024cb0 std::`dynamic atexit destructor for 'initlocks''
+0x140024cd0 std::`dynamic atexit destructor for '_Fac_tidy_reg''_0
+0x140024d30 std::`dynamic atexit destructor for 'classic_locale''
+0x140024d80 `dynamic atexit destructor for 'init_atexit''_0
+0x140024de0 std::`dynamic atexit destructor for 'initlocks''_0
+0x140024e00 `dynamic atexit destructor for 'IpAddress::Any''
+0x140024e10 `dynamic atexit destructor for 'IpAddress::IPv6Any''
+0x140025010 _guard_dispatch_icall$thunk$10345483385596137414

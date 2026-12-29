@@ -1,0 +1,186 @@
+0x180001010 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180001050 `dynamic atexit destructor for 'g_vtl0platformContext''
+0x180001070 initialize_legacy_wide_specifiers
+0x180001094 __local_stdio_scanf_options
+0x1800010b0 initialize_msvcrt_compatibility
+0x1800010e0 dllmain_crt_dispatch
+0x180001138 dllmain_crt_process_attach
+0x18000124c dllmain_crt_process_detach
+0x1800012d0 dllmain_dispatch
+0x180001410 _DllMainCRTStartup
+0x180001460 __security_check_cookie
+0x180001484 ??3@YAXPEAX_K@Z
+0x180001490 ??_Gtype_info@@UEAAPEAXI@Z
+0x1800014bc ??2@YAPEAX_K@Z
+0x180001500 _Init_thread_abort
+0x180001540 _Init_thread_footer
+0x1800015b0 _Init_thread_header
+0x180001630 __scrt_acquire_startup_lock
+0x180001670 __scrt_dllmain_after_initialize_c
+0x180001690 __scrt_dllmain_before_initialize_c
+0x1800016ac __scrt_dllmain_crt_thread_attach
+0x1800016dc __scrt_dllmain_crt_thread_detach
+0x1800016f8 __scrt_dllmain_exception_filter
+0x180001760 __scrt_dllmain_uninitialize_c
+0x180001798 __scrt_dllmain_uninitialize_critical
+0x1800017b4 __scrt_initialize_crt
+0x1800017f4 __scrt_initialize_onexit_tables
+0x180001888 __scrt_is_nonwritable_in_current_image
+0x180001928 __scrt_release_startup_lock
+0x180001954 __scrt_uninitialize_crt
+0x180001984 _onexit
+0x1800019c4 atexit
+0x1800019e4 __security_init_cookie
+0x180001a28 ?__scrt_initialize_type_info@@YAXXZ
+0x180001a3c ?__scrt_uninitialize_type_info@@YAXXZ
+0x180001a50 __scrt_initialize_default_local_stdio_options
+0x180001a74 __scrt_get_dyn_tls_init_callback
+0x180001a84 __scrt_fastfail
+0x180001a88 nullsub_1
+0x180001aa0 __report_gsfailure
+0x180001aac nullsub_2
+0x180001ab4 ??3@YAXPEAX@Z
+0x180001ac0 ??0bad_alloc@std@@QEAA@XZ
+0x180001ae4 ?__scrt_throw_std_bad_alloc@@YAXXZ
+0x180001b0c __isa_available_init
+0x180001cc0 __scrt_is_ucrt_dll_in_use
+0x180001ce0 _guard_check_icall_nop
+0x180001cf6 _initterm_0
+0x180001d02 _initterm_e_0
+0x180001d0e _callnewh_0
+0x180001d1a malloc_0
+0x180001d26 _seh_filter_dll_0
+0x180001d32 _initialize_onexit_table_0
+0x180001d3e _register_onexit_function_0
+0x180001d4a _execute_onexit_table_0
+0x180001d56 _crt_atexit_0
+0x180001d62 _cexit_0
+0x180001d6e free_0
+0x180001d7a __CxxFrameHandler4_0
+0x180001d86 __std_terminate_0
+0x180001d92 __C_specific_handler_0
+0x180001d9e __std_type_info_destroy_list_0
+0x180001daa _CxxThrowException_0
+0x180001db8 __scrt_stub_for_acrt_uninitialize_critical
+0x180001dc4 __scrt_stub_for_is_c_termination_complete
+0x180001dd0 ??0ResultException@wil@@QEAA@AEBUFailureInfo@1@@Z
+0x180001e24 ??0ResultException@wil@@QEAA@AEBV01@@Z
+0x180001f40 ??0exception@std@@QEAA@AEBV01@@Z
+0x180001f80 ??1ResultException@wil@@UEAA@XZ
+0x180002010 ??1StoredFailureInfo@wil@@QEAA@XZ
+0x180002080 ??_GResultException@wil@@UEAAPEAXI@Z
+0x1800020c0 ??_Glength_error@std@@UEAAPEAXI@Z
+0x180002110 ?FormatMessageW@@YAKZZ
+0x180002130 ?GetFailureLogString@wil@@YAJPEAG_KAEBUFailureInfo@1@@Z
+0x1800023f4 ?HrToNtStatus@details@wil@@YAJJ@Z
+0x1800025c4 ?LogStringPrintf@details@wil@@YAPEAGPEAGPEBG1ZZ
+0x180002618 ?RecognizeCaughtExceptionFromCallback@details@wil@@YAJPEAG_K@Z
+0x180002670 ?ResultFromCaughtExceptionInternal@details@wil@@YA?AUResultStatus@12@PEAG_KPEA_N@Z
+0x180002770 ?Rethrow@details@wil@@YAXXZ
+0x180002784 ?SetFailureInfo@StoredFailureInfo@wil@@QEAAXAEBUFailureInfo@2@@Z
+0x180002d8c ?StringCchPrintfW@@YAJPEAG_KPEBGZZ
+0x180002e30 ?StringCchVPrintfW@@YAJPEAG_KPEBGPEAD@Z
+0x180002ee0 ?ThrowResultExceptionInternal@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x180002f0c ?create@shared_buffer@details@wil@@QEAA_N_K@Z
+0x180003010 ?what@ResultException@wil@@UEBAPEBDXZ
+0x180003120 ?what@exception@std@@UEBAPEBDXZ
+0x18000313c __local_stdio_printf_options
+0x18000314c memcpy_s
+0x1800031f0 ??$ReportFailure_Base@$00$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1800031fc ??$ReportFailure_Hr@$00@details@wil@@YAXPEAXIPEBD110J@Z
+0x180003254 ??$ReportFailure_Return@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003504 ?CheckForVTL0Buffer@@YAJQEBX_K@Z
+0x180003598 ?CheckForVTL1Buffer@@YAJQEBX_K@Z
+0x18000362c ?InitializeEnclaveDetails@@YAJXZ
+0x180003730 ?RecordException@details@wil@@YAHJ@Z
+0x180003750 ?RecordFailFast@details@wil@@YAHJ@Z
+0x180003764 ?RecordReturn@details@wil@@YAHJ@Z
+0x180003784 ?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x1800037ac ?WilFailFast@details@wil@@YAXAEBUFailureInfo@2@@Z
+0x18000385c ?WilRaiseFailFastException@details@wil@@YAXPEAU_EXCEPTION_RECORD@@PEAU_CONTEXT@@K@Z
+0x180003888 ?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ
+0x18000388f nullsub_3
+0x180003898 ??0bad_alloc@std@@QEAA@AEBV01@@Z
+0x1800038e4 ??0bad_array_new_length@std@@QEAA@AEBV01@@Z
+0x180003930 ??0bad_array_new_length@std@@QEAA@XZ
+0x180003958 ??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ
+0x1800039c4 ??1length_error@std@@UEAA@XZ
+0x1800039e4 ?EvaluateCopilotRequirements@PlatformEvaluator@@AEAAJXZ
+0x180003cec ?__scrt_throw_std_bad_array_new_length@@YAXXZ
+0x180003d14 ?_Xlen_string@std@@YAXXZ
+0x180003d2c ??$ReportFailure_Base@$02$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003d64 ??$ReportFailure_Base@$0A@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180003d90 ??$ReportFailure_CaughtException@$00@details@wil@@YAJPEAXIPEBD110W4SupportedExceptions@1@@Z
+0x180003ed8 ??$ReportFailure_HrMsg@$00@details@wil@@YAXPEAXIPEBD110J1PEAD@Z
+0x180003f44 ??$ReportFailure_Msg@$00@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@1PEAD@Z
+0x18000403c ??$ReportFailure_NoReturn@$02@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x1800042c4 ??$ReportFailure_NoReturn@$0A@@details@wil@@YAXPEAXIPEBD110AEBUResultStatus@01@PEBGW4ReportFailureOptions@01@@Z
+0x180004580 ??$ReportFailure_NtStatus@$0A@@details@wil@@YAJPEAXIPEBD110J@Z
+0x1800045dc ??$_Insert_counted_range@PEAE@?$vector@EV?$allocator@E@std@@@std@@AEAAXV?$_Vector_const_iterator@V?$_Vector_val@U?$_Simple_types@E@std@@@std@@@1@PEAE_K@Z
+0x180004864 ??$_Move_unchecked@PEAEPEAE@std@@YAPEAEPEAE00@Z
+0x18000489c ??$_Resize_reallocate@U_Value_init_tag@std@@@?$vector@EV?$allocator@E@std@@@std@@AEAAX_KAEBU_Value_init_tag@1@@Z
+0x180004a00 ??$assign@PEAE$0A@@?$vector@EV?$allocator@E@std@@@std@@QEAAXPEAE0@Z
+0x180004aac ??0?$vector@EV?$allocator@E@std@@@std@@QEAA@_KAEBV?$allocator@E@1@@Z
+0x180004b88 ??1?$_Tidy_guard@V?$vector@EV?$allocator@E@std@@@std@@@std@@QEAA@XZ
+0x180004bf4 ??1?$unique_ptr@USfsActionParameter@@Uprocess_heap_deleter@wil@@@wistd@@QEAA@XZ
+0x180004c34 ??1?$vector@EV?$allocator@E@std@@@std@@QEAA@XZ
+0x180004c9c `anonymous namespace'::DecryptImpl
+0x180004f54 `anonymous namespace'::DecryptPackedData
+0x1800050ac `anonymous namespace'::EncryptAndPackContent
+0x180005314 `anonymous namespace'::EncryptImpl
+0x1800055cc ?FromStatus@ResultStatus@details@wil@@SA?AU123@J@Z
+0x180005604 `anonymous namespace'::InitializePlatformImpl
+0x1800058a8 ?NtStatusToHr@details@wil@@YAJJ@Z
+0x180005904 ?Return_CaughtException@in1diag3@details@wil@@YAJPEAXIPEBD@Z
+0x180005924 ?Return_HrMsg@in1diag3@details@wil@@YAXPEAXIPEBDJ1ZZ
+0x18000595c ?ThrowResultException@wil@@YAXAEBUFailureInfo@1@@Z
+0x180005980 `anonymous namespace'::ValidateParamerterAndCopyToVTL1
+0x180005a7c `anonymous namespace'::ValidatePlatform
+0x180005b90 ?_Clear_and_reserve_geometric@?$vector@EV?$allocator@E@std@@@std@@AEAAX_K@Z
+0x180005c90 ?_Throw_NtStatus@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z
+0x180005cb0 ?_Xlength@?$vector@EV?$allocator@E@std@@@std@@CAXXZ
+0x180005cc8 ?deallocate@?$allocator@E@std@@QEAAXQEAE_K@Z
+0x180005d20 CleanupPlatformContext
+0x180005dc0 Decrypt
+0x180005dd8 DllMain
+0x180005df0 Encrypt
+0x180005e10 InitializePlatform
+0x180005e28 ??0logic_error@std@@QEAA@AEBV01@@Z
+0x180005e74 ??0length_error@std@@QEAA@PEBD@Z
+0x180005ed8 ?_Xlength_error@std@@YAXPEBD@Z
+0x180005f04 ?CopyFromVTL0ToVTL1@@YAJQEAXQEBX_K@Z
+0x180005f98 ?CopyFromVTL1ToVTL0@@YAJQEAXQEBX_K@Z
+0x18000602c __GSHandlerCheck
+0x180006050 __GSHandlerCheckCommon
+0x1800060b4 __GSHandlerCheck_EH4
+0x180006150 _alloca_probe
+0x1800061a4 memset_0
+0x1800061b0 memcmp_0
+0x1800061bc memcpy_0
+0x1800061c8 memmove_0
+0x1800061f0 _guard_dispatch_icall
+0x180006210 _guard_dispatch_icall_nop
+0x180006230 _guard_xfg_dispatch_icall_nop
+0x1800062e6 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x18000634b `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x18000636f `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x1800063d8 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x18000644b `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x1800064a3 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x18000650c `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x18000657f `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x1800065f2 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6
+0x180006616 `std::vector<unsigned char,std::allocator<unsigned char> >::_Insert_counted_range<unsigned char *>'::`1'::catch$0
+0x180006643 `std::vector<unsigned char,std::allocator<unsigned char> >::_Insert_counted_range<unsigned char *>'::`1'::catch$3
+0x18000666b `std::vector<unsigned char,std::allocator<unsigned char> >::_Insert_counted_range<unsigned char *>'::`1'::catch$2
+0x1800066c1 `std::vector<unsigned char,std::allocator<unsigned char> >::_Insert_counted_range<unsigned char *>'::`1'::catch$4
+0x1800066fe `std::vector<unsigned char,std::allocator<unsigned char> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x180006728 ``anonymous namespace'::EncryptImpl'::`1'::dtor$0
+0x18000673a ``anonymous namespace'::EncryptImpl'::`1'::dtor$1
+0x18000674c ``anonymous namespace'::DecryptImpl'::`1'::catch$3
+0x180006781 ``anonymous namespace'::DecryptPackedData'::`1'::dtor$1
+0x1800067b7 ``anonymous namespace'::EncryptAndPackContent'::`1'::dtor$0
+0x1800067e4 ``anonymous namespace'::EncryptImpl'::`1'::catch$3
+0x180006819 ``anonymous namespace'::ValidatePlatform'::`1'::dtor$0
+0x180006830 `dynamic atexit destructor for 'g_vtl0platformContext''_0
+0x180007010 _guard_dispatch_icall$thunk$10345483385596137414

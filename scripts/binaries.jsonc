@@ -11,6 +11,15 @@
   },
   "system32": [
     {
+      "name": "ActivationVdev.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "CF86E24168000",
+      "pdb_name": "ActivationVDev.pdb",
+      "pdb_key": "2222944C0F409B995BAAE935ED41BC5F1",
+      "sha256": "314ce1f7a790031d6079db88add7d6cdaec4c53ef9babbf78ee44a0d7dc95a6b",
+      "decompiled": "decompiled/c/ActivationVdev/"
+    },
+    {
       "name": "bindfltapi.dll",
       "version": "10.0.26100.10248",
       "pe_key": "CBBF636539000",
@@ -18,6 +27,15 @@
       "pdb_key": "AC709B95A5369A0F540C333E569E126B1",
       "sha256": "fe811a2cf877c6cf598f9f04fe00d7df0ac0f05d3587df8d60c0c56776a2e7f2",
       "decompiled": "decompiled/c/bindfltapi/"
+    },
+    {
+      "name": "BioIso.exe",
+      "version": "10.0.26100.10248",
+      "pe_key": "33ED17C2d3000",
+      "pdb_name": "BioIso.pdb",
+      "pdb_key": "1276438A31A7324B08FF1405AC6F3F241",
+      "sha256": "29532ae0cb8ad462e341e6712b083601eab3d738e5afff35672dc4fb3a962d99",
+      "decompiled": "decompiled/c/BioIso/"
     },
     {
       "name": "ci.dll",
@@ -128,6 +146,24 @@
       "decompiled": "decompiled/c/containerdevicemanagement/"
     },
     {
+      "name": "FsIso.exe",
+      "version": "10.0.26100.10248",
+      "pe_key": "7409AF6A1f000",
+      "pdb_name": "FsIso.pdb",
+      "pdb_key": "A787EEA34CB0737542DE58479D8A5F6B1",
+      "sha256": "8c23068c5151bfc4e42f68b4b0c9a750b21cedb7344e9c70161a6b50870c62b8",
+      "decompiled": "decompiled/c/FsIso/"
+    },
+    {
+      "name": "gns.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "29EBAB9Ebd000",
+      "pdb_name": "GNS.pdb",
+      "pdb_key": "92A7DAA62F158C95161531A029A1C8901",
+      "sha256": "70ead095c27bab37473e6deaf57260390218ba1c64606ff346346d06afb44b66",
+      "decompiled": "decompiled/c/gns/"
+    },
+    {
       "name": "gpupvdev.dll",
       "version": "10.0.26100.10248",
       "pe_key": "97F5590B7e000",
@@ -143,6 +179,41 @@
       "pdb_name": "hcsdiag.pdb",
       "pdb_key": "961870861620092073838BA16BEB78AF1",
       "sha256": "de58f8be12f0ed6a59be0ef9aade876690f1bc7783b64a1c953d51e07d3b6385"
+    },
+    {
+      "name": "hgsclientplugin.dll",
+      "version": "10.0.26100.8115",
+      "pe_key": "226187A516000",
+      "pdb_name": "hgsclientplugin.pdb",
+      "pdb_key": "99086E2D4B874B38814246BF378C87441",
+      "sha256": "f70ac7c0cab0b377c7a94f494f8af3e2fd68795bec674bbb6bdfc6c940ea58f3",
+      "decompiled": "decompiled/c/hgsclientplugin/"
+    },
+    {
+      "name": "HgsClientWmi.dll",
+      "version": "10.0.26100.10068",
+      "pe_key": "26419D3327000",
+      "pdb_name": "HgsClientWmi.pdb",
+      "pdb_key": "3E97F3B88E80E86944D137CED5C4E13E1",
+      "sha256": "c4c9e385829acadc8685d761290ac4fc39d6f78a1e59b1f402795faf14eec997"
+    },
+    {
+      "name": "hnsdiag.exe",
+      "version": "10.0.26100.9818",
+      "pe_key": "5C0E47D33e000",
+      "pdb_name": "hnsdiag.pdb",
+      "pdb_key": "DF2004BC58E7E14F056DE8EAD9D53A6D1",
+      "sha256": "9b74cce041c2dfe49498f763d9c892e3590336a303e71970457b5ef455afd0b3",
+      "decompiled": "decompiled/c/hnsdiag/"
+    },
+    {
+      "name": "hnsproxy.dll",
+      "version": "10.0.26100.4202",
+      "pe_key": "5C073FCFb000",
+      "pdb_name": "hnsproxy.pdb",
+      "pdb_key": "D6A8304123D72F9E09CA12E3A1FF49AC1",
+      "sha256": "382744a549eb26a34ec89ad9c56f872b6ccce46e5fed81cb445dc8001dafda4d",
+      "decompiled": "decompiled/c/hnsproxy/"
     },
     {
       "name": "hostnetsvc.dll",
@@ -172,6 +243,60 @@
       "decompiled": "decompiled/c/hvhostsvc/"
     },
     {
+      "name": "hvsievaluator.exe",
+      "version": "10.0.26100.9818",
+      "pe_key": "FA82A24C2d000",
+      "pdb_name": "HvsiEvaluator.pdb",
+      "pdb_key": "8A12677EABD650778ED20612C220E8AD1",
+      "sha256": "a4785ad6038f4a98d6e9d0d94a1307270c1cd457ba6f7bd2b3bf5fcc73cc746e",
+      "decompiled": "decompiled/c/hvsievaluator/"
+    },
+    {
+      "name": "HvsiMachinePolicies.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "C630FCCC18000",
+      "pdb_name": "HvsiMachinePolicies.pdb",
+      "pdb_key": "DCAF3925112E38E67F8DFE1FBA48B1D21",
+      "sha256": "6055104507ec2ec849ec413d26777398aeef4f454081234e7e3ce00704070c6d",
+      "decompiled": "decompiled/c/HvsiMachinePolicies/"
+    },
+    {
+      "name": "HvsiManagementApi.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "019343EE21000",
+      "pdb_name": "HvsiManagementApi.pdb",
+      "pdb_key": "E7318D0A753E00C8A04C1C1D530D43331",
+      "sha256": "d8153ea10152c550c91dd2a2e331df6ec96d12aff621ec7f644b5a622a13442e",
+      "decompiled": "decompiled/c/HvsiManagementApi/"
+    },
+    {
+      "name": "hvsiproxyapp.exe",
+      "version": "10.0.26100.9818",
+      "pe_key": "8C3D751B22000",
+      "pdb_name": "HvsiProxyApp.pdb",
+      "pdb_key": "C04AE61FBB123E47BE93AE1CBCB203B31",
+      "sha256": "2c915a2314918df3259b5704287094b870f935aeb5a5a3b116ad512a93775f44",
+      "decompiled": "decompiled/c/hvsiproxyapp/"
+    },
+    {
+      "name": "HvsiSettingsProvider.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "18BAD6D666000",
+      "pdb_name": "HvsiSettingsProvider.pdb",
+      "pdb_key": "5F2B64BE1CF88F2ED18737D1BAF9F4BA1",
+      "sha256": "7e52fdeb174bdd9e89aa712dfbb219d1a45243b49af6f6878242c2e47d7ed71b",
+      "decompiled": "decompiled/c/HvsiSettingsProvider/"
+    },
+    {
+      "name": "HvsiSettingsWorker.exe",
+      "version": "10.0.26100.9278",
+      "pe_key": "78182E3629000",
+      "pdb_name": "HvsiSettingsWorker.pdb",
+      "pdb_key": "6BE407770969D3869DEBF0CCED988ABB1",
+      "sha256": "fbe1d19c6bef68a86a8d587a3e5c02b2b9917411a4d42642a43483dee8d241f2",
+      "decompiled": "decompiled/c/HvsiSettingsWorker/"
+    },
+    {
       "name": "HvSocket.dll",
       "version": "10.0.26100.8115",
       "pe_key": "68B51AF910000",
@@ -179,6 +304,15 @@
       "pdb_key": "B44CC9483566AAC65C402E579465DC491",
       "sha256": "dd7dadd5f969710751e8b56caf49f234c31170e9faed7dc7aaa518817123dfce",
       "decompiled": "decompiled/c/hvsocket_dll/"
+    },
+    {
+      "name": "HyperVSysprepProvider.dll",
+      "version": "10.0.26100.9278",
+      "pe_key": "6B28761A34000",
+      "pdb_name": "HyperVSysprepProvider.pdb",
+      "pdb_key": "8B8688AF2F78052FA5CE7E5E9955A3B91",
+      "sha256": "8eb121b34ecca35fea9a5bbf91d7cd42ef93d076fd9ec16a3ca41bbbcded67c0",
+      "decompiled": "decompiled/c/HyperVSysprepProvider/"
     },
     {
       "name": "IsolationProxy.exe",
@@ -234,6 +368,24 @@
       "decompiled": "decompiled/c/kdhvcom/"
     },
     {
+      "name": "LsaIso.exe",
+      "version": "10.0.26100.10248",
+      "pe_key": "09B478A160000",
+      "pdb_name": "LsaIso.pdb",
+      "pdb_key": "EC5144387A41B2DA6531DB9D1E26AD351",
+      "sha256": "ac35d77b3a9c8d7d9de2b21822d6af8dedab6cc28a9a5c427a750d58cceee8ba",
+      "decompiled": "decompiled/c/LsaIso/"
+    },
+    {
+      "name": "lxutil.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "661D9B4512000",
+      "pdb_name": "lxutil.pdb",
+      "pdb_key": "5E78EA8BDE8BC37444D349B3025D22B81",
+      "sha256": "e3cf6bd9586ac8a04c346b8a0b1f053a2eac122e13effcf2882d16d71ee8b2f7",
+      "decompiled": "decompiled/c/lxutil/"
+    },
+    {
       "name": "ManagedWindowsVM.exe",
       "version": "10.0.26100.9818",
       "pe_key": "3066659A3b000",
@@ -241,6 +393,33 @@
       "pdb_key": "8620CBB7ABBD45A473EB097FB5E2C1AF1",
       "sha256": "d0ac0c2131c93d9102ea7961fa805874674898ace7db2b7420ba515fd64532b1",
       "decompiled": "decompiled/c/ManagedWindowsVM/"
+    },
+    {
+      "name": "mskeyprotect.dll",
+      "version": "10.0.26100.8737",
+      "pe_key": "4E7BCC2F18000",
+      "pdb_name": "mskeyprotect.pdb",
+      "pdb_key": "064CD60346F753A035983F427BF5EC8A1",
+      "sha256": "56e24befbd6a194b5c2626806be82cc0829ae369c8c5c3f59e8145f0efbaecf5",
+      "decompiled": "decompiled/c/mskeyprotect/"
+    },
+    {
+      "name": "NgcIso.exe",
+      "version": "10.0.26100.10248",
+      "pe_key": "8F82895Ed8000",
+      "pdb_name": "NgcIso.pdb",
+      "pdb_key": "B7C6CB06FFDE3FA7B754BEC26DDC333C1",
+      "sha256": "4e8a1e3578e7c75bc37ec1cee0451d2fbda7ab1fbd1cdf48ff8b9392d9222e61",
+      "decompiled": "decompiled/c/NgcIso/"
+    },
+    {
+      "name": "NgcIsoCtnr.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "F77A009Bd7000",
+      "pdb_name": "NgcIsoCtnr.pdb",
+      "pdb_key": "358C1EDAA5338470673CE1A9B8B7B2F71",
+      "sha256": "690beeac52e38315d5e467f6c68792b0c64f0f67d4e3ea497f4b3d9a4bb64900",
+      "decompiled": "decompiled/c/NgcIsoCtnr/"
     },
     {
       "name": "ntdll.dll",
@@ -321,6 +500,15 @@
       "decompiled": "decompiled/c/securekernel/"
     },
     {
+      "name": "SfSEnclave.dll",
+      "version": "0.0.0.0",
+      "pe_key": "19198CAFe000",
+      "pdb_name": "SfSEnclave.pdb",
+      "pdb_key": "1D16D584ECA4310DCD4BE7E0966418211",
+      "sha256": "1b9203d59d4ec67fe3e61a0ec068f0839e33502e7916f97ef07c4552998fbb37",
+      "decompiled": "decompiled/c/SfSEnclave/"
+    },
+    {
       "name": "skci.dll",
       "version": "10.0.26100.10248",
       "pe_key": "E0A09A6657000",
@@ -339,6 +527,15 @@
       "decompiled": "decompiled/c/tcblaunch/"
     },
     {
+      "name": "tcbloader.dll",
+      "version": "10.0.26100.10251",
+      "pe_key": "C6D7017450000",
+      "pdb_name": "tcbloader.pdb",
+      "pdb_key": "14591C7C94EF31CA3CA7FAEACF15F0BC1",
+      "sha256": "09d856f6dbe8d7b630dd17fc3f7bb2a790458670ef45ebdc09dbee7decb61687",
+      "decompiled": "decompiled/c/tcbloader/"
+    },
+    {
       "name": "UnionFSApi.dll",
       "version": "10.0.26100.10068",
       "pe_key": "785081A63c000",
@@ -346,6 +543,33 @@
       "pdb_key": "77350A51DD4999DD748EF5851FB58F441",
       "sha256": "990ff701cf318c103ac7b944c59b4f55710bb446322f34ae9013b260ab985e41",
       "decompiled": "decompiled/c/UnionFSApi/"
+    },
+    {
+      "name": "UtilityVmSysprep.dll",
+      "version": "10.0.26100.8521",
+      "pe_key": "733E38B6c000",
+      "pdb_name": "UtilityVmSysprep.pdb",
+      "pdb_key": "A0720A8011D5ED85458C78DD943A5C561",
+      "sha256": "9236a06f286111d2da711a8769ff4102e93e266fd970bb4dc0bcdf75c735f9b5",
+      "decompiled": "decompiled/c/UtilityVmSysprep/"
+    },
+    {
+      "name": "vbsapi.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "E5D30F213f000",
+      "pdb_name": "VbsApi.pdb",
+      "pdb_key": "F17B72B447BF271623C33D6F6C6EC4C11",
+      "sha256": "9f75f72cd1cd8e8cc6f3b534f78d2bff5de5b12f8d8c8d191d814caf73c97001",
+      "decompiled": "decompiled/c/vbsapi/"
+    },
+    {
+      "name": "vbssysprep.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "B17468C129000",
+      "pdb_name": "VbsSysprep.pdb",
+      "pdb_key": "08EF5CEAC86B210CF0DC688C513E853C1",
+      "sha256": "43cdf77a0c2c8d6d502ee947b0507b829cf7dfd193ed86ed30c359662451623a",
+      "decompiled": "decompiled/c/vbssysprep/"
     },
     {
       "name": "vertdll.dll",
@@ -357,6 +581,24 @@
       "decompiled": "decompiled/c/vertdll/"
     },
     {
+      "name": "vfpapi.dll",
+      "version": "10.0.26100.10068",
+      "pe_key": "A699CC6428000",
+      "pdb_name": "vfpapi.pdb",
+      "pdb_key": "F17AD599572C793D25C29AFB73CB77E31",
+      "sha256": "53f32db8c64feb34af7647309a3b0fffaba09914e8a53849fc82cfb63182e2fb",
+      "decompiled": "decompiled/c/vfpapi/"
+    },
+    {
+      "name": "vfpctrl.exe",
+      "version": "10.0.26100.10068",
+      "pe_key": "2AE0481388000",
+      "pdb_name": "vfpctrl.pdb",
+      "pdb_key": "1722B610EDFDC79F8993493EFF08F9C61",
+      "sha256": "0363a3a00a7ab170cc0318908de40ff75c16cba23e67db44aeac643ba73e9e00",
+      "decompiled": "decompiled/c/vfpctrl/"
+    },
+    {
       "name": "vid.dll",
       "version": "10.0.26100.5074",
       "pe_key": "9F7AAEFA3e000",
@@ -364,6 +606,15 @@
       "pdb_key": "3134F53C94F1BD4DB485205994E172411",
       "sha256": "9b538c07fa65c09d406956371ef3c68f4bce4e1fa9f694e4ccb727409366fa26",
       "decompiled": "decompiled/c/vid_dll/"
+    },
+    {
+      "name": "virtdisk.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "14C993CA17000",
+      "pdb_name": "VirtDisk.pdb",
+      "pdb_key": "2BC233E5CCE7F63E91866C12AFEE285F1",
+      "sha256": "513165d0cc08ba3cdf4ee4ea0bb1984c003e245c30d8bfcfa93c87d5c952bc8a",
+      "decompiled": "decompiled/c/virtdisk/"
     },
     {
       "name": "vmbuspipe.dll",
@@ -438,6 +689,14 @@
       "decompiled": "decompiled/c/VmComputeProxy/"
     },
     {
+      "name": "vmconnect.exe",
+      "version": "10.0.26100.10248",
+      "pe_key": "D7F501A515c000",
+      "pdb_name": "vmconnect.pdb",
+      "pdb_key": "33A92C50B7EE4A17ACC800D9D51FE1D91",
+      "sha256": "148e78f8e1a8222af47cfc5eb912dc1347276c963c4655eaf7ffd31662a7b93f"
+    },
+    {
       "name": "VmCrashDump.dll",
       "version": "10.0.26100.10248",
       "pe_key": "E57269F252000",
@@ -483,6 +742,24 @@
       "decompiled": "decompiled/c/vmdynmem/"
     },
     {
+      "name": "vmemulateddevices.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "BCA47E51150000",
+      "pdb_name": "VmEmulatedDevices.pdb",
+      "pdb_key": "1FDA28B54068C332452801172EBDE29B1",
+      "sha256": "b5ecfbeba87827db0dacc168ce2531c1fb3fcd8b7248110eadac2d5b0ee5787b",
+      "decompiled": "decompiled/c/vmemulateddevices/"
+    },
+    {
+      "name": "VmEmulatedNic.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "2D1E56186b000",
+      "pdb_name": "VmEmulatedNic.pdb",
+      "pdb_key": "403118DBE7E677A0059A34E9329C76E41",
+      "sha256": "59eb988cc1d315e86af530866e6cffdc1047c47a0693dfc82d71e744a5b334c7",
+      "decompiled": "decompiled/c/VmEmulatedNic/"
+    },
+    {
       "name": "vmflexio.dll",
       "version": "10.0.26100.10248",
       "pe_key": "13536B4A9b000",
@@ -526,6 +803,15 @@
       "pdb_key": "7CF59DD6CF693BFF523A1854AB0A51CB1",
       "sha256": "8aef892659b208d56ca0c577e11fcd8d251ca68a28d54a290dc83f5fdb98652b",
       "decompiled": "decompiled/c/vmicrdv/"
+    },
+    {
+      "name": "vmictimeprovider.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "13DE4C3D14000",
+      "pdb_name": "vmictimeprovider.pdb",
+      "pdb_key": "AFC67506EB17E69F0B4616FF3E4E3D451",
+      "sha256": "627d8c6d166c3cf69009c2e1cc9a23c3465c547b639c5c731638b4a921851f7a",
+      "decompiled": "decompiled/c/vmictimeprovider/"
     },
     {
       "name": "vmicvdev.dll",
@@ -625,6 +911,24 @@
       "pdb_key": "68998A90149DFD3992A86CE35C309CB61",
       "sha256": "fbbf334f900762571c31bdd31f4525c613484d773b9878a7e4a04036d6118150",
       "decompiled": "decompiled/c/vmsp/"
+    },
+    {
+      "name": "vmstaging.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "6A84F02D1a000",
+      "pdb_name": "vmstaging.pdb",
+      "pdb_key": "C065FC62175D15E33EDB2585825933901",
+      "sha256": "6781772ce407f08d021fe7b1f35a0ec31cf95b15790069a58caaee1358447eb3",
+      "decompiled": "decompiled/c/vmstaging/"
+    },
+    {
+      "name": "vmsynthfcvdev.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "A2D32A2F43000",
+      "pdb_name": "VmSynthFcVdev.pdb",
+      "pdb_key": "DAECA166CE8A4DB137CE32C8A51E32F51",
+      "sha256": "db48c41447747d5d475e0c78089763b957d2a163c34ca2c91f089130c646ea08",
+      "decompiled": "decompiled/c/vmsynthfcvdev/"
     },
     {
       "name": "VmSynthNic.dll",
@@ -761,6 +1065,15 @@
       "decompiled": "decompiled/c/wcsetupagent/"
     },
     {
+      "name": "WDAGNetDiag.exe",
+      "version": "0.0.0.0",
+      "pe_key": "09C21B6Ed000",
+      "pdb_name": "WDAGNetDiag.pdb",
+      "pdb_key": "B1BCD2F79426EB3DEBDDAD54834621D11",
+      "sha256": "87c559a52254291dc6087df06a39873c239a469252fab43c59a82f1bd9f1a5d4",
+      "decompiled": "decompiled/c/WDAGNetDiag/"
+    },
+    {
       "name": "win32u.dll",
       "version": "10.0.26100.10248",
       "pe_key": "6D89868427000",
@@ -795,6 +1108,15 @@
       "sha256": "842ba966c40bccc7edbb49c6f3705c13e945d32905c0fd067c71fca1b222e722"
     },
     {
+      "name": "WinHvEmulation.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "FDB8FC8128000",
+      "pdb_name": "WinHvEmulation.pdb",
+      "pdb_key": "858CF0D1383CD24F79BFACC0420AFDEB1",
+      "sha256": "7cf1e55513a5702763bb5397081d526e71eda7eabfa4bb77c82ee036a1f0c540",
+      "decompiled": "decompiled/c/WinHvEmulation/"
+    },
+    {
       "name": "WinHvPlatform.dll",
       "version": "10.0.26100.10248",
       "pe_key": "1F81351060000",
@@ -802,6 +1124,33 @@
       "pdb_key": "F9F242CC17561718748B52387C9FAE891",
       "sha256": "b77d39b3e04c6ff55367c0d6919a1429d4f39ed445b186afbcae87799dbb0d31",
       "decompiled": "decompiled/c/WinHvPlatform/"
+    },
+    {
+      "name": "wshhyperv.dll",
+      "version": "10.0.26100.1",
+      "pe_key": "710D60E27000",
+      "pdb_name": "wshhyperv.pdb",
+      "pdb_key": "6135A8618A151CE7B2CBF53EFE1563291",
+      "sha256": "0e01bd8386df69fda8774fe09aab974fa7c295a3cc3f57f6744dda3a44a6e152",
+      "decompiled": "decompiled/c/wshhyperv/"
+    },
+    {
+      "name": "wsl.exe",
+      "version": "10.0.26100.9818",
+      "pe_key": "656635EF44000",
+      "pdb_name": "wsl.pdb",
+      "pdb_key": "B5C9E0935385FEA7DB3548137165FD751",
+      "sha256": "51d92e6e565162f4a84f2c9b34cc320ae24f3d5a2c6141fac4b8d122b05146fc",
+      "decompiled": "decompiled/c/wsl/"
+    },
+    {
+      "name": "wslapi.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "50CCE84E1c000",
+      "pdb_name": "wslapi.pdb",
+      "pdb_key": "5C7411C2017317CA35E675851F2E13F71",
+      "sha256": "dcb4f81cf19516fb91a2139655d8701c268832ad4e63daa876f46f690dda1568",
+      "decompiled": "decompiled/c/wslapi/"
     }
   ],
   "drivers": [
@@ -887,6 +1236,15 @@
       "decompiled": "decompiled/c/hvsocketcontrol/"
     },
     {
+      "name": "hyperkbd.sys",
+      "version": "10.0.26100.1150",
+      "pe_key": "05D09FD1d000",
+      "pdb_name": "hyperkbd.pdb",
+      "pdb_key": "A3DA0A48A15237F5FB0996200BAF0ECF1",
+      "sha256": "1a5592cfbc576fd90569d219b5a1e21b9f6a062b54cd6a5974504c393d4549db",
+      "decompiled": "decompiled/c/hyperkbd/"
+    },
+    {
       "name": "HyperVideo.sys",
       "version": "10.0.26100.1150",
       "pe_key": "C831588911000",
@@ -896,12 +1254,30 @@
       "decompiled": "decompiled/c/HyperVideo/"
     },
     {
+      "name": "netvsc.sys",
+      "version": "10.0.26100.10068",
+      "pe_key": "910D6D5A5a000",
+      "pdb_name": "NetVsc.pdb",
+      "pdb_key": "58B2BCF1B04C872330D75481BA9B2E491",
+      "sha256": "838ac01df47d226b44b22a6e3bd0ebfff65ddd2bf883894aa7918de131ff41b0",
+      "decompiled": "decompiled/c/netvsc/"
+    },
+    {
       "name": "p9rdr.sys",
       "version": "10.0.26100.10248",
       "pe_key": "3D54A9B323000",
       "pdb_name": "p9rdr.pdb",
       "pdb_key": "E94AEA014EF224037C305AEFF39965A11",
       "sha256": "2c130da5ba4bfdd379a3620caf00d85d79938c0537f4a0bac1923ac44d214e51"
+    },
+    {
+      "name": "pvhdparser.sys",
+      "version": "10.0.26100.1150",
+      "pe_key": "9341081415000",
+      "pdb_name": "pvhdparser.pdb",
+      "pdb_key": "6830D4D5162D863AE2B621B2A6BA837E1",
+      "sha256": "07c54dc7bb067672ceff5d37744d041f23cf5b2cc634c88a32017f149bf5d85c",
+      "decompiled": "decompiled/c/pvhdparser/"
     },
     {
       "name": "storvsc.sys",
@@ -1118,6 +1494,24 @@
       "pdb_key": "4A16709A162FB48F5EC84A9073CF209C1",
       "sha256": "dc91a623c0d608e6f304eb809489e0e6767e24d6355af15c29253f86d32ec3f0",
       "decompiled": "decompiled/c/wcifs/"
+    },
+    {
+      "name": "WindowsTrustedRT.sys",
+      "version": "10.0.26100.9818",
+      "pe_key": "AE49AB6418000",
+      "pdb_name": "WindowsTrustedRT.pdb",
+      "pdb_key": "A03DA31C016F398223F99984AE7D266C1",
+      "sha256": "66968d568dbaf82c01310a612262db5f691fcff79960af2f1cb5f00e13591820",
+      "decompiled": "decompiled/c/WindowsTrustedRT/"
+    },
+    {
+      "name": "WindowsTrustedRTProxy.sys",
+      "version": "10.0.26100.4484",
+      "pe_key": "7DDA7461c000",
+      "pdb_name": "WindowsTrustedRTProxy.pdb",
+      "pdb_key": "0C168ABAC9C77193601239AD32F1576B1",
+      "sha256": "fa8336a782b6e51d6677d7c1423d8efa4ede207c64d29bb0a360ac8615cb7492",
+      "decompiled": "decompiled/c/WindowsTrustedRTProxy/"
     },
     {
       "name": "winhv.sys",
