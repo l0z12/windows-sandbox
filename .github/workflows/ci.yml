@@ -1,0 +1,137 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      check_symbol_server:
+        description: "Verify all Microsoft Symbol Server PE/PDB URLs via Range GET"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+
+      - name: Lint scripts
+        run: uvx ruff check scripts/fetch_binaries.py
+
+      - name: Validate manifest and docs/binaries.md sync
+        run: |
+          uv run python - <<'EOF'
+          import pathlib, re
+          from scripts.fetch_binaries import load_jsonc
+
+          root = pathlib.Path(".")
+          m = load_jsonc(root / "scripts" / "binaries.jsonc")
+          sha_re = re.compile(r"^[0-9a-f]{64}$")
+          key_re = re.compile(r"^[0-9A-Fa-f]+$")
+
+          for cat in ("system32", "drivers", "appx"):
+              assert m.get(cat), f"Missing or empty category: {cat}"
+              for entry in m[cat]:
+                  name = entry["name"]
+                  assert sha_re.match(entry["sha256"]), f"Invalid SHA-256 for {cat}/{name}"
+                  if cat in ("system32", "drivers"):
+                      assert key_re.match(entry["pe_key"]), f"Invalid pe_key for {cat}/{name}"
+                      assert entry.get("pdb_name") and key_re.match(entry["pdb_key"]), f"Invalid pdb metadata for {cat}/{name}"
+                  if dec := entry.get("decompiled"):
+                      assert (root / dec).exists(), f"Missing decompiled path {dec} for {cat}/{name}"
+
+          print(f"Manifest OK: {len(m['system32'])} system32, {len(m['drivers'])} drivers, {len(m['appx'])} appx")
+          EOF
+          uv run scripts/fetch_binaries.py --generate-md --silent
+          git diff --exit-code docs/binaries.md
+
+      - name: Verify Markdown links
+        run: |
+          uv run python - <<'EOF'
+          import pathlib, re
+
+          root = pathlib.Path(".")
+          link_re = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+          broken = []
+          total = 0
+
+          for md in [root / "README.md", *sorted((root / "docs").glob("*.md"))]:
+              for match in link_re.finditer(md.read_text(encoding="utf-8")):
+                  target = match.group(1)
+                  if target.startswith(("http://", "https://", "#")):
+                      continue
+                  total += 1
+                  resolved = (md.parent / target.split("#")[0]).resolve()
+                  if not resolved.exists():
+                      broken.append((str(md), target))
+
+          print(f"Checked {total} relative links ({len(broken)} broken)")
+          assert not broken, f"Broken links: {broken}"
+          EOF
+
+      - name: Smoke-test fetch_binaries.py CLI
+        run: |
+          uv run scripts/fetch_binaries.py --help >/dev/null
+          out=$(uv run scripts/fetch_binaries.py --generate-md --silent 2>&1)
+          test -z "$out"
+
+  check-symbol-server:
+    if: github.event_name == 'workflow_dispatch' && inputs.check_symbol_server
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
+
+      - name: Verify Microsoft Symbol Server PE and PDB URLs
+        run: |
+          uv run python - <<'EOF'
+          import concurrent.futures, pathlib, urllib.request
+          from scripts.fetch_binaries import load_jsonc, pdb_url, pe_url
+
+          m = load_jsonc(pathlib.Path("scripts/binaries.jsonc"))
+          srv = m["symbol_server"]
+          checks = []
+          for cat in ("system32", "drivers", "appx"):
+              for entry in m[cat]:
+                  if u := pe_url(srv, entry):
+                      checks.append((f"{cat}/{entry['name']}", u, b"MZ"))
+                  if u := pdb_url(srv, entry):
+                      checks.append((f"pdb/{entry['pdb_name']}", u, b"Microsoft C/C++ MSF"))
+
+          def probe(item):
+              label, url, magic = item
+              req = urllib.request.Request(url, headers={"Range": f"bytes=0-{len(magic) - 1}"})
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  data = resp.read(len(magic))
+              if not data.startswith(magic):
+                  raise ValueError(f"Unexpected header {data!r}")
+              return label
+
+          failures = []
+          with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+              futs = {pool.submit(probe, c): c[0] for c in checks}
+              for fut in concurrent.futures.as_completed(futs):
+                  try:
+                      fut.result()
+                  except Exception as exc:
+                      failures.append((futs[fut], str(exc)))
+
+          print(f"Checked {len(checks)} Symbol Server URLs ({len(failures)} failed)")
+          assert not failures, f"Failed URLs: {failures}"
+          EOF

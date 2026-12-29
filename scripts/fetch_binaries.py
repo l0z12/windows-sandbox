@@ -357,7 +357,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.generate_md:
         content = render_binaries_md(manifest)
         args.doc_out.parent.mkdir(parents=True, exist_ok=True)
-        args.doc_out.write_text(content, encoding="utf-8")
+        args.doc_out.write_text(content, encoding="utf-8", newline="\n")
         if not quiet:
             print(f"Generated {args.doc_out} from {args.manifest}")
         return 0
@@ -419,7 +419,7 @@ def main(argv: list[str] | None = None) -> int:
         try:
             status = download_file(url, dest, expected_sha256=expected_sha, expect_pdb=expect_pdb)
             return label, status, None
-        except Exception as exc:
+        except (RuntimeError, OSError) as exc:
             return label, "fail", str(exc)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
