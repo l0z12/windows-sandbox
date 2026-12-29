@@ -1,0 +1,29 @@
+
+=== Interface @ 0x140011890 (unk_140011890) ===
+UUID: b450acb1-fe83-4b48-956e-89be5c42b5c4 v1.0  Flags: 0x6000000
+DispTbl: 0x140011870  InterpInfo: 0x140011830
+DispatchCount: 5
+ServerRoutineTable: 0x1400100c8
+  [ 0] 0x14000d230 s_HvsiLsaProxyInitializeSecurityContext
+  [ 1] 0x14000d640 s_HvsiLsaProxyQueryContextAttributesEx
+  [ 2] 0x14000cff0 s_HvsiLsaProxyDeleteSecurityContext
+  [ 3] 0x14000cc50 s_HvsiLsaProxyAcquireCredentialsHandle
+  [ 4] 0x14000d110 s_HvsiLsaProxyFreeCredentialsHandle
+
+=== Interface @ 0x140011950 (unk_140011950) ===
+UUID: 4f361416-bd16-44a5-ab86-e8bf3a86410d v1.0  Flags: 0x6000000
+DispTbl: 0x140011930  InterpInfo: 0x1400118f0
+DispatchCount: 4
+ServerRoutineTable: 0x140010188
+  [ 0] 0x14000b980 s_HvsiR_ResolverQuery
+  [ 1] 0x14000b740 s_HvsiR_CloseHandle
+  [ 2] 0x14000b840 s_HvsiR_JoinHandles
+  [ 3] 0x14000b540 s_HvsiR_CloneHandle
+
+=== Interface @ 0x140011f60 (unk_140011F60) ===
+UUID: f3cc53ae-499d-47d9-929b-a51b1176affb v1.0  Flags: 0x6000000
+DispTbl: 0x140011f40  InterpInfo: 0x140011f00
+DispatchCount: 2
+ServerRoutineTable: 0x140010248
+  [ 0] 0x14000d850 s_HvsiWinHttpGetProxyForUrl
+  [ 1] 0x14000db90 s_HvsiWinHttpReadProxySettings

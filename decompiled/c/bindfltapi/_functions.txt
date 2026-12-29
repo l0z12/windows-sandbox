@@ -1,0 +1,843 @@
+// Binary: bindfltapi.dll
+// Total functions: 840 | Decompiled (non-boilerplate): 188
+
+0x180001010 `dynamic initializer for 'comment''
+0x180001050 `dynamic initializer for 'rx''
+0x180001090 `dynamic initializer for 'whitespace''
+0x1800010d0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180001100 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180001140 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x1800011a0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x1800011c0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x1800011e0 std::`dynamic initializer for 'initlocks''
+0x180001210 std::`dynamic initializer for 'classic_locale''
+0x180001230 std::`dynamic atexit destructor for '_Fac_tidy_reg''
+0x180001250 std::`dynamic initializer for 'init_ushcerr''
+0x180001290 `dynamic initializer for 'initlocks''
+0x1800012c0 std::`dynamic initializer for 'wcerr''
+0x180001360 std::`dynamic initializer for 'wferr''
+0x1800014c0 std::`dynamic initializer for 'initlocks''_0
+0x1800014f0 `dynamic atexit destructor for 'init_atexit''
+0x180001510 initialize_legacy_wide_specifiers
+0x180001534 __local_stdio_printf_options
+0x180001544 __local_stdio_scanf_options
+0x180001560 initialize_msvcrt_compatibility
+0x180001590 dllmain_crt_dispatch
+0x1800015e8 dllmain_crt_process_attach
+0x180001700 dllmain_crt_process_detach
+0x180001788 dllmain_dispatch
+0x1800018c0 _DllMainCRTStartup
+0x180001910 __security_check_cookie
+0x180001940 __scrt_initialize_thread_safe_statics
+0x180001a20 __scrt_uninitialize_thread_safe_statics
+0x180001a50 _Init_thread_abort
+0x180001a88 _Init_thread_footer
+0x180001af0 _Init_thread_header
+0x180001b58 _Init_thread_notify
+0x180001ba0 _Init_thread_wait_v2
+0x180001c04 operator new(unsigned __int64)
+0x180001c48 __scrt_acquire_startup_lock
+0x180001c88 __scrt_dllmain_after_initialize_c
+0x180001cc4 __scrt_dllmain_before_initialize_c
+0x180001ce0 __scrt_dllmain_crt_thread_attach
+0x180001d10 __scrt_dllmain_crt_thread_detach
+0x180001d2c __scrt_dllmain_exception_filter
+0x180001d94 __scrt_dllmain_uninitialize_c
+0x180001dcc __scrt_dllmain_uninitialize_critical
+0x180001de8 __scrt_initialize_crt
+0x180001e28 __scrt_initialize_onexit_tables
+0x180001ebc __scrt_is_nonwritable_in_current_image
+0x180001f5c __scrt_release_startup_lock
+0x180001f88 __scrt_uninitialize_crt
+0x180001fb8 _onexit
+0x180001ff8 atexit
+0x180002018 operator delete(void *)
+0x180002024 operator delete(void *,unsigned __int64)
+0x180002030 type_info::`scalar deleting destructor'(uint)
+0x18000205c __raise_securityfailure
+0x1800020a0 __report_gsfailure
+0x180002178 capture_previous_context
+0x180002204 __isa_available_init
+0x1800023b8 __security_init_cookie
+0x180002470 __scrt_initialize_type_info(void)
+0x180002484 __scrt_uninitialize_type_info(void)
+0x180002498 __scrt_initialize_default_local_stdio_options
+0x1800024bc __scrt_get_dyn_tls_init_callback
+0x1800024cc __crt_debugger_hook
+0x1800024dc __scrt_fastfail
+0x180002644 _RTC_Initialize
+0x180002688 _RTC_Terminate
+0x1800026d8 __scrt_throw_std_bad_alloc(void)
+0x180002700 _get_startup_argv_mode
+0x18000270c __scrt_is_ucrt_dll_in_use
+0x180002720 __GSHandlerCheck
+0x180002744 __GSHandlerCheckCommon
+0x1800027b0 _guard_check_icall_nop
+0x1800027c6 _initterm_0
+0x1800027d2 _initterm_e_0
+0x1800027de __CxxFrameHandler3_0
+0x1800027ea ___lc_codepage_func
+0x1800027f6 _o____lc_locale_name_func_0
+0x180002802 _o____mb_cur_max_func_0
+0x18000280e _o___acrt_iob_func_0
+0x18000281a _o___pctype_func_0
+0x180002826 _o___std_exception_copy_0
+0x180002832 _o___std_exception_destroy_0
+0x18000283e __std_type_info_destroy_list
+0x18000284a _o___stdio_common_vfprintf_0
+0x180002856 _o___stdio_common_vswprintf_0
+0x180002862 _o__callnewh_0
+0x18000286e _calloc_base
+0x18000287a _o__cexit_0
+0x180002886 _o__configure_narrow_argv_0
+0x180002892 _crt_atexit
+0x18000289e _o__errno_0
+0x1800028aa _execute_onexit_table
+0x1800028b6 _o__fseeki64_0
+0x1800028c2 _initialize_narrow_environment
+0x1800028ce _initialize_onexit_table
+0x1800028da _invalid_parameter_noinfo
+0x1800028e6 _lock_file
+0x180002900 _purecall
+0x18000290c _o__register_onexit_function_0
+0x180002918 _o__seh_filter_dll_0
+0x180002924 _o__unlock_file_0
+0x180002930 _wcsdup
+0x18000293c abort
+0x180002948 fclose
+0x180002954 fflush
+0x180002960 fgetc
+0x18000296c _o_fgetpos_0
+0x180002978 _o_fgetwc_0
+0x180002984 _o_fputwc_0
+0x180002990 free
+0x18000299c _o_fsetpos_0
+0x1800029a8 _o_fwrite_0
+0x1800029b4 _o_malloc_0
+0x1800029c0 _o_setlocale_0
+0x1800029cc _o_setvbuf_0
+0x1800029d8 __std_terminate
+0x1800029e4 _o_ungetc_0
+0x1800029f0 _o_ungetwc_0
+0x1800029fc __C_specific_handler_0
+0x180002a08 memset_0
+0x180002a14 _CxxThrowException_0
+0x180002a20 _vsnwprintf
+0x180002a88 fprintf
+0x180002ad4 __scrt_stub_for_acrt_uninitialize_critical
+0x180002ae0 __scrt_stub_for_is_c_termination_complete
+0x180002af0 BfConfigureFilter
+0x180002be0 BfGenerateBatchedConfig
+0x180002f10 BfGenerateMappingConfiguration
+0x180003320 BfGetMappings
+0x180003670 BfRemoveMappingEx
+0x180003680 BfSetupFilterBatched
+0x180003970 BfSetupFilterEx
+0x180003980 BfTrackWritesFromSilo
+0x180003b18 BfpConvertStringToVolumeIndex
+0x180003bd0 StringCbPrintfW
+0x180003c48 DllMain
+0x180003c58 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::_String_iterator<std::_String_val<std::_Simple_types<char>>>,std::_String_iterator<std::_String_val<std::_Simple_types<char>>>,std::allocator<ushort> const &)
+0x180003d64 std::operator<<<ushort,std::char_traits<ushort>>(std::basic_ostream<ushort,std::char_traits<ushort>> &,char const *)
+0x180004098 std::operator<<<ushort,std::char_traits<ushort>>(std::basic_ostream<ushort,std::char_traits<ushort>> &,ushort const *)
+0x1800042b0 std::operator+<char,std::char_traits<char>,std::allocator<char>>(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &,std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x180004318 std::operator<<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180004388 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Allocate_for_capacity<0>(std::allocator<ushort> &,unsigned __int64 &)
+0x180004408 std::vector<boost::sub_match<ushort const *>,std::allocator<boost::sub_match<ushort const *>>>::_Assign_counted_range<boost::sub_match<ushort const *> *>(boost::sub_match<ushort const *> *,unsigned __int64)
+0x1800045bc std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<1,char const *>(char const * const,unsigned __int64)
+0x1800046d8 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Construct<1,ushort const *>(ushort const * const,unsigned __int64)
+0x1800047a4 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct_from_iter<ushort const *,ushort const *,unsigned __int64>(ushort const *,ushort const * const,unsigned __int64)
+0x1800048e0 std::_Destroy_range<std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>(boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>> *,boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>> * const,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>> &)
+0x180004968 std::vector<boost::re_detail_500::digraph<ushort>,std::allocator<boost::re_detail_500::digraph<ushort>>>::_Emplace_reallocate<boost::re_detail_500::digraph<ushort> const &>(boost::re_detail_500::digraph<ushort> * const,boost::re_detail_500::digraph<ushort> const &)
+0x180004b74 std::vector<__int64,std::allocator<__int64>>::_Emplace_reallocate<__int64 const &>(__int64 * const,__int64 const &)
+0x180004d28 std::vector<std::pair<bool,boost::re_detail_500::re_syntax_base *>,std::allocator<std::pair<bool,boost::re_detail_500::re_syntax_base *>>>::_Emplace_reallocate<std::pair<bool,boost::re_detail_500::re_syntax_base *>>(std::pair<bool,boost::re_detail_500::re_syntax_base *> * const,std::pair<bool,boost::re_detail_500::re_syntax_base *> &&)
+0x180004edc std::vector<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>::_Emplace_reallocate<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>(boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>> * const,boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>> &&)
+0x1800051b0 std::_Tree_val<std::_Tree_simple_types<boost::re_detail_500::digraph<ushort>>>::_Erase_tree<std::allocator<std::_Tree_node<boost::re_detail_500::digraph<ushort>,void *>>>(std::allocator<std::_Tree_node<boost::re_detail_500::digraph<ushort>,void *>> &,std::_Tree_node<boost::re_detail_500::digraph<ushort>,void *> *)
+0x18000520c std::_Tree_val<std::_Tree_simple_types<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>,void *>>>(std::allocator<std::_Tree_node<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>,void *>> &,std::_Tree_node<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>,void *> *)
+0x180005280 std::_Tree_val<std::_Tree_simple_types<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>,void *>>>(std::allocator<std::_Tree_node<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>,void *>> &,std::_Tree_node<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>,void *> *)
+0x1800052dc std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,uint>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,uint>,void *>>>(std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,uint>,void *>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,uint>,void *> *)
+0x180005350 std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *>>>(std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *)
+0x1800053d8 std::vector<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>::_Reallocate<0>(unsigned __int64 &)
+0x180005520 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_for<<lambda_05cef1f6fdf474c9f3ed207deba0f73b>,ushort const *>(unsigned __int64,<lambda_05cef1f6fdf474c9f3ed207deba0f73b>,ushort const *)
+0x18000561c std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_for<<lambda_66f57f934f28d61049862f64df852ff0>,char const *>(unsigned __int64,<lambda_66f57f934f28d61049862f64df852ff0>,char const *)
+0x180005760 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<<lambda_65e615be2a453ca0576c979606f46740>,char const *,unsigned __int64>(unsigned __int64,<lambda_65e615be2a453ca0576c979606f46740>,char const *,unsigned __int64)
+0x1800058f0 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_9a2017f333e4665a2f587aa8c7c709b8>,unsigned __int64,unsigned __int64,ushort>(unsigned __int64,<lambda_9a2017f333e4665a2f587aa8c7c709b8>,unsigned __int64,unsigned __int64,ushort)
+0x180005a7c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort>(unsigned __int64,<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort)
+0x180005bc8 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<<lambda_e1befb086ad3257e3f042a63030725f7>,unsigned __int64,char>(unsigned __int64,<lambda_e1befb086ad3257e3f042a63030725f7>,unsigned __int64,char)
+0x180005d5c boost::re_detail_500::count_chars<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,ushort>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,ushort)
+0x180005d9c std::endl<ushort,std::char_traits<ushort>>(std::basic_ostream<ushort,std::char_traits<ushort>> &)
+0x180005ddc boost::re_detail_500::find_sort_syntax<boost::re_detail_500::w32_regex_traits_implementation<ushort>,ushort>(boost::re_detail_500::w32_regex_traits_implementation<ushort> const *,ushort *)
+0x180005ff8 boost::re_detail_500::get_default_class_id<ushort>(ushort const *,ushort const *)
+0x1800060c8 boost::re_detail_500::hash_value_from_capture_name<ushort const *>(ushort const *,ushort const *)
+0x180006130 std::_Tree<std::_Tset_traits<boost::re_detail_500::digraph<ushort>,std::less<boost::re_detail_500::digraph<ushort>>,std::allocator<boost::re_detail_500::digraph<ushort>>,0>>::insert<0,0>(boost::re_detail_500::digraph<ushort> const &)
+0x180006270 std::map<ulong,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>,std::less<ulong>,std::allocator<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>>>::insert<std::pair<ulong,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>,0>(std::pair<ulong,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>> &&)
+0x180006380 boost::re_detail_500::is_combining<ushort>(ushort)
+0x1800064e4 boost::re_detail_500::raise_error<boost::regex_traits_wrapper<boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>(boost::regex_traits_wrapper<boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>> const &,boost::regex_constants::error_type)
+0x180006544 boost::re_detail_500::raise_runtime_error<boost::regex_error>(boost::regex_error const &)
+0x180006554 boost::re_detail_500::raise_runtime_error<std::runtime_error>(std::runtime_error const &)
+0x180006564 boost::re_detail_500::re_is_set_member<ushort const *,ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>,uint>(ushort const *,ushort const *,boost::re_detail_500::re_set_long<uint> const *,boost::re_detail_500::regex_data<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>> const &,bool)
+0x18000690c boost::regex_search<ushort,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(ushort const *,boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>> &,boost::basic_regex<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>> const &,boost::regex_constants::_match_flags)
+0x180006a1c boost::re_detail_500::named_subexpressions::set_name<ushort>(ushort const *,ushort const *,int)
+0x180006b00 boost::re_detail_500::string_compare<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,ushort const *)
+0x180006ba4 boost::throw_exception<std::invalid_argument>(std::invalid_argument const &)
+0x180006bd0 boost::throw_exception<std::logic_error>(std::logic_error const &)
+0x180006bfc boost::throw_exception<boost::regex_error>(boost::regex_error const &)
+0x180006c28 boost::throw_exception<std::runtime_error>(std::runtime_error const &)
+0x180006c54 std::use_facet<std::ctype<ushort>>(std::locale const &)
+0x180006d80 boost::re_detail_500::basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(void)
+0x180006e28 boost::re_detail_500::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(void)
+0x180006f3c std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<char,std::char_traits<char>,std::allocator<char>>(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x180007068 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<char,std::char_traits<char>,std::allocator<char>>(char const * const)
+0x1800070a4 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<char,std::char_traits<char>,std::allocator<char>>(std::_String_constructor_concat_tag,std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &,char const * const,unsigned __int64,char const * const,unsigned __int64)
+0x1800071d8 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<char,std::char_traits<char>,std::allocator<char>>(unsigned __int64,char)
+0x18000730c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x1800073d4 boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>(boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>> const &)
+0x1800074ec boost::regex_traits_wrapper<boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::regex_traits_wrapper<boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(void)
+0x180007618 boost::re_detail_500::w32_regex_traits_char_layer<ushort>::w32_regex_traits_char_layer<ushort>(ulong)
+0x180007aec boost::re_detail_500::w32_regex_traits_implementation<ushort>::w32_regex_traits_implementation<ushort>(ulong)
+0x180008158 boost::wrapexcept<std::invalid_argument>::wrapexcept<std::invalid_argument>(boost::wrapexcept<std::invalid_argument> const &)
+0x180008220 boost::wrapexcept<std::invalid_argument>::wrapexcept<std::invalid_argument>(std::invalid_argument const &)
+0x18000829c boost::wrapexcept<std::logic_error>::wrapexcept<std::logic_error>(boost::wrapexcept<std::logic_error> const &)
+0x180008364 boost::wrapexcept<std::logic_error>::wrapexcept<std::logic_error>(std::logic_error const &)
+0x1800083e0 boost::wrapexcept<boost::regex_error>::wrapexcept<boost::regex_error>(boost::wrapexcept<boost::regex_error> const &)
+0x1800084b4 boost::wrapexcept<boost::regex_error>::wrapexcept<boost::regex_error>(boost::regex_error const &)
+0x180008554 boost::wrapexcept<std::runtime_error>::wrapexcept<std::runtime_error>(boost::wrapexcept<std::runtime_error> const &)
+0x18000861c boost::wrapexcept<std::runtime_error>::wrapexcept<std::runtime_error>(std::runtime_error const &)
+0x180008698 std::_Locinfo::_Locinfo(char const *)
+0x18000876c std::_System_error::_System_error(std::error_code,std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x18000891c std::_System_error::_System_error(std::_System_error const &)
+0x180008974 std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x1800089b8 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x1800089fc std::bad_array_new_length::bad_array_new_length(void)
+0x180008a24 std::bad_cast::bad_cast(std::bad_cast const &)
+0x180008a68 std::bad_cast::bad_cast(void)
+0x180008a90 boost::exception_detail::clone_base::clone_base(boost::exception_detail::clone_base const &)
+0x180008aa8 boost::exception::exception(boost::exception const &)
+0x180008b0c std::exception::exception(std::exception const &)
+0x180008b48 std::ios_base::failure::failure(std::ios_base::failure const &)
+0x180008ba8 std::ios_base::failure::failure(char const *,std::error_code const &)
+0x180008c50 std::invalid_argument::invalid_argument(std::invalid_argument const &)
+0x180008c94 std::invalid_argument::invalid_argument(char const *)
+0x180008cf8 std::logic_error::logic_error(std::logic_error const &)
+0x180008d3c std::logic_error::logic_error(char const *)
+0x180008d98 boost::regex_error::regex_error(boost::regex_error const &)
+0x180008df4 boost::regex_error::regex_error(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &,boost::regex_constants::error_type,__int64)
+0x180008e7c std::runtime_error::runtime_error(std::runtime_error const &)
+0x180008ec0 std::runtime_error::runtime_error(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x180008f28 std::basic_ostream<ushort,std::char_traits<ushort>>::sentry::sentry(std::basic_ostream<ushort,std::char_traits<ushort>> &)
+0x180008fc0 std::system_error::system_error(std::system_error const &)
+0x180009020 std::_Alloc_construct_ptr<std::allocator<std::_List_node<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_List_node<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>,void *>>>(void)
+0x180009044 std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<ushort const,uchar>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<ushort const,uchar>,void *>>>(void)
+0x180009068 std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>,void *>>>(void)
+0x18000908c std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>,void *>>>(void)
+0x1800090b0 std::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>,void *>>>::~_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>,void *>>>(void)
+0x18000912c std::_Temporary_owner<boost::regex_traits_wrapper<boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>::~_Temporary_owner<boost::regex_traits_wrapper<boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>(void)
+0x1800091a0 std::_Temporary_owner<boost::re_detail_500::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>::~_Temporary_owner<boost::re_detail_500::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>(void)
+0x1800091d0 std::_Temporary_owner<boost::re_detail_500::w32_regex_traits_implementation<ushort>>::~_Temporary_owner<boost::re_detail_500::w32_regex_traits_implementation<ushort>>(void)
+0x180009200 std::_Temporary_owner_del<HINSTANCE__ *,void (*)(void *)>::~_Temporary_owner_del<HINSTANCE__ *,void (*)(void *)>(void)
+0x180009230 std::_Tidy_deallocate_guard<std::basic_string<char,std::char_traits<char>,std::allocator<char>>>::~_Tidy_deallocate_guard<std::basic_string<char,std::char_traits<char>,std::allocator<char>>>(void)
+0x1800092a0 std::_Tidy_deallocate_guard<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>::~_Tidy_deallocate_guard<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(void)
+0x180009320 std::_Tidy_guard<std::vector<uchar,std::allocator<uchar>>>::~_Tidy_guard<std::vector<uchar,std::allocator<uchar>>>(void)
+0x18000938c std::_Tidy_guard<std::vector<boost::sub_match<ushort const *>,std::allocator<boost::sub_match<ushort const *>>>>::~_Tidy_guard<std::vector<boost::sub_match<ushort const *>,std::allocator<boost::sub_match<ushort const *>>>>(void)
+0x180009414 std::_Tree<std::_Tmap_traits<int,std::basic_string<char,std::char_traits<char>,std::allocator<char>>,std::less<int>,std::allocator<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>>,0>>::~_Tree<std::_Tmap_traits<int,std::basic_string<char,std::char_traits<char>,std::allocator<char>>,std::less<int>,std::allocator<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>>,0>>(void)
+0x180009484 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,uint,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,uint>>,0>>::~_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,uint,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,uint>>,0>>(void)
+0x1800094f4 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>::~_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>(void)
+0x180009578 std::_Uninitialized_backout_al<std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>::~_Uninitialized_backout_al<std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>(void)
+0x18000958c std::_Yarn<char>::~_Yarn<char>(void)
+0x1800095c4 boost::re_detail_500::basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::~basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(void)
+0x180009678 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::~basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(void)
+0x1800096e0 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::~basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(void)
+0x180009708 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::~basic_string<char,std::char_traits<char>,std::allocator<char>>(void)
+0x180009774 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x1800097e4 std::list<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>,std::allocator<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>::~list<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>,std::allocator<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>(void)
+0x180009890 std::lock_guard<std::mutex>::~lock_guard<std::mutex>(void)
+0x1800098c0 std::map<ushort,uchar,std::less<ushort>,std::allocator<std::pair<ushort const,uchar>>>::~map<ushort,uchar,std::less<ushort>,std::allocator<std::pair<ushort const,uchar>>>(void)
+0x180009918 std::map<int,std::basic_string<char,std::char_traits<char>,std::allocator<char>>,std::less<int>,std::allocator<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>>>::~map<int,std::basic_string<char,std::char_traits<char>,std::allocator<char>>,std::less<int>,std::allocator<std::pair<int const,std::basic_string<char,std::char_traits<char>,std::allocator<char>>>>>(void)
+0x180009924 std::map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,uint,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,uint>>>::~map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,uint,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,uint>>>(void)
+0x180009930 std::map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>::~map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>(void)
+0x18000993c boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>::~match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>(void)
+0x1800099a4 std::shared_ptr<boost::re_detail_500::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>::~shared_ptr<boost::re_detail_500::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>(void)
+0x1800099f8 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::~perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(void)
+0x180009a38 boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>::~recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>(void)
+0x180009aa0 boost::exception_detail::refcount_ptr<boost::exception_detail::error_info_container>::~refcount_ptr<boost::exception_detail::error_info_container>(void)
+0x180009adc boost::re_detail_500::regex_data<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::~regex_data<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>(void)
+0x180009b5c boost::re_detail_500::repeater_count<ushort const *>::~repeater_count<ushort const *>(void)
+0x180009b74 boost::re_detail_500::saved_recursion<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>::~saved_recursion<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>(void)
+0x180009c38 std::unique_ptr<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>,std::default_delete<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>::~unique_ptr<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>,std::default_delete<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>(void)
+0x180009cb4 std::unique_ptr<std::_Facet_base,std::default_delete<std::_Facet_base>>::~unique_ptr<std::_Facet_base,std::default_delete<std::_Facet_base>>(void)
+0x180009cdc std::vector<uchar,std::allocator<uchar>>::~vector<uchar,std::allocator<uchar>>(void)
+0x180009d44 std::vector<boost::re_detail_500::digraph<ushort>,std::allocator<boost::re_detail_500::digraph<ushort>>>::~vector<boost::re_detail_500::digraph<ushort>,std::allocator<boost::re_detail_500::digraph<ushort>>>(void)
+0x180009db0 std::vector<std::pair<bool,boost::re_detail_500::re_syntax_base *>,std::allocator<std::pair<bool,boost::re_detail_500::re_syntax_base *>>>::~vector<std::pair<bool,boost::re_detail_500::re_syntax_base *>,std::allocator<std::pair<bool,boost::re_detail_500::re_syntax_base *>>>(void)
+0x180009e1c std::vector<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>::~vector<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>(void)
+0x180009ea4 std::vector<boost::sub_match<ushort const *>,std::allocator<boost::sub_match<ushort const *>>>::~vector<boost::sub_match<ushort const *>,std::allocator<boost::sub_match<ushort const *>>>(void)
+0x180009f24 std::vector<__int64,std::allocator<__int64>>::~vector<__int64,std::allocator<__int64>>(void)
+0x180009f90 boost::re_detail_500::w32_regex_traits_char_layer<ushort>::~w32_regex_traits_char_layer<ushort>(void)
+0x180009fec boost::re_detail_500::w32_regex_traits_implementation<ushort>::~w32_regex_traits_implementation<ushort>(void)
+0x18000a064 boost::wrapexcept<std::runtime_error>::~wrapexcept<std::runtime_error>(void)
+0x18000a0cc boost::wrapexcept<boost::regex_error>::~wrapexcept<boost::regex_error>(void)
+0x18000a134 std::_Locinfo::~_Locinfo(void)
+0x18000a208 std::basic_ostream<ushort,std::char_traits<ushort>>::_Sentry_base::~_Sentry_base(void)
+0x18000a244 std::bad_cast::~bad_cast(void)
+0x18000a260 boost::exception_detail::clone_base::~clone_base(void)
+0x18000a274 boost::object_cache<ulong,boost::re_detail_500::w32_regex_traits_implementation<ushort>>::data::~data(void)
+0x18000a2e4 boost::wrapexcept<std::logic_error>::deleter::~deleter(void)
+0x18000a310 boost::re_detail_500::incrementer::~incrementer(void)
+0x18000a320 std::locale::~locale(void)
+0x18000a360 boost::re_detail_500::named_subexpressions::~named_subexpressions(void)
+0x18000a36c boost::re_detail_500::recursion_saver::~recursion_saver(void)
+0x18000a41c boost::re_detail_500::save_state_init::~save_state_init(void)
+0x18000a444 std::basic_ostream<ushort,std::char_traits<ushort>>::sentry::~sentry(void)
+0x18000a4a0 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::operator=(std::basic_string<char,std::char_traits<char>,std::allocator<char>> &&)
+0x18000a53c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::operator=(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &&)
+0x18000a5dc boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>::operator=(boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>> const &)
+0x18000a6bc std::basic_string<char,std::char_traits<char>,std::allocator<char>>::operator+=(char const * const)
+0x18000a750 [thunk]:boost::wrapexcept<std::logic_error>::`vector deleting destructor'`adjustor{8}' (uint)
+0x18000a760 [thunk]:boost::wrapexcept<std::invalid_argument>::`vector deleting destructor'`adjustor{32}' (uint)
+0x18000a770 [thunk]:boost::wrapexcept<boost::regex_error>::`vector deleting destructor'`adjustor{8}' (uint)
+0x18000a780 [thunk]:boost::wrapexcept<boost::regex_error>::`vector deleting destructor'`adjustor{48}' (uint)
+0x18000a790 std::_Ref_count<boost::re_detail_500::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>::`scalar deleting destructor'(uint)
+0x18000a7c0 std::_Ref_count_resource<HINSTANCE__ *,void (*)(void *)>::`vector deleting destructor'(uint)
+0x18000a7f0 std::ctype<ushort>::`vector deleting destructor'(uint)
+0x18000a870 boost::wrapexcept<std::invalid_argument>::`scalar deleting destructor'(uint)
+0x18000a900 boost::wrapexcept<boost::regex_error>::`vector deleting destructor'(uint)
+0x18000a990 std::_Facet_base::`scalar deleting destructor'(uint)
+0x18000a9d0 std::_Generic_error_category::`vector deleting destructor'(uint)
+0x18000aa00 std::_System_error::`scalar deleting destructor'(uint)
+0x18000aa50 std::length_error::`scalar deleting destructor'(uint)
+0x18000aaa0 boost::exception_detail::clone_base::`scalar deleting destructor'(uint)
+0x18000aad4 std::vector<boost::sub_match<ushort const *>,std::allocator<boost::sub_match<ushort const *>>>::_Buy_raw(unsigned __int64)
+0x18000ab6c std::vector<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>::_Change_array(boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>> * const,unsigned __int64,unsigned __int64)
+0x18000ac28 std::vector<uchar,std::allocator<uchar>>::_Clear_and_reserve_geometric(unsigned __int64)
+0x18000ad30 std::locale::facet::_Decref(void)
+0x18000ad50 std::_Ref_count<boost::re_detail_500::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>::_Delete_this(void)
+0x18000ad80 std::_Ref_count<boost::regex_traits_wrapper<boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>::_Destroy(void)
+0x18000ae00 std::_Ref_count<boost::re_detail_500::basic_regex_implementation<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>>::_Destroy(void)
+0x18000ae40 std::_Ref_count<boost::re_detail_500::w32_regex_traits_implementation<ushort>>::_Destroy(void)
+0x18000ae80 std::_Ref_count_resource<HINSTANCE__ *,void (*)(void *)>::_Destroy(void)
+0x18000aea8 std::_Tree_val<std::_Tree_simple_types<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>>>::_Extract(std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<ulong const,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<ushort> const>,ulong const *>>>>>>>,std::_Iterator_base0>)
+0x18000b320 std::_Ref_count_resource<HINSTANCE__ *,void (*)(void *)>::_Get_deleter(type_info const &)
+0x18000b360 std::basic_streambuf<ushort,std::char_traits<ushort>>::sync(void)
+0x18000b36c std::ctype<ushort>::_Getcat(std::locale::facet const * *,std::locale const *)
+0x18000b460 std::_Locinfo::_Getctype(void)
+0x18000b560 std::locale::facet::_Incref(void)
+0x18000b56c std::_Tree_val<std::_Tree_simple_types<boost::re_detail_500::digraph<ushort>>>::_Insert_node(std::_Tree_id<std::_Tree_node<boost::re_detail_500::digraph<ushort>,void *> *>,std::_Tree_node<boost::re_detail_500::digraph<ushort>,void *> * const)
+0x18000b79c std::basic_ostream<ushort,std::char_traits<ushort>>::_Osfx(void)
+0x18000b800 __scrt_throw_std_bad_array_new_length(void)
+0x18000b828 std::_Throw_bad_cast(void)
+0x18000b850 std::_Throw_tree_length_error(void)
+0x18000b868 std::_Xlen_string(void)
+0x18000b880 std::vector<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>::_Xlength(void)
+0x18000b898 std::_String_val<std::_Simple_types<char>>::_Xran(void)
+0x18000b8b0 std::vector<std::pair<unsigned __int64,unsigned __int64>,std::allocator<std::pair<unsigned __int64,unsigned __int64>>>::_Xrange(void)
+0x18000b8c8 boost::re_detail_500::basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::add_range(boost::re_detail_500::digraph<ushort> const &,boost::re_detail_500::digraph<ushort> const &)
+0x18000b9bc std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x18000ba50 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(unsigned __int64,char)
+0x18000bad0 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::append_literal(ushort)
+0x18000bc14 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::append_set(boost::re_detail_500::basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>> const &,std::integral_constant<bool,0> *)
+0x18000c5cc boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::append_state(boost::re_detail_500::syntax_element_type,unsigned __int64)
+0x18000c694 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::assign(unsigned __int64,ushort)
+0x18000c728 std::vector<uchar,std::allocator<uchar>>::assign(unsigned __int64,uchar const &)
+0x18000c7c0 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::calculate_backstep(boost::re_detail_500::re_syntax_base *)
+0x18000c950 boost::wrapexcept<std::invalid_argument>::clone(void)
+0x18000c9d0 boost::wrapexcept<std::logic_error>::clone(void)
+0x18000ca50 boost::wrapexcept<boost::regex_error>::clone(void)
+0x18000cad0 boost::wrapexcept<std::runtime_error>::clone(void)
+0x18000cb44 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::construct_init(boost::basic_regex<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>> const &,boost::regex_constants::_match_flags)
+0x18000cd34 boost::exception_detail::copy_boost_exception(boost::exception *,boost::exception const *)
+0x18000ce20 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::create_startmap(boost::re_detail_500::re_syntax_base *,uchar *,uint *,uchar)
+0x18000d57c boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::create_startmaps(boost::re_detail_500::re_syntax_base *)
+0x18000d7b8 std::allocator<boost::re_detail_500::digraph<ushort>>::deallocate(boost::re_detail_500::digraph<ushort> * const,unsigned __int64)
+0x18000d808 std::allocator<std::pair<unsigned __int64,unsigned __int64>>::deallocate(std::pair<unsigned __int64,unsigned __int64> * const,unsigned __int64)
+0x18000d858 std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>::deallocate(boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>> * const,unsigned __int64)
+0x18000d8a4 std::allocator<boost::sub_match<ushort const *>>::deallocate(boost::sub_match<ushort const *> * const,unsigned __int64)
+0x18000d8f4 std::allocator<__int64>::deallocate(__int64 * const,unsigned __int64)
+0x18000d950 std::error_category::default_error_condition(int)
+0x18000d964 boost::basic_regex<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::do_assign(ushort const *,ushort const *,uint)
+0x18000dca4 boost::object_cache<ulong,boost::re_detail_500::w32_regex_traits_implementation<ushort>>::do_get(ulong const &,unsigned __int64)
+0x18000e2a0 std::ctype<ushort>::do_is(ushort const *,ushort const *,short *)
+0x18000e2d0 std::ctype<ushort>::do_is(short,ushort)
+0x18000e330 std::ctype<ushort>::do_narrow(ushort,char)
+0x18000e380 std::ctype<ushort>::do_narrow(ushort const *,ushort const *,char,char *)
+0x18000e410 std::ctype<ushort>::do_scan_is(short,ushort const *,ushort const *)
+0x18000e480 std::ctype<ushort>::do_scan_not(short,ushort const *,ushort const *)
+0x18000e4f0 std::ctype<ushort>::do_tolower(ushort)
+0x18000e510 std::ctype<ushort>::do_tolower(ushort *,ushort const *)
+0x18000e560 std::ctype<ushort>::do_toupper(ushort)
+0x18000e580 std::ctype<ushort>::do_toupper(ushort *,ushort const *)
+0x18000e5d0 std::ctype<ushort>::do_widen(char)
+0x18000e620 std::ctype<ushort>::do_widen(char const *,char const *,ushort *)
+0x18000e6ac boost::re_detail_500::named_subexpressions::equal_range(int)
+0x18000e7a0 std::error_category::equivalent(std::error_code const &,int)
+0x18000e7d0 std::error_category::equivalent(int,std::error_condition const &)
+0x18000e818 boost::w32_regex_traits<ushort>::error_string(boost::regex_constants::error_type)
+0x18000e9c0 boost::w32_regex_traits<ushort>::escape_syntax_type(ushort)
+0x18000eaa8 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::estimate_max_state_count(std::random_access_iterator_tag *)
+0x18000eb64 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::extend_stack(void)
+0x18000ebd4 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::fail(boost::regex_constants::error_type,__int64)
+0x18000ec68 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::fail(boost::regex_constants::error_type,__int64,std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x18000ecb8 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::fail(boost::regex_constants::error_type,__int64,std::basic_string<char,std::char_traits<char>,std::allocator<char>>,__int64)
+0x18000eea0 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::finalize(ushort const *,ushort const *)
+0x18000f098 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::find_imp(void)
+0x18000f3c0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::find_restart_any(void)
+0x18000f470 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::find_restart_buf(void)
+0x18000f490 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::find_restart_line(void)
+0x18000f590 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::find_restart_lit(void)
+0x18000f5a0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::find_restart_word(void)
+0x18000f694 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::fixup_pointers(boost::re_detail_500::re_syntax_base *)
+0x18000f760 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::fixup_recursions(boost::re_detail_500::re_syntax_base *)
+0x18000fa00 std::basic_ostream<ushort,std::char_traits<ushort>>::flush(void)
+0x18000fae0 boost::re_detail_500::free_module(void *)
+0x18000faf4 boost::w32_regex_traits<ushort>::get_catalog_name(void)
+0x18000fc8c boost::re_detail_500::get_default_syntax(uchar)
+0x18000ff5c boost::re_detail_500::get_mem_block(void)
+0x180010000 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::get_next_set_literal(boost::re_detail_500::basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>> &)
+0x1800103c4 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::get_repeat_type(boost::re_detail_500::re_syntax_base *)
+0x180010420 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::insert(unsigned __int64,unsigned __int64,ushort)
+0x1800104d4 std::vector<boost::sub_match<ushort const *>,std::allocator<boost::sub_match<ushort const *>>>::insert(std::_Vector_const_iterator<std::_Vector_val<std::_Simple_types<boost::sub_match<ushort const *>>>>,unsigned __int64,boost::sub_match<ushort const *> const &)
+0x180010970 boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::insert_state(__int64,boost::re_detail_500::syntax_element_type,unsigned __int64)
+0x180010a74 boost::w32_regex_traits<ushort>::isctype(ushort,uint)
+0x180010b78 boost::w32_regex_traits<ushort>::lookup_classname(ushort const *,ushort const *)
+0x180010cd8 boost::re_detail_500::w32_regex_traits_implementation<ushort>::lookup_classname_imp(ushort const *,ushort const *)
+0x180010dfc boost::re_detail_500::w32_regex_traits_implementation<ushort>::lookup_collatename(ushort const *,ushort const *)
+0x180010ffc boost::re_detail_500::lookup_default_collate_name(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x18001115c std::make_error_code(std::io_errc)
+0x180011180 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_accept(void)
+0x1800111a8 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_all_states(void)
+0x1800112d0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_alt(void)
+0x1800113b0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_assert_backref(void)
+0x180011560 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_backref(void)
+0x1800117e0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_backstep(void)
+0x180011830 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_buffer_end(void)
+0x180011860 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_buffer_start(void)
+0x180011890 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_char_repeat(void)
+0x180011a70 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_combining(void)
+0x180011b80 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_commit(void)
+0x180011c10 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_dot_repeat_dispatch(void)
+0x180011c1c boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_dot_repeat_fast(void)
+0x180011d70 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_dot_repeat_slow(void)
+0x180011ee0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_end_line(void)
+0x180011f80 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_endmark(void)
+0x1800120c0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_jump(void)
+0x1800120e0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_literal(void)
+0x1800121a0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_long_set(void)
+0x180012200 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_long_set_repeat(void)
+0x1800123b0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_match(void)
+0x180012520 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_prefix(void)
+0x180012670 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_recursion(void)
+0x180012880 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_rep(void)
+0x180012ab0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_restart_continue(void)
+0x180012ae0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_set(void)
+0x180012b90 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_set_repeat(void)
+0x180012d70 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_soft_buffer_end(void)
+0x180012e50 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_start_line(void)
+0x180012ef0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_startmark(void)
+0x180013250 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_then(void)
+0x1800132b0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_toggle_case(void)
+0x18001331c boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_verb(char const *)
+0x180013450 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_wild(void)
+0x1800134d0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_within_word(void)
+0x180013510 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_word_boundary(void)
+0x1800135c0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_word_end(void)
+0x180013650 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::match_word_start(void)
+0x1800136cc boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>::maybe_assign(boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>> const &)
+0x180013880 std::_Iostream_error_category2::message(int)
+0x180013910 std::_Iostream_error_category2::name(void)
+0x180013920 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse(ushort const *,ushort const *,uint)
+0x180013ae4 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_QE(void)
+0x180013c90 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_all(void)
+0x180013d90 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_alt(void)
+0x180013fcc boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_backref(void)
+0x180014130 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_extended(void)
+0x180014540 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_extended_escape(void)
+0x180015060 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_inner_set(boost::re_detail_500::basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>> &)
+0x180015910 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_literal(void)
+0x180015978 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_match_any(void)
+0x1800159c4 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_open_paren(void)
+0x180015d64 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_options(void)
+0x180015f8c boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_perl_extension(void)
+0x180017764 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_perl_verb(void)
+0x180018080 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_repeat(unsigned __int64,unsigned __int64)
+0x180018708 boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_repeat_range(bool)
+0x180018eec boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_set(void)
+0x18001917c boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::parse_set_literal(boost::re_detail_500::basic_char_set<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>> &)
+0x1800193b0 std::vector<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>>>>::pop_back(void)
+0x18001942c boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::probe_leading_repeat(boost::re_detail_500::re_syntax_base *)
+0x1800194dc boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::push_recursion(int,boost::re_detail_500::re_syntax_base const *,boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>> *,boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>> *)
+0x180019580 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::push_repeater_count(int,boost::re_detail_500::repeater_count<ushort const *> * *)
+0x180019694 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::push_single_repeat(unsigned __int64,boost::re_detail_500::re_repeat const *,ushort const *,int)
+0x180019710 std::basic_ostream<ushort,std::char_traits<ushort>>::put(ushort)
+0x18001981c boost::re_detail_500::put_mem_block(void *)
+0x1800198b8 boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>::raise_logic_error(void)
+0x1800198e8 boost::re_detail_500::raw_storage::resize(unsigned __int64)
+0x180019990 boost::wrapexcept<std::invalid_argument>::rethrow(void)
+0x1800199c0 boost::wrapexcept<std::logic_error>::rethrow(void)
+0x1800199f0 boost::wrapexcept<boost::regex_error>::rethrow(void)
+0x180019a20 boost::wrapexcept<std::runtime_error>::rethrow(void)
+0x180019a4c boost::re_detail_500::basic_regex_creator<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::set_all_masks(uchar *,uchar)
+0x180019ab4 boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>::set_first(ushort const *,unsigned __int64,bool)
+0x180019b78 boost::match_results<ushort const *,std::allocator<boost::sub_match<ushort const *>>>::set_size(unsigned __int64,ushort const *,ushort const *)
+0x180019c44 std::basic_ios<ushort,std::char_traits<ushort>>::setstate(int,bool)
+0x180019cdc boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::skip_until_paren(int,bool)
+0x180019d94 boost::w32_regex_traits<ushort>::syntax_type(ushort)
+0x180019de8 boost::w32_regex_traits<ushort>::toi(ushort const * &,ushort const *,int)
+0x180019f1c boost::re_detail_500::w32_regex_traits_implementation<ushort>::transform_primary(ushort const *,ushort const *)
+0x18001a18c boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unescape_character(void)
+0x18001accc boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind(bool)
+0x18001ad20 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_alt(bool)
+0x18001ad5c boost::re_detail_500::basic_regex_parser<ushort,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_alts(__int64)
+0x18001af80 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_assertion(bool)
+0x18001afe0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_case(bool)
+0x18001b010 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_char_repeat(bool)
+0x18001b1c0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_commit(bool)
+0x18001b260 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_end(bool)
+0x18001b270 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_extra_block(bool)
+0x18001b2c0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_fast_dot_repeat(bool)
+0x18001b3f0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_greedy_single_repeat(bool)
+0x18001b4c0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_long_set_repeat(bool)
+0x18001b640 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_non_greedy_repeat(bool)
+0x18001b680 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_paren(bool)
+0x18001b740 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_recursion(bool)
+0x18001b8e0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_recursion_pop(bool)
+0x18001b960 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_recursion_stopper(bool)
+0x18001b980 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_repeater_counter(bool)
+0x18001b9b0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_short_set_repeat(bool)
+0x18001bb60 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_slow_dot_repeat(bool)
+0x18001bca0 boost::re_detail_500::perl_matcher<ushort const *,std::allocator<boost::sub_match<ushort const *>>,boost::regex_traits<ushort,boost::w32_regex_traits<ushort>>>::unwind_then(bool)
+0x18001bcf0 boost::re_detail_500::repeater_count<ushort const *>::unwind_until(int,boost::re_detail_500::repeater_count<ushort const *> *,int)
+0x18001bd64 boost::re_detail_500::w32_cat_get(std::shared_ptr<void> const &,ulong,int,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x18001be1c boost::re_detail_500::w32_cat_open(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x18001bed4 boost::re_detail_500::w32_transform(ulong,ushort const *,ushort const *)
+0x18001c140 std::exception::what(void)
+0x18001c15c std::basic_ios<ushort,std::char_traits<ushort>>::widen(char)
+0x18001c1f4 BfParseInputMapping
+0x18001c7e8 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18001c7f4 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18001c838 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18001c864 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x18001c8dc wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x18001c9ac wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18001ca04 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18001ca64 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18001cab8 wil::details::ReportFailure_HrMsg<1>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x18001cb24 wil::details::ReportFailure_Msg<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x18001cc30 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18001cec0 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18001d188 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18001d2a4 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x18001d32c wil::ResultException::ResultException(wil::FailureInfo const &)
+0x18001d380 wil::ResultException::ResultException(wil::ResultException const &)
+0x18001d494 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x18001d510 wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x18001d594 ??1?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ
+0x18001d5d8 ??1?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@QEAA@XZ
+0x18001d610 wistd::unique_ptr<void,wil::process_heap_deleter>::~unique_ptr<void,wil::process_heap_deleter>(void)
+0x18001d650 wil::ResultException::~ResultException(void)
+0x18001d6d8 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x18001d748 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x18001d7b8 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x18001d880 wil::ResultException::`scalar deleting destructor'(uint)
+0x18001d8bc wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x18001dbc0 wil::details::DebugBreak(void)
+0x18001dbd4 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x18001dc00 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x18001dc80 wil::details::ResultStatus::FromResult(long)
+0x18001dcb0 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x18001de30 wil::details::GetCurrentModuleName(void)
+0x18001de74 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x18001e148 wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x18001e1c0 wil::details::GetLastErrorFailHr(void)
+0x18001e224 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x18001e368 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x18001e460 wil::details_abi::GetThreadLocalDataCache(bool)
+0x18001e538 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x18001e6b8 wil::details::HrToNtStatus(long)
+0x18001e888 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x18001eba0 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x18001ec20 ?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z
+0x18001ef00 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x18001f02c wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x18001f0f4 wil::details::RecordException(long)
+0x18001f120 wil::details::RecordFailFast(long)
+0x18001f134 wil::details::RecordLog(long)
+0x18001f154 wil::details::RecordReturn(long)
+0x18001f174 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x18001f310 wil::details::Rethrow(void)
+0x18001f324 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x18001f350 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x18001f380 wil::details::in1diag3::Return_HrMsg(void *,uint,char const *,long,char const *,...)
+0x18001f3c0 wil::details::RtlDllShutdownInProgress(void)
+0x18001f43c wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x18001f650 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x18001fb80 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x18001fc84 StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x18001fd2c StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x18001fda0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x18001fdcc wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x1800200c0 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x18002012c wil::details::WilFailFast(wil::FailureInfo const &)
+0x1800201dc wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x180020208 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x18002020f nullsub_1
+0x180020218 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x18002023c wil::details::shared_buffer::create(unsigned __int64)
+0x180020338 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x1800203c0 wil::ResultException::what(void)
+0x1800204d0 CreateBindLink
+0x180020580 RemoveBindLink
+0x1800205f8 memcpy_s
+0x180020694 _Mbrtowc
+0x180020844 std::_Init_locks::_Init_locks(void)
+0x1800208a0 std::_Init_locks::~_Init_locks(void)
+0x1800208ec std::_Lockit::~_Lockit(void)
+0x180020934 std::system_error::system_error(int,std::error_category const &,char const *)
+0x1800209fc std::_Throw_Cpp_error(int)
+0x180020a44 std::generic_category(void)
+0x180020a60 std::_Generic_error_category::message(int)
+0x180020ad0 std::_Generic_error_category::name(void)
+0x180020ae0 std::bad_alloc::bad_alloc(void)
+0x180020b08 std::length_error::length_error(std::length_error const &)
+0x180020b4c std::length_error::length_error(char const *)
+0x180020ba8 std::out_of_range::out_of_range(std::out_of_range const &)
+0x180020bec std::out_of_range::out_of_range(char const *)
+0x180020c48 std::runtime_error::runtime_error(char const *)
+0x180020cac std::_Xlength_error(char const *)
+0x180020cd8 std::_Xout_of_range(char const *)
+0x180020d04 std::_Xruntime_error(char const *)
+0x180020d2c std::locale::_Locimp::~_Locimp(void)
+0x180020df4 std::_Yarn<char>::operator=(char const *)
+0x180020e90 std::locale::_Locimp::`scalar deleting destructor'(uint)
+0x180020ecc std::_Facet_Register(std::_Facet_base *)
+0x180020f08 std::locale::_Init(bool)
+0x180020fa8 std::locale::_Locimp::_New_Locimp(bool)
+0x180021008 std::locale::_Setgloballocale(void *)
+0x180021080 tidy_global
+0x1800210e8 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::push_back(char)'::`2'::<lambda_1>,char>(unsigned __int64,`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::push_back(char)'::`2'::<lambda_1>,char)
+0x180021260 std::use_facet<std::codecvt<ushort,char,_Mbstatet>>(std::locale const &)
+0x18002138c std::basic_filebuf<ushort,std::char_traits<ushort>>::~basic_filebuf<ushort,std::char_traits<ushort>>(void)
+0x180021450 std::basic_ios<ushort,std::char_traits<ushort>>::~basic_ios<ushort,std::char_traits<ushort>>(void)
+0x180021468 std::ios_base::~ios_base(void)
+0x180021570 [thunk]:std::basic_ostream<ushort,std::char_traits<ushort>>::`vector deleting destructor'`vtordisp{4294967292,0}' (uint)
+0x180021590 std::basic_filebuf<ushort,std::char_traits<ushort>>::`vector deleting destructor'(uint)
+0x1800215d0 std::basic_ios<ushort,std::char_traits<ushort>>::`vector deleting destructor'(uint)
+0x180021618 std::basic_ostream<ushort,std::char_traits<ushort>>::`scalar deleting destructor'(uint)
+0x180021690 std::basic_streambuf<ushort,std::char_traits<ushort>>::`vector deleting destructor'(uint)
+0x180021720 std::codecvt<ushort,char,_Mbstatet>::`vector deleting destructor'(uint)
+0x180021760 std::ios_base::`scalar deleting destructor'(uint)
+0x18002179c std::basic_filebuf<ushort,std::char_traits<ushort>>::_Endwrite(void)
+0x180021880 std::codecvt<ushort,char,_Mbstatet>::_Getcat(std::locale::facet const * *,std::locale const *)
+0x180021960 std::basic_filebuf<ushort,std::char_traits<ushort>>::_Lock(void)
+0x180021990 std::basic_streambuf<ushort,std::char_traits<ushort>>::imbue(std::locale const &)
+0x1800219a0 std::basic_filebuf<ushort,std::char_traits<ushort>>::_Unlock(void)
+0x1800219c4 std::basic_filebuf<ushort,std::char_traits<ushort>>::close(void)
+0x180021ad0 std::codecvt<ushort,char,_Mbstatet>::do_encoding(void)
+0x180021af0 std::codecvt<ushort,char,_Mbstatet>::do_in(_Mbstatet &,char const *,char const *,char const * &,ushort *,ushort *,ushort * &)
+0x180021bb0 std::codecvt<ushort,char,_Mbstatet>::do_length(_Mbstatet &,char const *,char const *,unsigned __int64)
+0x180021c60 std::codecvt<ushort,char,_Mbstatet>::do_max_length(void)
+0x180021c70 std::codecvt<ushort,char,_Mbstatet>::do_out(_Mbstatet &,ushort const *,ushort const *,ushort const * &,char *,char *,char * &)
+0x180021da0 std::codecvt<ushort,char,_Mbstatet>::do_unshift(_Mbstatet &,char *,char *,char * &)
+0x180021e50 std::basic_filebuf<ushort,std::char_traits<ushort>>::imbue(std::locale const &)
+0x180021ee0 std::basic_filebuf<ushort,std::char_traits<ushort>>::overflow(ushort)
+0x180022090 std::basic_streambuf<ushort,std::char_traits<ushort>>::overflow(ushort)
+0x1800220a0 std::basic_filebuf<ushort,std::char_traits<ushort>>::pbackfail(ushort)
+0x180022190 std::basic_filebuf<ushort,std::char_traits<ushort>>::seekoff(__int64,int,int)
+0x180022290 std::basic_streambuf<ushort,std::char_traits<ushort>>::seekpos(std::fpos<_Mbstatet>,int)
+0x1800222b0 std::basic_filebuf<ushort,std::char_traits<ushort>>::seekpos(std::fpos<_Mbstatet>,int)
+0x180022380 std::basic_filebuf<ushort,std::char_traits<ushort>>::setbuf(ushort *,__int64)
+0x180022440 std::basic_streambuf<ushort,std::char_traits<ushort>>::setbuf(ushort *,__int64)
+0x180022450 std::basic_filebuf<ushort,std::char_traits<ushort>>::sync(void)
+0x1800224c0 std::basic_filebuf<ushort,std::char_traits<ushort>>::uflow(void)
+0x180022770 std::basic_streambuf<ushort,std::char_traits<ushort>>::uflow(void)
+0x1800227c0 std::basic_filebuf<ushort,std::char_traits<ushort>>::underflow(void)
+0x180022830 std::basic_filebuf<ushort,std::char_traits<ushort>>::xsgetn(ushort *,__int64)
+0x180022840 std::basic_streambuf<ushort,std::char_traits<ushort>>::xsgetn(ushort *,__int64)
+0x180022920 std::basic_filebuf<ushort,std::char_traits<ushort>>::xsputn(ushort const *,__int64)
+0x180022930 std::basic_streambuf<ushort,std::char_traits<ushort>>::xsputn(ushort const *,__int64)
+0x180022a10 mtx_do_lock
+0x180022aa0 _Towlower
+0x180022b1c _Getcvt
+0x180022bbc _Wcrtomb
+0x180022c88 _Towupper
+0x180022d08 __crtLCMapStringW
+0x180022db0 BfAttachFilter
+0x180022ee4 NtFilterInstanceCreate
+0x1800231c0 NtFilterLoad
+0x1800233f0 NtFilterpCommonAttach
+0x1800236d0 WcpAttachFilterInstance
+0x180023a54 WcpFilterLoadWithPrivilege
+0x180023bc0 BfRemoveMapping
+0x180023bd0 BfRemoveMappingInternal
+0x180023e40 BfSetupFilter
+0x180023e7c BfSetupFilterInternal
+0x1800241dc BfpConstructContainerInfoMessage
+0x180024400 BfpParsePath
+0x180024558 WcAttachFilterAndGetToken
+0x180024640 WcpGetRootToken
+0x1800247e4 BfParseInputFlags
+0x180024898 NtFilterpDeviceIoControl
+0x180024954 WcpSetPrivilege
+0x180024a20 FilterHResultFromNtStatus
+0x180024a94 __GSHandlerCheck_EH
+0x180024b30 _alloca_probe
+0x180024b84 _local_unwind_0
+0x180024b90 memcmp_0
+0x180024b9c memcpy_0
+0x180024ba8 memmove_0
+0x180024bd0 _guard_dispatch_icall
+0x180024bf0 _guard_dispatch_icall_nop
+0x180024c10 _guard_xfg_dispatch_icall_nop
+0x180024cc6 `std::operator<<<unsigned short,std::char_traits<unsigned short> >'::`1'::catch$5
+0x180024d27 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::put'::`1'::dtor$0
+0x180024d39 `std::operator<<<unsigned short,std::char_traits<unsigned short> >'::`1'::dtor$1
+0x180024d4b `std::operator<<<unsigned short,std::char_traits<unsigned short> >'::`1'::catch$3
+0x180024dab `std::vector<boost::re_detail_500::digraph<unsigned short>,std::allocator<boost::re_detail_500::digraph<unsigned short> > >::_Emplace_reallocate<boost::re_detail_500::digraph<unsigned short> const &>'::`1'::catch$0
+0x180024dd5 `std::vector<boost::re_detail_500::named_subexpressions::name,std::allocator<boost::re_detail_500::named_subexpressions::name> >::_Emplace_reallocate<boost::re_detail_500::named_subexpressions::name>'::`1'::catch$0
+0x180024dff `std::vector<std::pair<bool,boost::re_detail_500::re_syntax_base *>,std::allocator<std::pair<bool,boost::re_detail_500::re_syntax_base *> > >::_Emplace_reallocate<std::pair<bool,boost::re_detail_500::re_syntax_base *> >'::`1'::catch$0
+0x180024e29 `std::vector<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > >,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > > > >::_Emplace_reallocate<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > > >'::`1'::catch$7
+0x180024e66 `std::vector<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > >,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > > > >::_Emplace_reallocate<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > > >'::`1'::dtor$5
+0x180024e78 `std::vector<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > >,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > > > >::_Reallocate<0>'::`1'::catch$2
+0x180024ea5 `std::vector<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > >,std::allocator<boost::re_detail_500::recursion_info<boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > > > > >::_Reallocate<0>'::`1'::dtor$0
+0x180024eb7 `boost::re_detail_500::find_sort_syntax<boost::re_detail_500::w32_regex_traits_implementation<unsigned short>,unsigned short>'::`1'::dtor$0
+0x180024ec9 `boost::re_detail_500::re_is_set_member<unsigned short const *,unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> >,unsigned int>'::`1'::dtor$0
+0x180024edb `std::_Tree<std::_Tset_traits<boost::re_detail_500::digraph<unsigned short>,std::less<boost::re_detail_500::digraph<unsigned short> >,std::allocator<boost::re_detail_500::digraph<unsigned short> >,0> >::insert<0,0>'::`1'::dtor$2
+0x180024eed `std::map<unsigned long,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<unsigned short> const >,unsigned long const *> > > >,std::less<unsigned long>,std::allocator<std::pair<unsigned long const ,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<unsigned short> const >,unsigned long const *> > > > > > >::insert<std::pair<unsigned long,std::_List_iterator<std::_List_val<std::_List_simple_types<std::pair<std::shared_ptr<boost::re_detail_500::w32_regex_traits_implementation<unsigned short> const >,unsigned long const *> > > > >,0>'::`1'::dtor$2
+0x180024eff `boost::match_results<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> > >::raise_logic_error'::`1'::dtor$0
+0x180024f11 `boost::regex_search<unsigned short,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$0
+0x180024f23 `boost::regex_search<unsigned short,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$1
+0x180024f39 `boost::regex_search<unsigned short,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$2
+0x180024f52 `boost::regex_search<unsigned short,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$3
+0x180024f6b `std::use_facet<std::codecvt<unsigned short,char,_Mbstatet> >'::`1'::dtor$0
+0x180024f7d `std::use_facet<std::codecvt<unsigned short,char,_Mbstatet> >'::`1'::dtor$1
+0x180024f8f `boost::re_detail_500::basic_char_set<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::basic_char_set<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$0
+0x180024fa1 `boost::re_detail_500::basic_char_set<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::basic_char_set<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$1
+0x180024fb7 `boost::re_detail_500::basic_regex_implementation<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::basic_regex_implementation<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$1
+0x180024fc9 `boost::re_detail_500::basic_regex_implementation<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::basic_regex_implementation<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$2
+0x180024fed `boost::re_detail_500::basic_regex_implementation<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::basic_regex_implementation<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >'::`1'::dtor$6
+0x180024fff `boost::w32_regex_traits<unsigned short>::get_catalog_name'::`1'::dtor$0
+0x180025011 `boost::re_detail_500::w32_regex_traits_char_layer<unsigned short>::w32_regex_traits_char_layer<unsigned short>'::`1'::dtor$0
+0x180025027 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$4
+0x180025039 `boost::re_detail_500::w32_regex_traits_char_layer<unsigned short>::w32_regex_traits_char_layer<unsigned short>'::`1'::dtor$2
+0x18002504b `boost::re_detail_500::w32_regex_traits_char_layer<unsigned short>::w32_regex_traits_char_layer<unsigned short>'::`1'::dtor$4
+0x18002505d `boost::re_detail_500::w32_regex_traits_char_layer<unsigned short>::w32_regex_traits_char_layer<unsigned short>'::`1'::dtor$6
+0x18002506f `boost::re_detail_500::w32_regex_traits_char_layer<unsigned short>::w32_regex_traits_char_layer<unsigned short>'::`1'::dtor$8
+0x180025081 `boost::re_detail_500::w32_regex_traits_char_layer<unsigned short>::w32_regex_traits_char_layer<unsigned short>'::`1'::dtor$12
+0x1800250b1 `boost::re_detail_500::w32_regex_traits_char_layer<unsigned short>::w32_regex_traits_char_layer<unsigned short>'::`1'::dtor$18
+0x1800250c3 `boost::re_detail_500::w32_regex_traits_char_layer<unsigned short>::w32_regex_traits_char_layer<unsigned short>'::`1'::dtor$23
+0x1800250d5 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$0
+0x1800250e7 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$1
+0x1800250fd `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$2
+0x180025113 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$3
+0x180025129 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$5
+0x18002513b `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$7
+0x18002514d `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$9
+0x18002515f `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$10
+0x180025171 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$11
+0x180025183 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$12
+0x180025195 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$13
+0x1800251a7 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$27
+0x1800251b9 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`1'::dtor$38
+0x1800251cb `boost::wrapexcept<std::runtime_error>::wrapexcept<std::runtime_error>'::`1'::dtor$0
+0x1800251dd `boost::wrapexcept<std::runtime_error>::wrapexcept<std::runtime_error>'::`1'::dtor$1
+0x1800251f3 `std::_Locinfo::_Locinfo'::`1'::dtor$0
+0x180025205 `std::_Locinfo::_Locinfo'::`1'::dtor$1
+0x18002521b `std::_Locinfo::_Locinfo'::`1'::dtor$2
+0x180025231 `std::_Locinfo::_Locinfo'::`1'::dtor$3
+0x180025247 `std::_Locinfo::_Locinfo'::`1'::dtor$4
+0x18002525d `std::_Locinfo::_Locinfo'::`1'::dtor$5
+0x180025273 `std::_Locinfo::_Locinfo'::`1'::dtor$6
+0x180025289 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::unwind_alts'::`1'::dtor$5
+0x18002529b `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::unwind_alts'::`1'::dtor$1
+0x1800252ad `std::system_error::system_error'::`1'::dtor$0
+0x1800252bf `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::sentry::sentry'::`1'::dtor$0
+0x1800252d1 ``dynamic initializer for 'comment'''::`1'::dtor$0
+0x1800252e3 ``dynamic initializer for 'rx'''::`1'::dtor$0
+0x1800252f5 ``dynamic initializer for 'whitespace'''::`1'::dtor$0
+0x180025307 `std::ctype<unsigned short>::_Getcat'::`1'::dtor$0
+0x18002532e `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::_Osfx'::`1'::catch$0
+0x18002534f `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::unescape_character'::`1'::dtor$8
+0x180025361 `boost::re_detail_500::basic_regex_creator<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::append_set'::`1'::dtor$1
+0x180025373 `boost::wrapexcept<std::runtime_error>::clone'::`1'::dtor$0
+0x180025397 `boost::wrapexcept<std::runtime_error>::clone'::`1'::dtor$1
+0x1800253a9 `boost::wrapexcept<boost::regex_error>::clone'::`1'::dtor$0
+0x1800253cd `boost::exception_detail::copy_boost_exception'::`1'::dtor$0
+0x1800253df `boost::exception_detail::copy_boost_exception'::`1'::dtor$1
+0x1800253f1 `boost::re_detail_500::basic_regex_creator<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::create_startmap'::`1'::dtor$0
+0x180025403 `boost::re_detail_500::basic_regex_creator<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::create_startmap'::`1'::dtor$1
+0x180025415 `boost::re_detail_500::basic_regex_creator<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::create_startmap'::`1'::dtor$2
+0x180025427 `boost::re_detail_500::basic_regex_creator<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::create_startmaps'::`1'::dtor$0
+0x180025439 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_inner_set'::`1'::dtor$8
+0x18002544b `boost::re_detail_500::basic_regex_creator<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::create_startmaps'::`1'::dtor$2
+0x18002545d `boost::basic_regex<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::do_assign'::`1'::dtor$0
+0x18002546f `boost::basic_regex<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::do_assign'::`1'::dtor$1
+0x180025496 `boost::basic_regex<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::do_assign'::`1'::dtor$5
+0x1800254a8 `boost::basic_regex<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::do_assign'::`1'::dtor$9
+0x1800254ba `boost::basic_regex<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::do_assign'::`1'::dtor$13
+0x1800254cc `boost::basic_regex<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::do_assign'::`1'::dtor$16
+0x1800254e2 `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`1'::dtor$0
+0x1800254f4 `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`1'::dtor$1
+0x180025506 `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`1'::dtor$3
+0x18002552d `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`1'::dtor$4
+0x18002553f `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`1'::dtor$5
+0x180025551 `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`1'::dtor$6
+0x180025563 `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`1'::dtor$9
+0x180025575 `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`1'::dtor$13
+0x180025587 `boost::w32_regex_traits<unsigned short>::error_string'::`1'::dtor$1
+0x1800255b4 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::unescape_character'::`1'::dtor$7
+0x1800255c6 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::fail'::`1'::dtor$0
+0x1800255d8 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::fail'::`1'::dtor$2
+0x1800255ea `boost::re_detail_500::basic_regex_creator<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::fixup_recursions'::`1'::dtor$3
+0x1800255fc `boost::re_detail_500::perl_matcher<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::find_imp'::`1'::catch$5
+0x180025628 `boost::re_detail_500::perl_matcher<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::find_imp'::`1'::dtor$0
+0x18002563a `boost::re_detail_500::basic_regex_creator<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::fixup_recursions'::`1'::dtor$2
+0x18002564c `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::flush'::`1'::catch$3
+0x1800256a9 `boost::w32_regex_traits<unsigned short>::lookup_classname'::`1'::dtor$0
+0x1800256bb `std::vector<boost::sub_match<unsigned short const *>,std::allocator<boost::sub_match<unsigned short const *> > >::insert'::`1'::catch$0
+0x1800256e8 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::lookup_collatename'::`1'::dtor$2
+0x1800256fa `boost::re_detail_500::perl_matcher<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::match_all_states'::`1'::dtor$0
+0x18002570c `boost::re_detail_500::perl_matcher<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::unwind_recursion'::`1'::dtor$0
+0x18002571e `boost::re_detail_500::perl_matcher<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::match_startmark'::`1'::catch$0
+0x180025750 `boost::re_detail_500::perl_matcher<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::match_startmark'::`1'::catch$1
+0x180025788 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_alt'::`1'::dtor$0
+0x18002579a `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_alt'::`1'::dtor$4
+0x1800257ac `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_alt'::`1'::dtor$7
+0x1800257be `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_extended_escape'::`1'::dtor$9
+0x1800257d0 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_extended_escape'::`1'::dtor$4
+0x1800257e2 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_perl_extension'::`1'::dtor$9
+0x1800257f4 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_set'::`1'::dtor$0
+0x180025806 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::parse_set'::`1'::dtor$1
+0x180025818 `boost::re_detail_500::perl_matcher<unsigned short const *,std::allocator<boost::sub_match<unsigned short const *> >,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::push_recursion'::`1'::dtor$0
+0x18002582e `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::put'::`1'::catch$3
+0x18002588b `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::transform_primary'::`1'::dtor$0
+0x1800258b8 `boost::re_detail_500::basic_regex_parser<unsigned short,boost::regex_traits<unsigned short,boost::w32_regex_traits<unsigned short> > >::unwind_alts'::`1'::dtor$8
+0x1800258ca `boost::re_detail_500::w32_cat_open'::`1'::dtor$1
+0x1800258dc `boost::re_detail_500::w32_transform'::`1'::dtor$1
+0x1800258ee `boost::re_detail_500::w32_transform'::`1'::dtor$2
+0x180025900 `std::basic_ios<unsigned short,std::char_traits<unsigned short> >::widen'::`1'::dtor$0
+0x180025912 `wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$0
+0x180025924 `wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire'::`1'::dtor$1
+0x180025936 `wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$0
+0x180025948 `wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::MakeAndInitialize'::`1'::dtor$1
+0x18002595a `wil::details_abi::SemaphoreValue::TryGetValueInternal'::`1'::dtor$1
+0x18002596c `std::locale::_Init'::`1'::dtor$0
+0x18002597e `std::`dynamic initializer for 'wcerr'''::`1'::dtor$0
+0x1800259b2 `std::codecvt<unsigned short,char,_Mbstatet>::_Getcat'::`1'::dtor$0
+0x1800259d9 `std::basic_filebuf<unsigned short,std::char_traits<unsigned short> >::uflow'::`1'::dtor$0
+0x180025b90 `boost::re_detail_500::mem_block_cache::instance(void)'::`2'::`dynamic atexit destructor for 'block_cache''(void)
+0x180025be0 `dynamic atexit destructor for 'comment''
+0x180025c40 `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::get'::`2'::`dynamic atexit destructor for 'mut''
+0x180025c50 `boost::re_detail_500::w32_regex_traits_implementation<unsigned short>::w32_regex_traits_implementation<unsigned short>'::`11'::`dynamic atexit destructor for 'null_string''
+0x180025c70 `dynamic atexit destructor for 'rx''
+0x180025cd0 `boost::object_cache<unsigned long,boost::re_detail_500::w32_regex_traits_implementation<unsigned short> >::do_get'::`2'::`dynamic atexit destructor for 's_data''
+0x180025cf0 `boost::w32_regex_traits<unsigned short>::get_mutex_inst'::`2'::`dynamic atexit destructor for 's_mutex''
+0x180025d00 `boost::w32_regex_traits<unsigned short>::get_catalog_name_inst'::`2'::`dynamic atexit destructor for 's_name''
+0x180025d20 `dynamic atexit destructor for 'whitespace''
+0x180025d80 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x180025db0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x180025dd0 std::`dynamic atexit destructor for 'initlocks''
+0x180025df0 std::`dynamic atexit destructor for '_Fac_tidy_reg''_0
+0x180025e50 std::`dynamic atexit destructor for 'classic_locale''
+0x180025ea0 `dynamic atexit destructor for 'initlocks''
+0x180025ec0 std::`dynamic atexit destructor for 'wcerr''
+0x180025f10 std::`dynamic atexit destructor for 'wferr''
+0x180025f30 `dynamic atexit destructor for 'init_atexit''_0
+0x180025f90 std::`dynamic atexit destructor for 'initlocks''_0
+0x180026010 _guard_dispatch_icall$thunk$10345483385596137414

@@ -1,0 +1,100 @@
+
+=== Interface @ 0x1801cba80 (unk_1801CBA80) ===
+UUID: f1c37891-201f-4aa3-94b1-a5d131b04920 v1.0  Flags: 0x6000000
+DispTbl: 0x1801cbba0  InterpInfo: 0x1801cd160
+DispatchCount: 74
+ServerRoutineTable: 0x1801be6d0
+  [ 0] 0x180019520 CmsRpcSrv_CreateContainer
+  [ 1] 0x180019540 CmsRpcSrv_CreateContainerWithContainerStorage
+  [ 2] 0x18001dc20 CmsRpcSrv_OpenContainer
+  [ 3] 0x18001dd20 CmsRpcSrv_OpenContainerByMemoryHostingProcess
+  [ 4] 0x180018c70 CmsRpcSrv_CloseContainer
+  [ 5] 0x18001b530 CmsRpcSrv_EnableContainerNotifications
+  [ 6] 0x18001f080 CmsRpcSrv_TerminateContainer
+  [ 7] 0x180024f50 CmsRpcSrv_SetContainerDebugFlags
+  [ 8] 0x180024080 CmsRpcSrv_GetContainerDebugFlags
+  [ 9] 0x1800253f0 CmsRpcSrv_SetContainerManualStateFlags
+  [10] 0x1800237d0 CmsRpcSrv_ContainerSimulateUnresponsive
+  [11] 0x180024120 CmsRpcSrv_GetContainerResponsiveness
+  [12] 0x18001b6d0 CmsRpcSrv_GetContainerFriendlyName
+  [13] 0x1800241d0 CmsRpcSrv_GetContainerState
+  [14] 0x18001bd30 CmsRpcSrv_HasContainerStarted
+  [15] 0x18001bbf0 CmsRpcSrv_GetContainerTelemetryId
+  [16] 0x18001b800 CmsRpcSrv_GetContainerSecurityInformation
+  [17] 0x18001be50 CmsRpcSrv_InitiateShutdownContainer
+  [18] 0x180024a40 CmsRpcSrv_PerformLargificationContainer
+  [19] 0x180023c80 CmsRpcSrv_CrashContainer
+  [20] 0x180021ea0 CmsRpcSrv_CollectContainerMemoryState
+  [21] 0x180024780 CmsRpcSrv_OpenContainerMemoryHostingProcess
+  [22] 0x18001c080 CmsRpcSrv_IsContainerMemoryHostingProcessTrimEligible
+  [23] 0x18001e6d0 CmsRpcSrv_QueryContainerMemoryInfo
+  [24] 0x180018f90 CmsRpcSrv_CreateActivity
+  [25] 0x180018b50 CmsRpcSrv_CloseActivity
+  [26] 0x18001f020 CmsRpcSrv_StartActivityAsync
+  [27] 0x180018570 CmsRpcSrv_AddHostNetworkToContainer
+  [28] 0x18001ea40 CmsRpcSrv_RemoveHostNetworkFromContainer
+  [29] 0x18001e7b0 CmsRpcSrv_QueryInformationNetwork
+  [30] 0x18001cc80 CmsRpcSrv_MapNamedPipeToContainer
+  [31] 0x18001fb20 CmsRpcSrv_UnmapNamedPipeFromContainer
+  [32] 0x18001d340 CmsRpcSrv_MapVirtualDiskToContainer
+  [33] 0x18001ffe0 CmsRpcSrv_UnmapVirtualDiskFromContainer
+  [34] 0x18001c970 CmsRpcSrv_MapFolderToContainer
+  [35] 0x18001f8a0 CmsRpcSrv_UnmapFolderFromContainer
+  [36] 0x18001c1d0 CmsRpcSrv_MapFileToContainer
+  [37] 0x18001f510 CmsRpcSrv_UnmapFileFromContainer
+  [38] 0x1800204e0 CmsRpcSrv_UpdateContainerGpuConfiguration
+  [39] 0x18001a7b0 CmsRpcSrv_CreateProcessInContainer
+  [40] 0x18001e200 CmsRpcSrv_OpenProcessInContainer
+  [41] 0x180018d70 CmsRpcSrv_CloseProcess
+  [42] 0x18001f2a0 CmsRpcSrv_TerminateProcess
+  [43] 0x18001ad80 CmsRpcSrv_CreateStorage
+  [44] 0x18001e560 CmsRpcSrv_OpenStorage
+  [45] 0x180018f20 CmsRpcSrv_CloseStorage
+  [46] 0x18001b480 CmsRpcSrv_DeleteStorage
+  [47] 0x180024ac0 CmsRpcSrv_QueryInformationContainerStorage
+  [48] 0x18001de90 CmsRpcSrv_OpenContainerStorage
+  [49] 0x1800222e0 CmsRpcSrv_GetContainerActivityInfos
+  [50] 0x1800245a0 CmsRpcSrv_GetSiloObjectRootPath
+  [51] 0x1800250b0 CmsRpcSrv_SetContainerDebugPausePolicy
+  [52] 0x18002c1b0 CmsRpcSrv_CreateLayer
+  [53] 0x18002cbb0 CmsRpcSrv_SetupViewOfLayer
+  [54] 0x18002b890 CmsRpcSrv_AdjustLayer
+  [55] 0x18002cab0 CmsRpcSrv_PersistLayer
+  [56] 0x18001dff0 CmsRpcSrv_OpenLayer
+  [57] 0x18002bdd0 CmsRpcSrv_CloseLayer
+  [58] 0x18002c8e0 CmsRpcSrv_OpenTransaction
+  [59] 0x18002bee0 CmsRpcSrv_CloseTransaction
+  [60] 0x18002b790 CmsRpcSrv_ActivateTransaction
+  [61] 0x18002bfe0 CmsRpcSrv_CommitTransaction
+  [62] 0x18001d120 CmsRpcSrv_MapStorageToContainer
+  [63] 0x18001fe30 CmsRpcSrv_UnmapStorageFromContainer
+  [64] 0x18001eee0 CmsRpcSrv_SetupViewOfMappedStorage
+  [65] 0x18001ed30 CmsRpcSrv_ResizeContainerStorage
+  [66] 0x18001ee40 CmsRpcSrv_SetDebugConfigurationForStorage
+  [67] 0x18001eda0 CmsRpcSrv_SetDebugConfigurationForLayer
+  [68] 0x18002c490 CmsRpcSrv_CreateStorageTransacted
+  [69] 0x18002c640 CmsRpcSrv_DeleteLayer
+  [70] 0x18002bbf0 CmsRpcSrv_AdjustMappedStorage
+  [71] 0x18002ccd0 CmsRpcSrv_WaitForPlatformReady
+  [72] 0x180023930 CmsRpcSrv_CopyContainerTrace
+  [73] 0x180023ac0 CmsRpcSrv_CopyLayerTrace
+
+=== Interface @ 0x1801ce240 (unk_1801CE240) ===
+UUID: 015163bb-e769-45e1-afaf-dff7e782b560 v1.0  Flags: 0x6000000
+DispTbl: 0x1801ce1b0  InterpInfo: 0x1801ce0a0
+DispatchCount: 10
+ServerRoutineTable: 0x1801bec40
+  [ 0] 0x180022030 CmsRpcSrv_EnumerateContainers
+  [ 1] 0x180024240 CmsRpcSrv_GetDebugLayerPath
+  [ 2] 0x1800256b0 CmsRpcSrv_SetGlobalDebugFlags
+  [ 3] 0x180024500 CmsRpcSrv_GetGlobalDebugFlags
+  [ 4] 0x1800256f0 CmsRpcSrv_SetManualHostStateFlags
+  [ 5] 0x180024550 CmsRpcSrv_GetManualHostStateFlags
+  [ 6] 0x1800255b0 CmsRpcSrv_SetCustomHeartbeatSettings
+  [ 7] 0x18002c740 CmsRpcSrv_EnumerateContainerStoragesForServicing
+  [ 8] 0x180023f50 CmsRpcSrv_EnableOrDisableDevelopmentMode
+  [ 9] 0x180024750 CmsRpcSrv_IsManualHotPatchModeEnabled
+
+=== Interface @ 0x1801ce7d0 (unk_1801CE7D0) ===
+UUID: 35db90be-2da5-4ae0-af08-61bacf680ae4 v1.0  Flags: 0x2000000
+DispTbl: 0x0  InterpInfo: 0x1801ce9a8

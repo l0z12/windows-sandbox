@@ -1,0 +1,21 @@
+
+=== Interface @ 0x18003ec20 (unk_18003EC20) ===
+UUID: 35db90be-2da5-4ae0-af08-61bacf680ae4 v1.0  Flags: 0x6000000
+DispTbl: 0x18003ef00  InterpInfo: 0x18003f330
+DispatchCount: 15
+ServerRoutineTable: 0x18003e490
+  [ 0] 0x1800051d0 CmaRpcSrv_NotifyCreating2
+  [ 1] 0x1800050c0 CmaRpcSrv_NotifyCreating
+  [ 2] 0x180005340 CmaRpcSrv_NotifyResuming2
+  [ 3] 0x1800051e0 CmaRpcSrv_NotifyResuming
+  [ 4] 0x1800056c0 CmaRpcSrv_UpdateRuntimeFeatureConfigurations
+  [ 5] 0x1800056b0 CmaRpcSrv_UpdateHotPatches2
+  [ 6] 0x180005670 CmaRpcSrv_UpdateHotPatches
+  [ 7] 0x180004fc0 CmaRpcSrv_InitiateShutdown
+  [ 8] 0x180005700 CmaRpcSrv_WaitForFirstBootExperienceComplete
+  [ 9] 0x180005810 CmaRpcSrv_WaitForFirstBootNoLogon
+  [10] 0x180005460 CmaRpcSrv_PrepareForSnapshot
+  [11] 0x180005350 CmaRpcSrv_OptimizeSnapshot
+  [12] 0x180005620 CmaRpcSrv_SetupViewOfMappedStorage
+  [13] 0x180004db0 CmaRpcSrv_ApplyAdjustments
+  [14] 0x180004e00 CmaRpcSrv_CopyContainerTrace

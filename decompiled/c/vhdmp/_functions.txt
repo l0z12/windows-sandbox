@@ -1,0 +1,2462 @@
+// Binary: vhdmp.sys (sub_=0/2459)
+// Total: 2459 | Decompiled: 1200
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &)
+0x1400010d0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<4> const &)
+0x140001134 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &)
+0x1400011c4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &)
+0x140001344 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &)
+0x1400014dc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &)
+0x1400015a0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x1400016cc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x1400017b8 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperBinary>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperBinary const &)
+0x1400018b4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &)
+0x140001940 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,void const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteAgg(_tlgProvider_t const *,void const *,void const *,uint,_EVENT_DATA_DESCRIPTOR *),void const *>::Write<_tlgWrapperByVal<8>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,void const *,_tlgWrapperByVal<8> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x1400019fc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &)
+0x140001ac4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapSz<char> const &)
+0x140001bd8 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &)
+0x140001ca0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapSz<ushort>,_tlgWrapperByVal<2>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperArray<8>,_tlgWrapperArray<8>,_tlgWrapperArray<8>,_tlgWrapperArray<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperArray<8> const &,_tlgWrapperArray<8> const &,_tlgWrapperArray<8> const &,_tlgWrapperArray<8> const &)
+0x140001e38 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &)
+0x140002280 VhdmpiUpdateCompletedScsiRequest(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,uchar)
+0x140002310 VhdmpiGetBackingStoreIsInUse(_VHD_BACKING_STORE_HEADER *)
+0x1400023fc VhdmpiBackingStoreFilesMatch
+0x1400024ac VhdmpiAddHiddenSurfaceAndHandleContextRundownRefs
+0x14000250c VhdmpiAddRundownRefSurfaceByHandleContext
+0x140002544 VhdmpiScsiCommandReportLuns(_SCSI_REQUEST_BLOCK *)
+0x140002860 VhdmpStartIo
+0x140002dc8 VhdmpiAddRundownRefSurfaceByTargetAndLun(uchar,uchar)
+0x140002ec0 VhdmpiScsiCommandUnmap(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14000309c VhdmpiScsiValidateUnmap(VHD_SCSI_REQUEST *)
+0x140003320 VhdmpiUnmapNextBlock(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400035ec VhdmpiAddRundownRefSurfaceByVirtualDisk
+0x140003630 VhdmpiHandleScsiParsingResult(_VHD_SURFACE *,_VHD_SRB_EXTENSION *,VHD_SCSI_ACTION *,uchar,uchar)
+0x140003be0 VhdmpParserStartIo
+0x140004350 VhdmpiAcquireCachedRundowns
+0x1400043b0 VhdmpiFileWrapperCallDriver
+0x1400044e0 VhdmpiExecuteScsiRequest
+0x140004aa0 DvEnterRundownBarrier
+0x140004b00 VhdmpiCallDriverForEnteredSafeFileReference(_VHD_SAFE_FILE_REFERENCE *,_IRP *)
+0x140004e20 VhdmpiExecuteScsi
+0x1400054a0 VhdmpiQueueIoRequest
+0x140005b50 VhdmpiVhdExecuteScsi
+0x140005ff4 VhdmpiCompleteRequestToScsiParser
+0x1400067d0 VhdmpiReleaseRequestResources
+0x1400068a0 VhdmpiCompleteScsiRequest
+0x140006d40 VhdmpiReleaseRundownsToCache
+0x140006d80 VhdmpiIoPerfBucketizeIo(_VHD_SRB_EXTENSION *)
+0x140007100 IoPerfBucketizeBytesCounter
+0x140007150 VhdmpiSetUnmapDescriptor(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *)
+0x1400072f0 IoPerfPrivBucketizeImpl
+0x1400074a8 IoPerfCheckForSleepSince
+0x140007608 VhdmpiMapSrbStatusToNtStatus
+0x140007730 VhdmpiCompleteTrackedIrp(_VHD_IRP_TRACKING_CONTEXT *)
+0x1400079b0 VhdmpiCompleteIrpForEnteredSafeFileReference(_DEVICE_OBJECT *,_IRP *,void *)
+0x140007c40 DvExitRundownBarrierEx
+0x140007c80 AeiAllocateCacheNodeLocked
+0x140007db4 VhdmpiVhd1FreeMdl(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,_MDL *,_VHD_RESERVE_RESOURCE_ID)
+0x140007df0 VhdmpiReleaseReserveResource(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,ulong,uchar)
+0x140007ec0 Vhd2iFlushLogWithoutWaiting
+0x140007ed8 VhdmpiVhd1DecrementSrbPartRefCount(VHD_SRB_PART *)
+0x140007f24 VhdmpiVhd1AccumulateStatusSrbPart(VHD_SRB_PART *,_VHD1_BACKING_STORE *,long,_VHDMP_IO_STATUS_SEVERITY)
+0x140008000 VhdmpiMainIoCompletion(VHD_SRB_PART *,void *,long,unsigned __int64)
+0x14000839c Vhd2iFlushLog
+0x14000841c Vhd2iCleanupLog
+0x140008460 AeiFailNodeLocked
+0x1400084d8 Vhd2iFreeLogEntry
+0x140008538 Vhd2iTryIssueLogWritesLocked
+0x140008738 Vhd2iIssueLogEntryLocked
+0x14000883c Vhd2iFlushLogLocked
+0x14000894c AeMoveEntriesQueue
+0x140008980 VhdmpiBackingStoreIoErrorIsRecoverable
+0x14000899c AeSupportAllocateIo
+0x140008af8 Vhd2iAllocateLogEntry
+0x140008ba8 VhdmpiFileWrapperIoErrorIsRecoverable
+0x140008c18 AeiFreeNode
+0x140008c70 AeiCacheNodeLogWriteComplete
+0x140009070 AeiDecrementReserveNodeCountLocked
+0x140009088 AeiGetUnusedCacheNodeLocked
+0x14000917c AeiInsertCacheNodeInHashTable
+0x1400091fc AeiUnlinkNodeLocked
+0x140009298 AeiRemoveNodeLocked
+0x1400092d4 AeiCompleteCacheFlushesLocked
+0x140009340 VhdmpiIsoIoCompletionRoutine(VHD_SRB_PART *,void *,long,unsigned __int64)
+0x14000937c VhdmpiBackingStoreIoErrorIsFatal
+0x1400093bc Vhd2iReinitializeLogEntry
+0x14000941c Vhd2iUpdateLsnLocked
+0x1400094c0 Vhd2iLogApplyComplete
+0x140009574 Vhd2iAdvanceAppliedEntriesLocked
+0x140009640 Vhd2iAdvanceLogLocked
+0x1400097ec VhdmpiAccumulateStatus
+0x140009970 VhdmpiVhd2SubIoCompletionRoutine(VHD_SRB_PART *,void *,long,unsigned __int64)
+0x1400099bc Vhd2CompleteSubIo
+0x140009c00 VhdmpiVhd2FileTrimCompletion(void *,long)
+0x140009f48 VhdmpiCheckListEntryUnlinked(_LIST_ENTRY *)
+0x140009f70 AeiDelayedCompletionWorkerRoutine
+0x14000a1a0 VhdmpiTriggerWorkItem
+0x14000a204 AeSignalCompletionWithStatus
+0x14000a334 VhdmpiUpdateIoPattern(_VHD_SURFACE *,_VHD_SRB_EXTENSION *)
+0x14000a414 AeiUnlockAndSignalCompletionThread
+0x14000a524 VhdmpiInsertSrbExtensionWorkQueue(_VHD_SRB_EXTENSION *)
+0x14000a634 AePopHeadQueue
+0x14000a660 VhdmpiVhd2AeWorkItemCallback(AE_WORK_ITEM *)
+0x14000a6a4 VhdmpiStartSrbExtensionAfterDataWriteReady(_VHD_SRB_EXTENSION *)
+0x14000a7b0 VhdmpiStartSrbExtensionAndRelease
+0x14000acc0 VhdmpiStartSrbExtensionAfterRct(_VHD_SRB_EXTENSION *,uchar)
+0x14000aea0 VhdmpiProcessParseThreadContext
+0x14000b060 VhdmpiSrbPartComplete
+0x14000b300 VhdmpiVhd2StartSrbPart(_VHD_BACKING_STORE_HEADER *,VHD_SRB_PART *,VHD_PARSE_THREAD_CONTEXT *)
+0x14000b370 VhdmpiVhd2ProcessSingleSrbRange(_VHD2_BACKING_STORE *,_VHD2_SRB_RANGE *,VHD_PARSE_THREAD_CONTEXT *)
+0x14000bba0 VhdmpiVhd2SrbRangeComplete(_VHD2_FILE *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14000bbd0 VhdmpiVhd2CompleteSrbRange(_VHD2_BACKING_STORE *,_VHD2_SRB_RANGE *,long,VHD_PARSE_THREAD_CONTEXT *)
+0x14000bfc8 VhdmpiSrbPartCleanup
+0x14000c090 VhdmpiSrbPartContinueComplete
+0x14000c270 VhdmpiVhd2FastIoCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x14000c350 VhdmpiDecrementIoRefCountSrbExtension
+0x14000c3b0 VhdmpiCompleteParserRequest
+0x14000cc34 Vhd2IssueReadWriteEx
+0x14000ce80 Vhd2iIssueReadWrite
+0x14000cf50 Vhd2iIssueReadWriteInitialized
+0x14000d2dc Vhd2iContinueWrite
+0x14000d300 AeUseCompletion
+0x14000d370 Vhd2iContinueWriteWithOffset
+0x14000d820 AeIssueFileFlush
+0x14000d908 AeiFlushFileAndUnlock
+0x14000db54 AeUseAndPushCompletion
+0x14000dbb8 AeSynchronousCompletion
+0x14000dbe0 AeProcessTodo
+0x14000ddb0 AeCompletionUnused
+0x14000de08 AePushIo
+0x14000de80 Vhd2iPerformReadWithMapping
+0x14000e100 Vhd2iContinueRead
+0x14000e560 Vhd2iPerformPartialBlockRead
+0x14000e980 Vhd2iPerformPartialBlockReadWithMapping
+0x14000ec40 Vhd2iDispatchRange
+0x14000ed30 Vhd2iCacheFlushComplete
+0x14000eea8 AeAcquireCache
+0x14000ef30 AeiAcquireCacheInternal
+0x14000f3c0 Vhd2iPostProcessWrite
+0x14000f598 Vhd2iSetSectorBitmapBits
+0x14000f614 Vhd2iContinueSetSectorBitmapBits
+0x14000f740 VhdmpiAeIoCompletionRoutine(_DEVICE_OBJECT *,_IRP *,void *)
+0x14000f92c Vhd2Flush
+0x14000fb64 Vhd2iContinueSetBitmapWithBlock
+0x14000ff04 AeReleaseCache
+0x14000ff98 AeiReleaseCacheLocked
+0x1400101e4 AeSupportAcquireMtWaitLock
+0x140010218 AeiReadCacheNode
+0x140010390 Vhd2iExtendRange
+0x1400104f0 AeiPerformCacheRead
+0x140010610 Vhd2iWriteLogEntry
+0x140010abc TpSendFileTrim(_TP_IRP_CONTEXT *,_FILE_LEVEL_TRIM *,void (*)(void *,long),void *)
+0x140010ba0 VhdmpiVhd2SubIoRoutineEx(_VHD2_FILE *,_VHD2_READ_WRITE *,_VHD2_RANGE_TYPE,ulong,ulong,unsigned __int64,uchar,AE_TODO *)
+0x140011110 VhdmpiSrbPartReportPresent
+0x140011650 AeiIssueIoCompletion
+0x1400117c8 RmwIoCallDriver(_VHD_IRP_CONTEXT_HEADER *)
+0x14001187c VhdmpiIssueIrpContext(_VHD_IRP_CONTEXT_HEADER *,_VHD_SRB_EXTENSION *,long (*)(_DEVICE_OBJECT *,_IRP *,void *),void *)
+0x1400119d0 VhdmpiVhd2FastPathSubIoRoutineEx(_VHD2_FILE *,_VHD2_READ_WRITE *,_VHD2_RANGE_TYPE,ulong,ulong,unsigned __int64,uchar,AE_TODO *)
+0x140011b20 VhdmpiPrepareIrp(_IRP *,_VHD_SRB_EXTENSION *,long (*)(_DEVICE_OBJECT *,_IRP *,void *),void *)
+0x140011d90 VhdmpiCallDriverWithoutBlocking(_VHD_BACKING_STORE_HEADER *,_IRP *)
+0x140012030 AeiComputeHardwareCrc32C
+0x140012094 VhdmpiSrbPartCheckZero
+0x140012200 VhdmpiIsBufferZero
+0x140012290 VhdmpiIsoStartSrbPart(_VHD_BACKING_STORE_HEADER *,VHD_SRB_PART *,VHD_PARSE_THREAD_CONTEXT *)
+0x1400122f0 AeComputeCrc32C
+0x140012384 VhdmpiSrbPartInitialize(VHD_SRB_PART *,_VHD_BACKING_STORE_HEADER *,_VHD_SRB_EXTENSION *,ulong,ulong)
+0x1400123ec AeSupportAllocatePages
+0x140012428 VhdmpiInsertTailList(_LIST_ENTRY *,_LIST_ENTRY *)
+0x140012464 RmwiCallDownLevelDriver(_VHD_IRP_CONTEXT_HEADER *,_IRP *)
+0x1400124f8 AeSupportAddPageIo
+0x140012540 AeiFileFlushCompletion
+0x1400127d8 AeiFreeFlushIo
+0x140012810 Vhd2iAdvanceWrittenEntriesLocked
+0x140012a28 Vhd2iWriteNextDataSector
+0x140012bb8 Vhd2iWriteSecondHalfLogEntry
+0x140012cac Vhd2iResizeBitmapLocked
+0x140012d98 Vhd2iSizeFreeSpaceBitmap
+0x140012ee4 AeSupportReleaseWaitLock
+0x140012f10 Vhd2iIsLogActive
+0x140012f70 Vhd2iZeroBlockComplete
+0x14001306c Vhd2iAcquireAsyncLockAsynchronously
+0x140013084 Vhd2ReleaseFileSpace
+0x1400130f0 AeiCacheReadCompletion
+0x140013350 AeSupportFreeIo
+0x1400133c0 Vhd2iLogEntryWriteComplete
+0x1400134ec AeSupportResetIo
+0x140013570 Vhd2iFinishAllocateSpace
+0x1400136a0 Vhd2iBlockTrimForMarkZeroComplete
+0x140013760 Vhd2iReleaseBlockAllocationLock
+0x140013780 Vhd2iContinueAllocateSpace
+0x140013a24 AeReleaseAsyncLock
+0x140013ac4 AeSupportAcquireWaitLock
+0x140013af8 Vhd2iFreeSpacePoolAllocLocked
+0x140013be0 Vhd2iBlockAllocateComplete
+0x140013d40 Vhd2iSectorBitmapReadComplete
+0x140013e80 Vhd2iFinishIssuingWork
+0x140014088 Vhd2iContinuePartialReadWithNode
+0x14001423c Vhd2iAcquireAsyncLock
+0x140014254 Vhd2iTryFillOutKnownBitmapState
+0x140014334 AeAcquireAsyncLockAsynchronously
+0x140014380 Vhd2iMarkBlockZero
+0x1400143f0 Vhd2iAllocateSpace
+0x1400144e4 AeAcquireAsyncLock
+0x140014590 Vhd2iBlockAllocationLockAcquiredForMarkZero
+0x140014670 Vhd2iGetBlockMapping
+0x140014790 Vhd2iBlockAllocationLockAcquired
+0x140014890 Vhd2iAllocateNextBlock
+0x140014ab0 Vhd2iBatPageAcquiredForPostWrite
+0x140014ba0 Vhd2iContinuePostAllocateBlocks
+0x140014d68 Vhd2iUnanchorBlocksOnDiskAfterAcquire
+0x140014f10 Vhd2iCheckAndSetNormalizedSectorBitmap
+0x14001504c Vhd2iTryMarkBlockFullyPresent
+0x14001511c Vhd2iUpdateBatAfterAcquire
+0x14001521c AeSupportReleaseMtWaitLock
+0x140015250 Vhd2iGetBlockMappingLockedInternal
+0x1400152f4 Vhd2iSetBlockMappingLocked
+0x140015488 Vhd2iGenerateBatEntry
+0x140015528 Vhd2iProduceBatPageLocked
+0x140015754 Vhd2iContinueAllocateBlockAfterSectorBitmapWrite
+0x140015808 Vhd2iTrimBlockAfterBatPageAcquired
+0x140015920 Vhd2iBlockIsSoftAnchored
+0x140015940 Vhd2iBatPageAcquired
+0x140015a30 Vhd2iFinishBlockAllocation
+0x140015ba0 Vhd2iBlockAllocationForTransitionBlockComplete
+0x140015c78 Vhd2iAcquireCacheForBat
+0x140015d50 VhdmpiVhd2QueryParentRangeState(_VHD2_FILE *,_VHD2_QUERY_PARENT_RANGE_STATE *)
+0x140015d94 VhdmpiVhd2ContinueQueryParentRangeState(_VHD2_BACKING_STORE *,_VHD2_QUERY_PARENT_RANGE_STATE *)
+0x140015e38 Vhd2GetEffectiveRangeState
+0x140015f88 Vhd2iContinueGetEffectiveRangeState
+0x140016120 Vhd2iTryGetBlockMappingLocked
+0x140016208 Vhd2iGetBlockMappingAsync
+0x140016340 Vhd2iContinueAllocateBlockAfterIsParentZero
+0x1400163c8 Vhd2iIsSurroundingParentDataZero
+0x140016490 Vhd2iSectorBitmapPreLogRoutine
+0x1400164b0 Vhd2iIsBlockMappingPagedInLocked
+0x1400164f0 Vhd2iPostAllocateBlocks
+0x1400165a0 Vhd2iBlockIdToEntryNumber
+0x1400165cc McTemplateK0qzjqqqqqttppp_EtwWriteTransfer
+0x140016750 McTemplateK0pp_EtwWriteTransfer
+0x1400167c4 McTemplateK0zq_EtwWriteTransfer
+0x140016860 McTemplateK0zqqxq_EtwWriteTransfer
+0x140016960 McGenEventWrite_EtwWriteTransfer
+0x1400169d0 VhdmpiScsiCommandRead16(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140016ad0 VhdmpiInitializeIoEventForSrb
+0x140016bf0 VhdmpiValidateAndSetReadWriteScsiAction
+0x140016cd0 Vhd2iFinishConsumingBatEntry
+0x140016e20 VhdmpiInitSenseDataWithPendingUnitAttention(VHD_SCSI_STATE *,_SENSE_DATA *)
+0x140016f10 Vhd2iGetBlockMappingLocked
+0x140016fb4 VhdmpiFileWrapperCallDriverPinned
+0x140017170 VhdmpiCheckListEntryLinked(_LIST_ENTRY *)
+0x140017194 VhdmpiIsoExecuteScsi
+0x140017790 DvScsiValidateDataTransferDirection
+0x1400177f0 Vhd2iComputeLastEndOffset
+0x1400179b0 VhdmpiGetIrpWriteOffsetAndLength(_IRP *,unsigned __int64 * *,unsigned __int64 *,uchar *,uchar *)
+0x140017a40 VhdmpiFileWrapperAllocateIrp
+0x140017a90 Vhd2iParsePayloadBlockMapping
+0x140017c60 VhdmpiValidateReadWriteScsiParameters(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,ulong,unsigned __int64)
+0x140017cb0 DvIntervalInitializeNode
+0x140017ce0 VhdmpiProcessEventComplete
+0x140017df0 VhdmpiIsCTLogTrackingEnabled
+0x140017e20 VhdmpiCopyScsiRequestResultToSrb(VHD_SCSI_REQUEST *,_SCSI_REQUEST_BLOCK *)
+0x140017ec0 Vhd2iContinueFileTrim
+0x140018170 VhdmpiPostProcessSrbExtension
+0x14001830c Vhd2iTryGetBlockMapping
+0x140018460 Vhd2iBlockIsPresent
+0x14001847c VhdmpiSrbExtensionEnqueueForProcessing
+0x1400185b8 DvRemoveOrderedWorkQueue
+0x140018620 VhdmpiMapNtStatusToSrbStatus(long)
+0x140018670 VhdmpiReleaseParserRequestResources
+0x1400186b0 DvRemoveWorkQueue
+0x140018700 VhdmpiScsiCommandWrite16(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400187f4 Vhd2iFlushInternal
+0x140018970 VhdmpiScsiCommandWrite(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140018ac0 AeiCacheFlushNotification
+0x140018cf0 VhdmpiCompleteRequestToInitiator
+0x140018d10 VhdmpiCheckIrpInformationStatus
+0x140018d38 VhdmpiIrpTrackingContextGetRelatedFile(_VHD_IRP_TRACKING_CONTEXT *,_VHD_FILE_WRAPPER * *,_VHD_SAFE_FILE_REFERENCE * *)
+0x140018d60 VhdmpiVhd2GetVirtualDiskSize(_VHD_BACKING_STORE_HEADER *)
+0x140018d70 VhdmpiInitializeSrbPartHandling
+0x140018e84 VhdmpiAllocateMainIoIrpContext(_VHD_BACKING_STORE_HEADER *,uchar,VHD_SRB_PART_IRP_CONTEXT * *)
+0x140018f84 VhdmpiSrbPartBuildMdl(VHD_SRB_PART *,ulong,ulong,void * *)
+0x140019094 VhdmpiSrbPartReportZero
+0x140019188 VhdmpiSrbPartRangeReported(VHD_SRB_PART *,ulong,ulong)
+0x1400191ac VhdmpiSrbPartFreeMdl(VHD_SRB_PART *,_MDL *)
+0x1400191d4 AeiWaitForCacheLoggedLocked
+0x1400192e0 VhdmpiScsiCommandRead(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140019464 DvReverseList
+0x140019484 TpAllocateIrpContext(_VHD_BACKING_STORE_HEADER *,_TP_IRP_CONTEXT * *)
+0x140019560 VhdmpiSrbPartIoCompletionRoutine(_DEVICE_OBJECT *,_IRP *,void *)
+0x140019710 VhdmpiSrbPartEnqueueForProcessing(VHD_SRB_PART *,VHD_PARSE_THREAD_CONTEXT *)
+0x140019750 VhdmpiNonPnpDeviceControl
+0x14001a1c0 VhdmpFirstLevelIrpHandler(_DEVICE_OBJECT *,_IRP *)
+0x14001a3a4 VhdmpiControlObjectIrpHandler(_IRP *,uchar)
+0x14001a5ac VhdmpiDiskDeviceControlHandler
+0x14001a9d0 VhdmpiVhdControlObjectDeviceControlHandler(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x14001b434 VhdmpiNonPnpDeviceIrpHandler(_DEVICE_OBJECT *,_IRP *)
+0x14001b560 Vhd2iAeCompletionTrampoline
+0x14001b57c VhdmpiFileWrapperRecordIoError(_VHD_FILE_WRAPPER *,long)
+0x14001b6ac AeiLogCacheNodeLocked
+0x14001b788 AeiRetryWaiterListLocked
+0x14001b7f0 AeiFlushCacheLocked
+0x14001b96c AeiDecrementCacheTransactionWaitCount
+0x14001bbac VhdmpiValidateLbaRange(unsigned __int64,unsigned __int64,ulong)
+0x14001bc7c VhdmpiAeInitializeSynchronousCompletion
+0x14001bcc0 VhdmpiAeWorkerRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x14001bd10 VhdmpiVhd2IoOperationSupportCheck(_UPPER_IO_TYPE)
+0x14001bd44 VhdmpiInsertIrpIntoVdlExpansionTree(_VHD_BACKING_STORE_HEADER *,_IRP *)
+0x14001be2c VhdmpiCompareIrpOffset(void *,_RTL_BALANCED_NODE *)
+0x14001be50 VhdmpiInitializeParseThreadContext
+0x14001be60 TpTrimIoCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x14001bea0 Vhd2iBlockAllocationComplete
+0x14001c04c VhdmpiFreeMainIoIrpContext(_VHD_BACKING_STORE_HEADER *,VHD_SRB_PART_IRP_CONTEXT *)
+0x14001c0ac VhdmpiCsvResiliencyRequired
+0x14001c0d0 VhdmpiInitializeWriteIrpContext(_VHD_IRP_CONTEXT_HEADER *,unsigned __int64,ulong)
+0x14001c0fc VhdmpiDuplicateFilePath
+0x14001c258 VhdmpiMakeLongPathDecorationAppropriate
+0x14001c3f4 AeiTryAcquireNodeLocked
+0x14001c41c IoPerfComputeLargeRatio
+0x14001c500 RtlStringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x14001c590 RtlStringCopyWorkerW
+0x14001c5ec AeiSignalCacheNodeWriteWaitersLocked
+0x14001c660 VhdmpiScsiCommandSynchronizeCache(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14001c67c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x14001c744 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &)
+0x14001c828 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &)
+0x14001c8d4 _tlgWriteTransfer_EtwWriteTransfer
+0x14001c980 McGenControlCallbackV2
+0x14001ca8c VhdmpiIsDoubleBufferingRequired
+0x14001caa0 VhdmpiConstructOverlappedIterator(_VHD_IO_TRACKER *,_DV_INTERVAL *,_VHD_IO_TRACKER_LOCK_RESULT *,_DV_INTERVAL_ITERATOR *)
+0x14001cb80 VhdmpiAppendOverlappedIterator(_VHD_IO_SUB_TRACKER *,_DV_INTERVAL *,_DV_INTERVAL_ITERATOR *)
+0x14001cbe4 DvIntervalGetAllOverlappingEx
+0x14001cca4 VhdmpiIsDirectCsv
+0x14001ccc4 AeSupportSetBufferIo
+0x14001cd44 VhdmpiGetIoSegmentForBufferOffset
+0x14001cd60 VhdmpiIsoScsiCommandGetConfiguration(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14001cf24 VhdmpiIsoGetFeature(uchar *,ulong,ushort,uchar,uchar,ulong *)
+0x14001d164 VhdmpiIsoInitConfigurationHeader(uchar *,ulong,ulong,uchar)
+0x14001d1f0 VhdmpiVhd1FastIoCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x14001d2dc VhdmpiCalculateChecksum
+0x14001d320 VhdmpiScsiCommandReadCapacity16(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14001d3e0 VhdmpiScsiCommandReadCapacity(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14001d544 VhdmpiAcquirePassiveLock
+0x14001d590 VhdmpiIsoScsiCommandTestUnitReady(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14001d690 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapperByVal<1>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x14001d7c0 VhdmpiSrbProcessingRoutine
+0x14001d890 VhdmpiDequeuePopHead
+0x14001d97c VhdmpiProcessSrbRange(_VHD_VIRTUAL_DISK *,_VHD_SRB_RANGE *)
+0x14001f170 VhdmpiReleasePassiveLock
+0x14001f1a0 VhdmpiShouldAttemptOffload
+0x14001f388 Vhd2iResizeBatTrackingBitmaps
+0x14001f470 VhdmpiIoPerfTimerHandler
+0x14001f4f0 Vhd2iBitmapSectorAcquiredForWrite
+0x14001f5b4 VhdmpiTriggerMultiTriggerWorkItem
+0x14001f600 VhdmpiVhd1StartSrbPart(_VHD_BACKING_STORE_HEADER *,VHD_SRB_PART *,VHD_PARSE_THREAD_CONTEXT *)
+0x14001f740 VhdmpiCreateSrbRange(VHD_SRB_PART *,unsigned __int64,ulong,_VHD1_BACKING_STORE *,ulong)
+0x14001f80c VhdmpiMultiTriggerThreadPoolWorkerRoutineInternal(_VHD_MULTI_TRIGGER_THREAD_POOL_WORK_ITEM *)
+0x14001f83c VhdmpiRewriteParentLocators
+0x14001fac4 VhdmpiAbsolutePathNameToRelative
+0x14001fd30 VhdmpiGetLongPathAgnosticCompareBaseIndex(_UNICODE_STRING *)
+0x14001fdd0 VhdmpiGetDriveType
+0x14001fe34 VhdmpiVhd2BackingStore(_VHD_BACKING_STORE_HEADER *)
+0x14001fe40 AeSupportAllocate
+0x14001fe78 VhdmpiReleaseRundownRefVirtualDiskSurface
+0x14001fec4 AeiCacheGetTagOffsetPointer
+0x14001fef0 VhdmpiStorPortEndIo(void *,long)
+0x14001ff18 HviZeroMemory
+0x14001ff90 HviLeaveKernelAperture
+0x14001ffdc VhdmpiVhd1FixAnyBrokenFileStructures(_VHD1_BACKING_STORE *)
+0x140020178 VhdmpiInitializeIoTracker
+0x14002024c VhdmpiInitializeIoSubTracker(_VHD_IO_SUB_TRACKER *,_VHD_VIRTUAL_DISK *)
+0x140020294 VhdmpiSectorBitmapFindEndOfOnesRun(_SECTOR_BITMAP *,ulong,ulong)
+0x1400202fc AeSupportInitializeRead
+0x140020340 RmwiCompletionEdge(_DEVICE_OBJECT *,_IRP *,void *)
+0x140020478 RmwiInitializeWorkerIrp(_RMW_IO_ALIGN_IRP,_RMW_IO_ALIGN_DATA *,uchar,unsigned __int64,ulong)
+0x14002056c AeiStartCacheTimerLocked
+0x1400205cc AeSetTimer
+0x140020640 AeiFindCleanCacheOperationLocked
+0x140020678 RtlStringCchPrintfW
+0x140020700 VhdmpiGetVirtualDiskQoSStatusCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140020788 AeSupportGenerateGuid
+0x1400207a0 DvGenerateGuid
+0x1400207fc VhdmpiBatWriteIsBatEntryDirty(_VHD1_BACKING_STORE *,ulong)
+0x140020830 AeiCacheTimerCompletion
+0x1400208f4 Vhd2iDescriptorLength
+0x140020910 AeiFlushGuaranteeCompletionRoutine
+0x1400209c0 VhdmpiGetMetaInformation(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x140020c04 VhdmpiReleasePassiveLockShared
+0x140020c30 HviIsKernelApertureAvailable
+0x140020cb8 HviIsHypervisorMicrosoftCompatible
+0x140020d10 HviIsHypervisorVendorMicrosoft
+0x140020d70 HviIsAnyHypervisorPresent
+0x140020dcc Vhd2iBitmapBitCountToBitmapBufferByteSize
+0x140020de0 VhdmpiCombinedIrpCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140020ef0 DvRemoveWorkQueueWithoutDeactivating
+0x140020f18 AeCleanupEnvironment
+0x140021050 Vhd2iInitializeAndQueueLogWrite
+0x1400210ac Vhd2iInitializeLogWrite
+0x140021100 VhdmpiVhd1GetVirtualDiskSize(_VHD_BACKING_STORE_HEADER *)
+0x140021110 VhdmpiVhd1IsAnyPortionOfVirtualBlockDefinedByAnyParent(_VHD1_BACKING_STORE *,ulong)
+0x140021168 _tlgKeywordOn
+0x1400211a0 VhdmpiScsiCommandInquiry(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14002172c Vhd2iLogAdd
+0x14002174c VhdmpiSrbExtensionSize
+0x140021780 Vhd2iZeroNextBlock
+0x140021858 VhdmpiFilesMatch
+0x1400218b0 VhdmpiGetHandleContextFromIrp
+0x1400218c8 VhdmpiCTLogInitVirtualDiskForTracing(_VHD_VIRTUAL_DISK *,uchar)
+0x140022260 VhdmpiWaitForMultiTrigerWorkItem
+0x1400222b0 VhdmpiRawIoEndIo(void *,long)
+0x140022334 VhdmpiIsRemoteSmbFile
+0x140022350 Rct::SequenceTable::~SequenceTable(void)
+0x140022458 `vector destructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x140022494 RtlStringCbPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x140022510 VhdmpiSectorBitmapRelease(_SECTOR_BITMAP *)
+0x140022540 VhdmpiInitializeSecurityContextFromScope
+0x140022590 VhdmpiSynchronousIoCompletion
+0x1400225bc VhdmpiFreeFilePath
+0x140022600 RmwiConsumeStateActive(_RMW_STORE *)
+0x1400227b0 VhdmpiSectorBitmapFindInternal(_VHD1_BACKING_STORE *,ulong,ulong)
+0x1400227e8 VhdmpiInitializeScsiState
+0x1400228b8 VhdmpiSectorBitmapReleaseInternal(_SECTOR_BITMAP *)
+0x140022aac VhdmpiVhdControlObjectFilter(_VHD_HANDLE_CONTEXT *,ulong)
+0x140022c1c Vhd2iLogFreeSpace
+0x140022c3c RmwiCompletionFinal(_VHD_IRP_CONTEXT_HEADER *,_RMW_IO_ALIGN_IRP)
+0x140022d20 VhdmpiAeSynchronousCompletion(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x140022d48 AeSupportSynchronousRead
+0x140022d6c VhdmpiGetParent
+0x140022d94 Vhd2iSequenceLength
+0x140022db0 VhdmpiIsoGetVirtualDiskSize(_VHD_BACKING_STORE_HEADER *)
+0x140022dc0 DvInitializeWorkQueue
+0x140022dcc Vhd2iGetAndClearTransitioningBlock
+0x140022e70 VhdmpiIsoScsiCommandRead(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140022f1c VhdmpiValidateProposedOperationUnderLock(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *,ulong,ulong)
+0x140022ff0 VhdmpiAcquireBackingStoreAccess
+0x140023010 Vhd2iGetLogWriteApplyContext
+0x14002301c VhdmpiSafeFileReferenceFromType(_VHD_FILE_WRAPPER *,_VHD_FILE_WRAPPER_FILE_REF_TYPE)
+0x140023060 Vhd2iEofWorker
+0x140023138 VhdmpiSetEof
+0x140023230 VhdmpiDeleteOffloadContext(_VHD_OFFLOAD_IO_CONTEXT *)
+0x140023278 Vhd2ComputeFileSizeEx
+0x1400232f0 RmwTidyPackage(_VHD_BACKING_STORE_HEADER *)
+0x140023334 AeiAllocateFlushIo
+0x1400233c0 AeiOrderAndWriteCacheNodes
+0x140023530 VhdmpiScsiCommandModeSense(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400236cc AeSupportInitializeWrite
+0x140023704 VhdmpiVhd1IsAnyPortionOfRangeDefinedInChain(_VHD_BACKING_STORE_HEADER *,unsigned __int64,ulong)
+0x14002378c VhdmpiPinSafeFileReference(_VHD_SAFE_FILE_REFERENCE *,void * *,_FILE_OBJECT * *)
+0x14002385c VhdmpiTryRemoveSurfaceFromSurfaceList
+0x140023920 Vhd2iForceCommitLsn
+0x1400239b0 Vhd2iCloseVhdAfterFinalizeRecovery
+0x1400239f0 VhdmpiCTLogInitTracking
+0x140023bb0 VhdmpiPinFile
+0x140023bf8 VhdmpiAcquirePassiveLockShared
+0x140023c2c DvInitializeRundownBarrier
+0x140023c40 VhdmpiSectorBitmapFindEndOfZeroesRun(_SECTOR_BITMAP *,ulong,ulong)
+0x140023ca8 VhdmpiDeterminePathType
+0x140023fc0 VhdmpiDequeueControlDeviceIoctl
+0x14002405c VhdmpiGetVirtualStorageType
+0x140024094 Vhd2iParseSectorBitmapBlockMapping
+0x140024178 VhdmpiGetParserVirtualStorageType
+0x140024194 VhdmpiInitializeSafeFileReference(_VHD_FILE_WRAPPER *,_VHD_SAFE_FILE_REFERENCE *)
+0x1400241d0 VhdmpiAcquireReserveResource(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,ulong)
+0x140024290 VhdmpiProcessReadWriteInsert(_VHD_IO_EVENT *,_DV_INTERVAL_ITERATOR *)
+0x1400246e0 VhdmpiProcessEventInsert
+0x140024c4c VhdmpiBatWriteIsNeeded(_VHD1_BACKING_STORE *,ulong)
+0x140024dfc VhdmpiSectorBitmapGet(_VHD_SRB_EXTENSION *,_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,ulong,uchar,uchar,_SECTOR_BITMAP * *)
+0x140025360 VhdmpiVhd1FastPathIo(_VHD_BACKING_STORE_HEADER *,_VHD_SRB_EXTENSION *)
+0x140025820 VhdmpiVhd2FastPathIo(_VHD_BACKING_STORE_HEADER *,_VHD_SRB_EXTENSION *)
+0x1400259d8 VhdmpiBuildCombinedWriteIrp(_VHD_BACKING_STORE_HEADER *,_LIST_ENTRY *,unsigned __int64,ulong)
+0x140025ba0 VhdmpiCompleteVdlExpandingNormalWrite(_DEVICE_OBJECT *,_IRP *,void *)
+0x140025c80 VhdmpiGetContiguousVdlIrps(_VHD_BACKING_STORE_HEADER *,ulong,_LIST_ENTRY *,unsigned __int64 *,unsigned __int64 *)
+0x140025db4 Vhd2iIsLogWriteThroughCommitted
+0x140025de0 Vhd2iLogFlushNotification
+0x140025f80 VhdmpiCleanupSafeFileReference(_VHD_SAFE_FILE_REFERENCE *,long)
+0x140025fb8 VhdmpiInvalidateSafeFileReference(_VHD_SAFE_FILE_REFERENCE *,long)
+0x140026048 AeAllocateWorkItem
+0x1400260dc RmwiTriageIO(_VHD_IRP_CONTEXT_HEADER *)
+0x1400262e4 VhdmpiGetVhdFileSize
+0x140026438 VhdmpiFileWrapperPinFile
+0x140026460 RmwiConsumeStateInactive(_RMW_STORE *)
+0x140026564 AeCleanupCache
+0x140026670 AeUnregisterFlushNotification
+0x140026704 VhdmpiCleanupAccessContext(_VHD_FILE_WRAPPER *,_VHD_FILE_WRAPPER_FILE_REF_TYPE)
+0x140026724 VhdmpiReleaseAccessContext(_VHD_ACCESS_CONTEXT *)
+0x140026780 VhdmpiVhd1HandleFileTrimSubIo(_VHD1_MAIN_IO_CONTEXT *,unsigned __int64,ulong)
+0x14002696c VhdmpiOverlappedIteratorNext(_DV_INTERVAL_ITERATOR *)
+0x140026998 HviEnterKernelAperture
+0x1400269f8 DvReleaseRundownBarrier
+0x140026a50 Vhd2iIsNormalizedSectorBitSet
+0x140026ae8 VhdmpiAllocateAppropriateSectorBitmaps(_VHD1_BACKING_STORE *)
+0x140026d8c VhdmpiFileOffsetToDeviceBlockIndexAndLength
+0x140026df4 Vhd2iMarkVhdCorruptInternal
+0x140026e9c DvpRemoveWorkQueueRunningDown
+0x140026ee0 VhdmpiGetBackingStoreChainAccessProperties
+0x140026f14 VhdmpiExtendDataBuffer
+0x1400270fc AeInitializeAsyncLock
+0x140027130 AeWaitForCompletions
+0x140027194 VhdmpiCleanupSectorBitmapTracking(_VHD1_BACKING_STORE *)
+0x14002724c VhdmpiIoTrackingHoldActive(_VHD_IO_EVENT *)
+0x14002726c VhdmpiCleanupSectorAllocationTracking(_VHD1_BACKING_STORE *)
+0x14002731c VhdmpiInitializeAeFile
+0x140027408 Vhd2iChunkBlockCount
+0x140027428 VhdmpiAllocateSrbExtension
+0x140027488 VhdmpiCalculateFooterChecksum(_VHD_DISK_FOOTER_PACKED *)
+0x1400274c0 Rct::FreeSpace::~FreeSpace(void)
+0x1400274e8 operator delete(void *)
+0x14002750c VhdmpiFileWrapperUnpinFile
+0x140027530 VhdmpiTriggerSrbProcessingRoutine(_VHD_VIRTUAL_DISK *,uchar)
+0x140027558 Rct::SequenceTable::CancelTimer(void)
+0x140027690 AeInitializeCompletionGroup
+0x1400276c8 VhdmpiValidateMetadataAccessForHandle(_VHD_HANDLE_CONTEXT *,uchar)
+0x140027704 VhdmpiCleanupSrbPartHandling
+0x140027778 AeiApplyCacheLocked
+0x14002783c VhdmpiUnpinSafeFileReference(_VHD_SAFE_FILE_REFERENCE *)
+0x140027860 VhdmpiVhd2ParentAddedOrModified(_VHD_BACKING_STORE_HEADER *,uint)
+0x140027894 VhdmpiReleaseSurface
+0x1400278c8 VhdmpiInitializePassiveLock
+0x1400278dc Vhd2iFailPendingLogWritesLocked
+0x14002793c AeiStopCacheTimerLocked
+0x140027964 Vhd2SetBlockAlignment
+0x14002799c VhdmpiBlockCount(_VHD1_BACKING_STORE *)
+0x1400279c8 VhdmpiCancelScsiTimer
+0x140027a00 VhdmpiCleanupBatWriteTracking(_VHD1_BACKING_STORE *)
+0x140027a38 VhdmpiScsiTimerFired
+0x140027c24 Vhd2GetStatus
+0x140027c34 VhdmpiVhd1IncrementSrbPartRefCount(VHD_SRB_PART *)
+0x140027c58 AeGetCacheNodeBuffer
+0x140027c68 VhdmpiVhd1IsAnyPortionOfSrbRangeDefinedByAnyParent(_VHD1_BACKING_STORE *,_VHD_SRB_RANGE *)
+0x140027cc0 VhdmpiGetDependencyTypeFlags
+0x140027da4 VhdmpiVhd1BlockSizeInclusive(_VHD1_BACKING_STORE *)
+0x140027db8 VhdmpiGetRctReferenceCount
+0x140027ddc AeSupportSetEndOfFile
+0x140027dfc VhdmpiAcquireFileWrapperAccess
+0x140027e20 VhdmpiIsCsvErrorRecoverable
+0x140027f04 VhdmpiDecrementDriverUserCount
+0x140027f30 VhdmpiClearVolumeClusterBitsCache
+0x140027f50 VhdmpiIsoScsiCommandReadDiscInformation(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140028078 Vhd2SetParentRangeStateQueryRoutine
+0x140028098 AeInitializeCompletionGroupMember
+0x1400280b4 AeSupportGetEndOfFile
+0x1400280d0 VhdmpiCleanupSecurityContext
+0x1400280ec VhdmpiIsMdlMapped
+0x140028100 Vhd2iIssueLogTransaction
+0x1400281a0 VhdmpiReleaseVirtualDisk
+0x140028280 __report_gsfailure
+0x14002828d __C_specific_handler_0
+0x14002829f _wcsnicmp_0
+0x1400282b8 VhdmpiDisconnectAsyncOp(_VHD_ASYNC_OP_CONTEXT *,long)
+0x14002837c VhdmpiSetVirtualDiskAsyncOp(_VHD_VIRTUAL_DISK *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400283d8 Feature_3950935353__private_IsEnabledDeviceUsageNoInline
+0x140028410 Feature_3950935353__private_IsEnabledFallback
+0x14002842c Feature_4286468409__private_IsEnabledDeviceUsageNoInline
+0x140028464 Feature_4286468409__private_IsEnabledFallback
+0x140028480 wil_details_AreDependenciesEnabled
+0x140028520 wil_details_FeatureReporting_IncrementOpportunityInCache
+0x140028604 wil_details_FeatureReporting_IncrementUsageInCache
+0x1400286f4 wil_details_FeatureReporting_RecordUsageInCache
+0x140028878 wil_details_FeatureReporting_ReportUsageToService
+0x1400288fc wil_details_FeatureReporting_ReportUsageToServiceDirect
+0x1400289ec wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState
+0x140028b00 wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath
+0x140028b64 wil_details_GetCurrentFeatureEnabledState
+0x140028c7c wil_details_IsEnabledFallback
+0x140028d10 wil_details_MapReportingKind
+0x140028db0 McTemplateK0szq_EtwWriteTransfer
+0x140028e90 McTemplateK0szz_EtwWriteTransfer
+0x140028f9c VhdmpiSortCompactionDiskExtents(_VHD_COMPACT_CONTEXT *)
+0x140029050 VhdmpiIoTrackingHoldRangeActive
+0x140029074 Feature_3960701243__private_IsEnabledDeviceUsageNoInline
+0x1400290ac Feature_3960701243__private_IsEnabledFallback
+0x1400290c8 VhdmpiCtGetFeatureFlags(_VHD_VIRTUAL_DISK *,ulong)
+0x1400290e8 McTemplateK0zx_EtwWriteTransfer
+0x14002918c McTemplateK0zxz_EtwWriteTransfer
+0x140029268 McTemplateK0zzqxx_EtwWriteTransfer
+0x140029360 VhdmpiCTServerTimeoutHandler
+0x140029384 VhdmpiEnableTracking
+0x140029db4 McTemplateK0xzq_EtwWriteTransfer
+0x140029e68 VhdmpiCTLogAllocateAndInitializeIrp
+0x140029ff0 VhdmpiCTLogChangeStateToError
+0x14002a0a8 VhdmpiCTLogDecrementPendingIOCount
+0x14002a11c VhdmpiCTLogFailChangeTracking
+0x14002a200 VhdmpiCTLogIncrementPendingIOCount
+0x14002a26c VhdmpiCTLogProcessTrackingError
+0x14002a370 VhdmpiCTLogSrbProcessingRoutine
+0x14002a6e0 VhdmpiCompleteCTLogRequest
+0x14002a764 VhdmpiTriggerCTLogSrbProcessingRoutine
+0x14002a78c VhdmpiCTLogGetCurrentFileSize(_CTLOG_BACKING_STORE *)
+0x14002a854 VhdmpiTraceIORequestMetadata(_VHD_VIRTUAL_DISK *,uchar *,unsigned __int64,ulong,ulong,ulong,ulong,ulong,uchar,ulong)
+0x14002a988 Feature_1410826554__private_IsEnabledDeviceUsageNoInline
+0x14002a9c0 Feature_1410826554__private_IsEnabledFallback
+0x14002a9dc VhdmpiCTLogFlushFileData
+0x14002ab44 VhdmpiCTLogInitializeBackingStore
+0x14002ab5c VhdmpiCTLogWriteMetadata
+0x14002ace4 VhdmpiCTLogWriteMetadataSync
+0x14002ad8c VhdmpiCalculateCTLogHeaderChecksum
+0x14002adac VhdmpiMapAndWriteSrbToTraceFile
+0x14002af64 VhdmpiPopulatedLogFileHeader
+0x14002b0bc VhdmpiProcessCTLogSrbExtension
+0x14002b378 VhdmpiWriteSrbToTraceFile
+0x14002b6b0 VhdmpiCTLogSetKEventIoCompletionWithContext
+0x14002b6dc VhdmpiCTAddToAvailableBufferList(_CTLOG_BUFFER *)
+0x14002b778 VhdmpiCTAddToDirtyBufferList(_CTLOG_BUFFER *)
+0x14002b860 VhdmpiCTCreateMasterMDL(_MDL *,_MDL * *,ulong *,void * *)
+0x14002ba80 VhdmpiCTDeleteMasterMDL(_MDL *,ulong,void *)
+0x14002bae4 VhdmpiCTDetachBufferFromBackingStore(_CTLOG_BUFFER *)
+0x14002bb70 VhdmpiCTFindBackingStoreBuffers(_CTLOG_BACKING_STORE *,_LIST_ENTRY *,_LIST_ENTRY *)
+0x14002bc20 VhdmpiCTFlushBuffersIOCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x14002be10 VhdmpiCTFlushBuffersRoutine(_VHD_MULTI_TRIGGER_THREAD_POOL_WORK_ITEM *)
+0x14002c064 VhdmpiCTGetMiniBufferSize(ulong,ulong,ulong)
+0x14002c074 VhdmpiCTGetNewBuffer(_CTLOG_BUFFER_MANAGER *)
+0x14002c13c VhdmpiCTWriteBufferSynchronously(_CTLOG_BACKING_STORE *,void *,uchar,ulong *,unsigned __int64 *)
+0x14002c37c VhdmpiCTWriteDirtyBuffersToBackingStore(_LIST_ENTRY *,_CTLOG_BACKING_STORE *)
+0x14002c768 VhdmpiGPCTLPerfSetDefaults(_VHD_GLOBAL_POLICY *)
+0x14002c798 VhdmpiSetCTLPerfOptsValues(void *,ulong *,ulong *,ulong *)
+0x14002c870 VhdmpiSetLogBufferManagerMaxDirtyBufferThreshold(_CTLOG_BUFFER_MANAGER *,ulong)
+0x14002c89c McTemplateK0x_EtwWriteTransfer
+0x14002c8fc McTemplateK0xxxx_EtwWriteTransfer
+0x14002c998 VhdmpiGetBootSecurityContext(_VHD_VIRTUAL_DISK *)
+0x14002c9ac Feature_2423509305__private_IsEnabledDeviceUsageNoInline
+0x14002c9e4 Feature_2423509305__private_IsEnabledFallback
+0x14002ca00 VhdmpiBeginDoubleBuffering(_VHD_DOUBLE_BUFFER_CONTEXT *,_MDL *,void *,ulong,uchar)
+0x14002cafc VhdmpiCleanupDoubleBufferContext(_VHD_DOUBLE_BUFFER_CONTEXT *)
+0x14002cb88 VhdmpiInitializeDoubleBufferContext(_VHD_DOUBLE_BUFFER_CONTEXT *)
+0x14002cc7c VhdmpiIsoModifyBackingStore(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *)
+0x14002ccf8 VhdmpiCtGetAbsoluteLogFilePath
+0x14002cd40 VhdmpiRelativePathNameToAbsolute
+0x14002cf20 VhdmpiValidateFileName
+0x14002d180 VhdmpiCloseSafeFileReference(_VHD_SAFE_FILE_REFERENCE *)
+0x14002d220 VhdmpiFileWrapperEndRecoveryAttempt(_VHD_FILE_WRAPPER *,long,uchar)
+0x14002d2c8 VhdmpiFileWrapperStartRecoveryAttempt(_VHD_FILE_WRAPPER *,void (*)(long,void *),void *)
+0x14002d300 VhdmpiFileWrapperWaitForActiveHandleCompletionRoutine(_DEVICE_OBJECT *,_IRP *,void *)
+0x14002d3a8 VhdmpiGetFileId(void *,__int64 *)
+0x14002d3fc VhdmpiInvalidateFileWrapper(_VHD_FILE_WRAPPER *,long)
+0x14002d5a8 VhdmpiResumeSafeFileReference(_VHD_SAFE_FILE_REFERENCE *)
+0x14002d614 VhdmpiSaveAccessContext(_VHD_FILE_WRAPPER *,_VHD_FILE_WRAPPER_FILE_REF_TYPE,uchar)
+0x14002d6f0 VhdmpiSetSafeFileReference(_VHD_SAFE_FILE_REFERENCE *,void *,_FILE_OBJECT *)
+0x14002d730 VhdmpiSuspendSafeFileReference(_VHD_SAFE_FILE_REFERENCE *)
+0x14002d74c VhdmpiUpdateResiliencyIoTimeout(_VHD_FILE_WRAPPER *,_VHD_FILE_WRAPPER_FILE_REF_TYPE)
+0x14002d8d0 McTemplateK0zjq_EtwWriteTransfer
+0x14002d980 McTemplateK0zjqq_EtwWriteTransfer
+0x14002da3c VhdmpiCopySecurityContext
+0x14002dab4 VhdmpiFileWrapperCancelIo
+0x14002dec0 VhdmpiFileWrapperCancelRecoveryV2
+0x14002dee4 VhdmpiFileWrapperDisableResiliency
+0x14002df24 VhdmpiFileWrapperResetIoErrorLogger
+0x14002df34 VhdmpiGetLastWriteTime
+0x14002e000 VhdmpiReleaseFileWrapperAccess
+0x14002e024 VhdmpiCompleteCanceledIrp(_VHDMP_CONTROL_DEVICE_IOCTL_QUEUE *,_IRP *,long)
+0x14002e14c Feature_2812695866__private_IsEnabledDeviceUsageNoInline
+0x14002e184 Feature_2812695866__private_IsEnabledFallback
+0x14002e1a0 McTemplateK0zp_EtwWriteTransfer
+0x14002e23c VhdmpiCancelAllQueuedIoctlsOnAdapter
+0x14002e330 VhdmpiCancelAllQueuedIoctlsOnDisk
+0x14002e4b0 VhdmpiCancelAllQueuedIoctlsOnHandle
+0x14002e634 VhdmpiCancelAllQueuedSurfaceSensitiveIoctlsOnDisk
+0x14002e7e0 VhdmpiCsqAcquireLock
+0x14002e810 VhdmpiCsqCompleteCanceledIrp
+0x14002e830 VhdmpiCsqInsertIrpEx
+0x14002e8f0 VhdmpiCsqPeekNextIrp
+0x14002e9e0 VhdmpiCsqReleaseLock
+0x14002ea00 VhdmpiCsqRemoveIrp
+0x14002ea88 VhdmpiEnqueueControlDeviceIoctl
+0x14002ec00 VhdmpiIoctlQueueCancelWorkItem
+0x14002eeec VhdmpiIsAsyncIoctlCode
+0x14002ef74 VhdmpiAcquireIoTrackerLock(_VHD_IO_TRACKER *,_DV_INTERVAL *,_VHD_IO_TRACKER_LOCK_RESULT *)
+0x14002f03c VhdmpiIoTrackingCompleteHold(_VHD_IO_TRACKER *,_VHD_IO_EVENT *)
+0x14002f1e8 VhdmpiIoTrackingCompleteReadWrite(_VHD_IO_TRACKER *,_VHD_IO_EVENT *)
+0x14002f3e4 VhdmpiIoTrackingIsEventConflicting(_VHD_IO_EVENT *,_VHD_IO_EVENT *)
+0x14002f45c VhdmpiIoTrackingIsHoldConflicting(_VHD_IO_EVENT *,_VHD_IO_EVENT *)
+0x14002f48c VhdmpiProcessUnblockedSrb(_VHD_IO_TRACKER *,_VHD_SRB_EXTENSION *,uchar)
+0x14002f504 VhdmpiReleaseIoTrackerLock(_VHD_IO_TRACKER *,_VHD_IO_TRACKER_LOCK_RESULT *)
+0x14002f574 Feature_1246626107__private_IsEnabledDeviceUsageNoInline
+0x14002f5ac Feature_1246626107__private_IsEnabledFallback
+0x14002f5c8 Feature_2011562297__private_IsEnabledDeviceUsageNoInline
+0x14002f600 Feature_2011562297__private_IsEnabledFallback
+0x14002f61c VhdmpiActivateIoTracking
+0x14002f76c VhdmpiAdjustRedirectRange
+0x14002f7ec VhdmpiDeactivateIoTracking
+0x14002f83c VhdmpiTeardownIoTracker
+0x14002f890 VhdmpiIsoGetBackingStoreVirtualDiskId(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x14002f8c0 VhdmpiIsoGetBlockSize(_VHD_BACKING_STORE_HEADER *)
+0x14002f8d0 VhdmpiIsoGetMediaTimestamp(_VHD_BACKING_STORE_HEADER *,_VHDMP_ISO_TIMESTAMP *)
+0x14002f8ec VhdmpiIsoGetPVDTimestamp(VSD_GENERIC *,_VHDMP_ISO_TIMESTAMP *)
+0x14002f954 VhdmpiIsoGetVolumeDescriptor(_VHD_BACKING_STORE_HEADER *,uint,VSD_GENERIC *)
+0x14002f9d0 VhdmpiIsoIsDifferencing(_VHD_BACKING_STORE_HEADER *)
+0x14002f9e0 VhdmpiScsiCommandNoOp(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14002f9ec VhdmpiIsoValidateVolumeDescriptor(VSD_GENERIC *)
+0x14002faa4 VhdmpiIsoGetModePage(uchar *,ushort,uchar,ushort *)
+0x14002fb2c VhdmpiIsoInitEventHeader(uchar *,ulong,ushort,uchar,uchar)
+0x14002fb94 VhdmpiIsoInitPerformanceHeader(uchar *,ulong,ulong,uchar)
+0x14002fc00 VhdmpiIsoScsiCommandGetEventStatus(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14002fff0 VhdmpiIsoScsiCommandGetPerformance(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400301c0 VhdmpiIsoScsiCommandInquiry(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140030410 VhdmpiIsoScsiCommandMechanismStatus(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400304d0 VhdmpiIsoScsiCommandMediumRemoval(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400305b0 VhdmpiIsoScsiCommandModeSelect(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400306a0 VhdmpiIsoScsiCommandModeSense(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400308c0 VhdmpiIsoScsiCommandRead12(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140030970 VhdmpiIsoScsiCommandRead16(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140030a70 VhdmpiIsoScsiCommandReadBufferCapacity(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140030b20 VhdmpiIsoScsiCommandReadCapacity(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140030c00 VhdmpiIsoScsiCommandReadDvdStructure(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140030db0 VhdmpiIsoScsiCommandReadToc(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140030fc0 VhdmpiIsoScsiCommandReadTrackInformation(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400311a0 VhdmpiIsoScsiCommandRequestSense(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140031290 VhdmpiIsoScsiCommandSetStreaming(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140031390 VhdmpiIsoScsiCommandStartStopUnit(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140031560 VhdmpiClearScsiStateMediaChange
+0x1400315a8 VhdmpiEjectScsiStateMedia
+0x14003160c VhdmpiInitializeIsoScsiParser
+0x140031758 VhdmpiInsertScsiStateMedia
+0x1400317bc VhdmpiSetInitialScsiStateMediaState
+0x1400317d8 VhdmpiUnlinkBackingStoreLinkageId
+0x140031818 VhdmpiUpdateParentLocator
+0x140031940 VhdmpiCleanupLowResourcesQueue(VHD_LOW_RESOURCES_QUEUE *)
+0x14003198c VhdmpiInitializeLowResourcesQueue(VHD_LOW_RESOURCES_QUEUE *)
+0x1400319f4 VhdmpiIssueSrbExtensionOnLowResourcesQueue(VHD_LOW_RESOURCES_QUEUE *,_VHD_SRB_EXTENSION *)
+0x140031a40 VhdmpiLowResourcesQueueComplete(void *,long)
+0x140031b2c VhdmpiLowResourcesQueueContinue(VHD_LOW_RESOURCES_QUEUE *)
+0x140031cb4 VhdmpiMergeGetNextCopyRange(VHD_INTERNAL_MERGE_CONTEXT *,unsigned __int64,unsigned __int64 *,unsigned __int64 *)
+0x140031d20 VhdmpiComputeFragmentationPercent
+0x140031f24 VhdmpiGetBackingStoreVirtualDiskType
+0x140031f68 VhdmpiConvertUnmappedIoSegmentsToZero(_VHD_INTERNAL_IO_CONTEXT *,ulong)
+0x140031fa8 VhdmpiDisableSingleStepAsyncOp
+0x140032040 VhdmpiEnableSingleStepAsyncOp
+0x1400320d0 VhdmpiGetSingleStepAsyncOpParameters
+0x1400322c8 VhdmpiLockUnlockVirtualDiskTopology
+0x14003238c VhdmpiSingleStepAsyncOp
+0x140032490 VhdmpiWaitOnSingleStepAsyncOp
+0x140032584 VhdmpiOffloadReadOrWriteVhdFileAtPassiveLevel(uchar,_VHD_BACKING_STORE_HEADER *,unsigned __int64,unsigned __int64,unsigned __int64,void *,unsigned __int64 *)
+0x140032840 VhdmpiGetInternalScsiAddress
+0x1400328c4 VhdmpiIsFileLockFullyAcquired
+0x1400328dc VhdmpiOffloadReadVhdFileAtPassiveLevel
+0x140032910 VhdmpiOffloadWriteVhdFileAtPassiveLevel
+0x1400329b0 VhdmpiSendSyncDeviceIoControlToFile
+0x140032a04 VhdmpiSendSyncFSIoControlToFile
+0x140032a58 VhdmpiAccumulateInternalIoStatus(_VHD_INTERNAL_IO_CONTEXT *,long)
+0x140032a74 VhdmpiCompleteLowerIoContext(_VHD_LOWER_IO_CONTEXT *)
+0x140032af0 VhdmpiFillInitializedMdlWithPfn(_MDL *,unsigned __int64)
+0x140032b44 VhdmpiInitializeLowerIoContext(_VHD_LOWER_IO_CONTEXT *,_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *,_UPPER_IO_TYPE,unsigned __int64,_VHD_IO_SEGMENT_TYPE,unsigned __int64,ulong)
+0x140032e00 VhdmpiInternalEndIo(void *,long)
+0x140033028 McTemplateK0qzq_EtwWriteTransfer
+0x1400330d8 VhdmpiAccumulateMirrorStatus
+0x140033170 VhdmpiBlockActiveSurfaceWrites
+0x14003319c VhdmpiBlockVirtualDiskOperations
+0x1400331e0 VhdmpiCheckAllMetadataCleanForVirtualDisk
+0x140033220 VhdmpiCleanupInternalIoContext
+0x14003328c VhdmpiCleanupInternalIoContextWithDataBuffer
+0x1400332d0 VhdmpiDeclareVirtualDiskInvalid
+0x14003346c VhdmpiFillInitializedMdlWithLockedPages
+0x1400334ec VhdmpiFillInitializedMdlWithZeroPages
+0x140033508 VhdmpiFlushBuffersFile
+0x14003352c VhdmpiLockAndTryTruncateBackingStoreFile
+0x14003362c VhdmpiMarkInternalIoBufferMissing
+0x14003366c VhdmpiShouldDoubleBufferSrbExtension
+0x1400336c0 VhdmpiHwCreateLun(_DEVICE_OBJECT *,_VHD_LUN_EXTENSION *,_VHD_SURFACE *)
+0x14003377c VhdmpiHwDeleteLun(_VHD_SURFACE *)
+0x1400337f8 VhdmpiHwStateChange(_VHD_SURFACE *,uchar)
+0x140033890 VhdmpFreeAdapterResources
+0x140033a54 VhdmpiIncrementDriverUserCount
+0x140033a9c VhdmpiRecordForPrefetchWorker(_VHD_SRB_EXTENSION *,_VHD_PREFETCH_STATE *)
+0x140033b7c Feature_3417294137__private_IsEnabledDeviceUsageNoInline
+0x140033bb4 Feature_3417294137__private_IsEnabledFallback
+0x140033bd0 RmwWritesAreExcluded(_VHD_BACKING_STORE_HEADER *)
+0x140033c6c RmwWritesNotExcluded(_VHD_BACKING_STORE_HEADER *)
+0x140033c90 RmwiCompletionAlignIo(_DEVICE_OBJECT *,_IRP *,void *)
+0x140033d90 RmwiCompletionMiddle(_DEVICE_OBJECT *,_IRP *,void *)
+0x140033dd4 RmwiConsumeStateActivating(_RMW_STORE *)
+0x140033e34 VhdmpiLookupSurfaceByPdo(_DEVICE_OBJECT *)
+0x140033e60 VhdmpiAddRefSurfaceByPdo
+0x140033edc VhdmpiAddRefSurfaceByVirtualDisk
+0x140033f4c VhdmpiAddRundownRefSurfaceByAddress
+0x140033f74 VhdmpiAddRundownRefSurfaceByPdo
+0x140034058 VhdmpiAllowSurfaceRundownReferences
+0x1400340fc VhdmpiCleanupSurfaceRundown
+0x14003414c VhdmpiEnsureTargetTableExists
+0x1400341ec VhdmpiWaitForPendingWriteRundownReferences
+0x14003420c VhdmpiWaitForSurfaceRundownReferences
+0x1400342ec VhdmpiAllocateAndInitializeCTLogSrbExtension(_VHD_SRB_EXTENSION *,uchar,_CTLOG_SRB_EXTENSION * *)
+0x1400344b0 VhdmpiMarkChangesCompleteForSrbExtension(void *,long)
+0x140034510 VhdmpiMirrorSrbEndIo(void *,long)
+0x140034568 VhdmpiPerformExtraScsiActions(_VHD_SURFACE *,VHD_SCSI_EXTRA_ACTIONS *)
+0x140034680 VhdmpiStartCTLogSrbExtension(_CTLOG_SRB_EXTENSION *)
+0x1400346c4 VhdmpiAddSrbHoldRange
+0x140034778 VhdmpiCloneSrbExtension
+0x140034890 VhdmpiScsiTimerDpc
+0x1400348ec VhdmpiSetSrbHoldRange
+0x140034a30 VhdmpHwStateChangeCallback(void *,void *,short,void *,ulong)
+0x140034d7c VhdmpiAddRefCompletedSurfaceByHandleContext(_VHD_HANDLE_CONTEXT *)
+0x140034e00 VhdmpiCompletionTimerExpired(_KDPC *,void *,void *,void *)
+0x140035054 VhdmpiDecoupleVirtualDiskSurface(_VHD_SURFACE *)
+0x1400353a4 VhdmpiFindAndAddRefPermanentSurface(_VHD_VIRTUAL_DISK *,_VIRTUAL_STORAGE_TYPE *)
+0x1400354a4 VhdmpiIsSurfaceShareable(_VHD_HANDLE_CONTEXT *,_VHD_SURFACE *,VHD_SURFACE_PARAMETERS *)
+0x1400354d4 VhdmpiReportLoopbackSurfaceAndQueueIrp(_VHD_VIRTUAL_DISK *,_VHD_SURFACE *,_IRP *)
+0x14003575c VhdmpiStorportStatusToNtStatus(ulong)
+0x140035824 McTemplateK0p_EtwWriteTransfer
+0x140035884 McTemplateK0zj_EtwWriteTransfer
+0x14003591c McTemplateK0zqp_EtwWriteTransfer
+0x1400359c8 VhdmpiCancelSurfaceDiskRequestAndRelease
+0x140035a1c VhdmpiFreeVirtualDiskSurface
+0x140035b00 VhdmpiIsValidCacheMode
+0x140035b2c VhdmpiMarkSurfaceAsReported
+0x140035b94 VhdmpiRegisterDiskAddress
+0x140035db4 RtlStringCchVPrintfA(char *,unsigned __int64,char const *,char *)
+0x140035e08 TraceEvents
+0x140038160 TraceEventsWithFooter
+0x14003acf0 VhdmpiVhd1ChangeItemLocationAndUnlock(_VHD_BACKING_STORE_HEADER *,uint,uint,unsigned __int64,unsigned __int64,uint)
+0x14003ad90 VhdmpiVhd1FlushItemChanges(_VHD_BACKING_STORE_HEADER *,uint,uchar *)
+0x14003aea0 VhdmpiVhd1GetCompactionParameters(_VHD_BACKING_STORE_HEADER *,uint *,unsigned __int64 *,unsigned __int64 *,uint *)
+0x14003af70 VhdmpiVhd1GetCurrentUsedSpaceBitmap(_VHD_BACKING_STORE_HEADER *,unsigned __int64,unsigned __int64,_RTL_BITMAP *)
+0x14003b110 VhdmpiVhd1GetItemInfo(_VHD_BACKING_STORE_HEADER *,uint,uint,_VHD_BLOCK_STATE,uchar,uchar,uchar,unsigned __int64 *,unsigned __int64 *,uchar *,uchar *)
+0x14003b2b0 VhdmpiVhd1GetSizeCategoryInfo(_VHD_BACKING_STORE_HEADER *,uint,uint *,unsigned __int64 *,uint *,uint *)
+0x14003b3e0 VhdmpiVhd1ReserveSpace(_VHD_BACKING_STORE_HEADER *,unsigned __int64,uint,uchar)
+0x14003b3f0 VhdmpiVhd1SetItemState(_VHD_BACKING_STORE_HEADER *,uint,uint,uchar,_VHD_BLOCK_STATE)
+0x14003b440 VhdmpiAddRefSectorBitmapIoBuffer(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,_SECTOR_BITMAP *)
+0x14003b528 VhdmpiAllocatePhysicalSectors(_VHD1_BACKING_STORE *,ulong,ulong *)
+0x14003b788 VhdmpiAsyncGetMoreSpace(_VHD1_BACKING_STORE *)
+0x14003b7e0 VhdmpiBatWriteCompleteIrpChain(_VHD1_IRP_CONTEXT *,uchar)
+0x14003b9a0 VhdmpiBatWriteIoCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x14003bac8 VhdmpiBatWriteIsEntryInHashBinInternal(_VHD1_BACKING_STORE *,_LIST_ENTRY *,ulong)
+0x14003bb50 VhdmpiBatWriteIssueIrp(_VHD1_IRP_CONTEXT *)
+0x14003bbb0 VhdmpiBatWriteQueue(_VHD1_BACKING_STORE *,_VHD1_IRP_CONTEXT *,_VHD1_IRP_CONTEXT * *)
+0x14003be10 VhdmpiCalculateSparseHeaderChecksum(_VHD_DYNAMIC_DISK_HEADER_PACKED *)
+0x14003be30 VhdmpiCheckForDelayedExpandOnSurface(_VHD1_BACKING_STORE *)
+0x14003bea4 VhdmpiClearPreAllocateStatusFailure(_VHD1_BACKING_STORE *)
+0x14003befc VhdmpiCompleteBatWrite(_VHD1_IRP_CONTEXT *)
+0x14003c090 VhdmpiCompleteSectorBitmapWrite(_VHD1_IRP_CONTEXT *)
+0x14003c1e4 VhdmpiInitializeBatWriteTracking(_VHD1_BACKING_STORE *)
+0x14003c290 VhdmpiInitializeSectorAllocationTracking(_VHD1_BACKING_STORE *)
+0x14003c638 VhdmpiInitializeSectorBitmapTracking(_VHD1_BACKING_STORE *)
+0x14003c784 VhdmpiLoadVhdBat(_VHD1_BACKING_STORE *)
+0x14003c8fc VhdmpiReleaseSectorBitmapIoBuffer(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,_SECTOR_BITMAP *)
+0x14003c9d0 VhdmpiReleaseSectorBitmapWriteIrpContext(_VHD1_IRP_CONTEXT *)
+0x14003ca24 VhdmpiSectorBitmapAttachSrbRangeToReadCompletion(_SECTOR_BITMAP *,_VHD_SRB_RANGE *)
+0x14003cac8 VhdmpiSectorBitmapClearBitRangeInternal(uchar *,ulong,ulong)
+0x14003cbb0 VhdmpiSectorBitmapCompleteUnnecessaryWrites(_SECTOR_BITMAP *)
+0x14003cd28 VhdmpiSectorBitmapCompleteWrite(_IRP *,_VHD1_IRP_CONTEXT *)
+0x14003cebc VhdmpiSectorBitmapCompleteWriteChain(_VHD1_IRP_CONTEXT *,long,unsigned __int64)
+0x14003cf10 VhdmpiSectorBitmapDecPrerequisiteIoCount(_SECTOR_BITMAP *,long,uchar)
+0x14003d0b8 VhdmpiSectorBitmapIncPrerequisiteIoCount(_SECTOR_BITMAP *)
+0x14003d134 VhdmpiSectorBitmapInitiateRead(_VHD_SRB_RANGE *,_SECTOR_BITMAP *)
+0x14003d33c VhdmpiSectorBitmapInitiateWrite(_SECTOR_BITMAP *)
+0x14003d4a4 VhdmpiSectorBitmapIsAllOnes(_SECTOR_BITMAP *)
+0x14003d4e0 VhdmpiSectorBitmapIsWriteNeeded(_SECTOR_BITMAP *,ulong,ulong)
+0x14003d510 VhdmpiSectorBitmapPurgeEntry(_VHD1_BACKING_STORE *,ulong)
+0x14003d620 VhdmpiSectorBitmapQueueInitiateWriteWorkItem(_SECTOR_BITMAP *,uchar)
+0x14003d650 VhdmpiSectorBitmapQueueWrite(_VHD1_IRP_CONTEXT *,_SECTOR_BITMAP *)
+0x14003d740 VhdmpiSectorBitmapReadIoCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x14003d9ac VhdmpiSectorBitmapSetBitRangeInternal(uchar *,ulong,ulong)
+0x14003da8c VhdmpiSectorBitmapSetNormalizedBit(_VHD1_BACKING_STORE *,ulong)
+0x14003daa0 VhdmpiSectorBitmapSetNormalizedBitAsync(_VHD1_BACKING_STORE *,_SECTOR_BITMAP *)
+0x14003daf0 VhdmpiSectorBitmapWriteIoCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x14003db10 VhdmpiSetPreAllocateStatus(_VHD1_BACKING_STORE *,long)
+0x14003dbdc VhdmpiVhd1AllocateAndInitializeIrp(_VHD1_BACKING_STORE *,_VHD_SRB_RANGE *,unsigned __int64,ulong,_VHD1_IO_TYPE,long (*)(_DEVICE_OBJECT *,_IRP *,void *),_MDL *,_VHD1_IRP_CONTEXT * *)
+0x14003dd90 VhdmpiVhd1AllocateIrp(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,_VHD_RESERVE_RESOURCE_ID)
+0x14003de0c VhdmpiVhd1AllocateIrpContext(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,_VHD_RESERVE_RESOURCE_ID)
+0x14003de80 VhdmpiVhd1AllocateMdl(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,void *,ulong,_VHD_RESERVE_RESOURCE_ID)
+0x14003df74 VhdmpiVhd1ComputeBatIoRange(_VHD1_BACKING_STORE *,ulong,unsigned __int64 *,unsigned __int64 *)
+0x14003dfdc VhdmpiVhd1DeallocateBatEntrySync(_VHD1_BACKING_STORE *,ulong)
+0x14003e230 VhdmpiVhd1DiscardStaleCachedInfo(_VHD_BACKING_STORE_HEADER *,_VHD_ASYNC_OP_TYPE)
+0x14003e3e0 VhdmpiVhd1FileTrimCompletion(void *,long)
+0x14003e518 VhdmpiVhd1FreeIrp(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,_IRP *,_VHD_RESERVE_RESOURCE_ID)
+0x14003e554 VhdmpiVhd1FreeIrpContext(_VHD_SRB_RANGE *,_VHD1_BACKING_STORE *,_VHD1_IRP_CONTEXT *,_VHD_RESERVE_RESOURCE_ID)
+0x14003e5a0 VhdmpiVhd1GetBackingStoreVirtualDiskId(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x14003e5d0 VhdmpiVhd1GetBlockSize(_VHD_BACKING_STORE_HEADER *)
+0x14003e5e0 VhdmpiVhd1GetLogicalSectorSize(_VHD_BACKING_STORE_HEADER *)
+0x14003e5f0 VhdmpiVhd1IoOperationSupportCheck(_UPPER_IO_TYPE)
+0x14003e630 VhdmpiVhd1IsDifferencing(_VHD_BACKING_STORE_HEADER *)
+0x14003e644 VhdmpiVhd1MarkVhdCorrupt(_VHD1_BACKING_STORE *,ulong)
+0x14003e660 VhdmpiVhd1ParentAddedOrModified(_VHD_BACKING_STORE_HEADER *,uint)
+0x14003e680 VhdmpiVhd1ScsiPassthroughComplete(long,void *)
+0x14003e6a0 VhdmpiVhd1TryTruncateBackingStoreFile(_VHD_BACKING_STORE_HEADER *)
+0x14003e6b8 VhdmpiVhd1TryTruncateBackingStoreFileInternal(_VHD_BACKING_STORE_HEADER *,uchar)
+0x14003e870 VhdmpiWaitForPendingSpace(_VHD1_BACKING_STORE *)
+0x14003e954 VhdmpiZeroRange(_VHD1_BACKING_STORE *,unsigned __int64,unsigned __int64)
+0x14003eaec Feature_1502580024__private_IsEnabledDeviceUsageNoInline
+0x14003eb24 Feature_1502580024__private_IsEnabledFallback
+0x14003eb40 Feature_564329784__private_IsEnabledDeviceUsageNoInline
+0x14003eb78 Feature_564329784__private_IsEnabledFallback
+0x14003eb94 Feature_Servicing_VhdmpFastPathMisalignedBufferIssue__private_IsEnabledDeviceUsageNoInline
+0x14003ebcc Feature_Servicing_VhdmpFastPathMisalignedBufferIssue__private_IsEnabledFallback
+0x14003ebe8 McTemplateK0jjjz_EtwWriteTransfer
+0x14003eca8 McTemplateK0z_EtwWriteTransfer
+0x14003ed2c VhdmpiVirtualDiskTypeToLegacyType
+0x14003ed50 VhdmpiConstructDataForIoContext(_VHD_INTERNAL_IO_CONTEXT *,ulong,uchar *)
+0x14003ee34 VhdmpiConstructPresenceBitmapForIoContext(_VHD_INTERNAL_IO_CONTEXT *,ulong,uchar *,uchar *,uchar *)
+0x14003ef8c VhdmpiExpandVirtualBlockDeviceInMemoryStorage(_VHD_VIRTUAL_DISK *,unsigned __int64,ulong)
+0x14003f360 VhdmpiPrepareNewLocator(_VHD1_BACKING_STORE *,_LOCATOR_OPERATION * const,_UNICODE_STRING * const,ulong,_UNICODE_STRING *)
+0x14003f4f0 VhdmpiVhd2DeleteUserMetadata(_VHD_BACKING_STORE_HEADER *,uchar,_GUID *)
+0x14003f5a0 VhdmpiVhd2EnumerateUserMetadata(_VHD_BACKING_STORE_HEADER *,uchar,ulong *,_GUID *)
+0x14003f620 VhdmpiVhd2GetBackingStoreVirtualDiskId(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x14003f640 VhdmpiVhd2GetBlockSize(_VHD_BACKING_STORE_HEADER *)
+0x14003f650 VhdmpiVhd2GetEffectiveRangeStateComplete(_VHD2_FILE *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14003f6d0 VhdmpiVhd2GetLogicalSectorSize(_VHD_BACKING_STORE_HEADER *)
+0x14003f6e0 VhdmpiVhd2GetUserMetadata(_VHD_BACKING_STORE_HEADER *,uchar,_GUID *,ulong *,void *)
+0x14003f7e0 VhdmpiVhd2IsDifferencing(_VHD_BACKING_STORE_HEADER *)
+0x14003f7f4 VhdmpiVhd2IssueScsiPassthrough(_VHD2_BACKING_STORE *,_VHD_SRB_EXTENSION *,AE_COMPLETION_CONTEXT *)
+0x14003f928 VhdmpiVhd2LocatorValueMatchesGuid(_VHD2_PARENT_LOCATOR *,_UNICODE_STRING const *,_GUID *,_GUID *)
+0x14003f9a0 VhdmpiVhd2SetUserMetadata(_VHD_BACKING_STORE_HEADER *,uchar,_GUID *,ulong,void *)
+0x14003fa88 Feature_3912390970__private_IsEnabledDeviceUsageNoInline
+0x14003fac0 Feature_3912390970__private_IsEnabledFallback
+0x14003fadc VhdMultiTree::Node::~Node(void)
+0x14003fb0c VhdMultiTree::~VhdMultiTree(void)
+0x14003fb50 VhdMultiTree::Node::`scalar deleting destructor'(uint)
+0x14003fb78 VhdMultiTree::AddNode(_GUID const &,_UNICODE_STRING const *,_VHD_OPEN_FILE_FOR_MATCHING *,bool,VhdMultiTree::Node * *)
+0x14003fcc8 VhdMultiTree::Node::CanBeMerged(void)
+0x14003fcf4 VhdMultiTree::DeleteNode(VhdMultiTree::Node *)
+0x14003fd4c VhdMultiTree::Distance(VhdMultiTree::Node *,VhdMultiTree::Node *)
+0x14003fd64 VhdMultiTree::FindNode(_GUID const &)
+0x14003fd9c VhdMultiTree::FindNode(_VHD_FILE_MATCHING_CONTEXT const &)
+0x14003fdd8 VhdMultiTree::Node::GetMergeChainSource(void)
+0x14003fe10 VhdMultiTree::Node::GetMergeChainTarget(void)
+0x14003fe34 VhdMultiTree::MoveChildren(VhdMultiTree::Node *,VhdMultiTree::Node *)
+0x14003fe8c VhdmpiAddNodeToTree(_VHD_HANDLE_CONTEXT *,VhdMultiTree *,_GUID const &,_UNICODE_STRING const *,bool)
+0x14003ff5c VhdmpiAddStringToBuffer(void * *,ulong *,_UNICODE_STRING *)
+0x14003ffdc VhdmpiConnectChainInTree(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *,VhdMultiTree *,VhdMultiTree::Node *,ulong)
+0x140040094 VhdmpiConvertSnapshotTypeToDescriptorType(ushort)
+0x1400400b4 VhdmpiIsFileOnBackingStoreChain(_VHD_BACKING_STORE_HEADER *,_VHD_FILE_MATCHING_CONTEXT *,ulong *)
+0x14004013c VhdmpiMarkOperationInProgress(_VHDS_STATE *,_VHDS_OPERATION_TYPE)
+0x1400401f4 VhdmpiModifyPath(_VHDS_STATE *,uchar,_UNICODE_STRING *)
+0x14004029c VhdmpiModifySnapshot(_VHDS_STATE *,_STORAGE_MODIFY_VHDS_REQUEST *,_UNICODE_STRING *)
+0x14004038c VhdmpiOpenVhdAndFindParentNode(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *,VhdMultiTree *,VhdMultiTree::Node *,VhdMultiTree::Node * *)
+0x140040520 VhdmpiPathContainsSlashes(_UNICODE_STRING *)
+0x140040554 VhdmpiRemovePendingSnapshot(_VHDS_STATE *)
+0x140040708 VhdmpiVhdSetCommitTransaction(_VHDS_STATE *,VHDS_TRANSACTION *)
+0x1400407dc Feature_269734202__private_IsEnabledDeviceUsageNoInline
+0x140040814 Feature_269734202__private_IsEnabledFallback
+0x140040830 Feature_2862590264__private_IsEnabledDeviceUsageNoInline
+0x140040868 Feature_2862590264__private_IsEnabledFallback
+0x140040884 VhdmpiMarkOperationComplete
+0x140040914 VhdmpiPrepareAndCommitCdpSnapshot
+0x140040a20 VhdmpiRevertCdpSnapshotCommit
+0x140040ae0 VhdmpiAeRetryIoCompletionRoutine(_DEVICE_OBJECT *,_IRP *,void *)
+0x140040bd0 VhdmpiAeRetryQueueWorkerRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x140040d70 VhdmpiAeTimerDpcRoutine(_KDPC *,void *,void *,void *)
+0x140040d88 AeSupportFreeWorkItem
+0x140040dac AeSupportSetGBAlignedFileOffset
+0x140040dc8 AeSupportSetZeroIo
+0x140040e24 AeSupportSynchronousFlush
+0x140040e40 AeSupportSynchronousWrite
+0x140040e64 VhdmpiAeWaitForSynchronousCompletion
+0x140040e9c VhdmpiUninitializeAeFile
+0x140040f04 VhdmpiAllocateOffloadContext(_VHD_IRP_CONTEXT_HEADER *,_VHD_OFFLOAD_IO_CONTEXT * *)
+0x140040fc4 VhdmpiCanOptimizeVdlExpandingZeroWrite(_VHD_IRP_CONTEXT_HEADER *)
+0x14004104c VhdmpiCompleteSucceededOffloadRead(_IRP *,_VHD_OFFLOAD_IO_CONTEXT *,_VHD_SRB_EXTENSION *)
+0x1400411d0 VhdmpiCompleteVdlExpandingOffloadWrite(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041298 VhdmpiContinueOffloadIo(_VHD_OFFLOAD_IO_CONTEXT *,void (*)(_VHD_THREAD_POOL_WORK_ITEM *))
+0x1400412e0 VhdmpiIsSparseHoleCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041310 VhdmpiMainOffloadIoCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x1400413b8 VhdmpiMainOffloadReadCompletion(_IRP *,_VHD_OFFLOAD_IO_CONTEXT *,_VHD_SRB_EXTENSION *)
+0x1400414a0 VhdmpiMainOffloadWriteCompletion(_IRP *,_VHD_OFFLOAD_IO_CONTEXT *,_VHD_SRB_EXTENSION *,_VHD_IRP_CONTEXT_HEADER *)
+0x140041630 VhdmpiMainProjectIoCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041740 VhdmpiOptimalZeroWriteSyncCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041780 VhdmpiSetZeroDataOffloadCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041840 VhdmpiSetZeroDataProjectCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x1400418e0 VhdmpiSetZeroDataSyncCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041950 VhdmpiSyncOffloadZeroWriteCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x1400419c0 VhdmpiSyncProjectionRangeCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041a70 VhdmpiVdlExpandingZeroWriteCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041b10 VhdmpiZeroWriteOffloadCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140041d2c Feature_3905130809__private_IsEnabledDeviceUsageNoInline
+0x140041d64 Feature_3905130809__private_IsEnabledFallback
+0x140041d80 Feature_993416506__private_IsEnabledDeviceUsageNoInline
+0x140041db8 Feature_993416506__private_IsEnabledFallback
+0x140041dd4 VhdmpiDequeueInitialize
+0x140041e14 VhdmpiFillZeroToken
+0x140041e44 VhdmpiShouldAttemptBlockProjection
+0x140041ea4 VhdmpiZeroCheckToken
+0x140041ed8 VhdmpIoPerfSendDiskData(_VHD_VIRTUAL_DISK *)
+0x140041f2c VhdmpWriteIoPerfHighLatency(_VHD_VIRTUAL_DISK *,_VHD_IO_PERF_IO_TYPE,__int64,ulong)
+0x140041fb8 VhdmpiInitializeIoPerf(void)
+0x1400420d0 McTemplateK0zxhzqx_EtwWriteTransfer
+0x1400421e0 McTemplateK0zxhzx_EtwWriteTransfer
+0x1400422e0 McTemplateK0zxtqx_EtwWriteTransfer
+0x1400423b8 McTemplateK0zzzxqxxxzzxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_EtwWriteTransfer
+0x1400428b4 McTemplateK0zzzxqxxxzzxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_EtwWriteTransfer
+0x140042f70 VhdmpiProbeFileQoSPolicyCompletion(_DEVICE_OBJECT *,_IRP *,void *)
+0x140043024 Feature_2592048442__private_IsEnabledDeviceUsageNoInline
+0x14004305c Feature_2592048442__private_IsEnabledFallback
+0x140043078 VhdmpiAllocateAndInitializeOffloadOp(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,_VHD_OFFLOAD_OP * *)
+0x14004314c VhdmpiCompleteOffloadRequest(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,long,ulong,unsigned __int64,VHD_SCSI_ACTION *)
+0x140043580 VhdmpiCopyOffloadIrpStatusNeedsSpecificScsiSense(long,_SCSI_SENSE_BYTES *)
+0x1400435ec VhdmpiOffloadTableInsertLocked(VHD_SCSI_STATE *,_VHD_OFFLOAD_OP *)
+0x1400437c4 VhdmpiOffloadTableScanBin(_LIST_ENTRY *,uint)
+0x1400437e0 VhdmpiReceiveRodTokenInformation(VHD_SCSI_REQUEST *,_VHD_OFFLOAD_OP *)
+0x1400438b4 VhdmpiReceiveRodTokenInformationRead(_VHDMP_READ_RECEIVE_ROD_TOKEN_INFORMATION_HEADER *,_VHD_OFFLOAD_OP *)
+0x140043a74 VhdmpiReceiveRodTokenInformationWrite(_VHDMP_WRITE_RECEIVE_ROD_TOKEN_INFORMATION_HEADER *,_VHD_OFFLOAD_OP *)
+0x140043bc0 VhdmpiScsiCommandCompareAndWrite(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140043c3c VhdmpiScsiCommandCopyOperationAbort(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *)
+0x140043d10 VhdmpiScsiCommandCopyOperations(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140043f00 VhdmpiScsiCommandGetLbaStatus(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140043fe0 VhdmpiScsiCommandModeSelect(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140044150 VhdmpiScsiCommandPassthrough(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14004417c VhdmpiScsiCommandPopulateToken(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400448d0 VhdmpiScsiCommandRead12(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400449a0 VhdmpiScsiCommandRead6(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140044a00 VhdmpiScsiCommandReceiveRodTokenInformation(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140044d00 VhdmpiScsiCommandRequestSense(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140044e20 VhdmpiScsiCommandStartStopUnit(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140044eb0 VhdmpiScsiCommandWrite12(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140044f50 VhdmpiScsiCommandWrite6(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140044fb0 VhdmpiScsiCommandWriteSame16(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140045010 VhdmpiScsiCommandWriteSame(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x1400450a8 VhdmpiScsiCommandWriteUsingToken(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x14004591c VhdmpiValidateCompareAndWriteScsiAction(VHD_SCSI_ACTION *,VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,ulong,unsigned __int64)
+0x140045a20 VhdmpiValidateSendDiagnosticCommand(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140045a70 VhdmpiValidateVerifyCommands(VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,VHD_SCSI_ACTION *)
+0x140045b7c VhdmpiValidateWriteSameScsiAction(VHD_SCSI_ACTION *,VHD_SCSI_STATE *,VHD_SCSI_REQUEST *,ulong,unsigned __int64)
+0x140045c84 VhdmpiChangeScsiStateTemporaryReadOnlyState
+0x140045c90 VhdmpiGetPersistentScsiState
+0x140045ce8 VhdmpiInitializeVhdScsiParser
+0x140045ec0 VhdmpiPreventScsiStateWrites
+0x140045ecc VhdmpiPutPersistentScsiState
+0x140045f20 VhdmpiUninitializeScsiState
+0x140045fa0 VhdmpAdapterControl(void *,_SCSI_ADAPTER_CONTROL_TYPE,void *)
+0x140045fd0 VhdmpResetBus(void *,ulong)
+0x140046020 VhdmpiAddVirtualDiskParent(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x140046494 VhdmpiCloseHandler(_IRP *)
+0x1400465a0 VhdmpiCompleteBackingSetStoreOptimizations(_VHD_SET_BACKING_STORE_OPTIMIZATIONS_CONTEXT *,long)
+0x14004669c VhdmpiCompleteOperation(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400467ec VhdmpiCreateAclFromSid(_ACL *,void *,_ACL * *)
+0x140046924 VhdmpiExtractRawScsiUserBuffer(_VHD_RAW_SCSI *)
+0x140046b5c VhdmpiFreeSetVirtualDiskOptimizationsContext(_VHD_SET_BACKING_STORE_OPTIMIZATIONS_CONTEXT *)
+0x140046bb8 VhdmpiFreeVhdScsiPassthroughContext(_VHD_SCSI_PASSTHROUGH_CONTEXT *)
+0x140046bfc VhdmpiGetOperationProgress(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x140046eb8 VhdmpiGetVirtualDiskEaInfo(_IRP *,_VHDMP_CREATE_INFORMATION *)
+0x140047028 VhdmpiGetVmGroupSid(void * *)
+0x140047118 VhdmpiHandlePnpSrbRequest(_VHD_ADAPTER_EXTENSION *,_SCSI_PNP_REQUEST_BLOCK *)
+0x140047358 VhdmpiIsoControlObjectDeviceControlHandler(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x140047630 VhdmpiProcessLunReset(_SCSI_REQUEST_BLOCK *)
+0x140047704 VhdmpiProcessRawScsiCommand(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x140047948 VhdmpiProcessShutdown(_SCSI_REQUEST_BLOCK *)
+0x140047a14 VhdmpiQueryAttachedVirtualDisks(_IRP *)
+0x140047cdc VhdmpiQueryProperty(_DEVICE_OBJECT *,_IRP *)
+0x140048218 VhdmpiQueryVhdFileName(_DEVICE_OBJECT *,_IRP *)
+0x140048428 VhdmpiQueryVirtualDiskName(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400487c0 VhdmpiRawScsiEndIo(void *,long)
+0x140048810 VhdmpiRawScsiEndIoInternal(_VHD_RAW_SCSI *,long)
+0x14004891c VhdmpiRootControlObjectDeviceControlHandlerKernelMode(_IRP *)
+0x140048980 VhdmpiRootControlObjectDeviceControlHandlerUserMode(_IRP *)
+0x140048a7c VhdmpiValidateRawScsiCommand(_IRP *,_STORAGE_RAW_SCSI_COMMAND_REQUEST * *,_STORAGE_RAW_SCSI_COMMAND_RESPONSE * *,ulong *)
+0x140048cb0 VhdmpiVirtualScsiPassthroughCompletionRoutine(_DEVICE_OBJECT *,_IRP *,void *)
+0x140048f20 VhdmpiVirtualStorageSetBehaviorCompletionRoutine(_DEVICE_OBJECT *,_IRP *,void *)
+0x140048fbc Feature_1275035960__private_IsEnabledDeviceUsageNoInline
+0x140048ff4 Feature_1275035960__private_IsEnabledFallback
+0x140049010 Feature_2855435579__private_IsEnabledDeviceUsageNoInline
+0x140049048 Feature_2855435579__private_IsEnabledFallback
+0x140049064 Feature_2991734074__private_IsEnabledDeviceUsageNoInline
+0x14004909c Feature_2991734074__private_IsEnabledFallback
+0x1400490b8 Feature_4174525755__private_IsEnabledDeviceUsageNoInline
+0x1400490f0 Feature_4174525755__private_IsEnabledFallback
+0x14004910c McGenEventRegister_EtwRegister
+0x14004914c McGenEventUnregister_EtwUnregister
+0x140049180 VhdmpInitialize
+0x1400491d8 VhdmpiCTlogSetVirtualDiskParameters
+0x1400492b8 VhdmpiDisableCachedRundowns
+0x140049358 VhdmpiDisableVirtualDiskCachedRundowns
+0x1400493b8 VhdmpiEnableCachedRundowns
+0x1400493e8 VhdmpiEnableVirtualDiskCachedRundowns
+0x140049440 VhdmpiIsoAsyncNotify
+0x14004948c VhdmpiSetDeviceSecurity
+0x140049520 WppClassicProviderCallback
+0x14004957c _tlgDefineProvider_annotation__TlgTlgAggregateInternalProviderProv
+0x140049588 wil_details_FeatureDescriptors_SkipPadding
+0x1400495b0 wil_details_RecordCachedUsage
+0x140049700 wil_details_RecordFeatureUsageReporting
+0x140049784 VhdmpiCTLogCleanupTracking
+0x140049880 VhdmpiCTLogUninitVirtualDiskForTracing(_VHD_VIRTUAL_DISK *)
+0x140049a78 VhdmpiSetRctStateLocked(_VHD_BACKING_STORE_HEADER *,VHD_SECURITY_CONTEXT *,_VHD_SURFACE *,uchar)
+0x140049bfc Feature_1070577979__private_IsEnabledDeviceUsageNoInline
+0x140049c34 Feature_1070577979__private_IsEnabledFallback
+0x140049c50 VhdmpiAcquireBackingStoreAndRctAccess
+0x140049cd8 VhdmpiAcquireRctAccessForBackingStore
+0x140049e6c VhdmpiAcquireRctAccessForChain
+0x140049ef0 VhdmpiAddRefBackingStore
+0x140049f14 VhdmpiCTLogInitVirtualDiskForTracking
+0x14004a084 VhdmpiCTLogUninitVirtualDiskForTracking
+0x14004a110 VhdmpiCheckVolumeFreeSpace
+0x14004a364 VhdmpiComputeSmallestSafeVirtualSize
+0x14004a700 VhdmpiHoldAllIoAndWait
+0x14004a76c VhdmpiRefEmptyIsoBackingStore
+0x14004a7e4 VhdmpiReleaseAllIo
+0x14004a89c VhdmpiReleaseBackingStoreAccess
+0x14004a8b8 VhdmpiReleaseBackingStoreAndRctAccess
+0x14004a8fc VhdmpiReleaseRctAccessForBackingStore
+0x14004a9a0 VhdmpiReleaseRctAccessForChain
+0x14004aa04 VhdmpiSetRctState
+0x14004aacc VhdmpiUpdateScsiUnitAttentions
+0x14004ab94 VhdmpiVirtualDiskFlagsAsULONG
+0x14004ac44 VhdmpiVirtualDiskToInstanceId
+0x14004ac58 wistd::__compressed_pair<_DEVICE_OBJECT *,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>>::__compressed_pair<_DEVICE_OBJECT *,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>>(_DEVICE_OBJECT * &&,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)> &&)
+0x14004ac6c wil::out_param<wistd::unique_ptr<_DEVICE_OBJECT,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>>>(wistd::unique_ptr<_DEVICE_OBJECT,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>> &)
+0x14004ac84 wistd::unique_ptr<_DEVICE_OBJECT,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>>::unique_ptr<_DEVICE_OBJECT,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>>(wistd::unique_ptr<_DEVICE_OBJECT,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>> &&)
+0x14004acb0 wil::details::out_param_ptr_t<void * *,wistd::unique_ptr<VHD_NONPNP_IO,wistd::default_delete<VHD_NONPNP_IO>>>::~out_param_ptr_t<void * *,wistd::unique_ptr<VHD_NONPNP_IO,wistd::default_delete<VHD_NONPNP_IO>>>(void)
+0x14004acd4 wil::details::out_param_t<wistd::unique_ptr<_DEVICE_OBJECT,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>>>::~out_param_t<wistd::unique_ptr<_DEVICE_OBJECT,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>>>(void)
+0x14004acf8 wil::details::out_param_t<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>>::~out_param_t<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>>(void)
+0x14004ad1c RtlUnicodeStringPrintf(_UNICODE_STRING *,ushort const *,...)
+0x14004adbc VhdmpiNonPnpClearSurfaceDevice
+0x14004ae30 VhdmpiNonPnpEndIo
+0x14004ae90 VhdmpiNonPnpEndSynchronousIo
+0x14004aeb4 VhdmpiNonPnpFlushBuffers
+0x14004af74 VhdmpiNonPnpIo
+0x14004b27c VhdmpiNonPnpNotifyMountManager
+0x14004b464 VhdmpiNonPnpRead
+0x14004b658 VhdmpiNonPnpRegisterWithDepends
+0x14004b75c VhdmpiNonPnpSetSurfaceDevice
+0x14004b7c8 VhdmpiNonPnpTranslateRange
+0x14004b914 VhdmpiNonPnpWrite
+0x14004bae8 wistd::unique_ptr<VHD_NONPNP_IO,wistd::default_delete<VHD_NONPNP_IO>>::reset(VHD_NONPNP_IO *)
+0x14004bb1c wistd::unique_ptr<_DEVICE_OBJECT,wil::function_deleter<void (*)(_DEVICE_OBJECT *),&IoDeleteDevice(_DEVICE_OBJECT *)>>::reset(_DEVICE_OBJECT *)
+0x14004bb48 wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>::reset(_FILE_OBJECT *)
+0x14004bb74 operator new(unsigned __int64,unsigned __int64,ulong)
+0x14004bb9c operator new[](unsigned __int64,unsigned __int64,ulong)
+0x14004bbd0 VhdmpiFileWrapperRecoveryCompletionRoutineV2(long,void *)
+0x14004bcd0 VHD_RCT_STATE::VHD_RCT_STATE(void)
+0x14004bd3c VHD_RCT_STATE::~VHD_RCT_STATE(void)
+0x14004bd6c Rct::operator!=(Rct::RctId const &,Rct::RctId const &)
+0x14004bd9c VHD_RCT_STATE::`scalar deleting destructor'(uint)
+0x14004bdc4 VhdmpiAcquireRctFileWrapperAccess(VHD_RCT_STATE *,VHD_SECURITY_CONTEXT *,_BACKING_STORE_ACCESS_MODE)
+0x14004be50 VhdmpiActuallyMarkRctChanges(VHD_RCT_STATE *,MarkChangesOperation *,unsigned __int64,ulong,AE_TODO *)
+0x14004bf50 VhdmpiCloseRctFiles(_VHD_BACKING_STORE_HEADER *)
+0x14004c018 VhdmpiFinishMarkRctChanges(MarkChangesOperation *,long)
+0x14004c040 VhdmpiGenerateRctIdDuringMark(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14004c110 VhdmpiGenerateRctIdDuringMirror(VHD_RCT_STATE *)
+0x14004c218 VhdmpiGetRctCopyInformation(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *,VHD_RCT_STATE *,bool,unsigned __int64,unsigned __int64,Rct::SequenceTable::Range *,ulong *,unsigned __int64 *)
+0x14004c328 VhdmpiGetRctFileNames(_UNICODE_STRING const *,_UNICODE_STRING *,_UNICODE_STRING *)
+0x14004c624 VhdmpiInitializeRctFileWrapper(_UNICODE_STRING const *,_VHD_FILE_WRAPPER_CACHE_MODE,VHD_SECURITY_CONTEXT *,_VHD_BACKING_STORE_HEADER *,_VHD_FILE_WRAPPER *)
+0x14004c6f0 VhdmpiMakeRctFilesReadOnly(VHD_RCT_STATE *)
+0x14004c838 VhdmpiMakeRctFilesWritable(VHD_RCT_STATE *)
+0x14004c940 VhdmpiMarkRctChangesComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14004c95c VhdmpiOpenRctFiles(VHD_SECURITY_CONTEXT *,_VHD_BACKING_STORE_HEADER *)
+0x14004cd18 VhdmpiParseRctFiles(VHD_RCT_STATE *,Rct::Format::FailureReason *)
+0x14004d030 VhdmpiRctQueryChangesCallback(VHD_RCT_STATE *,RctQueryRecursiveOperation *,unsigned __int64,ulong,ulong)
+0x14004d160 VhdmpiRctQueryForCopyCallback(VHD_RCT_STATE *,RctQueryRecursiveOperation *,unsigned __int64,ulong,ulong)
+0x14004d274 VhdmpiRctQueryRecursive(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *,RctQueryRecursiveOperation *,unsigned __int64,unsigned __int64,bool (*)(VHD_RCT_STATE *,RctQueryRecursiveOperation *,unsigned __int64,ulong,ulong),unsigned __int64 *)
+0x14004d420 VhdmpiRctQueryRecursiveCallback(Rct::SequenceTable::QueryOperation *,unsigned __int64,ulong,ulong)
+0x14004d514 VhdmpiReleaseRctFileWrapperAccess(VHD_RCT_STATE *,_BACKING_STORE_ACCESS_MODE,__int64)
+0x14004d594 VhdmpiStateHasRctId(VHD_RCT_STATE *,Rct::RctId const &,ulong *)
+0x14004d5d0 VhdmpiUpdateRctHeader(VHD_RCT_STATE *)
+0x14004d774 VhdmpiValidateRctLinkageInfo(_VHD_BACKING_STORE_HEADER *,VHD_RCT_STATE *)
+0x14004d83c VhdmpiAcquireRctAccess
+0x14004dafc VhdmpiCompleteRctMergeSource
+0x14004db40 VhdmpiCopyRctInformation
+0x14004dcf0 VhdmpiCreateRctFiles
+0x14004de80 VhdmpiDeallocateRctInformation
+0x14004dfc8 VhdmpiDeleteRctFiles
+0x14004e170 VhdmpiDisableRct
+0x14004e1cc VhdmpiEnableRct
+0x14004e324 VhdmpiGetLastSealedRctId
+0x14004e3b4 VhdmpiIsActiveRctIdSealed
+0x14004e3c4 VhdmpiIsRctEnabled
+0x14004e3e4 VhdmpiMarkRctChanges
+0x14004e47c VhdmpiMergeRctIdList
+0x14004e564 VhdmpiMoveRctBranchOwnership
+0x14004e5bc VhdmpiPopulateRctFiles
+0x14004e9d8 VhdmpiQueryChangesSinceRctId
+0x14004ec0c VhdmpiReinitializeRctId
+0x14004edb4 VhdmpiReleaseRctAccess
+0x14004edd0 VhdmpiReleaseRctAccessEx
+0x14004ee7c VhdmpiReleaseRctOwnership
+0x14004eeb4 VhdmpiResizeRctFile
+0x14004f10c VhdmpiSetRctLinkageIds
+0x14004f23c VhdmpiSetRctLinkageWriteTime
+0x14004f334 IoPerfEntityEnable
+0x14004f340 WdmlibRtlInitUnicodeStringEx
+0x14004f390 Vhd2iBatPageAcquiredForUnanchorSpaceOnDisk
+0x14004f460 Vhd2iFlushCompleteUnanchorSpaceOnDisk
+0x14004f4a0 Vhd2ChangeRegionLocation
+0x14004f570 Vhd2iGotBlockMappingForGetBlockState
+0x14004f5f4 Vhd2HoldLogWrites
+0x14004f6e4 Vhd2ReleaseLogWrites
+0x14004f790 Vhd2iActivateLogAfterHeaderUpdateComplete
+0x14004f84c Vhd2iAlertOnLsn
+0x14004f96c Vhd2iCloseLog
+0x14004f9e8 Vhd2iCompleteLsnAlertsLocked
+0x14004fa70 Vhd2iCompleteRecoveryLog
+0x14004fb00 Vhd2iContinueFailLogAfterFlush
+0x14004fb70 Vhd2iContinueStartingLog
+0x14004fd40 Vhd2iContinueStartingLogAfterFlush
+0x14004fe90 Vhd2iContinueStartingLogAfterWrite
+0x14004ff50 Vhd2iEnableLogWriteModeForLogComplete
+0x14004fff0 Vhd2iFailLog
+0x1400500d0 Vhd2iFailLogCompleteLocked
+0x140050184 Vhd2iGetLastLsn
+0x140050194 Vhd2iIsLsnCommitted
+0x1400501b0 Vhd2iIsWithinSequence
+0x1400501dc Vhd2iStartLogAndUpdateHeader
+0x140050288 Vhd2AcquireFreeSpacePoolBitmapAndLock
+0x1400502d4 Vhd2ReleaseFileSpaceNoResizeFreeSpaceBitmapLocked
+0x140050328 Vhd2ReleaseFreeSpacePoolBitmapAndLock
+0x140050344 Vhd2iCancelReleaseLoggedSpace
+0x140050368 Vhd2iComputeAvailableBitmapAllocations
+0x1400503b0 Vhd2iComputeExcessBlockCountLocked
+0x140050470 Vhd2iFinishFullyExtendingFile
+0x1400504e0 Vhd2iFullyExtendFileLocked
+0x140050598 Vhd2iPrepareReleaseLoggedSpace
+0x1400505e4 Vhd2iReleaseLoggedSpace
+0x14005066c Vhd2iSetEofAsync
+0x1400506b8 Vhd2iUpdateFreeSpacePoolAfterTruncateLocked
+0x14005072c Vhd2CloseVhd
+0x1400507c4 Vhd2MakeWritable
+0x14005090c Vhd2SetCacheTimeout
+0x140050930 Vhd2iCleanCacheCompleteForDowngrade
+0x1400509c0 Vhd2iCompletionsDoneCompletionRoutine
+0x140050a20 Vhd2iDefaultQueryParentRangeState
+0x140050a40 Vhd2iFinalizeRecoveryForRundownComplete
+0x140050a78 Vhd2iReadEarlyStructures
+0x140050b38 Vhd2iReleaseWriteRundown
+0x140050b8c Vhd2iUpdateGuidsForWritableVhd
+0x140050c00 Vhd2CompleteRecovery
+0x140050c68 Vhd2GetCorruptReason
+0x140050c78 Vhd2GetReplayRequired
+0x140050c88 Vhd2SetResiliencyEnabledState
+0x140050cf0 Vhd2iBeginRecoveryCompletion
+0x140050ee0 Vhd2iCompleteRecoveryCompletion
+0x14005118c Vhd2iCompleteRecoveryVhd
+0x140051320 Vhd2iFailRecoveryCompletion
+0x1400513d0 Vhd2iFailVhd
+0x1400516a8 Vhd2iFinalizeRecovery
+0x1400518e0 Vhd2iRequireFlush
+0x14005190c Vhd2iUpdateVhdStatusNoRecovery
+0x14005198c Vhd2iVerifyChecksum
+0x140051a10 Vhd2iGenerateLocator
+0x140051ad8 Vhd2EnumerateMetadata
+0x140051bbc Vhd2iWriteMetadataTable
+0x140051c28 Vhd2MarkFileInitialized
+0x140051c50 Vhd2iBatPageAcquiredForClean
+0x140051d30 Vhd2iBatPageAcquiredForPageIn
+0x140051ef4 Vhd2iCleanBat
+0x140051f6c Vhd2iContinueAllocateBlockAfterSectorBitmapAllocate
+0x140052004 Vhd2iContinueCleanBat
+0x140052110 Vhd2iGotBlockMappingForGetEffectiveRangeState
+0x14005217c Vhd2iParseSingleBlockMapping
+0x140052258 Vhd2iRemoveSoftAnchoring
+0x1400522c0 Vhd2iSetSectorBitmapCompleteDuringBlockAllocate
+0x1400522ec Vhd2iUncollapseAllDataBlockTables
+0x140052370 Vhd2ScsiPassthroughCompletion
+0x1400523d0 Vhd2iContinueWriteAfterEnableWriteModes
+0x140052460 Vhd2iGotBlockMappingForPartialBlockRead
+0x140052540 Vhd2iGotBlockMappingForRead
+0x1400525f0 Vhd2iGotIsParentZeroForWrite
+0x1400526c8 Vhd2iMarkTransitioningBlocks
+0x1400527c0 Vhd2iTryWriteAgainAfterWritable
+0x140052830 Vhd2iForceCommitLsnContinue
+0x140052984 Vhd2iIssueRawFlush
+0x1400529a4 Vhd2iCompleteHeaderUpdate
+0x140052a30 Vhd2iHeaderFlushComplete
+0x140052ab0 Vhd2iHeaderLockAcquired
+0x140052ad0 Vhd2iHeaderWriteComplete
+0x140052b9c Vhd2iPerformSingleHeaderUpdate
+0x140052d48 Vhd2iUpdateHeader
+0x140052dd4 Vhd2iGetRegionIndexById
+0x140052e30 Vhd2iInitializeNormalizedSectorBitmap
+0x140052e80 Vhd2iReinitializeNormalizedSectorBitmap
+0x140052fb8 VhdSetAddSnapshotGuidEntry
+0x140052ff8 VhdSetAddSnapshotStringEntry
+0x140053048 VhdSetAddSnapshotTimeEntry
+0x140053084 VhdSetGetPendingVmSnapshotId
+0x1400530e8 VhdSetGetSnapshotCount
+0x140053108 VhdSetGetSnapshotCountEx
+0x140053184 VhdSetGetSnapshotEntry
+0x1400531e8 VhdSetGetVmSnapshot
+0x140053224 VhdSetPendSnapshotConversion
+0x1400532ec VhdSetPendSnapshotDeletion
+0x140053354 VhdSetRemoveEntryByType
+0x140053388 VhdSetValidateSnapshotEx
+0x1400533d8 VhdSetiIsValidSnapshotEntryByType
+0x14005355c VhdSetAddCdpSnapshotV1
+0x1400536a8 VhdSetAddCdpSnapshotV2
+0x1400537e8 VhdSetCalculateCdpSnapshotSize
+0x14005385c VhdSetCdpAddSnapshotToList
+0x1400539a4 VhdSetCdpPromoteLeaf
+0x140053a54 VhdSetCdpRemoveSnapshotFromList
+0x140053b10 VhdSetCdpUpdateSnapshotId
+0x140053bd0 VhdSetConstructCdpSnapshot
+0x140053d64 VhdSetConstructCdpSnapshotWithBuffer
+0x140053e70 VhdSetCycleDetectorDestroy
+0x140053ea4 VhdSetCycleDetectorInsertParent
+0x140053f28 VhdSetCycleDetectorResize
+0x140053fd4 VhdSetFillCdpSnapshotEntryQuery
+0x1400540d8 VhdSetGetActiveCdpSnapshotChain
+0x14005419c VhdSetGetActiveCdpSnapshotChainV1
+0x140054324 VhdSetGetActiveCdpSnapshotChainV2
+0x14005442c VhdSetGetCdpParentGuid
+0x14005448c VhdSetGetCdpSnapshotList
+0x140054668 VhdSetGetCdpSnapshotListV2
+0x140054848 VhdSetGetCdpSnapshotPath
+0x140054884 VhdSetIsRemoveCdpEntryAllowed
+0x1400549cc VhdSetModifyCdpSnapshotFromBuffer
+0x140054b94 VhdSetModifyCdpSnapshotFromEntry
+0x140054c88 VhdSetPrepareAndCommitCdpSnapshotV1
+0x140054d58 VhdSetPrepareAndCommitCdpSnapshotV2
+0x140054ef4 VhdSetQueryCdpSnapshot
+0x140054fac VhdSetQueryCdpSnapshotBuffer
+0x1400550ac VhdSetQueryCdpSnapshotFromEntry
+0x14005516c VhdSetQueryCdpSnapshotHead
+0x14005529c VhdSetQueryCdpSnapshotV2
+0x140055384 VhdSetRemoveCdpSnapshotV2
+0x140055430 VhdSetRevertCdpSnapshotCommitV1
+0x14005556c VhdSetRevertCdpSnapshotCommitV2
+0x1400556a0 VhdSetWriteCdpSnapshotList
+0x140055750 VhdSetiGetCdpListUsedLength
+0x14005578c VhdSetiGetCdpSnapshotCount
+0x140055808 VhdSetiGetCdpSnapshotCreationTime
+0x140055850 VhdSetiGetCdpSnapshotGUIDValue
+0x140055890 VhdSetiGetCdpSnapshotIndex
+0x1400558f0 VhdSetiGetCdpSnapshotList
+0x1400559d4 VhdSetBeginTransaction
+0x140055a44 VhdSetGetEntry
+0x140055ac0 VhdSetGetFreeTableIndexWithHint
+0x140055afc VhdSetGetLeafCdpEntry
+0x140055b54 VhdSetGetLeafPath
+0x140055b8c VhdSetGetPreviousUsedTableIndexWithHint
+0x140055bc8 VhdSetGetVmSnapshotEntry
+0x140055c3c VhdSetMarkEntryDeleted
+0x140055c4c VhdSetModifyPath
+0x140055d74 VhdSetUpdateLeafPath
+0x140055ec0 VhdSetUpdateTable
+0x140055fa0 VhdSetiCompleteTableUpdate
+0x140056074 VhdSetiGetEntryByType
+0x1400560b4 VhdSetiGetEntryString
+0x1400561a0 VhdSetiPerformSingleTableUpdate
+0x140056310 VhdSetiTableFlushComplete
+0x1400563a0 VhdSetiTableLockAcquired
+0x1400563d0 VhdSetiTableWriteComplete
+0x140056484 DvWaitRundownBarrier
+0x14005653c DvpExitClosedRundownBarrier
+0x140056574 DvIntervalAddNode
+0x1400565f8 DvIntervalCheckOverlap
+0x140056618 DvIntervalGetAllNodes
+0x14005665c DvIntervalGetNextSearchStep
+0x1400566b8 DvIntervalSearch
+0x140056708 DvIntervalTreeCompareFunction
+0x14005672c DvIntervalUpdateMaxValue
+0x140056774 DvRtlRbInsertNodeEx
+0x140056934 DvRtlRbRemoveNode
+0x140056c94 AeBuildDefaultCreatorString
+0x140056d80 AeSupportRandom
+0x140056e0c AeAllocateTimer
+0x140056e84 AeCancelTimer
+0x140056ef8 AeInitializeEnvironment
+0x14005706c AeOnTimerExpiry
+0x1400570f4 AeMarkCompletionGroupMemberComplete
+0x14005714c AeTryAcquireAsyncLock
+0x1400571c0 AeiCompletionGroupMemberComplete
+0x1400571dc AeDisableFlushSequencer
+0x140057288 AeEnableFlushSequencer
+0x140057304 AeRegisterFlushNotification
+0x140057398 AeRequireFsn
+0x140057448 AeBeginCacheRecovery
+0x1400574e4 AeCleanCacheRange
+0x1400575bc AeCompleteCacheRecovery
+0x140057660 AeDowngradeCache
+0x1400576fc AeFailCacheRecovery
+0x1400577ac AeForceCacheApply
+0x140057858 AeInitializeCache
+0x140057a84 AeReleaseCacheWrites
+0x140057af8 AeSetCacheTimeout
+0x140057ba8 AeUpdateCachedRegionLocation
+0x140057d60 AeiBeginCacheRecoveryAfterLog
+0x140057d80 AeiBeginCacheRecoveryCompletion
+0x140057da0 AeiBeginCacheRecoveryLocked
+0x140057e50 AeiCacheWriteCompletion
+0x140058210 AeiCallPreLogRoutine
+0x1400582c0 AeiCleanCacheOperationComplete
+0x140058380 AeiCompareCacheNodeByOffset
+0x1400583b0 AeiCompleteCacheRecoveryCompletion
+0x140058454 AeiCompleteCacheRecoveryLocked
+0x140058544 AeiContinueBeginCacheRecovery
+0x14005878c AeiContinueCleaningCacheRange
+0x140058a1c AeiFailRecoveryLocked
+0x140058b38 AeiPerformCacheWrite
+0x140058c0c AeiRecoverCacheTransactionLocked
+0x140058eb8 AeiReleaseCacheWritesLocked
+0x140058f50 AeiRetryAcquireCache
+0x140058fb8 AeiSignalBeginRecoveryLocked
+0x140058ff4 AeiSignalCleanCacheOperationLocked
+0x140059034 AeiWriteOrderedCacheNodes
+0x140059154 Feature_575537464__private_IsEnabledDeviceUsageNoInline
+0x14005918c Feature_575537464__private_IsEnabledFallback
+0x1400591a8 Rct::AllocateBranchHistory(ulong,Rct::Format::BranchHistoryEntry *,ulong)
+0x140059224 Rct::HeaderMrtUpdateOperation::Cleanup(void)
+0x14005926c Rct::Header::ClearBranchHistoryAfterMerge(void)
+0x140059340 Rct::HeaderUpdateOperation::Execute(AE_ENVIRON *,AE_FILE *,AE_FLUSH_SEQUENCER *,Rct::Header *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x140059460 Rct::HeaderUpdateOperation::FlushComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x140059500 Rct::Header::GenerateFormattedHeader(Rct::Format::Header *)
+0x1400595d0 Rct::Header::GenerateNewRctId(void)
+0x1400596dc Rct::Header::GetActiveSequenceNumber(void)
+0x14005974c Rct::Header::GetBranchHistoryOverlap(Rct::Header const &,ulong *,ulong *)
+0x140059938 Rct::Header::InitializeForNewFile(_GUID const &,unsigned __int64,Rct::RctId const &,bool)
+0x140059a0c Rct::Header::InitializeFromFormattedFullHeader(Rct::Format::FullHeader *,Rct::Format::FailureReason *)
+0x140059b40 Rct::Header::MergeBranchHistory(Rct::Header const &,bool *)
+0x140059d18 Rct::Header::RctIdToSequenceNumber(Rct::RctId const &,ulong *)
+0x140059db4 Rct::Header::SequenceNumberToRctId(ulong,bool,Rct::RctId *)
+0x140059e54 Rct::ValidateBranchHistory(Rct::Format::BranchHistoryEntry const *,ulong,Rct::RctId const &,bool)
+0x140059f28 Rct::ValidateFullHeader(Rct::Format::FullHeader const *,ulong *)
+0x140059fb0 Rct::ValidateHeader(Rct::Format::Header const *)
+0x14005a090 Rct::HeaderUpdateOperation::WriteComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005a108 Rct::HeaderUpdateOperation::WriteHeader(ulong)
+0x14005a1c4 Rct::SequenceTable::SequenceTable(void)
+0x14005a33c Rct::SequenceTable::UpdateIo::UpdateIo(void)
+0x14005a34c Rct::SequenceTable::UpdateIo::~UpdateIo(void)
+0x14005a36c Rct::SequenceTable::UpdateIo::`scalar deleting destructor'(uint)
+0x14005a394 Rct::SequenceTable::AcquireCacheEntry(Rct::PageCacheEntry *)
+0x14005a3c4 Rct::SequenceTable::AllocateCacheEntry(void)
+0x14005a51c Rct::SequenceTable::AllocateNewOffsetTable(ulong,ulong,Rct::OffsetEntry * *)
+0x14005a5b4 Rct::SequenceTable::CompleteConsumeMrtTables(Rct::SequenceTable::ConsumeMrtOperation *,AE_TODO *,long,bool)
+0x14005a758 Rct::SequenceTable::ConsumeModifiedRegionTables(Rct::Format::ModifiedRegionTable *,Rct::Format::FailureReason *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005a994 Rct::SequenceTable::ConsumeOffsetTable(unsigned __int64,Rct::Format::SequenceOffsetTablePage *,ulong,ulong)
+0x14005acd8 Rct::SequenceTable::ContinueConsumeMrtTables(Rct::SequenceTable::ConsumeMrtOperation *,AE_TODO *)
+0x14005ade4 Rct::SequenceTable::ContinueExpand(Rct::SequenceTable::ExpandOperation *,AE_TODO *)
+0x14005b078 Rct::SequenceTable::ContinueQuery(Rct::SequenceTable::QueryOperation *,AE_TODO *)
+0x14005b358 Rct::SequenceTable::ContinueUpdate(Rct::SequenceTable::UpdateOperation *,AE_TODO *)
+0x14005b520 Rct::SequenceTable::EvaluatePageCache(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005b808 Rct::SequenceTable::Expand(Rct::SequenceTable::ExpandOperation *,unsigned __int64,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005b924 Rct::OffsetEntry::FilePage(void)
+0x14005b940 Rct::OffsetEntry::FromFilePage(ulong,Rct::PageCacheEntry *)
+0x14005b970 Rct::SequenceTable::GotOffsetRangeLock(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005b990 Rct::SequenceTable::GotRangeLock(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005ba44 Rct::SequenceTable::Initialize(AE_ENVIRON *,ulong *,ulong *,ulong *,AE_FILE *,AE_FILE *)
+0x14005bc0c Rct::SequenceTable::UpdateIo::Initialize(Rct::SequenceTable *)
+0x14005bc3c Rct::SequenceTable::InvalidateOffsetEntryCache(ulong)
+0x14005bc78 Rct::SequenceTable::IsUpdatePresentInOffsetTable(unsigned __int64,unsigned __int64,ulong)
+0x14005be00 Rct::SequenceTable::LockAcquiredForExpand(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005bf50 Rct::SequenceTable::LockAcquiredForExpandFailure(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005bff0 Rct::SequenceTable::LockAcquiredForQuery(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005c010 Rct::SequenceTable::LockAcquiredForShrink(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005c270 Rct::SequenceTable::LockAcquiredForTruncate(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005c32c Rct::SequenceTable::LockRange(Rct::SequenceTable::RangeLockOperation *,AE_TODO *)
+0x14005c3e0 Rct::SequenceTable::LockRangeOffsetTable(Rct::SequenceTable::RangeLockOperation *,AE_TODO *)
+0x14005c530 Rct::SequenceTable::OffsetTableWriteCompleteForExpand(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005c6a0 Rct::SequenceTable::OffsetWriteCompleteForUpdateRange(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005c880 Rct::PageCountToOffsetAlignedPageCount(ulong)
+0x14005c8d0 Rct::SequenceTable::ReadCompleteForExpand(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005ca00 Rct::SequenceTable::ReadCompleteForQuery(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005cd10 Rct::SequenceTable::ReadCompleteForUpdateRange(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005ce60 Rct::SequenceTable::ReadPage(ulong,AE_IO *,AE_COMPLETION_CONTEXT *,void (*)(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *))
+0x14005cef8 Rct::SequenceTable::ReleaseCacheEntry(Rct::PageCacheEntry *,bool)
+0x14005cfd0 Rct::SequenceTable::Shrink(Rct::SequenceTable::ShrinkOperation *,unsigned __int64,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005d080 Rct::SequenceTable::Truncate(Rct::SequenceTable::TruncateOperation *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005d128 Rct::SequenceTable::UnlockRange(Rct::SequenceTable::RangeLockOperation *)
+0x14005d438 Rct::SequenceTable::Update(Rct::SequenceTable::UpdateOperation *,Rct::SequenceTable::Range *,ulong,bool,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005d500 Rct::SequenceTable::UpdateCompleteForConsumeMrtTables(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005d540 Rct::SequenceTable::UpdateCompleteForExpand(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005d630 Rct::SequenceTable::UpdateRangeAcquireIo(Rct::SequenceTable::UpdateOperation *)
+0x14005d7dc Rct::SequenceTable::UpdateRangeComplete(Rct::SequenceTable::UpdateOperation *,AE_TODO *)
+0x14005d8d8 Rct::SequenceTable::UpdateRangeLocked(Rct::SequenceTable::UpdateOperation *,AE_TODO *)
+0x14005da40 Rct::SequenceTable::UpdateRangeReleaseIo(Rct::SequenceTable::UpdateOperation *,AE_TODO *)
+0x14005dae8 Rct::SequenceTable::UpdateRangeWrite(Rct::SequenceTable::UpdateOperation *,AE_TODO *)
+0x14005dfd8 Rct::SequenceTable::UpdateRangeWriteOffsetTable(Rct::SequenceTable::UpdateOperation *,AE_TODO *)
+0x14005e114 Rct::ValidateSequenceTablePageHeader(Rct::Format::SequenceTablePage *,ulong)
+0x14005e160 Rct::SequenceTable::WriteCompleteForConsumeMrtTables(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005e190 Rct::SequenceTable::WriteCompleteForExpand(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005e300 Rct::SequenceTable::WriteCompleteForUpdateRange(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005e540 Rct::SequenceTable::WriteOffsetTablePage(ulong,ulong,Rct::OffsetEntry,AE_IO *,void *,AE_COMPLETION_CONTEXT *,void (*)(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *))
+0x14005e654 Rct::SequenceTable::WritePage(ulong,AE_IO *,AE_COMPLETION_CONTEXT *,void (*)(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *))
+0x14005e6f0 Rct::InitialReadOperation::Cleanup(void)
+0x14005e748 Rct::MrtLayoutOperation::Cleanup(void)
+0x14005e790 Rct::InitialReadOperation::Execute(AE_ENVIRON *,AE_FILE *,Rct::Header *,Rct::SequenceTable *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005e8ec Rct::LayoutOperation::Execute(AE_ENVIRON *,AE_FILE *,_UNICODE_STRING const *,Rct::Header *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005ebe0 Rct::LayoutOperation::FlushComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005ec30 Rct::MrtLayoutOperation::HeaderWriteComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005ed00 Rct::InitialReadOperation::OffsetTableReadComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005edf0 Rct::InitialReadOperation::ReadComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005f010 Rct::MrtInitialReadOperation::Cleanup(void)
+0x14005f060 Rct::MrtInitialReadOperation::ConsumeMrtTablesComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005f0ac Rct::MrtInitialReadOperation::Execute(AE_ENVIRON *,AE_FILE *,Rct::HeaderMrt *,Rct::SequenceTable *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005f204 Rct::MrtLayoutOperation::Execute(AE_ENVIRON *,AE_FILE *,_UNICODE_STRING const *,Rct::HeaderMrt *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005f450 Rct::MrtInitialReadOperation::ReadComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005f55c Rct::BinToHex<ushort>(ushort,ushort *)
+0x14005f5a8 Rct::BinToHex<ulong>(ulong,ushort *)
+0x14005f5e8 Rct::HexToBin<ushort>(ushort const *,ushort *)
+0x14005f648 Rct::HexToBin<ulong>(ushort const *,ulong *)
+0x14005f69c Rct::BinToHex(uchar const *,ulong,ushort *)
+0x14005f70c Rct::GenerateRctId(Rct::RctId const &,_UNICODE_STRING *)
+0x14005f7ec Rct::HexToBin(ushort const *,ulong,uchar *)
+0x14005f860 Rct::HexToNibble(ushort,uchar *)
+0x14005f88c Rct::NibbleToHex(uchar)
+0x14005f8a4 Rct::ParseRctId(_UNICODE_STRING const &,Rct::RctId *)
+0x14005f98c Rct::HeaderMrtUpdateOperation::Execute(AE_ENVIRON *,AE_FILE *,AE_FLUSH_SEQUENCER *,Rct::HeaderMrt *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005faa0 Rct::HeaderMrtUpdateOperation::FlushComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005fb3c Rct::HeaderMrt::GenerateFormattedHeader(Rct::Format::MrtHeader *)
+0x14005fb98 Rct::HeaderMrt::InitializeFromFormattedFullHeader(Rct::Format::MrtFullHeader *,Rct::Format::FailureReason *)
+0x14005fc48 Rct::ValidateHeader(Rct::Format::MrtHeader const *)
+0x14005fca0 Rct::HeaderMrtUpdateOperation::WriteComplete(AE_ENVIRON *,AE_COMPLETION_CONTEXT *,AE_TODO *)
+0x14005fd18 Rct::HeaderMrtUpdateOperation::WriteHeader(ulong)
+0x14005fdc8 Rct::FreeSpace::ClaimPage(ulong)
+0x14005fdf4 Rct::FreeSpace::ClaimRange(ulong,ulong)
+0x14005fe60 Rct::FreeSpace::FindAndClaimFreePageAfter(ulong,ulong *)
+0x14005fecc Rct::FreeSpace::FreeRange(ulong,ulong)
+0x14005fef0 Rct::FreeSpace::GetRequiredPageCount(void)
+0x14005ff30 Rct::FreeSpace::Initialize(ulong,ulong,ulong)
+0x14005ffd4 Rct::FreeSpace::Resize(ulong)
+0x1400600f8 HvipApertureDetectParameters
+0x1400601bc HvipApertureDirectHypercall
+0x1400601e8 HviGetHardwareFeatures
+0x140060258 HviGetHypervisorVendorAndMaxFunction
+0x140060298 AggregateField
+0x1400602d8 CBufferGetNextOffset
+0x14006030c CompareEventEntry
+0x140060398 ComputeEventEntryHash
+0x140060428 CreateNewEventEntry
+0x140060668 DestroyEventEntry
+0x140060690 EnableFlushTimer
+0x1400606ec FinishHash
+0x140060708 FlushLookUpTableBucket
+0x14006081c InsertEventEntryInLookUpTable
+0x140060b24 RunningHash
+0x140060b58 TlgAggregateAbsorbEvent
+0x140060c50 TlgAggregateInternalFlushTimerCallbackKernelMode(_EX_TIMER *,void *)
+0x140060c94 _tlgWriteAgg
+0x140060d30 _guard_check_icall_nop
+0x140060d48 __GSHandlerCheck
+0x140060d6c __GSHandlerCheckCommon
+0x140060dd2 __chkstk_0
+0x140060df0 __cpu_features_init
+0x140060ec0 __security_check_cookie
+0x140060ef0 HvipApertureVmfuncSwitchEptp
+0x140060f00 HvipApertureIntelVmcall
+0x140060f10 HvipApertureAmdVmcall
+0x140060f40 _guard_dispatch_icall
+0x140060f70 _guard_dispatch_icall_nop
+0x140060fa0 _guard_xfg_dispatch_icall_nop
+0x140060fe0 memcmp
+0x140061100 memmove
+0x140061400 memset
+0x140061540 __memset_repmovs
+0x1400615c0 __memset_query
+0x140061640 __memset_spec_ermsb
+0x140061780 __memset_spec_ermsb_repmovsb
+0x140061800 __memset_spec_plain
+0x140062010 _guard_dispatch_icall$thunk$10345483385596137414
+0x140062020 memset$thunk$772440563353939046
+0x14009c008 Vhd2iCompleteMetadataOp
+0x14009c0d8 VhdmpiCompactionBuildSideFreeList(_VHD1_BACKING_STORE *,_STRUCTURE_BOUNDS *,ulong,ulong,unsigned __int64,_BLOCK_LIST *)
+0x14009c3d8 VhdmpiDeinitializeBlockList(_BLOCK_LIST *)
+0x14009c410 VhdmpiSortBlockList(_BLOCK_LIST *,_BLOCK_LIST *)
+0x14009c588 Vhd2iUnmarkTrimmedBlock
+0x14009c5e8 Vhd2iUnmarkTrimmedBlockLocked
+0x14009c64c VhdmpiDuplicateUnicodeStringToString
+0x14009c728 Vhd2iReinitializeTrimmedBlockTracker
+0x14009c7d8 Vhd2iVerifyKnownMetadata
+0x14009c8e8 Vhd2SetParentLocator
+0x14009ca34 VhdmpiReleaseBackingStoreChainAccessForSecurityContext
+0x14009cad0 VhdmpiDeinitializeVolumeClusterBitmap
+0x14009cafc VhdmpiClearVolumeClusterBits
+0x14009cb60 VhdmpiVhd1IsAnyPortionOfRangeDefinedByThisBackingStore(_VHD_BACKING_STORE_HEADER *,unsigned __int64,ulong)
+0x14009cbf8 Vhd2GetParentLocator
+0x14009ccbc Vhd2iInitializeSpace
+0x14009cdc4 VhdmpiGetDriveTypeFromFileName
+0x14009ce78 IoPerfEntityDisable
+0x14009cec0 IoPerfPcwRemoveEntityFromCache(_IO_PERF_ENTITY_DATA *)
+0x14009cf08 VhdmpiFileWrapperInitializeRecoveryIrps(_VHD_FILE_WRAPPER *)
+0x14009cf60 Vhd2OpenVhdEx
+0x14009cfc0 DvRundownWorkQueue
+0x14009d054 VhdmpiCreateNtFilePath
+0x14009d0d8 IoPerfRemoveEntityFromEntityList(_IO_PERF_ENTITY_DATA *)
+0x14009d154 VhdmpiCloseFileForMatching
+0x14009d1a0 VhdmpiWriteVhdFileAtPassiveLevel
+0x14009d1d0 Vhd2iCleanupTrimmedBlockTracker
+0x14009d218 VhdmpiWriteFileSynchronous
+0x14009d244 VhdmpiClearBlockList(_BLOCK_LIST *)
+0x14009d250 VhdmpiBlockListCount(_BLOCK_LIST *)
+0x14009d25c VhdmpiGetFileVolumeDevice(_FILE_OBJECT *,_DEVICE_OBJECT * *)
+0x14009d280 VhdmpiAllocateAsyncContext(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_DESCRIPTOR *)
+0x14009d458 VhdmpiCancelDequeuedAsyncOp(_IRP *)
+0x14009d518 VhdmpiFreeAsyncContext(_VHD_ASYNC_OP_CONTEXT *)
+0x14009d634 VhdmpiStartAsyncOp(_VHD_HANDLE_CONTEXT *,_IRP *,_VHD_ASYNC_OP_CONTEXT *)
+0x14009d948 VhdmpiStartVirtualDiskAsyncOp(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x14009db6c wil_RtlStagingConfig_QueryFeatureState
+0x14009dc40 VhdmpiCleanupCompact(_VHD_ASYNC_OP_CONTEXT *)
+0x14009dd10 VhdmpiCompactThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x14009dee8 VhdmpiGetDriveNumber(_VHD_SURFACE *,ulong *)
+0x14009dfa0 VhdmpiInitializeCompact(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x14009e218 VhdmpiOpenDriveDirectoryObject(void * *,ulong)
+0x14009e2fc VhdmpiDeallocateVolumeList(_VHD_COMPACT_CONTEXT *)
+0x14009e3a4 VhdmpiEnumerateVolumes(_VHD_COMPACT_CONTEXT *)
+0x14009e9a0 HighestPhysicalFirstCompareCallback(_BLOCK_POSITION *,_BLOCK_POSITION *)
+0x14009e9b0 LowestPhysicalFirstCompareCallback
+0x14009e9c0 LowestVirtualBlockIndexFirstCompareCallback
+0x14009e9d4 VhdmpiAddToBlockList(_BLOCK_LIST *,_BLOCK_POSITION *)
+0x14009ea38 VhdmpiAddToRun(_RUN *,unsigned __int64,unsigned __int64)
+0x14009ea5c VhdmpiBlockListGetElement(_BLOCK_LIST *,ulong)
+0x14009ea70 VhdmpiCompactionCopyRangeSync
+0x14009ec88 VhdmpiCompactionFlushItemChanges(_VHD_COMPACT_CONTEXT *,_VHD_BACKING_STORE_HEADER *,uint)
+0x14009ecfc VhdmpiCompactionProcessMoveList
+0x14009f160 VhdmpiCompactionReTrimFileLevel
+0x14009f48c VhdmpiCompactionZeroScanRange
+0x14009f56c VhdmpiDeleteLastItemFromSortedBlockList(_BLOCK_LIST *,_BLOCK_POSITION *)
+0x14009f578 VhdmpiDoCompaction(_VHD_COMPACT_CONTEXT *)
+0x14009f7bc VhdmpiGetIsVolumeClusterAllocated
+0x14009fa1c VhdmpiInsureVolumeClusterBitmapAllocated
+0x14009faf0 VhdmpiSnipBlockFromRun(_RUN *,unsigned __int64 *)
+0x14009fb40 VhdmpiSortAndTruncateBlockList
+0x14009fb70 VhdmpiCleanupCreate(_VHD_ASYNC_OP_CONTEXT *)
+0x14009fd98 VhdmpiCloseSourceVirtualDisk(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *)
+0x14009fe10 VhdmpiFindBackingStoreWithMatchingParent(_VHD_VIRTUAL_DISK *,_UNICODE_STRING const *,_VHD_BACKING_STORE_HEADER * *)
+0x14009fedc VhdmpiGetPhysicalDiskProperties(_FILE_OBJECT *,unsigned __int64 *,ulong *,ulong *)
+0x1400a0030 VhdmpiInitializeCreate(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400a02fc VhdmpiInitializeCreateContext(_STORAGE_CREATE_VIRTUAL_DISK_LEV1_REQUEST *,ulong,_VHD_VIRTUAL_DISK *,_VHD_CREATE_CONTEXT *,uchar)
+0x1400a0730 VhdmpiInitializeVhdSetCreate(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400a0950 VhdmpiInitializeVhdSetExtract(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400a0c20 VhdmpiIsPhysicalDisk(_FILE_OBJECT *,uchar *)
+0x1400a0d80 VhdmpiOpenSourceVirtualDisk(_VHD_HANDLE_CONTEXT *,_BACKING_STORE_PARSER const *,_UNICODE_STRING const *,_VHD_VIRTUAL_DISK * *)
+0x1400a0ee0 VhdmpiReleasePhysicalDiskOwnership(_FILE_OBJECT *,VHD_DISK_OWNERSHIP *)
+0x1400a0f80 VhdmpiTakePhysicalDiskOwnership(_FILE_OBJECT *,VHD_DISK_OWNERSHIP *)
+0x1400a1158 VhdmpiCancelServerTimeoutHandling
+0x1400a11c0 VhdmpiCleanupVhdSetExtractCdpLog(_VHD_ASYNC_OP_CONTEXT *)
+0x1400a1260 VhdmpiCtCreateEnableTrackingRequest(_VHD_HANDLE_CONTEXT *,_STORAGE_ENABLE_TRACKING_VIRTUAL_DISK_V2_REQUEST *,_STORAGE_ENABLE_TRACKING_VIRTUAL_DISK_V2_REQUEST * *)
+0x1400a14c8 VhdmpiCtCreateNewLogFile(_VHD_HANDLE_CONTEXT *,_UNICODE_STRING *,_UNICODE_STRING *)
+0x1400a1560 VhdmpiInitializeVhdSetExtractCdpLog(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400a1850 VhdmpiVhdsetExtractCdpLogThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400a19a8 VhdmpiAbortMultiStageSwitchLogFile
+0x1400a1e18 VhdmpiAbortMultiStageSwitchLogFileInternal
+0x1400a1f70 VhdmpiCTServerTimeoutWorkerRoutine
+0x1400a211c VhdmpiDisableTracking
+0x1400a2680 VhdmpiGetCTLogInformation
+0x1400a28fc VhdmpiMultiStageSwitchLogFile
+0x1400a35c0 VhdmpiCTLogMirroringConstructMirrorLogFileName
+0x1400a37ac VhdmpiCTLogMirroringCopyLogBlocks
+0x1400a3908 VhdmpiCTLogMirroringZeroLogFileChunk
+0x1400a3b80 VhdmpiCTLogMirroringZeroLogFilePortion
+0x1400a3c68 VhdmpiCTLogPopulateNewBackingStoreFileContents(_CTLOG_BACKING_STORE *,_GUID *,_GUID *,ulong)
+0x1400a3d24 VhdmpiVerifyCTLogHeader(_CTLOG_BACKING_STORE *)
+0x1400a4138 VhdmpiCTLogCloseBackingStore
+0x1400a4204 VhdmpiCTLogCreateBackingStore
+0x1400a47ec VhdmpiCTLogDeleteBackingStore
+0x1400a496c VhdmpiCTLogVerifyAndLoadBackingStore
+0x1400a4aec VhdmpiClearEOLLocationInHeader
+0x1400a4c1c VhdmpiFlushCTLogHeader
+0x1400a4de4 VhdmpiCTGetVhdFileTimeAndDataWriteGuid
+0x1400a4f18 VhdmpiCTLogMetadataSynchronousIo
+0x1400a5160 VhdmpiReadCTLogFileAtPassiveLevel
+0x1400a51a0 VhdmpiWriteCTLogFileAtPassiveLevel
+0x1400a51e0 VhdmpiCTInitializeLogBufferManager(_CTLOG_BUFFER_MANAGER *,_VHD_VIRTUAL_DISK *)
+0x1400a5458 VhdmpiCTUninitializeLogBufferManager(_CTLOG_BUFFER_MANAGER *)
+0x1400a54e4 VhdmpiInitializeGPCTLPerfOpts
+0x1400a56b0 VhdmpNotifySystemEventDismount
+0x1400a581c VhdmpiBeginRegisterDiskWithDependencyDriver
+0x1400a5cb0 VhdmpiDependencyRemoval
+0x1400a5f1c VhdmpiDependencyUpdate
+0x1400a6348 VhdmpiEndRegisterDiskWithDependencyDriver
+0x1400a651c VhdmpiQueryDependentDisk
+0x1400a6d44 VhdmpiQueryDependentDiskQos
+0x1400a7078 VhdmpiRegisterDependentDiskName
+0x1400a7214 VhdmpiRegisterDiskWithDependencyDriver
+0x1400a73cc VhdmpiUndoBeginRegisterDiskWithDependencyDriver
+0x1400a7484 VhdmpiUnregisterDiskWithDependencyDriver
+0x1400a7630 VhdmpiIsoEjectMediaThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400a78a0 VhdmpiIsoInsertMediaThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400a7c20 VhdmpiCleanupExpand(_VHD_ASYNC_OP_CONTEXT *)
+0x1400a7c80 VhdmpiInitializeExpand(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400a7e34 VhdmpiWin32NTVolumeNameToNtPathName(_UNICODE_STRING *,_UNICODE_STRING *)
+0x1400a7ee0 VhdmpiAcquireFileAccessLockExclusive(_VHD_FILE_WRAPPER *,uchar,uchar *)
+0x1400a800c VhdmpiAcquireFileAccessLockShared(_VHD_FILE_WRAPPER *,uchar)
+0x1400a8090 VhdmpiChangeCacheMode(_VHD_FILE_WRAPPER *,_VHD_FILE_WRAPPER_CACHE_MODE,uchar)
+0x1400a80c4 VhdmpiDowngradeFileWrapperToRS(_VHD_FILE_WRAPPER *)
+0x1400a81b8 VhdmpiDowngradeFileWrapperToRX(_VHD_FILE_WRAPPER *,uchar)
+0x1400a833c VhdmpiFileReferenceSetVirtualStorageBehavior(_VHD_SAFE_FILE_REFERENCE &,_VIRTUAL_STORAGE_BEHAVIOR_CODE)
+0x1400a8558 VhdmpiFileWrapperCheckAccessBeforeAcquire(_VHD_FILE_WRAPPER *,ulong)
+0x1400a8670 VhdmpiFileWrapperInitializeQoSPolicyForFileReference(_VHD_FILE_WRAPPER *,_VHD_FILE_WRAPPER_FILE_REF_TYPE,_GUID const *)
+0x1400a8928 VhdmpiFileWrapperInitializeQoSPolicyLocked(_VHD_FILE_WRAPPER *,_GUID const *,_VHD_FILE_WRAPPER_QOS_MODE)
+0x1400a8ad4 VhdmpiFileWrapperReleaseExclusiveReadAccess(_VHD_FILE_WRAPPER *)
+0x1400a8be8 VhdmpiFileWrapperReleaseExclusiveWriteAccess(_VHD_FILE_WRAPPER *)
+0x1400a8d64 VhdmpiFileWrapperReopenFileReference(_VHD_FILE_WRAPPER *,_VHD_FILE_WRAPPER_MODE,_VHD_FILE_WRAPPER_QOS_MODE,_VHD_FILE_WRAPPER_FILE_REF_TYPE)
+0x1400a9348 VhdmpiFileWrapperUpdateForResiliency(_VHD_FILE_WRAPPER *)
+0x1400a9400 VhdmpiFileWrapperWaitForActiveHandle(_VHD_FILE_WRAPPER *)
+0x1400a9534 VhdmpiIsOpenBySharedParser(_VHD_FILE_WRAPPER *)
+0x1400a9598 VhdmpiOpenBackingFile(_VHD_FILE_WRAPPER *,ulong,ulong,uchar,uchar,void * *,_FILE_OBJECT * *,uchar *)
+0x1400a9c40 VhdmpiOpenFileWrapperExclusiveHandle(_VHD_FILE_WRAPPER *,VHD_FILE_ACCESS,uchar,uchar *)
+0x1400a9d68 VhdmpiOpenFileWrapperQoSHandle(_VHD_FILE_WRAPPER *)
+0x1400a9df4 VhdmpiReleaseFileAccessLock(_VHD_FILE_WRAPPER *)
+0x1400a9e4c VhdmpiReleaseFileCriticalSectionLock(_VHD_FILE_WRAPPER *)
+0x1400a9e9c VhdmpiReleaseFileDataLock(_VHD_FILE_WRAPPER *)
+0x1400a9eec VhdmpiReplaceFileWrapperExclusiveHandle(_VHD_FILE_WRAPPER *,VHD_FILE_ACCESS,uchar,VHD_FILE_ACCESS,uchar,uchar,void *,uchar *)
+0x1400aa1a8 VhdmpiSetResiliencyIoTimeout(_FILE_OBJECT *,ulong)
+0x1400aa1ec VhdmpiTranslateLoopbackFileHandle(void *,void * *)
+0x1400aa2c0 VhdmpiTranslateLoopbackFileHandleInSystemProcess(void *,void * *)
+0x1400aa5d0 VhdmpiTranslateLoopbackFileHandleWorkItem(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400aa60c VhdmpiUpgradeFileWrapperToRX(_VHD_FILE_WRAPPER *,uchar)
+0x1400aa78c VhdmpiUpgradeFileWrapperToWX(_VHD_FILE_WRAPPER *,uchar)
+0x1400aa9a4 VhdmpiFileWrapperEndSynchronousIo
+0x1400aa9fc VhdmpiFileWrapperNotifyCSVFSLoopbackMount
+0x1400aaba4 VhdmpiFileWrapperRecoverV2
+0x1400aafc0 VhdmpiFileWrapperResumeIo
+0x1400ab160 VhdmpiSetFileWrapperVirtualMachineId
+0x1400abb70 VhdmpiCleanupFork(_VHD_ASYNC_OP_CONTEXT *)
+0x1400abc20 VhdmpiForkThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400abe10 VhdmpiInitializeFork(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400ac020 VhdmpiAttachForkBackingStore
+0x1400ac188 VhdmpiInitializeForkFile
+0x1400ac620 VhdmpiUninitializeForkFile
+0x1400ac6ac VhdmpiInitializeIoctlQueue
+0x1400ac7c0 VhdmpiVhd2DiscardStaleCachedInfo(_VHD_BACKING_STORE_HEADER *,_VHD_ASYNC_OP_TYPE)
+0x1400ac7d0 VhdmpiIsoInitAndLoadAndVerifyBackingStore(_VHD_BACKING_STORE_HEADER *,uint,uchar *)
+0x1400aca20 VhdmpiIsoIsBackingStoreTypePotentiallyFragmented(_VHD_BACKING_STORE_HEADER *)
+0x1400aca2c VhdmpiLinkBackingStoreLinkageId
+0x1400acb68 VhdmpiQueryParentName
+0x1400acd3c VhdmpiUpdateBackingStoreLinkageId
+0x1400ace40 VhdmpiCleanupMerge(_VHD_ASYNC_OP_CONTEXT *)
+0x1400ace64 VhdmpiCleanupMergeAsyncCopyContext(VHD_INTERNAL_ASYNC_MERGE_COPY_CONTEXT *)
+0x1400acfc0 VhdmpiCleanupMergeInternal(_VHD_HANDLE_CONTEXT *,VHD_INTERNAL_MERGE_CONTEXT *)
+0x1400ad080 VhdmpiInitializeMerge(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400ad198 VhdmpiInitializeMergeInternal(_VHD_HANDLE_CONTEXT *,_VHD_BACKING_STORE_HEADER *,ulong,ulong,_VHD_ASYNC_OP_PROGRESS *,uchar,VHD_INTERNAL_MERGE_CONTEXT *)
+0x1400ad528 VhdmpiMergeBlockSize(VHD_INTERNAL_MERGE_CONTEXT *)
+0x1400ad820 VhdmpiMergeCopyThread(void *)
+0x1400ad998 VhdmpiMergeInternal(_VHD_HANDLE_CONTEXT *,_VHD_BACKING_STORE_HEADER *,ulong,ulong,_VHD_ASYNC_OP_PROGRESS *)
+0x1400ada80 VhdmpiMergeThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400adafc VhdmpiRandomizeLinkageIdsAndResizeVhds(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *)
+0x1400adc3c VhdmpiRestoreLinkageIdsAndCopyMetadata(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *)
+0x1400add00 VhdmpiRunMerge(_VHD_HANDLE_CONTEXT *,VHD_INTERNAL_MERGE_CONTEXT *)
+0x1400ae200 VhdmpiTryInitializeMergeAsyncCopyContext(VHD_INTERNAL_MERGE_CONTEXT *,VHD_INTERNAL_ASYNC_MERGE_COPY_CONTEXT *)
+0x1400ae4ec VhdmpiGetMinimumSafeSize(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *,unsigned __int64 *)
+0x1400ae5d8 VhdmpiGetParentNameList(_VHD_BACKING_STORE_HEADER *,ulong,_STORAGE_QUERY_VIRTUAL_DISK_METADATA_RESPONSE *,ulong *)
+0x1400ae784 VhdmpiIsSetParentRequestValid(ulong,_STORAGE_SET_VIRTUAL_DISK_METADATA_REQUEST *,_UNICODE_STRING *)
+0x1400ae818 AllocateAlignedPaged
+0x1400ae870 FreeAligned
+0x1400ae8a0 VhdmpiCopyRawSectorsSync
+0x1400ae97c VhdmpiQueryMetadata
+0x1400aeed4 VhdmpiSetParentFilename
+0x1400af45c VhdmpiReadChangedData(_VHD_VIRTUAL_DISK *,_UNICODE_STRING const *,unsigned __int64,ulong,_VHD_INTERNAL_IO_CONTEXT *,_UPPER_IO_TYPE)
+0x1400af5c0 VhdmpiPopulateVirtualDiskFromSource
+0x1400af798 VhdmpiReadFromSource
+0x1400af8cc VhdmpiTimeToSecondsSince2000
+0x1400af8ec VhdmpiTimeToSecondsSince2000Unsafe
+0x1400af940 VhdmpiCleanupMirror(_VHD_ASYNC_OP_CONTEXT *)
+0x1400afb7c VhdmpiCleanupMirrorAsyncCopyContext(_VHD_INTERNAL_ASYNC_MIRROR_COPY_CONTEXT *)
+0x1400afc74 VhdmpiCopyVirtualBlock(_VHD_MIRROR_CONTEXT *,_VHD_INTERNAL_IO_CONTEXT *,unsigned __int64,ulong,uchar)
+0x1400b0140 VhdmpiInitializeMirror(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400b0e10 VhdmpiMirrorCopyThread(void *)
+0x1400b114c VhdmpiMirrorGetNextCopyRangeAndHold(_VHD_INTERNAL_ASYNC_MIRROR_COPY_CONTEXT *,_VHD_MIRROR_COPY_THREAD_CONTEXT *,unsigned __int64 *,ulong *)
+0x1400b1290 VhdmpiMirrorThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400b26d0 VhdmpiMirrorVirtualBlock(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *,_VHD_MIRROR_CONTEXT *,unsigned __int64,ulong)
+0x1400b278c VhdmpiTryInitializeMirrorAsyncCopyContext(_VHD_MIRROR_CONTEXT *,_VHD_INTERNAL_ASYNC_MIRROR_COPY_CONTEXT *)
+0x1400b2a08 VhdmpiSendSyncIoControlToFile(_VHD_FILE_WRAPPER *,uchar,ulong,_FILE_OBJECT *,void *,ulong,void *,ulong,unsigned __int64 *)
+0x1400b2b90 VhdmpiFlushBuffersFileCancellable
+0x1400b2e64 VhdmpiReadVhdFileAtPassiveLevel
+0x1400b2e90 VhdmpiSendPnpIrp
+0x1400b2fc8 VhdmpiSendSyncDeviceIoControlToDevice
+0x1400b3110 VhdmpiSetGBAlignedFileOffset
+0x1400b3234 VhdmpiContinueLowerIoContext(_VHD_LOWER_IO_CONTEXT *)
+0x1400b3320 VhdmpiContinueLowerIoContextWorkerRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400b3340 VhdmpiExecuteSrbPartsWorkerRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400b33a4 VhdmpiGetParserFromFileName(_UNICODE_STRING *)
+0x1400b3450 VhdmpiIssueLowerIoContext(_VHD_LOWER_IO_CONTEXT *)
+0x1400b3500 VhdmpiIssueLowerIoContextWorkerRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400b3520 VhdmpiExecuteScsiRequestWorkItem
+0x1400b3590 VhdmpiGetParser
+0x1400b3620 VhdmpiInitializeInternalIoContext
+0x1400b373c VhdmpiInitializeInternalIoContextWithDataBuffer
+0x1400b38f4 VhdmpiInitializeZeroInternalIoContext
+0x1400b3958 VhdmpiInternalIoSync
+0x1400b3998 VhdmpiInternalStartIo
+0x1400b3b44 VhdmpCreateControlObject(ushort const *,ushort const *,ushort const *,_GUID const *,_DEVICE_OBJECT * *)
+0x1400b3d20 VhdmpiAdapterPnp(_DEVICE_OBJECT *,_IRP *)
+0x1400b3e08 VhdmpiCleanupPartMgrKey(void *,_UNICODE_STRING *)
+0x1400b3fd0 VhdmpiCleanupRootEnumeratorInterface(_VHD_ADAPTER_EXTENSION *)
+0x1400b4000 VhdmpiDeleteControlDevice(_DEVICE_OBJECT *)
+0x1400b4058 VhdmpiNotifyDeviceUsage(_VHD_SURFACE *,_IRP *)
+0x1400b42b4 VhdmpiQueryPowerRelations(_DEVICE_OBJECT *,_IRP *)
+0x1400b44e8 VhdmpiRegisterWithRootEnumerator(_VHD_ADAPTER_EXTENSION *)
+0x1400b456c VhdmpiUnitPnp(_DEVICE_OBJECT *,_IRP *)
+0x1400b4d64 VhdmpiUnregisterWithRootEnumerator(_VHD_ADAPTER_EXTENSION *)
+0x1400b4d90 VhdmpFindAdapter
+0x1400b5044 VhdmpiPnpHandler
+0x1400b506c VhdmpiAddIoLogSegment(_VHD_PREFETCH_STATE *)
+0x1400b512c VhdmpiFreePrefetchState(_VHD_PREFETCH_STATE *)
+0x1400b51bc VhdmpiGetNextPrefetch(_VHD_PREFETCH_BLOCK *,unsigned __int64 *,ulong *)
+0x1400b5268 VhdmpiInitializePrefetchState(_VHD_SURFACE *)
+0x1400b547c VhdmpiOpenPrefetchFile(_UNICODE_STRING const *,void * *,_VHD_PREFETCH_FILE_HEADER *)
+0x1400b56b8 VhdmpiPerformPrefetch(_VHD_PREFETCH_STATE *)
+0x1400b57ac VhdmpiPrefetchThisBlock(_VHD_PREFETCH_BLOCK *)
+0x1400b5a20 VhdmpiPrefetchWorkItemRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400b5ae0 VhdmpiReadPrefetchFile(void *,unsigned __int64,void *,ulong)
+0x1400b5b48 VhdmpiReleasePrefetchState(_VHD_SURFACE *)
+0x1400b5c08 VhdmpiTeardownPrefetchEngine(void)
+0x1400b5c50 VhdmpiValidatePrefetchFile(void *,_VHD_PREFETCH_FILE_HEADER *)
+0x1400b5fcc VhdmpiWritePrefetchFile(void *,unsigned __int64,void *,ulong)
+0x1400b601c VhdmpiWritePrefetchLog(_VHD_PREFETCH_STATE *)
+0x1400b6114 RmwDeletePackage(_RMW_STORE *)
+0x1400b6220 RmwiConsumeNonAlignedQueueWorkerRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400b623c RmwiTruncateBackingStoreFile(_RMW_STORE *)
+0x1400b6384 VhdmpiCleanupSrbExtensionWorkQueues
+0x1400b6470 VhdmpiInitializeSrbExtensionWorkQueue
+0x1400b64a4 VhdmpiAllocateSurface(_VHD_SURFACE * *)
+0x1400b665c VhdmpiCreateSurface(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *,VHD_SURFACE_PARAMETERS *,uchar *,_VHD_SURFACE * *)
+0x1400b7258 VhdmpiDismountDependenciesForUnsurface(_VHD_SURFACE *)
+0x1400b74a8 VhdmpiExpandOnMount(_VHD_VIRTUAL_DISK *,_VHD_SURFACE *)
+0x1400b75a0 VhdmpiInitializeScsiStateForSurface(_VHD_SURFACE *,_VHD_VIRTUAL_DISK *)
+0x1400b796c VhdmpiIsValidSurfaceRequest(ulong,_STORAGE_SURFACE_VIRTUAL_DISK_LEV1_REQUEST *,char)
+0x1400b7a60 VhdmpiVhd2SetProjectedEofForNewBackingStoreFile(_VHD_BACKING_STORE_HEADER *)
+0x1400b7a6c VhdmpiOpenAutoAttachRegistryKey
+0x1400b7c80 VhdmpiRegisterForBootSurface(_VHD_SURFACE *,ulong)
+0x1400b7e50 VhdmpiUnregisterForBootSurface(_VHD_SURFACE *)
+0x1400b7fb8 VhdmpiVerifySurfaceAccess(_VHD_HANDLE_CONTEXT *,_STORAGE_SURFACE_VIRTUAL_DISK_LEV1_REQUEST *)
+0x1400b80d0 VhdmpQuerySymbolicLink
+0x1400b82e8 VhdmpiAcquireRctAccessForSurface
+0x1400b83a8 VhdmpiAcquireSurfaceBackingStoreChainAccess
+0x1400b8468 VhdmpiGetFileSecurityDescriptor
+0x1400b86f8 VhdmpiHaltActiveSurface
+0x1400b8954 VhdmpiHaltSurfaceOrWait
+0x1400b8a50 VhdmpiHaltSurfaceWorkItem
+0x1400b8a88 VhdmpiReleaseSurfaceBackingStoreChainAccess
+0x1400b8af4 VhdmpiRemoveSurfaceOwnershipFromHandle
+0x1400b8c0c VhdmpiSurfaceVirtualDisk
+0x1400b943c VhdmpiUnsurfaceVirtualDisk
+0x1400b9740 VhdmpiValidateVirtualDiskSurface
+0x1400b98d4 VhdmpiVerifyBackingStorePresence
+0x1400b9930 VhdmpiMultiTriggerThreadPoolWorkerRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400b9948 VhdmpiShutdownThreadPool
+0x1400b9a4c VhdmpiPopulateStructureBounds(_VHD1_BACKING_STORE *,_STRUCTURE_BOUNDS *)
+0x1400b9e30 VhdmpiVhd1InitializeForCompaction(_VHD_BACKING_STORE_HEADER *,uchar,ulong *)
+0x1400b9e60 VhdmpiVhd1IsBackingStoreTypeCapableOfCompaction(_VHD_BACKING_STORE_HEADER *,uchar *)
+0x1400b9e80 VhdmpiVhd1IsBackingStoreTypePotentiallyFragmented(_VHD_BACKING_STORE_HEADER *)
+0x1400b9ea0 VhdmpiBatWriteCompleteIrpChainWorkItem(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400b9ec0 VhdmpiBatWriteIssueIrpWorkItem(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400b9edc VhdmpiLoadDifferencingBackingStoreFile(_VHD1_BACKING_STORE *)
+0x1400ba0fc VhdmpiLoadDynamicBackingStoreFile(_VHD1_BACKING_STORE *)
+0x1400ba5a4 VhdmpiLoadFlatBackingStoreFile(_VHD1_BACKING_STORE *,uchar,uchar,uchar *)
+0x1400ba780 VhdmpiSectorBitmapInitiateWriteWorkItem(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400ba7a0 VhdmpiSectorBitmapSetNormalizedBitWorkItem(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400ba7e0 VhdmpiTryPrepareMoreZeroedSpaceWorkItem(_VHD_MULTI_TRIGGER_THREAD_POOL_WORK_ITEM *)
+0x1400bae4c VhdmpiVhd1ActuallyExpandOnMount(_VHD_VIRTUAL_DISK *)
+0x1400bb1f0 VhdmpiVhd1CheckAllMetadataClean(_VHD_BACKING_STORE_HEADER *)
+0x1400bb250 VhdmpiVhd1CleanupBackingStoreFromWrite(_VHD_BACKING_STORE_HEADER *)
+0x1400bb370 VhdmpiVhd1CompleteBackingStoreRecovery(_VHD_BACKING_STORE_HEADER *)
+0x1400bb390 VhdmpiVhd1DelayedExpandOnSurface(_VHD_BACKING_STORE_HEADER *)
+0x1400bb430 VhdmpiVhd1GetBackingStoreLinkageId(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x1400bb444 VhdmpiVhd1GetBlockState(_VHD1_BACKING_STORE *,ulong,uchar *)
+0x1400bb480 VhdmpiVhd1GetMinimumPayloadAlignment(_VHD_BACKING_STORE_HEADER *)
+0x1400bb4a0 VhdmpiVhd1GetParentBackingStoreLinkageId(_VHD_BACKING_STORE_HEADER *,_GUID *,_GUID *)
+0x1400bb4d0 VhdmpiVhd1GetParentTimestamp(_VHD_BACKING_STORE_HEADER *,ulong *)
+0x1400bb4f0 VhdmpiVhd1GetPayloadBlockScsiLbaState(_VHD_BACKING_STORE_HEADER *,ulong,uchar,uchar *)
+0x1400bb628 VhdmpiVhd1InitializeReservedResources(_VHD1_BACKING_STORE *)
+0x1400bb800 VhdmpiVhd1Is4KBAligned(_VHD_BACKING_STORE_HEADER *)
+0x1400bb830 VhdmpiVhd1PurgeDataStateCacheForBackingStore(_VHD_BACKING_STORE_HEADER *,unsigned __int64,ulong,uchar)
+0x1400bb950 VhdmpiVhd1SetBackingStoreLinkageId(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x1400bb990 VhdmpiVhd1SupportsIoCancellation(_VHD_BACKING_STORE_HEADER *,ulong)
+0x1400bb9b0 VhdmpiVhd1VerifyBackingStoreLinkage(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *)
+0x1400bbabc VhdmpiVhd1VerifyFooter(_VHD_DISK_FOOTER_PACKED *,_VHD1_CORRUPTION_TYPE *)
+0x1400bbe30 VhdmpiVhd1VerifyLogicalSectorMatching(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *)
+0x1400bbe50 VhdmpiComputeGeometry
+0x1400bbf48 VhdmpiGetDiskGeometry(unsigned __int64,ushort *,uchar *,uchar *)
+0x1400bc050 VhdmpiVhd1ExpandThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400bcfa0 VhdmpiVhd1FinalizeNewBackingStoreFile(_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *,_VHD_ASYNC_OP_PROGRESS *,_VHDMP_POPULATE_PARAMETERS *,uchar)
+0x1400bd030 VhdmpiVhd1InitializeExpand(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400bd108 VhdmpiVhd1InitializeNewNonFlatVhd(_VHD_BACKING_STORE_HEADER *,_VHD_ASYNC_OP_PROGRESS *,_VHD_INTERNAL_IO_CONTEXT *,_VHDMP_POPULATE_PARAMETERS *,_VHD_DISK_FOOTER_PACKED *)
+0x1400bdb0c VhdmpiVhd1PopulateFlatBackingStoreFileBlock(_GUID const &,_VHD_BACKING_STORE_HEADER *,unsigned __int64,_VHD_VIRTUAL_DISK *,_FILE_OBJECT *,unsigned __int64,_VHD_INTERNAL_IO_CONTEXT *,uchar *,unsigned __int64,ulong *)
+0x1400bdde0 VhdmpiVhd1PopulateNewBackingStoreFileContents(_VHD_BACKING_STORE_HEADER *,_VHD_ASYNC_OP_PROGRESS *,_VHDMP_POPULATE_PARAMETERS *,uchar)
+0x1400be390 VhdmpiVhd1SetProjectedEofForNewBackingStoreFile(_VHD_BACKING_STORE_HEADER *)
+0x1400be404 VhdmpiVhd1SetupFinalCreateRequestSizes(_VHD_BACKING_STORE_HEADER *,_VHDMP_POPULATE_PARAMETERS *)
+0x1400be5b0 VhdmpiVhd1ValidateCreateParameters(_VIRTUAL_DISK_TYPE,unsigned __int64,ulong,ulong,ulong,ulong)
+0x1400be6d0 VhdmpiByteswapDynamicHeader(_VHD_DYNAMIC_DISK_HEADER_PACKED *)
+0x1400be754 VhdmpiFlushBatEntrySync(_VHD1_BACKING_STORE *,ulong)
+0x1400be7e0 VhdmpiFlushDynamicHeader(_VHD1_BACKING_STORE *)
+0x1400be8c0 VhdmpiVhd1GetRawWin32ParentPath(_VHD_BACKING_STORE_HEADER *,_VHD_LOCATOR_TYPE,_UNICODE_STRING *)
+0x1400bea5c VhdmpiVhd1RevalidateVirtualDisk(_VHD_HANDLE_CONTEXT *)
+0x1400bef40 VhdmpiVhd1WriteParentLinkageInfo(_VHD_BACKING_STORE_HEADER *,_UNICODE_STRING *,_UNICODE_STRING *,_UNICODE_STRING *,_GUID const *,_GUID const *,ulong *)
+0x1400bf4f0 VhdmpiVhd2ChangeItemLocationAndUnlock(_VHD_BACKING_STORE_HEADER *,uint,uint,unsigned __int64,unsigned __int64,uint)
+0x1400bf7f0 VhdmpiVhd2FlushItemChanges(_VHD_BACKING_STORE_HEADER *,uint,uchar *)
+0x1400bf800 VhdmpiVhd2GetCompactionParameters(_VHD_BACKING_STORE_HEADER *,uint *,unsigned __int64 *,unsigned __int64 *,uint *)
+0x1400bf830 VhdmpiVhd2GetCurrentUsedSpaceBitmap(_VHD_BACKING_STORE_HEADER *,unsigned __int64,unsigned __int64,_RTL_BITMAP *)
+0x1400bf950 VhdmpiVhd2GetSizeCategoryInfo(_VHD_BACKING_STORE_HEADER *,uint,uint *,unsigned __int64 *,uint *,uint *)
+0x1400bfae0 VhdmpiVhd2InitializeForCompaction(_VHD_BACKING_STORE_HEADER *,uchar,ulong *)
+0x1400bfbc0 VhdmpiVhd2IsBackingStoreTypeCapableOfCompaction(_VHD_BACKING_STORE_HEADER *,uchar *)
+0x1400bfbf0 VhdmpiVhd2ReserveSpace(_VHD_BACKING_STORE_HEADER *,unsigned __int64,uint,uchar)
+0x1400bfce0 VhdmpiVhd2SetItemState(_VHD_BACKING_STORE_HEADER *,uint,uint,uchar,_VHD_BLOCK_STATE)
+0x1400bfdf0 VhdmpiVhd2UnlockItem(_VHD_BACKING_STORE_HEADER *,uint,uint)
+0x1400bfe50 VhdmpiVhd2CleanupBackingStore(_VHD_BACKING_STORE_HEADER *)
+0x1400bfee0 VhdmpiVhd2CleanupBackingStoreFromWrite(_VHD_BACKING_STORE_HEADER *)
+0x1400bff60 VhdmpiVhd2CompleteBackingStoreRecovery(_VHD_BACKING_STORE_HEADER *)
+0x1400bffc0 VhdmpiVhd2CopyMetadataForMerge(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *)
+0x1400c0068 VhdmpiVhd2CopyVirtualDiskMetadata(_VHD2_BACKING_STORE *,_VHD2_BACKING_STORE *)
+0x1400c0120 VhdmpiVhd2DelayedExpandOnSurface(_VHD_BACKING_STORE_HEADER *)
+0x1400c01a0 VhdmpiVhd2ExpandThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400c0330 VhdmpiVhd2FinalizeNewBackingStoreFile(_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *,_VHD_ASYNC_OP_PROGRESS *,_VHDMP_POPULATE_PARAMETERS *,uchar)
+0x1400c0610 VhdmpiVhd2GetBackingStoreLinkageId(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x1400c0670 VhdmpiVhd2GetBackingStorePage83Data(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x1400c0690 VhdmpiVhd2GetMinimumPayloadAlignment(_VHD_BACKING_STORE_HEADER *)
+0x1400c06a0 VhdmpiVhd2GetPage83Data(_VHD2_BACKING_STORE *)
+0x1400c0750 VhdmpiVhd2GetParentBackingStoreLinkageId(_VHD_BACKING_STORE_HEADER *,_GUID *,_GUID *)
+0x1400c0850 VhdmpiVhd2GetParentTimestamp(_VHD_BACKING_STORE_HEADER *,ulong *)
+0x1400c0860 VhdmpiVhd2GetRawWin32ParentPath(_VHD_BACKING_STORE_HEADER *,_VHD_LOCATOR_TYPE,_UNICODE_STRING *)
+0x1400c0940 VhdmpiVhd2InitBackingStoreForWrite(_VHD_BACKING_STORE_HEADER *)
+0x1400c09b0 VhdmpiVhd2IsAnyPortionOfRangeDefinedByThisBackingStore(_VHD_BACKING_STORE_HEADER *,unsigned __int64,ulong)
+0x1400c0a70 VhdmpiVhd2IsBackingStoreTypePotentiallyFragmented(_VHD_BACKING_STORE_HEADER *)
+0x1400c0a80 VhdmpiVhd2IsPmemCompatibleBackingStore(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x1400c0ac8 VhdmpiVhd2MapAndUnmapDaxFile(_VHD_BACKING_STORE_HEADER *)
+0x1400c0ce0 VhdmpiVhd2NotifyResiliencyEnabledState(_VHD_BACKING_STORE_HEADER *,uchar)
+0x1400c0d10 VhdmpiVhd2PopulateNewBackingStoreFileContents(_VHD_BACKING_STORE_HEADER *,_VHD_ASYNC_OP_PROGRESS *,_VHDMP_POPULATE_PARAMETERS *,uchar)
+0x1400c0fa0 VhdmpiVhd2PreloadDiskMetadata(_VHD_BACKING_STORE_HEADER *)
+0x1400c10b0 VhdmpiVhd2PurgeDataStateCacheForBackingStore(_VHD_BACKING_STORE_HEADER *,unsigned __int64,ulong,uchar)
+0x1400c1180 VhdmpiVhd2ResizeBackingStore(_VHD_BACKING_STORE_HEADER *,unsigned __int64)
+0x1400c11cc VhdmpiVhd2ResizeBackingStoreInternal(_VHD2_BACKING_STORE *,unsigned __int64,uchar,uchar,uchar,uchar,uchar,_VHD_ASYNC_OP_PROGRESS *,_VHD_INTERNAL_IO_CONTEXT *,_VHD_HANDLE_CONTEXT *)
+0x1400c1680 VhdmpiVhd2SetBackingStoreLinkageId(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x1400c1720 VhdmpiVhd2SetBackingStoreOptimizations(_VHD_BACKING_STORE_HEADER *,_VHD_SET_BACKING_STORE_OPTIMIZATIONS_CONTEXT *)
+0x1400c1770 VhdmpiVhd2SetPage83Data(_VHD_BACKING_STORE_HEADER *,_GUID *)
+0x1400c1850 VhdmpiVhd2SetPhysicalSectorSize(_VHD_BACKING_STORE_HEADER *,ulong)
+0x1400c1920 VhdmpiVhd2TryTruncateBackingStoreFile(_VHD_BACKING_STORE_HEADER *)
+0x1400c1950 VhdmpiVhd2ValidateCreateParameters(_VIRTUAL_DISK_TYPE,unsigned __int64,ulong,ulong,ulong,ulong)
+0x1400c1aa0 VhdmpiVhd2VerifyBackingStoreLinkage(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *)
+0x1400c1bd0 VhdmpiVhd2VerifyLogicalSectorMatching(_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *)
+0x1400c1c20 VhdmpiVhd2WriteParentLinkageInfo(_VHD_BACKING_STORE_HEADER *,_UNICODE_STRING *,_UNICODE_STRING *,_UNICODE_STRING *,_GUID const *,_GUID const *,ulong *)
+0x1400c1c54 VhdmpiVhd2ZeroFixedDisk(_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *,_VHD_ASYNC_OP_PROGRESS *,unsigned __int64,unsigned __int64)
+0x1400c1da0 VhdmpiApplySnapshot(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400c20c0 VhdmpiBuildSnapshotNodes(_VHD_HANDLE_CONTEXT *,_GUID const &,VhdMultiTree *,VhdMultiTree::Node * *)
+0x1400c218c VhdmpiBuildTree(_VHD_HANDLE_CONTEXT *,VhdMultiTree *,bool)
+0x1400c2450 VhdmpiCleanupVhdSetOptimize(_VHD_ASYNC_OP_CONTEXT *)
+0x1400c2494 VhdmpiCloseVhdSetFile(_VHDS_STATE *)
+0x1400c2520 VhdmpiCommitSnapshot(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400c2710 VhdmpiDeleteSnapshot(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400c2744 VhdmpiGetPathFileName(_UNICODE_STRING const *)
+0x1400c27b0 VhdmpiInitializeVhdSetOptimize(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400c2840 VhdmpiModifyVhdSet(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400c28f8 VhdmpiOpenVhdSetFile(_VHDS_STATE * *,_UNICODE_STRING const *,ulong)
+0x1400c2b20 VhdmpiOpenVhdSetFileForAccess(_VHDS_STATE * *,_UNICODE_STRING const *,uchar,uchar,VHD_SECURITY_CONTEXT *,_VHD_FILE_MATCHING_CONTEXT *)
+0x1400c2c20 VhdmpiPrepareSnapshot(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400c3014 VhdmpiQueryChainPath(_VHD_HANDLE_CONTEXT *,_STORAGE_QUERY_INFO_VHDSET_REQUEST *,_STORAGE_QUERY_INFO_VHDSET_RESPONSE *,ulong *)
+0x1400c3130 VhdmpiQueryPath(_VHDS_STATE *,_STORAGE_QUERY_INFO_VHDSET_REQUEST *,_STORAGE_QUERY_INFO_VHDSET_RESPONSE *,ulong *)
+0x1400c3240 VhdmpiQuerySnapshotList(_VHDS_STATE *,_STORAGE_QUERY_INFO_VHDSET_RESPONSE *,ulong *)
+0x1400c32e8 VhdmpiQueryTreePath(_VHD_HANDLE_CONTEXT *,_STORAGE_QUERY_INFO_VHDSET_RESPONSE *,ulong *)
+0x1400c33f4 VhdmpiVhdSetAttachSnapshotFile(_VHD_HANDLE_CONTEXT *,_UNICODE_STRING *,_UNICODE_STRING *)
+0x1400c3620 VhdmpiVhdSetGetActiveLeafPath(_VHDS_STATE *,_UNICODE_STRING *)
+0x1400c3700 VhdmpiVhdSetInitializeSnapshotLeaf(_VHD_HANDLE_CONTEXT *,_UNICODE_STRING *,_UNICODE_STRING *)
+0x1400c3830 VhdmpiVhdSetMergeNodes(_VHD_HANDLE_CONTEXT *,_VHDS_STATE *,VhdMultiTree *,VhdMultiTree::Node *,VhdMultiTree::Node *,_VHD_ASYNC_OP_PROGRESS *)
+0x1400c3c80 VhdmpiVhdSetModifyBackingStore(_VHD_HANDLE_CONTEXT *,_UNICODE_STRING *)
+0x1400c3d70 VhdmpiVhdSetOptimizeThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400c3e94 VhdmpiVhdSetQueryCdpList(_VHDS_STATE *,_STORAGE_QUERY_INFO_VHDSET_REQUEST *,_STORAGE_QUERY_INFO_VHDSET_RESPONSE *,ulong *)
+0x1400c3f44 VhdmpiVhdSetRelativeToNtPath(_VHDS_STATE *,_UNICODE_STRING *,_UNICODE_STRING *)
+0x1400c3fb0 VhdmpiVhdSetUpdateAndCommitSnapshot(_VHDS_STATE *,_GUID const &,uchar,_UNICODE_STRING const *,_UNICODE_STRING const *,_UNICODE_STRING const *,_LARGE_INTEGER)
+0x1400c4114 VhdmpiConstructNtSnapshotPath
+0x1400c452c VhdmpiCreateFileFromVhdSet
+0x1400c45a0 VhdmpiCreateOrShareVhdSet
+0x1400c482c VhdmpiDeleteSnapshotInternal
+0x1400c4a88 VhdmpiGetRctIdAndOpenVirtualDisk
+0x1400c4cd0 VhdmpiQuerySnapshotEntry
+0x1400c4f34 VhdmpiQueryVhdSet
+0x1400c50bc VhdmpiReleaseVhdSetFileRef
+0x1400c517c VhdmpiVhdSetQueryCdpHead
+0x1400c5240 VhdmpiVhdSetStartAsyncOp
+0x1400c5330 VhdmpiVhdSetTestCdp
+0x1400c53bc VhdmpiFreeGlobalData(uchar)
+0x1400c5470 VhdmpiContinueOffloadReadWithOffloadRead(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400c54d0 VhdmpiContinueOffloadWriteZeroWithOriginalWrite(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400c5500 VhdmpiContinueOffloadWriteZeroWithVdlExpandingZeroWrite(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400c5570 VhdmpiContinueTruncatedOffloadWriteWithOffloadWrite(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400c55a8 VhdmpiIssueMainProjectIo(_VHD_IRP_CONTEXT_HEADER *)
+0x1400c58f0 VhdmpiIssueOptimizedVdlExpandingZeroWrite(_VHD_OFFLOAD_IO_CONTEXT *)
+0x1400c5a20 VhdmpiIssueProjectRangeIrp(long (*)(_DEVICE_OBJECT *,_IRP *,void *),void *,_VHD_BACKING_STORE_HEADER *,unsigned __int64,_VHD_BACKING_STORE_HEADER *,unsigned __int64,unsigned __int64)
+0x1400c5c14 VhdmpiIssueSetZeroDataIrp(long (*)(_DEVICE_OBJECT *,_IRP *,void *),void *,_VHD_BACKING_STORE_HEADER *,unsigned __int64,unsigned __int64)
+0x1400c5d2c VhdmpiOptimalZeroWrite(_VHD_BACKING_STORE_HEADER *,unsigned __int64,ulong,ulong *)
+0x1400c5fe4 VhdmpiProjectRangeSync(_VHD_BACKING_STORE_HEADER *,unsigned __int64,_VHD_BACKING_STORE_HEADER *,unsigned __int64,unsigned __int64)
+0x1400c60a4 VhdmpiTryEfficientZeroWrite(_VHD_BACKING_STORE_HEADER *,unsigned __int64,ulong,ulong *)
+0x1400c621c VhdmpiTryIssueZeroTokenOffloadWriteIrp(long (*)(_DEVICE_OBJECT *,_IRP *,void *),void *,_VHD_BACKING_STORE_HEADER *,unsigned __int64,unsigned __int64)
+0x1400c6334 VhdmpIoPerfTelemetrySendDiskPerfData(_VHD_VIRTUAL_DISK *)
+0x1400c64cc VhdmpIoPerfWriteIoSummaryToEventLog(_VHD_VIRTUAL_DISK *)
+0x1400c6ae0 VhdmpiPcwGetVhdName(_IO_PERF_ENTITY_DATA *,_UNICODE_STRING *,uchar *)
+0x1400c6b54 VhdmpiPinAnyQoSFile(_VHD_VIRTUAL_DISK *,_VHD_FILE_WRAPPER * *,void * *,_FILE_OBJECT * *)
+0x1400c6c04 VhdmpiProbeFileQoSPolicy(_VHD_FILE_WRAPPER *,_VHD_FILE_WRAPPER_FILE_REF_TYPE,_STORAGE_QOS_CONTROL_REQUEST *)
+0x1400c6d9c VhdmpiAttachStorageQoSFilter
+0x1400c705c VhdmpiSetBypassQoSPolicyForFile
+0x1400c716c VhdmpiSetQoSLogicalFlowId
+0x1400c7210 VhdmpiSetVirtualDiskQoSPolicy
+0x1400c7300 VhdmpCleanupTracing(void *)
+0x1400c73a0 VhdmpInitializeTracing(void *,void *)
+0x1400c7480 VhdmpiCheckForSharedVhd(_IRP *,uchar *)
+0x1400c7588 VhdmpiDeleteUserMetadata(_VHD_HANDLE_CONTEXT *,uchar,_GUID *)
+0x1400c76ac VhdmpiDeleteUserMetadataHandler(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c7704 VhdmpiDiskVolumesAreReady(_DEVICE_OBJECT *,_IRP *)
+0x1400c7a10 VhdmpiDriverUnload(_DRIVER_OBJECT *)
+0x1400c7ad8 VhdmpiEnableResiliency(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c7b00 VhdmpiEnumerateUserMetadataHandler(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c7ca0 VhdmpiGetUserMetadataHandler(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c7db4 VhdmpiIsEmptyPathToken(_UNICODE_STRING *)
+0x1400c7e24 VhdmpiLoadBAT(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c7fb4 VhdmpiQueryPmemInfo(_DEVICE_OBJECT *,_IRP *)
+0x1400c817c VhdmpiQueryVhdInstanceId(_DEVICE_OBJECT *,_IRP *)
+0x1400c8308 VhdmpiQueryVirtualDiskProperty(_DEVICE_OBJECT *,_IRP *)
+0x1400c84b0 VhdmpiRctQueryChanges(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c87b8 VhdmpiReadUserMetadata(_VHD_HANDLE_CONTEXT *,uchar,_GUID *,ulong *,void *)
+0x1400c88a8 VhdmpiReadVirtualDiskData(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c8bf0 VhdmpiSetMetadata(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *,void *,ulong)
+0x1400c8f9c VhdmpiSetSurfaceCachePolicy(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c90cc VhdmpiSetUserMetadataHandler(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c91a0 VhdmpiSetVirtualDiskOptimizations(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400c93f4 VhdmpiValidateIsoFlags(_VIRTUAL_DISK_EA_BUFFER *)
+0x1400c94f4 VhdmpiWriteUserMetadata(_VHD_HANDLE_CONTEXT *,uchar,_GUID *,ulong,void *)
+0x1400c9628 TraceLoggingRegisterEx_EtwRegister_EtwSetInformation
+0x1400c96d4 VhdmpiCreateFileWithSameSecurity
+0x1400c9870 VhdmpiCreateNonGenericSecurityDescriptorFromSddlString
+0x1400c9a98 VhdmpiProcessScsiPassthrough
+0x1400c9d90 VhdmpiSetBackingStoreOptimizations
+0x1400ca038 WppCleanupKm
+0x1400ca0e8 WppInitKm
+0x1400ca1c4 WppLoadTracingSupport
+0x1400ca300 WppTraceCallback
+0x1400ca588 wil_UninitializeFeatureStaging
+0x1400ca5e0 wil_details_BuildFeatureStateCacheFromQueryResults
+0x1400ca648 wil_details_EvaluateFeatureDependencies
+0x1400ca700 wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState
+0x1400ca738 wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState
+0x1400ca850 wil_details_OnFeatureUsageProviderFlushNotification
+0x1400ca8a4 wil_details_RecordFeatureUsageCallback
+0x1400ca8c0 wil_details_ReevaluateOnFeatureConfigurationChange
+0x1400ca8dc wil_details_RegisterFeatureUsageProvider
+0x1400ca990 wil_details_UpdateFeatureConfiguredStates
+0x1400caa44 VhdmpiAcquireHandleBackingStoreChainAccess(_VHD_BACKING_STORE_HEADER *,_VHD_HANDLE_CONTEXT *,uchar)
+0x1400cab2c VhdmpiAcquireOpenHandleBackingStoreChainAccess(_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *,_VHD_SURFACE *,uchar)
+0x1400cac14 VhdmpiAttachHandleToSharableVirtualDisk(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *)
+0x1400cae14 VhdmpiCheckFileWrapperForError(_VHD_BACKING_STORE_HEADER *)
+0x1400cae54 VhdmpiCreateOrShareCandidateVirtualDisk(_BACKING_STORE_PARSER const *,_VHD_HANDLE_CONTEXT *,_VHD_FILE_MATCHING_CONTEXT *,_VHD_VIRTUAL_DISK * *)
+0x1400cb05c VhdmpiCycleDetectorResize(_VHD_CHAIN_CYCLE_DETECTOR *)
+0x1400cb11c VhdmpiDeleteVirtualDisk
+0x1400cb420 VhdmpiFindSharableVirtualDisk(_VHD_HANDLE_CONTEXT *,_BACKING_STORE_PARSER const *,_GUID const *,_VHD_FILE_MATCHING_CONTEXT *)
+0x1400cb4c0 VhdmpiIsAvhdExtension(_UNICODE_STRING const *)
+0x1400cb54c VhdmpiIsVirtualDiskSharable(_VHD_VIRTUAL_DISK *,_BACKING_STORE_PARSER const *,_GUID const *,_VHD_FILE_MATCHING_CONTEXT *,uchar,uchar,uchar)
+0x1400cb620 VhdmpiMatchingHashFunction(_VHD_FILE_MATCHING_CONTEXT *)
+0x1400cb654 VhdmpiReleaseBackingStoreAccessLocked(_VHD_BACKING_STORE_HEADER *,_BACKING_STORE_ACCESS_MODE)
+0x1400cb6d0 VhdmpiReleaseBackingStoreAccessNode(_VHD_BACKING_STORE_ACCESS_NODE *)
+0x1400cb70c VhdmpiReleaseOpenHandleBackingStoreChainAccess(_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *,_VHD_SURFACE *,uchar)
+0x1400cb7b0 VhdmpRestoreData
+0x1400cb9c0 VhdmpSaveData
+0x1400cbb10 VhdmpiAcquireBackingStoreChainAccess
+0x1400cbb4c VhdmpiAcquireBackingStoreChainAccessForSecurityContext
+0x1400cbc1c VhdmpiActivateProposedBackingStoreChain
+0x1400cc01c VhdmpiAttachBackingStoreChain
+0x1400cc048 VhdmpiAttachParentBackingStoreChain
+0x1400cc084 VhdmpiCheckFileSparse
+0x1400cc0fc VhdmpiCreateOrShareVirtualDisk
+0x1400cc4f0 VhdmpiCreateParentBackingStore
+0x1400cc6f4 VhdmpiCreateVirtualDisk
+0x1400cca90 VhdmpiCreateVirtualDiskForExtraction
+0x1400cccc8 VhdmpiCycleDetectorInsertParent
+0x1400ccd44 VhdmpiFileSetSparse
+0x1400cce30 VhdmpiInitAndLoadAndVerifyBackingStore
+0x1400ccf4c VhdmpiInitializeQoSPolicyForBackingStoreChain
+0x1400ccff0 VhdmpiReleaseBackingStore
+0x1400cd1ac VhdmpiReleaseBackingStoreAccessForSecurityContext
+0x1400cd398 VhdmpiReleaseBackingStoreChain
+0x1400cd400 VhdmpiReleaseBackingStoreChainAccess
+0x1400cd444 VhdmpiReleaseParentBackingStore
+0x1400cd47c VhdmpiSetSecondaryBackingStore
+0x1400cd514 VhdmpiUpdateCollectedValues
+0x1400cd5f0 VhdmpiValidateVirtualDisk
+0x1400cd734 VhdmpiVirtualDiskCancelIo
+0x1400cd850 VhdmpiVirtualDiskResumeIo
+0x1400cd908 VhdmpiGetVolumeGuid(_UNICODE_STRING const *,_UNICODE_STRING *)
+0x1400cdc48 VhdmpiConvertVolumePathToDriveLetterPath
+0x1400cddc4 VhdmpiGetVolumeDriveLetter
+0x1400ce044 VhdmpiGetVolumeStableGuid
+0x1400ce164 VhdmpiGetPolicyBOOLEAN
+0x1400ce1b0 VhdmpiGetPolicyDWORD
+0x1400ce268 VhdmpiOpenGlobalPolicyKey
+0x1400ce384 VhdmpiUpdateDynamicGlobalPolicy
+0x1400ce668 VhdmpiNonPnpBuildPath
+0x1400ce714 VhdmpiNonPnpCreateDevice
+0x1400cecb4 VhdmpiNonPnpGetEffectiveDiskSize
+0x1400ced40 VhdmpiNonPnpSurface(_VHD_SURFACE *,_VHD_VIRTUAL_DISK *,VHD_SURFACE_PARAMETERS const *)
+0x1400ceeb4 VhdmpiNonPnpUnsurface(_VHD_SURFACE *)
+0x1400cf148 VhdmpiCompleteRecoveryRequestV2(_VHD_RECOVERY_REQUEST *)
+0x1400cf360 VhdmpiCompleteRecoveryRequestV2WorkItemRoutineV2(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400cf37c VhdmpiInitializeRecoveryRequestV2(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400cf42c VhdmpiCancelVirtualDiskRecoveryV2
+0x1400cf4f8 VhdmpiEnableResiliencyForBackingStoreChainLocked
+0x1400cf614 VhdmpiEnableVirtualDiskResiliency
+0x1400cf6ac VhdmpiRecoverVirtualDiskV2
+0x1400cfa30 IoPerfAddEntityToEntityList(_IO_PERF_ENTITY_DATA *)
+0x1400cfab8 IoPerfCleanupLatencyInfo(void)
+0x1400cfafc IoPerfFreeCountersData(_IO_PERF_COUNTERS_DATA *)
+0x1400cfb94 IoPerfInitializeCountersData(_IO_PERF_ENTITY_DATA *,ushort,_POOL_TYPE)
+0x1400cfcc8 IoPerfInitializeSummaryData(_IO_PERF_SUMMARY_DATA *,_POOL_TYPE)
+0x1400cfdec IoPerfCleanup
+0x1400cfeb0 IoPerfRegistryUpdateConfig
+0x1400cff7c IoPerfPcwAddEntityToCache(_IO_PERF_ENTITY_DATA *)
+0x1400d0058 IoPerfPcwBuildInstancesForEntity(_IO_PERF_ENTITY_DATA *)
+0x1400d03c8 IoPerfPcwCollectOneInstance(_PCW_MASK_INFORMATION *)
+0x1400d04fc IoPerfPcwEnumerateInstances(_PCW_MASK_INFORMATION *)
+0x1400d061c IoPerfPcwFreeEntityInstances(_IO_PERF_ENTITY_DATA *)
+0x1400d06b8 IoPerfPcwGetIoTypeCounters(_IO_PERF_ENTITY_DATA *,ushort,_IO_PERF_PCW_BUCKETIZED_DATA *)
+0x1400d08e8 IoPerfPcwRemoveCounter(void)
+0x1400d0980 IoPerfPcwBucketizedPerfCounterSetCallback
+0x1400d0a38 WdmlibInit
+0x1400d0ac4 SeSddlSecurityDescriptorFromSDDL
+0x1400d0ba4 SepSddlAddAceToAcl
+0x1400d0ca4 SepSddlDaclFromSDDLString
+0x1400d0d90 SepSddlGetAclForString
+0x1400d10fc SepSddlGetSidForString
+0x1400d11c8 SepSddlLookupAccessMaskInTable
+0x1400d1258 SepSddlParseWideStringUlong
+0x1400d1330 SepSddlSecurityDescriptorFromSDDLString
+0x1400d14e0 IoDevObjCreateDeviceSecure
+0x1400d1674 IopDevObjApplyPostCreationSettings
+0x1400d1764 PiRegStateOpenClassKey
+0x1400d1900 PiRegStateReadStackCreationSettingsFromKey
+0x1400d1ac4 PpRegStateReadCreateClassCreationSettings
+0x1400d1c28 PpRegStateUpdateStackCreationSettings
+0x1400d1d90 SeUtilSecurityInfoFromSecurityDescriptor
+0x1400d1e8c CmRegUtilCreateUcKey
+0x1400d1f34 CmRegUtilCreateWstrKey
+0x1400d1f94 CmRegUtilOpenExistingWstrKey
+0x1400d2028 CmRegUtilUcValueGetFullBuffer
+0x1400d21a4 CmRegUtilUcValueSetUcString
+0x1400d22f0 CmRegUtilWstrValueGetDword
+0x1400d2394 CmRegUtilWstrValueSetWstrString
+0x1400d23f0 Vhd2ForceSetLastWriteGuid
+0x1400d24b8 Vhd2iEnablePendingWriteModes
+0x1400d259c Vhd2iEnableWriteModes
+0x1400d2680 Vhd2iIsMetadataKnown
+0x1400d26c0 Vhd2iUpdateDoneForEnableWriteModes
+0x1400d27a0 Vhd2iBatPageAcquiredForTrimCompletion
+0x1400d2860 Vhd2iConvertMappingToTransparent
+0x1400d2870 Vhd2iIssueBlockTrimEnsuringWritableCompletion
+0x1400d28fc Vhd2iUnanchorForTruncate
+0x1400d2a44 Vhd2ChangeLogLocation
+0x1400d2b60 Vhd2CleanSectorBitmapFromCache
+0x1400d2c40 Vhd2GetLogFileOffsetStart
+0x1400d2c90 Vhd2ReserveFileSpace
+0x1400d2d70 Vhd2UnlockRegion
+0x1400d2de0 Vhd2iBatPageAcquiredForMove
+0x1400d2f10 Vhd2iChangeLogLocationComplete
+0x1400d2fbc Vhd2iMoveBlock
+0x1400d3100 Vhd2iEnableLogWriteModeForLog
+0x1400d3148 Vhd2iInitializeLog
+0x1400d3228 Vhd2FullyExtendFile
+0x1400d32e0 Vhd2TruncateVhd
+0x1400d3454 Vhd2iInitializeSpaceAfterParse
+0x1400d349c Vhd2iIsRangeInUse
+0x1400d34f0 Vhd2iLoggedSpaceErasedFromLog
+0x1400d355c Vhd2iRecordLoggedSpace
+0x1400d3620 Vhd2iRemoveSpaceFromLogCompletion
+0x1400d36c4 Vhd2iReserveFileSpace
+0x1400d37a0 Vhd2DowngradeToReadOnly
+0x1400d38e0 Vhd2iBatReadForOpenComplete
+0x1400d39b0 Vhd2iBatReadForUpgradeComplete
+0x1400d3a90 Vhd2iCacheRundownCompleteForDowngrade
+0x1400d3b20 Vhd2iCleanBatForDowngradeComplete
+0x1400d3b38 Vhd2iCompleteOpen
+0x1400d3c30 Vhd2iDowngradeCompleteOnFailedOpen
+0x1400d3c70 Vhd2iFinishParsingForWriteAccess
+0x1400d3d00 Vhd2iFlushSequencerDisableForDowngradeComplete
+0x1400d3d5c Vhd2iFreeOpen
+0x1400d3db0 Vhd2iHeaderUpdateForDowngradeComplete
+0x1400d3e50 Vhd2iOptionalMetadataCompletion
+0x1400d3e78 Vhd2iParseVhd
+0x1400d4030 Vhd2iReplayLogComplete
+0x1400d40d0 Vhd2iRundownComplete
+0x1400d41a0 Vhd2iRundownWritableFile
+0x1400d4200 Vhd2iUpdateRegionTableForOpenComplete
+0x1400d4220 Vhd2iUpdateRegionTableForUpgradeComplete
+0x1400d423c Vhd2iUpgradeComplete
+0x1400d42a0 Vhd2iBeginRecovery
+0x1400d42f0 Vhd2iCompleteRecovery
+0x1400d4360 Vhd2iFailRecovery
+0x1400d43a8 Vhd2iWriteZeroRegion
+0x1400d442c Vhd2FindLocatorString
+0x1400d44b8 Vhd2UninitializeParentLocator
+0x1400d4564 Vhd2iGetParentLocatorAfterRead
+0x1400d4600 Vhd2iLocatorReadComplete
+0x1400d46a0 Vhd2iLocatorWriteComplete
+0x1400d4730 Vhd2DeleteMetadata
+0x1400d47a8 Vhd2ReadMetadata
+0x1400d4828 Vhd2WriteMetadata
+0x1400d48a8 Vhd2iDeleteMetadataEntry
+0x1400d4994 Vhd2iDeleteMetadataInternal
+0x1400d4a58 Vhd2iFindMetadataFreeSpace
+0x1400d4b10 Vhd2iMetadataFlushComplete
+0x1400d4b40 Vhd2iMetadataReadComplete
+0x1400d4bf0 Vhd2iMetadataTableWriteComplete
+0x1400d4c70 Vhd2iMetadataWriteComplete
+0x1400d4d18 Vhd2iUpdateMetadataTable
+0x1400d4e44 Vhd2iValidateAndSortMetadataTable
+0x1400d5194 Vhd2iWriteMetadataInternal
+0x1400d5284 Vhd2CopyVirtualDiskMetadata
+0x1400d5344 Vhd2iBeginCopyMetadata
+0x1400d5390 Vhd2iCompleteCopyMetadata
+0x1400d5464 Vhd2iContinueDeletingMetadataForCopy
+0x1400d552c Vhd2iContinueReadingMetadataForCopy
+0x1400d55b0 Vhd2iGetUnknownItemIds
+0x1400d56f0 Vhd2iMetadataDeleteForCopyComplete
+0x1400d5730 Vhd2iMetadataReadForCopyComplete
+0x1400d5800 Vhd2iMetadataWriteForCopyComplete
+0x1400d5864 Vhd2iFreeUnusedBlocks
+0x1400d59d0 Vhd2iGotIsParentZeroForBlockAllocation
+0x1400d5a00 Vhd2ExpandBlockMappings
+0x1400d5a9c Vhd2ResizeDisk
+0x1400d5b60 Vhd2iCleanBatForResizeComplete
+0x1400d5c40 Vhd2iDiskSizeMetadataUpdateComplete
+0x1400d5cc0 Vhd2iExpandBatComplete
+0x1400d5cec Vhd2iFinishPrepareForExpand
+0x1400d5d70 Vhd2iFlushCompleteForExpand
+0x1400d5d90 Vhd2iPrepareForExpandAfterLock
+0x1400d5ee8 Vhd2iReallocateDataBlockTables
+0x1400d613c Vhd2iReallocateSectorBitmapBlockMappingArray
+0x1400d6258 Vhd2iResizeBlockMappings
+0x1400d62f0 Vhd2iSubIoCompleteForExpand
+0x1400d6340 Vhd2iSubIoRoutineForExpand
+0x1400d6420 Vhd2iTrailingBytesWrittenForExpand
+0x1400d646c Vhd2iUpdateExpandedBat
+0x1400d6534 Vhd2iParseHeader
+0x1400d689c Vhd2iValidateHeader
+0x1400d68d0 Vhd2iCacheCleanForExpandRegion
+0x1400d6900 Vhd2iChangeRegionCompleteForExpandRegion
+0x1400d691c Vhd2iChangeRegionLocation
+0x1400d6b18 Vhd2iCleanupUpdateRegionTable
+0x1400d6b70 Vhd2iCompareRegionEntryById
+0x1400d6b8c Vhd2iContinueCopyingForExpandRegion
+0x1400d6c6c Vhd2iExpandRegion
+0x1400d6de4 Vhd2iExpandRegionComplete
+0x1400d6ee0 Vhd2iFlushCompleteForExpandRegion
+0x1400d6f50 Vhd2iGetRegionEntry
+0x1400d6f80 Vhd2iInitializeUpdateRegionTable
+0x1400d7010 Vhd2iReadCompleteForExpandRegion
+0x1400d70d0 Vhd2iSpaceAcquiredForExpandRegion
+0x1400d7160 Vhd2iUpdateCachedRegionLocationForChangeRegionLocationComplete
+0x1400d719c Vhd2iUpdateRegionTable
+0x1400d7228 Vhd2iUpdateRegionTableComplete
+0x1400d72e0 Vhd2iUpdateRegionTableEnableWriteModesComplete
+0x1400d7400 Vhd2iUpdateRegionTableFlushComplete
+0x1400d74d0 Vhd2iUpdateRegionTableForChangeRegionLocationComplete
+0x1400d7580 Vhd2iUpdateRegionTableLogComplete
+0x1400d75d0 Vhd2iUpdateRegionTableWriteComplete
+0x1400d7634 Vhd2iValidateRegionTable
+0x1400d7660 Vhd2iWriteCompleteForExpandRegion
+0x1400d7694 Vhd2iAcquireReplayWrite
+0x1400d778c Vhd2iCleanupReplayOperation
+0x1400d7830 Vhd2iContinueReplayLogSequence
+0x1400d7bd8 Vhd2iExpandLogSequence
+0x1400d7fd0 Vhd2iFindLogSequence
+0x1400d8108 Vhd2iFindLogSequenceFromTail
+0x1400d8210 Vhd2iFinishReplayLogSequence
+0x1400d82d4 Vhd2iReadLogSector
+0x1400d83bc Vhd2iReplayLog
+0x1400d851c Vhd2iValidateLogDescriptor
+0x1400d85f0 Vhd2iValidateLogEntryHeader
+0x1400d86d0 Vhd2iWriteForReplayComplete
+0x1400d87a8 VhdSetGetValidActiveHeader
+0x1400d881c VhdSetInitializeFile
+0x1400d8ab8 VhdSetIsHeaderValid
+0x1400d8b14 VhdSetParseVhdSet
+0x1400d8bb8 VhdSetiCleanupSetFile
+0x1400d8c60 VhdSetiFinishCleanupSetFile
+0x1400d8ca0 VhdSetiInitializeSetFile
+0x1400d8d60 VhdSetAddFullSnapshot
+0x1400d8fe4 VhdSetAddSnapshotEx
+0x1400d9198 VhdSetAllocateAlignedBuffer
+0x1400d9228 VhdSetGetRelativePathByReference
+0x1400d9284 VhdSetGetSnapshotCreationTime
+0x1400d92cc VhdSetGetSnapshotEx
+0x1400d9344 VhdSetGetSnapshotFromEntry
+0x1400d943c VhdSetGetSnapshotList
+0x1400d94d4 VhdSetGetSnapshotPath
+0x1400d9550 VhdSetGetSnapshotRctId
+0x1400d95ac VhdSetGetSnapshotRelativePath
+0x1400d9660 VhdSetModifyFullSnapshot
+0x1400d9820 VhdSetModifySnapshot
+0x1400d989c VhdSetValidateCdpSnapshot
+0x1400d9990 VhdSetValidateSnapshot
+0x1400d99a8 VhdSetValidateVmSnapshot
+0x1400d9ac4 VhdSetiGetSnapshotId
+0x1400d9b0c VhdSetiHasDuplicateTypes
+0x1400d9ba4 VhdSetiIsValidString
+0x1400d9be0 VhdSetiShouldReturnSnapshot
+0x1400d9c68 VhdSetiValidateSnapshotEntries
+0x1400d9df8 VhdSetPrepareAndCommitCdpSnapshot
+0x1400d9e34 VhdSetRevertCdpSnapshotCommit
+0x1400d9e5c VhdSetAddTableEntry
+0x1400d9f64 VhdSetCompactHeaderTable
+0x1400da034 VhdSetCreateNewEntry
+0x1400da108 VhdSetGetFreeTableEntryIndex
+0x1400da140 VhdSetParseHeader
+0x1400da220 VhdSetScanTableForAlignedBlock
+0x1400da424 VhdSetValidateTableEntries
+0x1400da5a0 VhdSetiCompareTableEntryByOffset
+0x1400da5c4 VhdSetiGetAlignedBlock
+0x1400da628 AeIoThroughCache
+0x1400da6c0 AeiCacheReadReserveIo
+0x1400da6e0 AeiCacheWriteReserveIo
+0x1400da700 CancelTimerCallbacksAndDeleteTimer
+0x1400da790 ComputeFlushPeriod
+0x1400da834 CreateTlgAggregateSession
+0x1400da98c DestroyAggregateSession
+0x1400da9d8 FlushEventEntryList
+0x1400daa78 LookUpTableFlushComplete
+0x1400dae14 LookUpTableFlushPartial
+0x1400dae90 TlgAggregateInternalFlushWorkItemRoutineKernelMode(void *)
+0x1400daf20 TlgAggregateInternalProviderCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x1400daf90 TlgAggregateInternalRegisteredProviderEtwCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x1400db00c UpdateInternalStatsOnFlush
+0x1400db058 TlgRegisterAggregateProviderEx
+0x1400db174 TlgUnregisterAggregateProvider
+0x1400db294 Vhd2iReadBat
+0x1400db420 Vhd2iReadBatOpComplete
+0x1400db570 Vhd2iConsumeBatPageLocked
+0x1400db9d0 Vhd2iUncollapseDataBlockTable
+0x1400dba5c Vhd2iDispatchReadBatOp
+0x1400dbb90 Vhd2iFinishReadBat
+0x1400dbc60 Vhd2iIssueBlockTrim
+0x1400dbed4 Vhd2IssueBlockTrim
+0x1400dc1a0 Vhd2iContinueBlockTrim
+0x1400dc390 VhdmpiVhd2GetItemInfo(_VHD_BACKING_STORE_HEADER *,uint,uint,_VHD_BLOCK_STATE,uchar,uchar,uchar,unsigned __int64 *,unsigned __int64 *,uchar *,uchar *)
+0x1400dc7f8 VhdmpiVhd2GetBlockState(_VHD2_BACKING_STORE *,_BLOCK_TYPE,ulong,_BLOCK_STATE *,unsigned __int64 *)
+0x1400dc9f8 IoPerfSummarizeEntityData
+0x1400dcc1c IoPerfSnapshotEntityCounters(_IO_PERF_ENTITY_DATA *)
+0x1400dcf40 IoPerfGetAndResetMaxLatency(_IO_PERF_COUNTERS_DATA *)
+0x1400dcfe0 VhdmpiBlockingOperationWorkerRoutine
+0x1400dd048 Vhd2iMarkRangeInUseDuringParse
+0x1400dd164 Vhd2iFinishBlockTrim
+0x1400dd1cc VhdmpiCompactionReTrimFsLevel(_VHD_COMPACT_CONTEXT *,_VHD_BACKING_STORE_HEADER *,_RTL_BITMAP *)
+0x1400dd680 Vhd2ConvertMappingToBlockTrimmed
+0x1400dd6b0 VhdmpiSrbExtensionWorkerRoutine(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400dd700 VhdmpiInitializeFileWrapper
+0x1400de1fc VhdmpiGetVolumeInfo
+0x1400de2e0 VhdmpiCheckFileSparseHandle
+0x1400de3b8 VhdmpiQuerySectorSizes(void *,ulong *,ulong *,ulong *)
+0x1400de4dc VhdmpiInitializeNestingLevel
+0x1400de7a0 VhdmpiOpenFileForMatching
+0x1400defc8 VhdmpiOpenBackingFileWithOptions(_VHD_FILE_WRAPPER *,ulong,ulong,ulong,ulong,void * *)
+0x1400df524 VhdmpiCreateBackingStoreOpenEcp(uchar,_IO_DRIVER_CREATE_CONTEXT *)
+0x1400df7b8 VhdmpiFileWrapperInitializeDriverCreateContext(_IO_DRIVER_CREATE_CONTEXT *)
+0x1400df848 VhdmpiQuerySmbCapabilities(void *,uchar *,uchar *,uchar *)
+0x1400df974 VhdmpiCreateHandler
+0x1400e0134 VhdmpiValidateCreateRequest(_IRP *,_VHDMP_CREATE_INFORMATION *,uchar *)
+0x1400e0300 VhdmpiValidateCreateFlags(_VIRTUAL_DISK_EA_BUFFER *)
+0x1400e0370 VhdmpiWin32FilePathToNtFilePath(_UNICODE_STRING const *,_UNICODE_STRING *)
+0x1400e05cc VhdmpiGetFullPathName(_UNICODE_STRING *,ulong,ushort *,uchar *,_RTL_PATH_TYPE *)
+0x1400e0b34 VhdmpiDetermineDosPathNameType(_UNICODE_STRING const *)
+0x1400e0c0c VhdmpiWin32NTNameToNtPathName(_UNICODE_STRING *,_UNICODE_STRING *)
+0x1400e0cc0 VhdmpiIsCompactAborted(_VHD_COMPACT_CONTEXT *)
+0x1400e0cec VhdmpiCompactionCompact
+0x1400e12c0 VhdmpiReallocateBlockList
+0x1400e137c VhdmpiGetAsyncOpOverrideStatus(_VHD_ASYNC_OP_CONTEXT *)
+0x1400e13b0 VhdmpiCompactionZeroScan
+0x1400e1644 Vhd2iMarkTrimmedBlockLocked
+0x1400e1764 IoPerfPrintLatencyLevels
+0x1400e184c IoPerfSummarizeIoTypeData(_IO_PERF_IO_TYPE_SUMMARY *,void const *,void *,_IO_PERF_BUCKETS_INFO const *)
+0x1400e19e8 IoPerfSummarizeStoreResult(_IO_PERF_COUNTER_TYPE,void const *,void const *,_IO_PERF_IO_TYPE_SUMMARY *)
+0x1400e1aec IoPerfPrintTimeInterval
+0x1400e1c40 IoPerfGetLatencyNsBucket(__int64)
+0x1400e1c80 VhdmpiCheckpointDiskWorker(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400e1d30 IoPerfPrepareToSendData
+0x1400e1f40 IoPerfCleanupPeriodicData
+0x1400e1fc4 IoPerfCleanupSummaryData(_IO_PERF_SUMMARY_DATA *,ulong)
+0x1400e2050 Vhd2iConvertMappingToUnallocated
+0x1400e2080 Vhd2iRemoveSpaceFromLog
+0x1400e2128 Vhd2iRemoveSpaceFromLogContinue
+0x1400e2220 VhdmpiVhd1InitAndLoadAndVerifyBackingStore(_VHD_BACKING_STORE_HEADER *,uint,uchar *)
+0x1400e2988 VhdmpiLockUnlockVhdFile
+0x1400e2e20 VhdmpiVhd1InitBackingStoreForWrite(_VHD_BACKING_STORE_HEADER *)
+0x1400e2ee4 Vhd2iFindSoftAnchoredBlockByFileOffsetLocked
+0x1400e2f88 Vhd2iParseLocator
+0x1400e3228 Vhd2iIsStringValidAndNullFree
+0x1400e3298 VhdmpiCleanupHandler(_IRP *)
+0x1400e34c0 AeiIoThroughCacheAcquired
+0x1400e35d4 AeiContinueIoThroughCache
+0x1400e36d0 Vhd2iFindMetadataEntry
+0x1400e3738 Vhd2iInitializeFile
+0x1400e3e20 Vhd2iHeaderUpdateForOpenComplete
+0x1400e40b8 Vhd2iReadMetadataTable
+0x1400e41e0 Vhd2iParseRegionTable
+0x1400e4540 Vhd2iReadMetadataInternal
+0x1400e4640 Vhd2ConvertMappingToBlockUndefined
+0x1400e467c VhdmpiGetFileQoSStatus(_VHD_HANDLE_CONTEXT *,_IRP *,_VHD_FILE_WRAPPER *)
+0x1400e4820 VhdmpiIssueRawIoForIrp(_VHD_HANDLE_CONTEXT *,_VHD_SURFACE *,_IRP *,_UPPER_IO_TYPE,unsigned __int64,ulong,_MDL *,uchar)
+0x1400e4af0 VhdmpiIssueMainOffloadIo(_VHD_IRP_CONTEXT_HEADER *,_VHD_OFFLOAD_IO_CONTEXT *)
+0x1400e51b4 VhdmpiIsSparseHoleSync(_VHD_IRP_CONTEXT_HEADER *)
+0x1400e53d0 VhdmpiCreateThread(_VHD_HANDLE_CONTEXT *,_VHD_ASYNC_OP_CONTEXT *)
+0x1400e5838 VhdmpiWaitUntilBackingStoreWritesAreFinished
+0x1400e5870 VhdmpiInitializeNewBackingStore
+0x1400e5af0 RmwInitializePackage(_VHD_BACKING_STORE_HEADER *)
+0x1400e5da8 RmwReadSectorSizeOverride(_VHD_BACKING_STORE_HEADER *,ulong *)
+0x1400e5e50 VhdmpiVhd1CleanupBackingStore(_VHD_BACKING_STORE_HEADER *)
+0x1400e5ff4 VhdmpiSetInformationFileCancellable
+0x1400e6288 VhdmpiVhd2SetParentLocator(_VHD2_BACKING_STORE *,_UNICODE_STRING *,_UNICODE_STRING *,_UNICODE_STRING *,_GUID const *,_GUID const *)
+0x1400e6564 VhdmpiCreateBackingStoreChain
+0x1400e6a54 VhdmpiCreateBackingStore
+0x1400e6f3c VhdmpiParseBackingStore(_VHD_HANDLE_CONTEXT *,_VHD_BACKING_STORE_HEADER *,uchar,_BACKING_STORE_ACCESS_MODE)
+0x1400e71b0 Vhd2iAllocateDataBlock
+0x1400e7294 Vhd2iFindAndUnanchorSpaceLocked
+0x1400e74b0 VhdmpiProcessGetLbaStatus
+0x1400e7824 VhdmpiDeleteFile
+0x1400e7ba8 Vhd2iCleanupVhd
+0x1400e7ca4 Vhd2iCleanupSpace
+0x1400e7d3c Vhd2iInitializeBlocks
+0x1400e7f58 Vhd2iFreeBlockMappings
+0x1400e8048 Vhd2iBlockCountsForSize
+0x1400e80e8 VhdmpiFileWrapperAcquireExclusiveWriteAccess(_VHD_FILE_WRAPPER *,VHD_SECURITY_CONTEXT *)
+0x1400e82f8 VhdmpiFileWrapperAcquireExclusiveReadAccess(_VHD_FILE_WRAPPER *,VHD_SECURITY_CONTEXT *)
+0x1400e84e4 VhdmpiBeginImpersonation
+0x1400e85f0 VhdmpiEndImpersonation
+0x1400e864c VhdmpiDetachHandleFromVirtualDisk
+0x1400e87a8 VhdmpiReleaseParentBackingStoreChain
+0x1400e8828 VhdmpiReleaseHandleBackingStoreChainAccess(_VHD_BACKING_STORE_HEADER *,_VHD_HANDLE_CONTEXT *,uchar)
+0x1400e8894 VhdmpiMarkUsedSectors
+0x1400e8934 RmwiAlignNonAlignedIO(_RMW_STORE *)
+0x1400e89cc RmwiAlignEdge(_RMW_STORE *,_RMW_IO_ALIGN_IRP)
+0x1400e8bc0 RmwiAlignMiddle(_RMW_STORE *)
+0x1400e8d40 IoPerfFreeEntityData
+0x1400e8e3c VhdmpiDeleteBackingStore
+0x1400e8fd8 VhdmpiCleanupFileWrapper
+0x1400e9174 VhdmpiFileWrapperCleanupRecoveryIrps(_VHD_FILE_WRAPPER *)
+0x1400e91b0 Vhd2iCompareMetadataEntryByOffset
+0x1400e91d4 VhdmpiFlushFooters(_VHD1_BACKING_STORE *,uchar)
+0x1400e930c VhdmpiReadFileSynchronous
+0x1400e9354 VhdmpiMetadataSynchronousIo(_VHD_FILE_WRAPPER *,_VHD_BACKING_STORE_HEADER *,uchar,void *,ulong,unsigned __int64)
+0x1400e9670 VhdmpiByteswapFooter(_VHD_DISK_FOOTER_PACKED *)
+0x1400e96e0 _tlgEnableCallback
+0x1400e9760 VhdmpiThreadPoolThreadRoutine(void *)
+0x1400e97f0 VhdmpiVhd2InitAndLoadAndVerifyBackingStore(_VHD_BACKING_STORE_HEADER *,uint,uchar *)
+0x1400e9a80 VhdmpiVhd2IsFullyAllocated(_VHD_BACKING_STORE_HEADER *)
+0x1400e9aac VhdmpiAcquireBackingStoreAccessForSecurityContext
+0x1400e9bb4 VhdmpiGetBackingStoreAccessNode(_VHD_BACKING_STORE_HEADER *,VHD_SECURITY_CONTEXT *,uchar)
+0x1400e9c40 Vhd2iCompareMetadataEntryByIsUserAndGuid
+0x1400e9c80 Vhd2iConvertMappingToBlockFullyZero
+0x1400e9c90 VhdmpiWaitForInternalIo
+0x1400e9cd0 Vhd2iParseFileParametersComplete
+0x1400ea120 VhdmpiVhd1QuiesceIo(_VHD_BACKING_STORE_HEADER *,uchar)
+0x1400ea13c VhdmpiLockUnlockBackingFile
+0x1400ea2ec VhdmpiAttachHandleToVirtualDisk(_VHD_HANDLE_CONTEXT *,_VHD_VIRTUAL_DISK *)
+0x1400ea380 VhdmpiFileWrapperStartSynchronousIo
+0x1400ea438 RmwiConsumeNonAlignedQueue(_RMW_STORE *)
+0x1400ea47c VhdmpiRawIoHandler(_VHD_HANDLE_CONTEXT *,_IRP *)
+0x1400ea5c0 VhdmpiVhd2SupportsIoCancellation(_VHD_BACKING_STORE_HEADER *,ulong)
+0x1400ea5d0 VhdmpiFindAndRefMatchingBackingStoreLocked(_VHD_HANDLE_CONTEXT *,_BACKING_STORE_PARSER const *,_VHD_FILE_MATCHING_CONTEXT *,_LIST_ENTRY *,uchar)
+0x1400ea6b0 VhdmpiFileWrapperValidateAndPinQoSFile
+0x1400ea760 VhdmpiEnsureFirstDataWriteReadyWorkerRoutine
+0x1400ea7ec VhdmpiEnsureFirstDataWriteReady
+0x1400ea8e8 VhdmpiMergeIoSize(_VHD_VIRTUAL_DISK *,_VHD_BACKING_STORE_HEADER *,_VHD_BACKING_STORE_HEADER *,_VHD_INTERNAL_IO_CONTEXT *,unsigned __int64,ulong,unsigned __int64,ulong *,ulong *)
+0x1400eaa18 IoPerfInitializeEntityData
+0x1400eac2c Vhd2iIssueMetadataOp
+0x1400eac6c RmwVhdFileSizeChangeNotification(_VHD_BACKING_STORE_HEADER *,_FILE_END_OF_FILE_INFORMATION *)
+0x1400eacdc IoPerfPcwCollectAllInstances(_PCW_MASK_INFORMATION *)
+0x1400eadd8 VhdmpiVhd2BlockStateToScsiLbaStatus(_BLOCK_STATE)
+0x1400eae04 Vhd2RefreshLastFileOffset
+0x1400eae70 VhdmpiVhd1IsFullyAllocated(_VHD_BACKING_STORE_HEADER *)
+0x1400eae84 AeInitializeFlushSequencer
+0x1400eaf10 VhdmpiTryOpenPhysicalDisk(_UNICODE_STRING const *,void * *,_FILE_OBJECT * *)
+0x1400eb160 RmwiCallDownLevelDriverAtPassive(_VHD_THREAD_POOL_WORK_ITEM *)
+0x1400eb180 Vhd2iInitializeVhd
+0x1400eb3b8 VhdmpiComparePathPrefix(_UNICODE_STRING const *,ushort *)
+0x1400eb410 VhdmpiAsyncOpThread(void *)
+0x1400eb5b8 VhdmpiCreateNewVhd(_GUID const &,_VHD_HANDLE_CONTEXT *,_VHD_CREATE_CONTEXT *)
+0x1400ec848 VhdmpiCalculateMaxPotentialFooterLocation(_VHD1_BACKING_STORE *)
+0x1400ec8e0 VhdmpiVhd2GetPayloadBlockScsiLbaState(_VHD_BACKING_STORE_HEADER *,ulong,uchar,uchar *)
+0x1400ecbb0 VhdmpiVdlExpansionWorkerRoutine
+0x1400ed120 VhdmpiGetVirtualDiskQoSStatus
+0x1400ed350 VhdmpiInitializeHandleContext(_VHD_HANDLE_CONTEXT *,_UNICODE_STRING *,_VIRTUAL_DISK_EA_BUFFER *,uchar,uchar,void *,_SECURITY_SUBJECT_CONTEXT *)
+0x1400ed844 VhdmpiAcquireBackingStoreAccessLocked(_VHD_BACKING_STORE_HEADER *,VHD_SECURITY_CONTEXT *,_BACKING_STORE_ACCESS_MODE)
+0x1400ed920 VhdmpiGetFileSizeAndVdl
+0x1400eda10 Vhd2iMetadataLockAcquired
+0x1400ee010 GsDriverEntry
+0x1400ee044 __security_init_cookie
+0x1400ee078 VhdmpiInitializePrefetchEngine(void)
+0x1400ee110 VhdmpiInitializeSrbExtensionWorkQueues
+0x1400ee208 VhdmpiInitializeThreadPool
+0x1400ee2bc VhdmpiInitializeGlobalData
+0x1400ee440 DriverEntry
+0x1400ee830 wil_InitializeFeatureStaging
+0x1400ee8f4 wil_details_PopulateInitialConfiguredFeatureStates
+0x1400ee9dc VhdmpiInitializeGlobalPolicyData(_UNICODE_STRING *,_VHD_GLOBAL_POLICY *)
+0x1400eee4c IoPerfInitializeBucketsInfo(int const *,ushort)
+0x1400eef68 IoPerfInitializeLatencyInfo(__int64 const *,ushort)
+0x1400ef014 IoPerfInitializeSleepDetection(void)
+0x1400ef0a8 IoPerfValidateConfig(_IO_PERF_IO_TYPE_CONFIG const *,ushort,__int64 const *,ushort,int const *,ushort)
+0x1400ef138 IoPerfInitialize

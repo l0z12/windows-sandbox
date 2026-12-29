@@ -1,0 +1,107 @@
+// Reconstructed verbatim from SandboxGrpc.dll!SandboxGrpc.SandboxReflection FileDescriptorProto
+syntax = "proto3";
+
+import "google/protobuf/empty.proto";
+option csharp_namespace = "SandboxGrpc";
+package sandboxserver;
+
+service SandboxCore {
+  rpc StartSandbox (StartRequest) returns (StartReply);
+  rpc ShutdownSandbox (ShutdownRequest) returns (ShutdownReply);
+  rpc CreateProcess (CreateProcessRequest) returns (CreateProcessReply);
+  rpc MapFolder (MapFolderRequest) returns (MapFolderReply);
+  rpc GetRdpClientConfig (RdpClientConfigRequest) returns (RdpClientConfigReply);
+  rpc WaitForReboot (WaitForRebootRequest) returns (WaitForRebootReply);
+  rpc GetIpAddress (IpAddressRequest) returns (IpAddressReply);
+  rpc GetTerminateReason (VMTerminateReasonRequest) returns (VMTerminateReasonReply);
+  rpc EnumerateSandboxVMs (google.protobuf.Empty) returns (EnumerateSandboxVMsReply);
+}
+
+enum RunAs {
+  System = 0;
+  ExistingLogin = 1;
+}
+
+message StartRequest {
+  optional string config = 1;
+  optional string id = 2;
+  optional sfixed32 ownerProcessId = 100;
+}
+
+message StartReply {
+  sfixed32 hresult = 1;
+  string RdpClientConfig = 2;
+}
+
+message RdpClientConfigRequest {
+  string sandboxId = 1;
+}
+
+message RdpClientConfigReply {
+  sfixed32 hresult = 1;
+  string RdpClientConfig = 2;
+}
+
+message IpAddressRequest {
+  string SandboxId = 1;
+}
+
+message IpAddressReply {
+  sfixed32 hresult = 1;
+  repeated string IpAddresses = 2;
+}
+
+message ShutdownRequest {
+  string sandboxId = 1;
+}
+
+message ShutdownReply {
+  sfixed32 hresult = 1;
+}
+
+message CreateProcessRequest {
+  string SandboxId = 1;
+  string commandLine = 2;
+  string workingDirectory = 3;
+  RunAs RunAs = 4;
+}
+
+message CreateProcessReply {
+  sfixed32 hresult = 1;
+  sfixed32 processExitCode = 2;
+}
+
+message MapFolderRequest {
+  string SandboxId = 1;
+  string hostPath = 2;
+  string sandboxPath = 3;
+  bool allowWrite = 4;
+}
+
+message MapFolderReply {
+  sfixed32 hresult = 1;
+}
+
+message EnumerateSandboxVMsReply {
+  sfixed32 hresult = 1;
+  repeated string SandboxIds = 2;
+}
+
+message VMTerminateReasonRequest {
+  string sandboxId = 1;
+}
+
+message VMTerminateReasonReply {
+  sfixed32 hresult = 1;
+  sfixed32 terminatedReason = 2;
+}
+
+message WaitForRebootRequest {
+  string SandboxId = 1;
+  string VMId = 2;
+}
+
+message WaitForRebootReply {
+  sfixed32 hresult = 1;
+  string NewVMId = 2;
+}

@@ -1,0 +1,1079 @@
+// Binary: vmrdvcore.dll
+// Total functions: 1076 | Decompiled (non-boilerplate): 600
+
+0x180001010 `dynamic initializer for 'Singleton::CTSingletonBase<CGuestRpcServer,0>::m_LockFactory''
+0x180001020 `dynamic initializer for 'Singleton::CTSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>::m_LockFactory''
+0x180001030 `dynamic initializer for 'Singleton::CTSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>::m_LockFactory''
+0x180001040 `dynamic initializer for 'RdVhd::Uvhd::CUvhdProfileManager::g_AdjustPrivilegeCS''
+0x180001060 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x180001080 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x1800010c0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderApi''
+0x180001120 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x180001140 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x180001160 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem_SuppressPrivateApiUse''
+0x1800011a0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x1800011c0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x1800011e0 `dynamic initializer for 'std::_Error_objects<int>::_Generic_object''
+0x180001200 `dynamic initializer for 'std::_Error_objects<int>::_Iostream_object''
+0x180001220 `dynamic initializer for 'std::_Error_objects<int>::_System_object''
+0x180001240 pre_c_init
+0x18000127c _CRT_INIT
+0x1800014c0 _DllMainCRTStartup
+0x180001504 __DllMainCRTStartup
+0x180001726 _XcptFilter_0
+0x180001732 _amsg_exit_0
+0x180001740 _FindPESection
+0x180001790 _IsNonwritableInCurrentImage
+0x1800017f0 _ValidateImageBase
+0x180001824 __security_init_cookie
+0x180001903 _initterm_0
+0x18000190f __C_specific_handler_0
+0x180001928 _onexit_0
+0x1800019c0 atexit
+0x1800019e0 __raise_securityfailure
+0x180001a20 __report_gsfailure
+0x180001bc4 _lock_0
+0x180001bd0 _unlock_0
+0x180001bdc __dllonexit_0
+0x180001bf8 operator new[](unsigned __int64)
+0x180001c04 operator new(unsigned __int64)
+0x180001c3c std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x180001c64 std::bad_alloc::bad_alloc(void)
+0x180001cac std::logic_error::logic_error(std::logic_error const &)
+0x180001cd4 std::length_error::length_error(char const *)
+0x180001d0c std::bad_alloc::~bad_alloc(void)
+0x180001d24 std::out_of_range::~out_of_range(void)
+0x180001d30 std::bad_alloc::`vector deleting destructor'(uint)
+0x180001d70 std::length_error::`scalar deleting destructor'(uint)
+0x180001da8 std::_Xbad_alloc(void)
+0x180001dd0 std::_Xlength_error(char const *)
+0x180001dfc std::_Xout_of_range(char const *)
+0x180001e28 std::_Syserror_map(int)
+0x180001e58 std::_Winerror_map(int)
+0x180001e86 operator delete(void *)
+0x180001e92 __CxxFrameHandler4_0
+0x180001ea0 __std_terminate
+0x180001eb4 _Init_thread_footer
+0x180001f24 _Init_thread_header
+0x180001fb0 _purecall_0
+0x180001fbc operator new[](unsigned __int64,std::nothrow_t const &)
+0x180001fd0 type_info::`scalar deleting destructor'(uint)
+0x180002006 _callnewh_0
+0x180002012 exception::exception(char const * const &)
+0x18000201e exception::exception(char const * const &,int)
+0x18000202a exception::exception(exception const &)
+0x180002036 exception::~exception(void)
+0x180002050 exception::what(void)
+0x18000205c _CxxThrowException_0
+0x180002068 __CxxFrameHandler3_0
+0x180002074 memcpy_0
+0x180002080 memmove_0
+0x18000208c operator new(unsigned __int64,std::nothrow_t const &)
+0x1800020ab __tailMerge_api_ms_win_core_com_l1_1_0_dll
+0x18000212a __imp_load_CoInitializeEx
+0x18000213c __imp_load_CoUninitialize
+0x180002148 __tailMerge_api_ms_win_security_lsapolicy_l1_1_0_dll
+0x1800021c7 __imp_load_LsaOpenPolicy
+0x1800021d9 __imp_load_LsaQueryInformationPolicy
+0x1800021eb __imp_load_LsaFreeMemory
+0x1800021fd __imp_load_LsaClose
+0x180002209 __tailMerge_api_ms_win_service_management_l1_1_0_dll
+0x180002288 __imp_load_OpenSCManagerW
+0x18000229a __imp_load_OpenServiceW
+0x1800022a6 __tailMerge_netutils_dll
+0x180002325 __imp_load_NetApiBufferFree
+0x180002331 __tailMerge_api_ms_win_service_winsvc_l1_1_0_dll
+0x1800023b0 __imp_load_QueryServiceStatus
+0x1800023c2 __imp_load_CloseServiceHandle
+0x1800023ce __tailMerge_api_ms_win_shcore_registry_l1_1_0_dll
+0x18000244d __imp_load_SHGetValueW
+0x18000245f __imp_load_StartServiceW
+0x18000246b __tailMerge_oleaut32_dll
+0x1800024ea __imp_load_VariantInit
+0x1800024fc __imp_load_VariantClear
+0x18000250e __imp_load_SysAllocString
+0x180002520 __imp_load_SysFreeString
+0x180002532 __imp_load_CoCreateInstance
+0x18000253e __tailMerge_userenv_dll
+0x1800025bd __imp_load_RefreshPolicyEx
+0x1800025c9 __tailMerge_api_ms_win_security_lsalookup_l2_1_0_dll
+0x180002642 __tailMerge_iphlpapi_dll
+0x1800026c1 __imp_load_GetAdaptersAddresses
+0x1800026cd __tailMerge_ws2_32_dll
+0x18000274c __imp_load_InetNtopW
+0x18000275e __imp_load_WSAGetLastError
+0x18000276a __tailMerge_api_ms_win_security_sddl_l1_1_0_dll
+0x1800027e9 __imp_load_ConvertStringSidToSidW
+0x1800027fb __imp_load_ConvertSidToStringSidW
+0x180002807 __tailMerge_samcli_dll
+0x180002886 __imp_load_NetLocalGroupAddMembers
+0x180002898 __imp_load_NetLocalGroupDelMembers
+0x1800028aa __imp_load_LookupAccountSidW
+0x1800028b6 __tailMerge_api_ms_win_core_registry_l2_1_0_dll
+0x180002935 __imp_load_RegDeleteKeyW
+0x180002941 __tailMerge_api_ms_win_service_management_l2_1_0_dll
+0x1800029c0 __imp_load_NotifyServiceStatusChangeW
+0x1800029d2 __imp_load_LookupPrivilegeValueW
+0x1800029de __tailMerge_xmllite_dll
+0x180002a5d __imp_load_CreateXmlReader
+0x180002a69 __tailMerge_api_ms_win_shcore_stream_l1_1_0_dll
+0x180002ae8 __imp_load_SHCreateMemStream
+0x180002afa __imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW
+0x180002b06 __tailMerge_api_ms_win_security_provider_l1_1_0_dll
+0x180002b85 __imp_load_SetEntriesInAclW
+0x180002b97 __imp_load_GetProfilesDirectoryW
+0x180002ba3 __tailMerge_rpcrt4_dll
+0x180002c22 __imp_load_UuidCreate
+0x180002c34 __imp_load_UuidToStringW
+0x180002c46 __imp_load_RpcStringFreeW
+0x180002c52 __tailMerge_api_ms_win_security_systemfunctions_l1_1_0_dll
+0x180002cd1 __imp_load_SystemFunction036
+0x180002ce3 __imp_load_DeleteProfileW
+0x180002cf5 __imp_load_GetUserProfileDirectoryW
+0x180002d01 __tailMerge_srvcli_dll
+0x180002d80 __imp_load_NetShareGetInfo
+0x180002d92 __imp_load_CoTaskMemFree
+0x180002da4 __imp_load_CoCreateInstanceEx
+0x180002db6 __imp_load_CoSetProxyBlanket
+0x180002dc8 __imp_load_CoCreateGuid
+0x180002dda __imp_load_UuidCompare
+0x180002dec __imp_load_RpcBindingFree
+0x180002dfe __imp_load_RpcStringBindingComposeW
+0x180002e10 __imp_load_RpcBindingFromStringBindingW
+0x180002e22 __imp_load_RpcEpResolveBinding
+0x180002e34 __imp_load_RpcAsyncInitializeHandle
+0x180002e46 __imp_load_RpcAsyncCompleteCall
+0x180002e58 __imp_load_RpcAsyncCancelCall
+0x180002e64 __tailMerge_ext_ms_win_adsi_activeds_l1_1_0_dll
+0x180002ee3 __imp_load_ADsGetObject
+0x180002ef5 __imp_load_ADsOpenObject
+0x180002f01 __tailMerge_ext_ms_win_ntuser_misc_l1_1_0_dll
+0x180002f80 __imp_load_UnregisterDeviceNotification
+0x180002f92 __imp_load_RegisterDeviceNotificationW
+0x180002f9e __tailMerge_ext_ms_win_ntuser_synch_l1_1_0_dll
+0x18000301d __imp_load_MsgWaitForMultipleObjects
+0x180003029 __tailMerge_ext_ms_win_rtcore_ntuser_cursor_l1_1_0_dll
+0x1800030a8 __imp_load_LoadCursorW
+0x1800030b4 __tailMerge_ext_ms_win_rtcore_ntuser_window_ext_l1_1_0_dll
+0x180003133 __imp_load_RegisterClassW
+0x180003145 __imp_load_CreateWindowExW
+0x180003157 __imp_load_GetMessageW
+0x180003169 __imp_load_TranslateMessage
+0x18000317b __imp_load_DispatchMessageW
+0x18000318d __imp_load_UnregisterClassW
+0x18000319f __imp_load_SendMessageW
+0x1800031b1 __imp_load_SetWindowLongPtrW
+0x1800031c3 __imp_load_PostQuitMessage
+0x1800031d5 __imp_load_DestroyWindow
+0x1800031e7 __imp_load_GetWindowLongPtrW
+0x1800031f9 __imp_load_DefWindowProcW
+0x18000320b __imp_load_PeekMessageW
+0x18000321d __imp_load_RegisterClassExW
+0x18000322f __imp_load_GetDesktopWindow
+0x180003241 __imp_load_PostMessageW
+0x180003253 __imp_load_SetTimer
+0x180003265 __imp_load_KillTimer
+0x180003271 __tailMerge_ext_ms_win_session_winsta_l1_1_0_dll
+0x1800032f0 __imp_load_WinStationGetConnectionProperty
+0x180003302 __imp_load_WinStationFreePropertyValue
+0x18000330e __tailMerge_ext_ms_win_session_wtsapi32_l1_1_0_dll
+0x18000338d __imp_load_WTSFreeMemory
+0x18000339f __imp_load_WTSEnumerateSessionsW
+0x1800033b1 __imp_load_WTSQuerySessionInformationW
+0x1800033c3 __imp_load_WTSRegisterSessionNotification
+0x1800033d5 __imp_load_WTSUnRegisterSessionNotification
+0x1800033e7 __imp_load_WTSLogoffSession
+0x1800033f9 __imp_load_WTSDisconnectSession
+0x180003405 __tailMerge_advapi32_dll
+0x180003484 __imp_load_LsaNtStatusToWinError
+0x180003490 __tailMerge_netapi32_dll
+0x18000350f __imp_load_I_NetLogonControl2
+0x18000351b __tailMerge_virtdisk_dll
+0x18000359a __imp_load_GetVirtualDiskPhysicalPath
+0x1800035ac __imp_load_AttachVirtualDisk
+0x1800035be __imp_load_DetachVirtualDisk
+0x1800035d0 __imp_load_OpenVirtualDisk
+0x1800035dc __tailMerge_wtsapi32_dll
+0x18000365b __imp_load_WTSSendMessageW
+0x18000366d __imp_load_SafeArrayGetUBound
+0x18000367f __imp_load_SafeArrayGetLBound
+0x180003691 __imp_load_SafeArrayAccessData
+0x1800036a3 __imp_load_SafeArrayUnaccessData
+0x1800036b5 __imp_load_SafeArrayDestroy
+0x1800036c7 __imp_load_SafeArrayUnlock
+0x1800036d9 __imp_load_SafeArrayCreate
+0x1800036eb __imp_load_SafeArrayRedim
+0x1800036fd __imp_load_SafeArrayLock
+0x18000370f __imp_load_CLSIDFromString
+0x180003721 __imp_load_SysStringLen
+0x180003733 __imp_load_SysStringByteLen
+0x180003745 __imp_load_VariantTimeToSystemTime
+0x180003751 __tailMerge_api_ms_win_core_shutdown_l1_1_1_dll
+0x1800037d0 __imp_load_InitiateShutdownW
+0x1800037e2 __imp_load_VarBstrCmp
+0x1800037f4 __imp_load_StringFromGUID2
+0x180003806 __imp_load_RpcServerUseProtseqEpW
+0x180003818 __imp_load_RpcServerInqBindings
+0x18000382a __imp_load_RpcEpRegisterW
+0x18000383c __imp_load_RpcServerRegisterAuthInfoW
+0x18000384e __imp_load_RpcServerRegisterIfEx
+0x180003860 __imp_load_RpcBindingVectorFree
+0x180003872 __imp_load_RpcBindingInqAuthClientW
+0x180003884 __imp_load_RpcBindingToStringBindingW
+0x180003896 __imp_load_RpcStringBindingParseW
+0x1800038a8 __imp_load_RpcEpUnregister
+0x1800038ba __imp_load_RpcServerUnregisterIf
+0x1800038cc __imp_load_RpcRaiseException
+0x1800038e0 NdrServerCallAll_0
+0x1800038ec __imp_load_NdrServerCallAll
+0x180003900 NdrServerCall2_0
+0x18000390c __imp_load_NdrServerCall2
+0x18000391e __imp_load_Ndr64AsyncClientCall
+0x180003930 DllMain
+0x180003980 MIDL_user_allocate
+0x1800039a0 MIDL_user_free
+0x1800039c0 VmRdvCore_CreateInstance
+0x1800039d0 VmRdvCore_GetInstance
+0x1800039e0 VmRdvCore_TerminateInstance
+0x180003b80 RdvVmTraceChannel::CRdvVmTraceGuest::CRdvVmTraceGuest(void)
+0x180003cd4 UvhdControlChannel::CUvhdControlGuest::CUvhdControlGuest(void)
+0x180003e60 CBaseStringT<ushort>::~CBaseStringT<ushort>(void)
+0x180003eb8 ATL::CComPtr<CRdvVmbusTransport>::~CComPtr<CRdvVmbusTransport>(void)
+0x180003ee0 Sync::CTAutoLock<Sync::CCriticalSection>::~CTAutoLock<Sync::CCriticalSection>(void)
+0x180003f04 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::~CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>(void)
+0x180004004 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::~CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>(void)
+0x180004110 Queue::CTPtrQueue<CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::CRdvVmDataBlock>::`vector deleting destructor'(uint)
+0x180004170 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::`scalar deleting destructor'(uint)
+0x1800041b0 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::`vector deleting destructor'(uint)
+0x1800041f0 Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>::`scalar deleting destructor'(uint)
+0x180004250 Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>::`scalar deleting destructor'(uint)
+0x1800042b0 CBaseUnknown::`scalar deleting destructor'(uint)
+0x1800042f0 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::CRdvVmDataBlock::`scalar deleting destructor'(uint)
+0x180004350 RdvVmTraceChannel::CRdvVmTraceGuest::`scalar deleting destructor'(uint)
+0x1800043b0 UvhdControlChannel::CUvhdControlGuest::`vector deleting destructor'(uint)
+0x180004420 CAllowList::AddRef(void)
+0x180004440 [thunk]:CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::AddRef`adjustor{16}' (void)
+0x180004450 Queue::CTPtrQueue<CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::CRdvVmDataBlock>::Clear(void)
+0x180004524 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::Close(void)
+0x1800046e4 CTRdvVmGuestChannelBase<RdvVmTraceChannel::CRdvVmTraceGuest>::Close(void)
+0x180004830 CTRdvVmGuestChannelBase<UvhdControlChannel::CUvhdControlGuest>::Close(void)
+0x18000497c CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::DispatchDataBlockToReceiver(CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::CRdvVmDataBlock const *)
+0x180004b40 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::DrainMessageQueues(void)
+0x180004e30 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::DrainPumpWorker(_TP_CALLBACK_INSTANCE *,void *,_TP_WORK *)
+0x180004f28 Queue::CTPtrQueue<CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::CRdvVmDataBlock>::Enqueue(CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::CRdvVmDataBlock *)
+0x180004ff0 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::EnsureDrainPumpRunning(void)
+0x180005060 Singleton::CTSingletonBase<CGuestRpcServer,0>::GetLock(void)
+0x1800050f0 Singleton::CTSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>::GetLock(void)
+0x180005180 Singleton::CTSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>::GetLock(void)
+0x180005210 CBaseStringT<ushort>::Initialize(void)
+0x180005234 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::InternalClose(void)
+0x1800053c4 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::InternalOpen(_GUID const *,_GUID const *,int,uint)
+0x180005730 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::OnClose(void)
+0x180005740 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::OnCloseInternal(void)
+0x180005760 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::OnDataReceived(ulong,void const *)
+0x1800059e0 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::OnEpStateChange(tagRdvVmEndpointState,long)
+0x180005a80 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::OnMessageReceived(ulong,ulong,ulong,uchar * const)
+0x180005b00 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::OnOpenInternal(void)
+0x180005ba4 RdvVmTraceChannel::CRdvVmTraceGuest::Open(void)
+0x180005cb0 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::QueryInterface(_GUID const &,void * *)
+0x180005d50 [thunk]:CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x180005d60 CBaseUnknown::QueryInterface(_GUID const &,void * *)
+0x180005dc0 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::Release(void)
+0x180005dd0 [thunk]:CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::Release`adjustor{16}' (void)
+0x180005de0 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::Release(void)
+0x180005df0 [thunk]:CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::Release`adjustor{16}' (void)
+0x180005e00 Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>::Release(void)
+0x180005e80 Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>::Release(void)
+0x180005f00 CBaseUnknown::Release(void)
+0x180005f38 StringCchCopyW(ushort *,unsigned __int64,ushort const *)
+0x180005fac VmRdvCore_CreateInstance_Export(tagRDV_VMENDPOINT_ROLE,IRdvVmbusTransport * *)
+0x1800063fc VmRdvCore_DllMain(int)
+0x180006500 WPP_SF_
+0x18000652c WPP_SF_S
+0x180006594 WPP_SF_SDdd
+0x180006644 WPP_SF_Sd
+0x1800066c4 WPP_SF_d
+0x180006710 WppControlCallback
+0x1800067a8 CAutoLocker::~CAutoLocker(void)
+0x1800067c0 ATL::CComBSTR::~CComBSTR(void)
+0x1800067d8 ATL::CComVariant::~CComVariant(void)
+0x1800067ec CRdvVmZeroConfig::~CRdvVmZeroConfig(void)
+0x1800068b0 CTSObjBase::~CTSObjBase(void)
+0x1800068c8 CTSUnknownImpl::~CTSUnknownImpl(void)
+0x1800068e0 [thunk]:CRdvVmZeroConfig::`vector deleting destructor'`adjustor{8}' (uint)
+0x1800068f0 [thunk]:CRdvVmZeroConfig::`vector deleting destructor'`adjustor{48}' (uint)
+0x180006900 [thunk]:CRdvVmZeroConfig::`vector deleting destructor'`adjustor{72}' (uint)
+0x180006910 CRdvVmZeroConfig::`vector deleting destructor'(uint)
+0x180006950 CTSObjBase::`vector deleting destructor'(uint)
+0x180006990 CTSUnknownImpl::`scalar deleting destructor'(uint)
+0x1800069d0 CTaskManagerInitializer::`vector deleting destructor'(uint)
+0x180006a10 CRdvVmZeroConfig::AddRef(void)
+0x180006a28 CRdvVmZeroConfig::AppendIpAddress(ushort *,ushort const *)
+0x180006ae8 CRdvVmZeroConfig::CheckForBootReadyAtGuest(void)
+0x180006e70 CRdvVmZeroConfig::CheckForMachineAccountPswdReset(_FILETIME,ulong,ulong)
+0x180007598 CRdvVmZeroConfig::CheckForSystemReady(void)
+0x1800076b4 CRdvVmZeroConfig::CheckForTermsrvCertificate(void)
+0x1800077f8 CRdvVmZeroConfig::CheckSecureChannelWithAD(ushort const *,ushort *,ulong,ulong)
+0x180007da8 CRdvVmZeroConfig::CheckforDomainJoinedness(tagZEROCONFIG_H2G_CHECK_DOMAINJOIN *)
+0x180008048 CRdvVmZeroConfig::CheckforRdvDataChange(tagZEROCONFIG_H2G_CHECK_RDVDATACHANGE *)
+0x180008814 CRdvVmZeroConfig::CleanupUnattendFile(void)
+0x180008b78 CRdvVmZeroConfig::CreateInstance(_GUID *,CRdvVmZeroConfig * *)
+0x180008d60 CRdvVmZeroConfig::EnableFirewallException(ushort *,int)
+0x180008f68 CRdvVmZeroConfig::EnableRDPConnections(void)
+0x18000936c CRdvVmZeroConfig::GetDomainName(ushort *,ulong)
+0x180009624 CRdvVmZeroConfig::GetGroupName(WELL_KNOWN_SID_TYPE,ushort *,ulong)
+0x180009820 CRdvVmZeroConfig::GetIpAddresses(ushort *,ulong,ushort *,ulong)
+0x180009d1c CRdvVmZeroConfig::GetPreviousUserSidStringAndGroup(ushort * *,tagLOCAL_GROUP *)
+0x18000a058 CRdvVmZeroConfig::GuestProvisionMemberInLocalGroup(int,void *,tagLOCAL_GROUP)
+0x18000a218 CRdvVmZeroConfig::Initialize(_GUID *)
+0x18000a560 CTSObjBase::Initialize(void)
+0x18000a570 CTSUnknownImpl::NonDelegatingAddRef(void)
+0x18000a590 CRdvVmZeroConfig::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x18000a610 CTSUnknownImpl::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x18000a660 CTSUnknownImpl::NonDelegatingRelease(void)
+0x18000a6b0 CRdvVmZeroConfig::OnDataReceived(ulong,void const *)
+0x18000a8c0 CRdvVmZeroConfig::OnEpStateChange(tagRdvVmEndpointState,long)
+0x18000a9b4 CRdvVmZeroConfig::PrepareConfigGroupInformation(ulong,tagZEROCONFIG_H2G_CONFIG_GROUP *)
+0x18000ad14 CRdvVmZeroConfig::PrepareQueryConfigInformation(ulong,tagZEROCONFIG_H2G_QUERY_CONFIG *)
+0x18000b300 CRdvVmZeroConfig::ProcessNewRequest(ulong,void const *)
+0x18000b6e0 CRdvVmChannelEndPoint::QueryInterface(_GUID const &,void * *)
+0x18000b6f8 CRdvVmZeroConfig::RecreateRegValue(HKEY__ *,ushort const *,ushort const *,ulong,uchar *,ulong)
+0x18000b8c8 CRdvVmZeroConfig::RefreshDhcpIpAddress(void)
+0x18000bb80 CRdvVmChannelEndPoint::Release(void)
+0x18000bb98 CRdvVmZeroConfig::RemoveLastUserFromGroup(void)
+0x18000bd00 CThread::ResumeThread(void)
+0x18000bd64 CRdvVmZeroConfig::RetrieveObjectAttrFileTime(IADs *,ushort const *,_FILETIME *)
+0x18000bf44 CRdvVmZeroConfig::SearchNGetCompObjectDn(ushort const *,ushort *,ulong)
+0x18000c410 CRdvVmZeroConfig::SendErrorResponse(ulong,ulong,ulong)
+0x18000c544 CRdvVmZeroConfig::SetPoolInfoInGuest(tagZEROCONFIG_H2G_QUERY_CONFIG *)
+0x18000cc00 CRdvVmZeroConfig::SetPreviousUserSid(tagLOCAL_GROUP,void *)
+0x18000ceb8 CRdvVmZeroConfig::SetupRdvDataSourceServices(HKEY__ *)
+0x18000d310 CThread::StartThread(ulong)
+0x18000d460 CThread::StopThread(long *,ulong)
+0x18000d5f0 StringCbPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x18000d66c StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x18000d740 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x18000d7c0 CThread::SuspendThread(void)
+0x18000d848 CRdvVmZeroConfig::Terminate(void)
+0x18000da70 CTSObjBase::Terminate(long)
+0x18000da80 CRdvVmZeroConfig::ThreadProc(void)
+0x18000dd08 CRdvVmZeroConfig::WaitForResponse(void *,ulong)
+0x18000dd60 CRdvVmZeroConfig::WaitForSysPrepSpecializeToComplete(void)
+0x18000e100 CThread::staticThreadProc(void *)
+0x18000e130 WPP_SF_Dd
+0x18000e180 WPP_SF_SDd
+0x18000e220 WPP_SF_Sdd
+0x18000e2b0 WPP_SF_dDd
+0x18000e314 CSessionMonitor::CreateInstance(_GUID *,CSessionMonitor * *)
+0x18000e41c CBaseStringT<ushort>::EnsureSpace(ulong)
+0x18000e534 CSessionMonitor::EnumerateSessions(void)
+0x18000e954 CBaseStringT<ushort>::GetBuffer(ulong)
+0x18000e994 CSessionMonitor::HandleSessionChange(ulong,ulong)
+0x18000ebe4 CSessionMonitor::Initialize(_GUID *)
+0x18000ee84 CSessionMonitor::MonitorSessions(void)
+0x18000f140 CSessionMonitor::NotifyHostAboutSessionChange(ulong,__MIDL___MIDL_itf_sessdirtypes_0000_0000_0023,ulong)
+0x18000f2c0 CSessionMonitor::OnDataReceived(ulong,void const *)
+0x18000f360 CSessionMonitor::OnEpStateChange(tagRdvVmEndpointState,long)
+0x18000f3a0 CSessionMonitor::QueryInterface(_GUID const &,void * *)
+0x18000f400 CSessionMonitor::QuerySessionInfo(ulong,__MIDL___MIDL_itf_sessdirtypes_0000_0000_0023 *)
+0x18000f710 CSessionMonitor::Release(void)
+0x18000f774 CBaseStringT<ushort>::SetLength(ulong)
+0x18000f7c8 CSessionMonitor::StartMonitoring(void)
+0x18000f8ac StringCbCopyW(ushort *,unsigned __int64,ushort const *)
+0x18000f920 CSessionMonitor::Terminate(void)
+0x18000fa6c CSessionMonitor::WaitForSessionTermination(ulong)
+0x18000fc10 staticSessionMonitorThread
+0x18000fc80 staticSmWndProc(HWND__ *,uint,unsigned __int64,__int64)
+0x18000fe54 CUnifiedApiEndpoint::CreateInstance(_GUID *,CUnifiedApiEndpoint * *)
+0x18000ffc0 CUnifiedApiEndpoint::Initialize(_GUID *)
+0x180010420 CUnifiedApiEndpoint::OnDataReceived(ulong,void const *)
+0x180010780 CAllowList::OnEpStateChange(tagRdvVmEndpointState,long)
+0x180010790 CUnifiedApiEndpoint::QueryInterface(_GUID const &,void * *)
+0x180010800 CUnifiedApiEndpoint::Release(void)
+0x180010878 CUnifiedApiEndpoint::SendGenericResponse(_UNIFIED_API_MESSAGE_HEADER *,long)
+0x1800108fc CUnifiedApiEndpoint::SetFirewallRule(ushort *,int,int *)
+0x180010ad4 CUnifiedApiEndpoint::SetUserInAdminGroup(ushort const *,int,int *)
+0x180010e98 CUnifiedApiEndpoint::SetupPermissions(ushort const *)
+0x1800111f0 CUnifiedApiEndpoint::SetupPermissions(_UNIFIED_API_MESSAGE_SETUP_PERMISSIONS_REQUEST *)
+0x1800112b4 CUnifiedApiEndpoint::ShowMessageBox(_UNIFIED_API_MESSAGE_SHOW_MESSAGE_BOX_REQUEST *)
+0x180011410 CUnifiedApiEndpoint::Terminate(void)
+0x18001157c CUnifiedApiEndpoint::UndoAllChanges(void)
+0x180011630 CUnifiedApiEndpoint::UpdateRegistry(void)
+0x180011758 CAllowList::~CAllowList(void)
+0x1800117a0 CAllowList::`vector deleting destructor'(uint)
+0x1800117e0 CAllowList::CancelPendingCalls(void)
+0x1800118a0 CAllowList::CreateInstance(_GUID *,CAllowList * *)
+0x1800119fc CAllowList::GetAppAliasAllowListEntry(ushort const *,VmAllowListAppInfo *)
+0x180011e18 Singleton::CTUnknownSingletonBase<CGuestRpcServer,0>::GetInstance(CGuestRpcServer * *)
+0x180011f40 CAllowList::HandlePushRequest(_ALLOW_LIST_MESSAGE_HEADER *,ulong,void const *)
+0x180012260 CAllowList::Initialize(_GUID *)
+0x180012630 CAllowList::OnDataReceived(ulong,void const *)
+0x180012980 CAllowList::Release(void)
+0x1800129b8 CAllowList::SendError(_ALLOW_LIST_MESSAGE_HEADER *,long)
+0x180012a70 CAllowList::SendRequestAndWaitForResponse(ulong,ulong,void const *,uchar,_ALLOW_LIST_MESSAGE_CLASS,ulong *,uchar * *,long *)
+0x180012f74 CAllowList::SendResponse(void const *,ulong)
+0x180013080 CAllowList::Terminate(void)
+0x18001329c CAllowList::VerifyIsAppAllowed(ushort const *,ushort const *,bool,bool *)
+0x180013658 CAllowList::WriteAllowListToRegistry(_ALLOW_LIST_MESSAGE_PUSH_ALLOW_LIST_REQUEST_VER1 *,_ALLOW_LIST_MESSAGE_PUSH_ALLOW_LIST_REQUEST_ENTRY_VER1 *)
+0x180013b18 CAllowList::WriteAppToRegistry(_ALLOW_LIST_MESSAGE_PUSH_ALLOW_LIST_REQUEST_ENTRY_VER1 *,HKEY__ *)
+0x1800140f4 CAllowList::WritePathAndVariantsToRegistry(HKEY__ *,ushort const *,ulong)
+0x18001488c WPP_SF_L
+0x1800148d4 WPP_SF_LL
+0x18001492c WPP_SF_LS
+0x1800149b4 WPP_SF_Ld
+0x180014a0c WPP_SF_SSS
+0x180014b10 WPP_SF_cS
+0x180014ba4 CBaseStringT<ushort>::Append(ushort const *,ulong)
+0x180014c68 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::EnqueueMessage(ulong,ulong,ulong,uchar * const)
+0x180014e80 UvhdControlChannel::CUvhdControlGuest::GetWellKnownAccountName(WELL_KNOWN_SID_TYPE,CBaseStringT<ushort> &)
+0x18001517c CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::InternalOpen(_GUID const *,_GUID const *,int,uint)
+0x1800154e0 UvhdControlChannel::CUvhdControlGuest::OnError(long,ushort const *)
+0x180015530 UvhdControlChannel::CUvhdControlGuest::OnMessageReceived(ulong,ulong,ulong,uchar * const)
+0x18001587c UvhdControlChannel::CUvhdControlGuest::Open(void)
+0x1800159e4 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>>::PostMessageW(ulong,ulong,ulong,uchar * const)
+0x180015b80 CTRdvVmGuestChannelBase<UvhdControlChannel::CUvhdControlGuest>::PostMessageW(ulong,ulong,ulong,uchar * const)
+0x180015d04 UvhdControlChannel::CUvhdControlGuest::PostProfileConnectedResultToHost(ulong,int,long,ushort const *)
+0x180016020 UvhdControlChannel::CUvhdControlGuest::PostUvhdResultToHost(UvhdControlChannel::MessageID::ID,ulong,long,int,ushort const *)
+0x1800161b8 UvhdControlChannel::CUvhdControlGuest::PrepareUvhdResultMessage_V1(long,int,ushort const *,uchar * *,ulong *)
+0x180016544 UvhdControlChannel::CUvhdControlGuest::PrepareUvhdResultMessage_V2(long,int,ushort const *,uchar * *,ulong *)
+0x1800168cc UvhdControlChannel::CUvhdControlGuest::Process_UvhdEnforceTempProfileMessage(ulong,ulong,uchar * const)
+0x180016dc0 UvhdControlChannel::CUvhdControlGuest::Process_UvhdIsProfileConnectedMessage(ulong,ulong,uchar * const)
+0x1800171b0 UvhdControlChannel::CUvhdControlGuest::Process_UvhdProfileConnectMessage(ulong,ulong,uchar * const)
+0x1800179b0 UvhdControlChannel::CUvhdControlGuest::Process_UvhdProfileDisconnectMessage(ulong,ulong,uchar * const)
+0x180017f4c UvhdControlChannel::CUvhdControlGuest::RemoveUserFromRdvGroup(ushort const *)
+0x180018200 UvhdControlChannel::CUvhdControlGuest::ServiceNotifyCallback(void *)
+0x180018228 UvhdControlChannel::CUvhdControlGuest::StartDependentService(ushort const *)
+0x180018688 UvhdControlChannel::CUvhdControlGuest::WaitForProfileSvcStart(void)
+0x18001874c CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::EnqueueMessage(ulong,ulong,ulong,uchar * const)
+0x180018954 CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>>::PostMessageW(ulong,ulong,ulong,uchar * const)
+0x180018adc CTRdvVmGuestChannelBase<RdvVmTraceChannel::CRdvVmTraceGuest>::PostMessageW(ulong,ulong,ulong,uchar * const)
+0x180018c4c RdvVmTraceChannel::CRdvVmTraceGuest::PostTraceToHost(ushort const *,RdvVmTraceChannel::TraceLevel::Level,long,ushort const *)
+0x180018d40 RdvVmTraceChannel::CRdvVmTraceGuest::PostTraceToHostExV(ushort const *,RdvVmTraceChannel::TraceLevel::Level,long,ushort const *,char *)
+0x180018df0 _IfFailHrTraceRdvVmEx(ushort const *,long,ushort const *,...)
+0x180018e28 _TraceErrRdvVmEx(ushort const *,long,ushort const *,...)
+0x180018e5c _TraceNrmRdvVmEx(ushort const *,long,ushort const *,...)
+0x180018e90 _TraceWrnRdvVmEx(ushort const *,long,ushort const *,...)
+0x180018ec4 CBaseStringT<ushort>::Set<ushort>(CBaseStringT<ushort> const &)
+0x180018f50 CVdiUvhdConfigurationProvider::`scalar deleting destructor'(uint)
+0x180018fa0 RdVhd::Uvhd::IUvhdConfigurationProvider::`scalar deleting destructor'(uint)
+0x180018fe0 CVdiUvhdConfigurationProvider::GetCloudScenarioEnabled(int *)
+0x180019040 CVdiUvhdConfigurationProvider::GetDeleteProfileOnLogoff(int *)
+0x180019120 RdVhd::Uvhd::IUvhdConfigurationProvider::GetDeleteProfileOnLogoff(int *)
+0x180019130 CVdiUvhdConfigurationProvider::GetNeedVhdAttachOnProfileConnect(int *)
+0x180019190 CVdiUvhdConfigurationProvider::GetNeedVhdDetachOnProfileDisconnect(int *)
+0x1800191f0 CVdiUvhdConfigurationProvider::GetUvhdEnabled(int *)
+0x180019250 CVdiUvhdConfigurationProvider::GetUvhdRoamingPolicyXml(CBaseStringT<ushort> *)
+0x180019340 CRdvVmPipeBase::Trace(ushort *,ulong)
+0x180019350 CPathString::Initialize(void)
+0x180019374 CVdiUvhdConfigurationProvider::Initialize(int,ushort const *)
+0x1800194d4 CVdiUvhdConfigurationProvider::SaveUvhdEnabledInRegistry(void)
+0x180019620 <lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x180019680 <lambda_aa194dc0bf891154933407eb98fb868a>::<lambda_invoker_cdecl>(void *)
+0x1800196e0 <lambda_fee8cea507d2413a58be13acfb66740a>::<lambda_invoker_cdecl>(void *)
+0x1800196ec wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800196f8 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18001973c wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180019768 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x1800197e0 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x180019898 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800198ec wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18001994c wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800199a0 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180019c20 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180019ed0 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180019fec RdVhd::Uvhd::CCriticalSection::CCriticalSection(ulong)
+0x18001a070 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x18001a0ec wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x18001a170 RdVhd::Uvhd::CUvhdProfileManager::~CUvhdProfileManager(void)
+0x18001a208 wil::details::EnabledStateManager::~EnabledStateManager(void)
+0x18001a340 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x18001a3a8 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x18001a468 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x18001a778 CPathString::AppendBackslash(void)
+0x18001a7e8 CPathString::BuildPath(CPathString const &,ushort const *)
+0x18001a90c CPathString::BuildPath(ushort const *,ushort const *)
+0x18001a9ac CPathString::BuildPath(ushort const *,CPathString const &)
+0x18001aad8 RdVhd::Uvhd::CUvhdProfileManager::CleanupExcludedData(ushort const *)
+0x18001adf0 RdVhd::Uvhd::CUvhdProfileManager::CleanupNonroamedData(ushort const *)
+0x18001af68 RdVhd::Uvhd::CUvhdProfileManager::CleanupNotIncludedData(ushort const *,ushort const *)
+0x18001b61c CBaseStringT<ushort>::Compare(ushort const *,ulong,int)
+0x18001b730 RdVhd::Uvhd::CUvhdProfileManager::ConnectProfile(ushort const *)
+0x18001c100 RdVhd::Uvhd::CUvhdProfileManager::ConnectUserProfileVhd(ushort const *,ushort const *,RdVhd::Uvhd::IUvhdConfigurationProvider *,int *)
+0x18001c66c RdVhd::Uvhd::CUvhdProfileManager::CreateInstance(ushort const *,RdVhd::Uvhd::IUvhdConfigurationProvider *,RdVhd::Uvhd::CUvhdProfileManager * *)
+0x18001c870 RdVhd::Uvhd::CUvhdProfileManager::CreateLocalProfile(ushort const *,int,CPathString *)
+0x18001cc4c RdVhd::Uvhd::CUvhdProfileManager::CreateUserVhdMountDirectory(ushort const *,ushort const *,CPathString &)
+0x18001ced0 wil::details::DebugBreak(void)
+0x18001cee4 RdVhd::Uvhd::CUvhdProfileManager::DeleteUsrClassLocalSettingRegKey(ushort const *)
+0x18001d678 RdVhd::Uvhd::CUvhdProfileManager::DeleteUsrClassLocalSettingRegKeyWithRetry(ushort const *)
+0x18001d874 RdVhd::Uvhd::CUvhdProfileManager::DetachUserVhd(ushort const *,ulong)
+0x18001db08 RdVhd::Uvhd::CUvhdProfileManager::DisableBackupRestorePrivileges(void)
+0x18001dc70 RdVhd::Uvhd::CUvhdProfileManager::DisconnectProfile(int,void *)
+0x18001eccc RdVhd::Uvhd::CUvhdProfileManager::DisconnectUserProfileVhd(ushort const *,void *,RdVhd::Uvhd::IUvhdConfigurationProvider *)
+0x18001efa4 RdVhd::Uvhd::CUvhdProfileManager::EnableBackupRestorePrivileges(void)
+0x18001f118 RdVhd::Uvhd::CUvhdProfileManager::EnforceTempProfile(ushort const *,ushort const *)
+0x18001f544 wil::details::EnsureSubscribedToFeatureConfigurationChanges(void)
+0x18001f624 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x18001f640 RdVhd::Uvhd::CUvhdProfileManager::FindMountedUvhdMountPoint(ushort const *,RdVhd::Uvhd::IDirectoryHelper *,int *,CPathString *)
+0x18001fa7c wil::details::ResultStatus::FromResult(long)
+0x18001faa4 wil::details::FeatureImpl<__WilFeatureTraits_Feature_3205921082>::GetCachedFeatureEnabledState(void)
+0x18001fc60 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x18001fde0 wil::details::GetCurrentModuleName(void)
+0x18001fe24 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x1800200f0 wil::details::GetFeatureEnabledStateHelper(uint,FEATURE_CHANGE_TIME,int *)
+0x18002010c wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x180020178 wil::details::GetLastErrorFailHr(void)
+0x1800201d0 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x180020314 RdVhd::Uvhd::CUvhdProfileManager::GetPathRoamingStatus(ushort const *,RdVhd::Uvhd::CUvhdProfileManager::PathRoamStatus::Status &)
+0x180020670 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x180020770 wil::details_abi::GetThreadLocalDataCache(bool)
+0x18002083c wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x1800209b4 wil::details::HrToNtStatus(long)
+0x180020b84 RdVhd::Uvhd::CUvhdProfileManager::Initialize(ushort const *,RdVhd::Uvhd::IUvhdConfigurationProvider *)
+0x180020e3c CPathString::InternalAppendPath(ushort const *,ulong)
+0x180020ec0 RdVhd::Uvhd::CUvhdProfileManager::IsSymLinkProfile(ushort const *,int *)
+0x18002113c RdVhd::Uvhd::CUvhdProfileManager::IsUserProfileConnected(ushort const *,int *)
+0x180021644 CBaseStringT<ushort>::Left(ulong)
+0x1800216f8 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x180021a08 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x180021a8c ?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z
+0x180021d4c RdVhd::Uvhd::CUvhdProfileManager::MountUserVhd(ushort const *)
+0x180021fd0 wil::details::EnabledStateManager::OnStateChange(void)
+0x180022064 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x180022124 wil::details::EnabledStateManager::ProcessShutdown(void)
+0x1800221d8 wil::details::EnabledStateManager::QueueBackgroundUsageReporting(uint,wil_details_FeatureReportingCache *)
+0x180022338 wil::details::EnabledStateManager::RecordCachedUsageUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> const &)
+0x18002250c wil::details::RecordException(long)
+0x180022530 wil::details::RecordFailFast(long)
+0x180022544 wil::details::RecordLog(long)
+0x180022564 wil::details::RecordReturn(long)
+0x180022590 wil::details::RecordSRUMFeatureUsage(uint,uint,uint)
+0x1800225c4 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x180022754 RdVhd::Uvhd::CUvhdProfileManager::RemapPathWithSymlink(ushort const *,ushort const *,RdVhd::Uvhd::CRemappedPath const *,ushort const *)
+0x1800232b0 RdVhd::Uvhd::CUvhdProfileManager::RemapUserRoot(ushort const *,ushort const *)
+0x18002392c RdVhd::Uvhd::CUvhdProfileManager::RemapWithSymlinks(ushort const *,ushort const *)
+0x180023ef8 wil::details::FeatureImpl<__WilFeatureTraits_Feature_3205921082>::ReportUsage(bool,wil::ReportingKind,unsigned __int64)
+0x180023fd8 wil::details::ReportUsageToServiceDirect(wil_details_FeatureReportingCache *,uint,int,int,wil_details_ServiceReportingKind,uint,unsigned __int64,uchar)
+0x1800241ac wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x1800241cc wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x1800241f0 wil::details::RtlDllShutdownInProgress(void)
+0x180024264 PIIHandler::Set(ushort const *)
+0x180024328 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x180024594 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x180024698 RdVhd::Uvhd::CUvhdProfileManager::SetPrivilege(ushort const *,int)
+0x18002481c CBaseStringT<ushort>::StartsWith(ushort const *,ulong,int)
+0x1800249ac wil::details::SubscribeFeatureStateCacheToConfigurationChanges(wil_details_FeatureStateCache *,wil_FeatureChangeTime,uint)
+0x180024a4c CPathString::TrimBackslash(void)
+0x180024ad4 wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x180024d9c RdVhd::Uvhd::CUvhdProfileManager::UnmountUserVhd(ushort const *,int)
+0x180025150 wil::details::WilApi_RecordFeatureUsageReports(__WIL_RTL_FEATURE_USAGE_DATA *,unsigned __int64)
+0x1800251b0 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x18002521c wil::details::WilFailFast(wil::FailureInfo const &)
+0x1800252cc wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x1800252f8 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x1800252ff nullsub_1
+0x180025308 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x180025324 wil::details::FeatureImpl<__WilFeatureTraits_Feature_3205921082>::__private_IsEnabled(void)
+0x180025384 wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x180025428 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x180025520 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x1800255b8 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x180025638 WPP_SF_DSd
+0x1800256dc WPP_SF_LSd
+0x180025784 WPP_SF_SS
+0x180025838 WPP_SF_SSd
+0x180025908 wil_details_FeatureReporting_RecordUsageInCache
+0x180025bf0 RdVhd::Uvhd::IDirectoryHelper_CreateInstance(RdVhd::Uvhd::IDirectoryHelper * *)
+0x180025d94 RdVhd::Uvhd::IDirectoryIterator_CreateInstance(ushort const *,ulong,RdVhd::Uvhd::IDirectoryIterator * *)
+0x180025ecc RdVhd::Uvhd::IUvhdDiskManager_CreateInstance(RdVhd::Uvhd::IUvhdDiskManager * *)
+0x180026030 RdVhd::Uvhd::CUserProfileVhdConfiguration::~CUserProfileVhdConfiguration(void)
+0x1800260e0 RdVhd::Uvhd::CUserProfileVhdConfiguration::`scalar deleting destructor'(uint)
+0x180026120 RdVhd::Uvhd::IProfileHelper::`scalar deleting destructor'(uint)
+0x180026154 RdVhd::Uvhd::CUserProfileVhdConfiguration::CreateInstance(RdVhd::Uvhd::IUvhdConfigurationProvider *,RdVhd::Uvhd::IUserProfileVhdConfiguration * *)
+0x180026320 RdVhd::Uvhd::CUserProfileVhdConfiguration::GetFirstExcludedPath(RdVhd::Uvhd::CRemappedPath const * *)
+0x180026380 RdVhd::Uvhd::CUserProfileVhdConfiguration::GetFirstIncludedPath(RdVhd::Uvhd::CRemappedPath const * *)
+0x1800263e0 RdVhd::Uvhd::CUserProfileVhdConfiguration::GetNextPath(RdVhd::Uvhd::CRemappedPath const * *)
+0x180026450 RdVhd::Uvhd::CUserProfileVhdConfiguration::GetRoamingMode(void)
+0x180026460 RdVhd::Uvhd::CUserProfileVhdConfiguration::GetUvhdShareUrl(CPathString *)
+0x1800265ac RdVhd::Uvhd::CUserProfileVhdConfiguration::Initialize(RdVhd::Uvhd::IUvhdConfigurationProvider *)
+0x180026a10 RdVhd::Uvhd::CUserProfileVhdConfiguration::IsCloudScenarioEnabled(void)
+0x180026a20 RdVhd::Uvhd::CUserProfileVhdConfiguration::IsDeleteProfileOnLogoff(void)
+0x180026a30 RdVhd::Uvhd::CUserProfileVhdConfiguration::IsUvhdEnabled(void)
+0x180026a40 RdVhd::Uvhd::CUserProfileVhdConfiguration::NeedVhdAttachOnProfileConnect(void)
+0x180026a50 RdVhd::Uvhd::CUserProfileVhdConfiguration::NeedVhdDetachOnProfileDisconnect(void)
+0x180026a5c RdVhd::Uvhd::CUserProfileVhdConfiguration::ParseUvhdRoamingPolicyXml(ushort const *)
+0x180027460 RdVhd::Uvhd::CDirectoryIterator::~CDirectoryIterator(void)
+0x1800274d0 RdVhd::Uvhd::CDirectoryHelper::`scalar deleting destructor'(uint)
+0x180027520 RdVhd::Uvhd::CDirectoryIterator::`vector deleting destructor'(uint)
+0x180027560 RdVhd::Uvhd::IDirectoryHelper::`scalar deleting destructor'(uint)
+0x1800275a0 RdVhd::Uvhd::IDirectoryIterator::`vector deleting destructor'(uint)
+0x1800275d4 RdVhd::Uvhd::CDirectoryHelper::AddUserAce(_ACL *,ushort const *,_ACL * *)
+0x180027b0c CPathString::AppendPath(CPathString &)
+0x180027c00 CPathString::AppendPath(ushort const *)
+0x180027c8c RdVhd::Uvhd::CLongPath::ConvertToLongPath(ushort const *,CPathString &)
+0x180028054 RdVhd::Uvhd::CDirectoryHelper::CopyFileExW(ushort const *,ushort const *,ulong (*)(_LARGE_INTEGER,_LARGE_INTEGER,_LARGE_INTEGER,_LARGE_INTEGER,ulong,ulong,void *,void *,void *),void *,int *,ulong)
+0x1800281c0 RdVhd::Uvhd::CDirectoryHelper::CopyFileOrFolder(ushort const *,ushort const *,ushort const *,ulong)
+0x1800287a0 RdVhd::Uvhd::CDirectoryHelper::CopyFileW(ushort const *,ushort const *,ulong)
+0x180028980 RdVhd::Uvhd::CDirectoryHelper::CreateDirectoryForUser(ushort const *,ushort const *,int)
+0x180028b34 RdVhd::Uvhd::CDirectoryHelper::CreateDirectoryW(ushort const *,_SECURITY_ATTRIBUTES *)
+0x180028c30 RdVhd::Uvhd::CDirectoryHelper::CreateFileForUser(ushort const *,ushort const *,int)
+0x180028fc4 RdVhd::Uvhd::CDirectoryHelper::CreateFileW(ushort const *,ulong,ulong,_SECURITY_ATTRIBUTES *,ulong,ulong,void *)
+0x180029100 CreateNestedDirectory(ushort const *,_SECURITY_ATTRIBUTES *)
+0x180029360 RdVhd::Uvhd::CDirectoryHelper::CreateSymbolicLinkW(ushort const *,ushort const *,ulong)
+0x180029530 RdVhd::Uvhd::CDirectoryHelper::DeleteFileOrFolder(ushort const *,ulong)
+0x180029a30 RdVhd::Uvhd::CDirectoryHelper::DeleteFileW(ushort const *)
+0x180029c40 RdVhd::Uvhd::CDirectoryHelper::DeleteFolder(ushort const *)
+0x180029db8 RdVhd::Uvhd::CDirectoryHelper::DeleteSD(void *)
+0x180029ec0 RdVhd::Uvhd::CDirectoryHelper::DeleteVolumeMountPointW(ushort const *)
+0x180029f80 RdVhd::Uvhd::CDirectoryHelper::EnsureCleanupFolder(void)
+0x18002a1d4 RdVhd::Uvhd::CDirectoryIterator::FindFirstFileW(ushort const *,_WIN32_FIND_DATAW *)
+0x18002a2e0 RdVhd::Uvhd::CDirectoryIterator::GetCurrent(void)
+0x18002a2ec RdVhd::Uvhd::CDirectoryHelper::GetDefaultSD(ushort const *,void * *)
+0x18002a630 RdVhd::Uvhd::CDirectoryHelper::GetFileAttributesW(ushort const *)
+0x18002a6e8 RdVhd::Uvhd::CDirectoryHelper::GetFileSecurityW(ushort const *,ulong,void *,ulong,ulong *)
+0x18002a81c RdVhd::Uvhd::CDirectoryHelper::Initialize(void)
+0x18002aa48 RdVhd::Uvhd::CDirectoryIterator::Initialize(ushort const *,ulong)
+0x18002abc8 CPathString::IsUNC(void)
+0x18002acf0 RdVhd::Uvhd::CDirectoryHelper::MoveFileOrFolder(ushort const *,ushort const *,ushort const *,ulong)
+0x18002ade4 RdVhd::Uvhd::CDirectoryHelper::MoveFileW(ushort const *,ushort const *)
+0x18002af24 RdVhd::Uvhd::CDirectoryHelper::MoveIntoCleanupFolder(ushort const *)
+0x18002b5c0 RdVhd::Uvhd::CDirectoryIterator::MoveNext(void)
+0x18002b720 RdVhd::Uvhd::CDirectoryHelper::PurgeCleanupFolder(void)
+0x18002b840 RdVhd::Uvhd::CDirectoryHelper::RemoveDirectoryW(ushort const *)
+0x18002b930 RdVhd::Uvhd::CDirectoryHelper::SetFileAttributesW(ushort const *,ulong)
+0x18002ba30 RdVhd::Uvhd::CDirectoryHelper::SetFileOrFolderSecurityForUser(ushort const *,ushort const *,int)
+0x18002c444 RdVhd::Uvhd::CDirectoryHelper::SetFileOrFolderSecurityForUserStrict(ushort const *,ushort const *)
+0x18002c608 RdVhd::Uvhd::CDirectoryHelper::SetFileSecurityW(ushort const *,ulong,void *)
+0x18002c710 CBaseStringT<ushort>::SetLength(void)
+0x18002c780 RdVhd::Uvhd::CDirectoryHelper::SetVolumeMountPointW(ushort const *,ushort const *)
+0x18002c83c RdVhd::Uvhd::CDirectoryIterator::SkipDotsAndSetCurrent(void)
+0x18002cb64 RdVhd::Uvhd::CLongPath::TryConvertToLongPath(ushort const *,CPathString &)
+0x18002cbc8 RdVhd::Uvhd::CUvhdDiskManager::~CUvhdDiskManager(void)
+0x18002cc20 RdVhd::Uvhd::CUvhdDiskManager::`scalar deleting destructor'(uint)
+0x18002cc60 RdVhd::Util::CVhdHelper::`vector deleting destructor'(uint)
+0x18002cca0 RdVhd::Uvhd::IUvhdDiskManager::`scalar deleting destructor'(uint)
+0x18002ccd4 RdVhd::Uvhd::CUvhdDiskManager::AssignUvhdVolumeToUser(ushort const *,ushort const *)
+0x18002d320 RdVhd::Uvhd::CUvhdDiskManager::AttachCloudUvhdForUser(ushort const *,ushort const *,ushort const *,ulong *,CPathString *)
+0x18002da50 RdVhd::Uvhd::CUvhdDiskManager::AttachUvhdForUser(ushort const *,ushort const *,CPathString *)
+0x18002de40 RdVhd::Uvhd::CUvhdDiskManager::BindUvhdToUser(ushort const *,ushort const *)
+0x18002e1b0 RdVhd::Uvhd::CUvhdDiskManager::CreateNewUvhdForUserFromTemplate(ushort const *,ushort const *,ushort const *)
+0x18002e970 RdVhd::Uvhd::CUvhdDiskManager::CreateUvhdTemplate(ushort const *,ulong)
+0x18002f680 RdVhd::Uvhd::CUvhdDiskManager::DeleteUvhdMountPoints(ushort const *)
+0x18002fb60 RdVhd::Uvhd::CUvhdDiskManager::DestroyUvhdForUser(ushort const *,ushort const *)
+0x18002fe20 RdVhd::Uvhd::CUvhdDiskManager::DetachCloudUvhdForUser(ulong,ushort const *,ushort const *)
+0x180030510 RdVhd::Uvhd::CUvhdDiskManager::DetachUvhdForUser(ushort const *,ushort const *)
+0x1800306e0 RdVhd::Uvhd::CUvhdDiskManager::FindUvhdVolumeByBindingInfo(ushort const *,CPathString *)
+0x180030840 RdVhd::Uvhd::CUvhdDiskManager::GetUvhdDiskNumber(ushort const *,ulong *)
+0x180030a14 RdVhd::Uvhd::CUvhdDiskManager::GetUvhdFilePathForUser(ushort const *,ushort const *,CPathString *)
+0x180030d10 RdVhd::Uvhd::CUvhdDiskManager::GetUvhdForUser(ushort const *,ushort const *,CPathString *)
+0x1800311e0 RdVhd::Uvhd::CUvhdDiskManager::GetUvhdVolumePath(ushort const *,CPathString *)
+0x180031614 RdVhd::Uvhd::CUvhdDiskManager::InternalFindUvhdVolumeByBindingInfo(ushort const *,CPathString *)
+0x180031ba8 RdVhd::Uvhd::CUvhdDiskManager::IsMountedProfileDisk(ushort const *,int *)
+0x180032350 RdVhd::Uvhd::CUvhdDiskManager::IsMountedProfileDisk(ulong,int *)
+0x180032580 RdVhd::Uvhd::CUvhdDiskManager::IsProfileVhdVolume(ushort const *,ushort const *,int *)
+0x1800328a4 RdVhd::Uvhd::CUvhdDiskManager::RandomizeVDiskSignature(ushort const *,CPathString &)
+0x180032e20 RdVhd::Uvhd::CUvhdDiskManager::RepairUvhdForUser(ushort const *,ushort const *)
+0x1800330a8 RdVhd::Uvhd::CUvhdDiskManager::SetLocalUvhdStoragePermissions(ushort const *)
+0x180033200 RdVhd::Uvhd::CUvhdDiskManager::SetUserVhdOffline(ushort const *)
+0x180033448 RdVhd::Uvhd::CUvhdDiskManager::SetUvhdVolumePermissions(ushort const *,ushort const *)
+0x1800335a0 RdVhd::Uvhd::CUvhdDiskManager::SetVolumeOffline(ushort const *)
+0x1800335ac WPP_SF_dS
+0x180033640 RdVhd::Uvhd::CProfileHelper::~CProfileHelper(void)
+0x180033690 RdVhd::Uvhd::CProfileHelper::`scalar deleting destructor'(uint)
+0x1800336d0 RdVhd::Uvhd::CProfileHelper::BackupUserProfile(ushort const *,ushort const *,CPathString *)
+0x180033a80 RdVhd::Uvhd::CProfileHelper::CreateInstance(RdVhd::Uvhd::IProfileHelper * *)
+0x180033c60 RdVhd::Uvhd::CProfileHelper::CreateUnusableProfile(ushort const *,ushort const *)
+0x180033e10 RdVhd::Uvhd::CProfileHelper::CreateUserProfile(ushort const *,ushort const *,CPathString *)
+0x180034308 RdVhd::Uvhd::CProfileHelper::CreateUserProfileDirectoryName(ushort const *,CPathString *)
+0x18003484c RdVhd::Uvhd::CProfileHelper::CreateUserProfileKey(ushort const *,void *,ushort const *)
+0x180034cf0 RdVhd::Uvhd::CProfileHelper::CreateUserProfileKeyAndDirectory(ushort const *,ushort const *,CPathString *)
+0x1800352b4 RdVhd::Uvhd::CProfileHelper::DeleteRegistryTree(ushort const *)
+0x180035580 RdVhd::Uvhd::CProfileHelper::DeleteUserProfile(ushort const *)
+0x180035bb0 RdVhd::Uvhd::CProfileHelper::GetProfileDiskName(ushort const *,CBaseStringT<ushort> *)
+0x180035eec RdVhd::Uvhd::CProfileHelper::GetProfileKeyName(ushort const *,CPathString &)
+0x1800360a8 RdVhd::Uvhd::CProfileHelper::GetUserProfileDirectoryFromRegistryKey(ushort const *,CPathString *)
+0x1800363b0 RdVhd::Uvhd::CProfileHelper::GetUserProfileDirectoryW(void *,CPathString *)
+0x180036730 RdVhd::Uvhd::CProfileHelper::GetUserProfileDirectoryW(ushort const *,int,CPathString *)
+0x180036a60 RdVhd::Uvhd::CProfileHelper::IsUserProfileInUse(ushort const *,int *)
+0x180036e10 RdVhd::Uvhd::CProfileHelper::SetProfileParameters(ushort const *,ushort const *,ushort const *)
+0x180037294 RdVhd::Uvhd::CRemappedPath::CreateInstance(ushort const *,RdVhd::Uvhd::CRemappedPath::PathType::Type,RdVhd::Uvhd::CRemappedPath * *)
+0x180037490 RdVhd::Util::CVhdHelper::AttachVhd(ushort const *,RdVhd::Util::CVhdHelper::AttachLifetime::Lifetime,void * *,ulong *,CPathString *)
+0x180037af0 RdVhd::Util::CVhdHelper::DetachVhd(ushort const *)
+0x180037c5c RdVhd::Util::CVhdHelper::FindFirstVolumeForDiskNumber(ulong,CPathString *)
+0x180037e10 RdVhd::Util::CVhdHelper::FindFirstVolumeForDiskNumberInternal(ulong,CPathString *)
+0x1800382e8 RdVhd::Util::CVhdHelper::GetDiskNumberForVolume(ushort const *,ulong *)
+0x180038668 RdVhd::Util::CVhdHelper::GetLocalPathForLoopbackUNC(ushort const *,CPathString *)
+0x180038be8 RdVhd::Util::CVhdHelper::IsLoopbackUNC(ushort const *,int *)
+0x180039018 RdVhd::Util::CVhdHelper::IsVolumeOnDisk(ushort const *,ulong,int *)
+0x1800393bc RdVhd::Util::CVhdHelper::MountVhdVolume(ushort const *,RdVhd::Util::CVhdHelper::AttachLifetime::Lifetime,CPathString *,void * *,CPathString *)
+0x180039654 RdVhd::Util::CVhdHelper::OpenVhd(ushort const *,RdVhd::Util::CVhdHelper::VhdAccessMask::Mask,void * *,CPathString *)
+0x1800399e4 RdVhd::Util::CVhdHelper::SetDiskSignature(void *,ulong)
+0x180039d00 RdVhd::Util::CVhdHelper::SetVolumeOffline(ushort const *)
+0x18003a1ac RdVhd::Util::CVhdHelper::TranslateLoopbackPath(ushort const *,CPathString *)
+0x18003a42c RdVhd::Util::CVhdHelper::WaitAllVhdVolumesReady(void *)
+0x18003a870 RdVhd::Util::CVhdCreator::`scalar deleting destructor'(uint)
+0x18003a8f4 RdVhd::Util::CVhdCreator::AttachVhd(IVdsVDisk *,IVdsDisk * *)
+0x18003ad78 RdVhd::Util::CVhdCreator::CreatePrimaryPartition(IVdsDisk *,_GUID *)
+0x18003b5c0 RdVhd::Util::CVhdCreator::CreateVhdx(ushort const *,ulong,int,IVdsVDisk * *)
+0x18003bad0 RdVhd::Util::CVhdCreator::DetachVhd(IVdsVDisk *)
+0x18003bcc4 RdVhd::Util::CVhdCreator::FindExtendedPartition(IVdsDisk *,unsigned __int64 *,unsigned __int64 *)
+0x18003bfa4 RdVhd::Util::CVhdCreator::FormatVolumeNtfs(_GUID,ushort const *,int)
+0x18003c348 RdVhd::Util::CVhdCreator::GetVdsSwProvider(IVdsSwProvider * *)
+0x18003c68c RdVhd::Util::CVhdCreator::GetVdsVhdProvider(IVdsVdProvider * *)
+0x18003ca04 RdVhd::Util::CVhdCreator::InitializeBasicDisk(IVdsDisk *)
+0x18003d0c0 RdVhd::Util::CVhdCreator::InitializeVds(IVdsService * *)
+0x18003d478 std::_Tree_buy<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>::_Buynode<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>(std::pair<ushort * const,tagRDVVMT_VM_DETAILS *> &&)
+0x18003d4a8 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::_Insert_at<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::_Nil>(bool,std::_Tree_node<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,void *> *,std::pair<ushort * const,tagRDVVMT_VM_DETAILS *> &&,std::_Nil)
+0x18003d744 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::_Insert_nohint<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::_Nil>(bool,std::pair<ushort * const,tagRDVVMT_VM_DETAILS *> &&,std::_Nil)
+0x18003d8a0 CRdvVmbusTransport::CRdvVmbusTransport(tagRDV_VMENDPOINT_ROLE)
+0x18003d978 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::~_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>(void)
+0x18003da00 CRdvVmbusTransport::~CRdvVmbusTransport(void)
+0x18003db50 [thunk]:CRdvVmbusTransport::`vector deleting destructor'`adjustor{8}' (uint)
+0x18003db60 [thunk]:CRdvVmbusTransport::`vector deleting destructor'`adjustor{32}' (uint)
+0x18003db70 CRdvVmbusTransport::`scalar deleting destructor'(uint)
+0x18003dbb0 RdvVmbusFuncs::AddRef(void)
+0x18003dbd0 CRdvVmbusTransport::CloseVmEndPoint(IRdvVmEndPoint *)
+0x18003dbe0 CRdvVmbusTransport::CreateInstance(tagRDV_VMENDPOINT_ROLE,CRdvVmbusTransport * *)
+0x18003dd20 CRdvVmbusTransport::CreateVmEndPoint(tagRDV_VMENDPOINT_PROPERTIES *,IRdvVmEndPointSink *,IRdvVmEndPoint * *)
+0x18003e0b8 CRdvVmbusTransport::GetEntryFromTable(_GUID *,_GUID *)
+0x18003e1a4 CRdvVmbusTransport::GetEntryFromVmTable(_GUID *)
+0x18003e2e0 CRdvVmbusTransport::Initialize(void)
+0x18003e4fc CRdvVmbusTransport::InternalCloseVmEndPoint(IRdvVmEndPoint *,int)
+0x18003e788 CRdvVmbusTransport::InternalCreateVmEndPoint(tagRDV_VMENDPOINT_PROPERTIES *,IRdvVmEndPointSink *,IRdvVmEndPoint * *)
+0x18003ec60 CRdvVmbusTransport::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x18003ece0 CRdvVmbusTransport::CVmDetailMap::OnClear(tagRDVVMT_VM_DETAILS *)
+0x18003ed10 CRdvVmChannelEndPoint::CRdvEndPointSink::QueryInterface(_GUID const &,void * *)
+0x18003ed30 CRdvVmChannelIo::Release(void)
+0x18003ed50 CRdvVmbusTransport::ReportStateChange(_GUID,tagRdvVmState,void *)
+0x18003f120 CRdvVmbusTransport::Terminate(void)
+0x18003f32c VmRdvCore_GetInstance_Export(IRdvVmbusTransport * *)
+0x18003f454 std::_Tree_alloc<0,std::_Tree_base_types<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>>::_Buyheadnode(void)
+0x18003f494 std::_Tree_buy<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>::_Buynode0(void)
+0x18003f4e0 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::_Erase(std::_Tree_node<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,void *> *)
+0x18003f53c std::_Tree_buy<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>::_Freenode0(std::_Tree_node<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,void *> *)
+0x18003f554 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::erase(std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>>)
+0x18003fa10 CRdvVmbusTransport::get_Role(void)
+0x18003fa1c WPP_SF_SSL
+0x18003fae0 WPP_SF_SSLd
+0x18003fbb4 CRdvVmTransaction::~CRdvVmTransaction(void)
+0x18003fc00 CRdvVmTransactionTbl::~CRdvVmTransactionTbl(void)
+0x18003fc60 [thunk]:CRdvVmTransactionTbl::`vector deleting destructor'`adjustor{8}' (uint)
+0x18003fc70 [thunk]:CRdvVmTransactionTbl::`vector deleting destructor'`adjustor{32}' (uint)
+0x18003fc80 CRdvVmTransactionTbl::`vector deleting destructor'(uint)
+0x18003fcc0 CRdvVmTransactionTbl::CompleteTransaction(ulong,ulong,void const *)
+0x18003fdd0 CRdvVmTransactionTbl::CreateInstance(CRdvVmTransactionTbl * *)
+0x18003ff40 CRdvVmTransactionTbl::DequeueTransaction(ulong,CRdvVmTransaction * *)
+0x180040010 CRdvVmTransactionTbl::Initialize(void)
+0x1800400c0 CRdvVmTransactionTbl::QueueTransaction(ulong,void * *)
+0x1800402e4 CRdvVmTransactionTbl::Terminate(void)
+0x1800403dc CRdvVmTransactionTbl::WaitForResponse(void *,void *,ulong)
+0x180040498 CRdvVmTransaction::put_Response(ulong,void const *)
+0x180040590 [thunk]:RdvVmbusFuncs::`vector deleting destructor'`adjustor{8}' (uint)
+0x1800405a0 [thunk]:RdvVmbusFuncs::`vector deleting destructor'`adjustor{32}' (uint)
+0x1800405b0 RdvVmbusFuncs::`scalar deleting destructor'(uint)
+0x180040600 RdvVmbusFuncs::GetInstance(RdvVmbusFuncs * *)
+0x180040640 RdvVmbusFuncs::GetVmNameFromGuid(tagRDV_VMENDPOINT_ROLE,_GUID *,ushort *,ulong)
+0x180040c80 RdvVmbusFuncs::Initialize(void)
+0x180040cf0 RdvVmbusFuncs::LoadVmbusPipeFns(void)
+0x180040f70 RdvVmbusFuncs::Terminate(void)
+0x180040fc4 CRdvVmChannelEndPoint::CRdvEndPointSink::~CRdvEndPointSink(void)
+0x180041034 CRdvVmChannelEndPoint::~CRdvVmChannelEndPoint(void)
+0x180041160 [thunk]:CRdvVmChannelEndPoint::CRdvEndPointSink::`vector deleting destructor'`adjustor{8}' (uint)
+0x180041170 [thunk]:CRdvVmChannelEndPoint::CRdvEndPointSink::`vector deleting destructor'`adjustor{32}' (uint)
+0x180041180 [thunk]:CRdvVmChannelEndPoint::`vector deleting destructor'`adjustor{8}' (uint)
+0x180041190 [thunk]:CRdvVmChannelEndPoint::`vector deleting destructor'`adjustor{48}' (uint)
+0x1800411a0 [thunk]:CRdvVmChannelEndPoint::`vector deleting destructor'`adjustor{72}' (uint)
+0x1800411b0 CRdvVmChannelEndPoint::CRdvEndPointSink::`scalar deleting destructor'(uint)
+0x1800411f0 CRdvVmChannelEndPoint::`vector deleting destructor'(uint)
+0x180041230 CRdvVmPipeBase::ClosePipe(void)
+0x180041260 CRdvVmChannelEndPoint::CreateInstance(tagRDV_VMENDPOINT_PROPERTIES *,tagRDV_VMENDPOINT_ROLE,RdvVmEventMonitor *,IRdvVmEndPointSink *,CRdvVmChannelEndPoint * *)
+0x1800414bc CRdvVmChannelEndPoint::CreatePipes(void)
+0x18004178c CRdvVmChannelEndPoint::DoWeExit(long)
+0x180041854 CRdvVmChannelEndPoint::Initialize(tagRDV_VMENDPOINT_PROPERTIES *,tagRDV_VMENDPOINT_ROLE,RdvVmEventMonitor *)
+0x180041bc0 CRdvVmChannelEndPoint::NamedPipeReadSetup(void)
+0x180041ce0 CRdvVmChannelEndPoint::CRdvEndPointSink::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x180041d60 CRdvVmChannelEndPoint::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x180041de0 CRdvVmChannelEndPoint::CRdvEndPointSink::OnDataReceived(ulong,void const *)
+0x180041f70 CRdvVmChannelEndPoint::CRdvEndPointSink::OnEpStateChange(tagRdvVmEndpointState,long)
+0x180042080 CRdvVmChannelEndPoint::Read(ulong)
+0x180042180 CRdvVmChannelEndPoint::RegisterSink(IRdvVmEndPointSink *)
+0x1800423d4 CRdvVmChannelEndPoint::SendCancel(void)
+0x180042410 CRdvVmChannelEndPoint::Terminate(int)
+0x18004267c CRdvVmChannelEndPoint::TerminatePipes(void)
+0x180042790 CRdvVmChannelEndPoint::ThreadProc(void)
+0x180042ca0 CRdvVmChannelEndPoint::Trace(ushort const *,...)
+0x180042d4c CRdvVmChannelEndPoint::VmbusPipeReadSetup(void)
+0x180042e60 CRdvVmChannelEndPoint::WaitForOnline(uint)
+0x180042ed0 CRdvVmChannelEndPoint::WaitForReadThreadsToExit(void)
+0x180043180 CRdvVmChannelEndPoint::Write(IUnknown *,void const *,ulong)
+0x180043210 CRdvVmChannelEndPoint::get_State(void)
+0x180043240 CRdvVmChannelEndPoint::staticAsyncNamedPipeReadThreadProc(void *)
+0x180043290 CRdvVmChannelEndPoint::staticAsyncVmbusPipeReadThreadProc(void *)
+0x1800432d4 WPP_SF_SSSSd
+0x180043438 WPP_SF_SSSd
+0x18004354c RdvVmEventMonitor::~RdvVmEventMonitor(void)
+0x1800435b0 [thunk]:RdvVmEventMonitor::`vector deleting destructor'`adjustor{8}' (uint)
+0x1800435c0 [thunk]:RdvVmEventMonitor::`vector deleting destructor'`adjustor{32}' (uint)
+0x1800435d0 RdvVmEventMonitor::`scalar deleting destructor'(uint)
+0x180043610 RdvVmEventMonitor::CreateInstance(uint,void * *,RdvVmEventMonitor * *)
+0x180043780 RdvVmEventMonitor::Initialize(uint,void * *)
+0x180043858 RdvVmEventMonitor::InternalWaitForMultipleObjects(uint,void * *,uint,uint &)
+0x180043ad0 RdvVmEventMonitor::MsgWaitForMultipleObjects(HWND__ *,void *)
+0x180043d68 RdvVmEventMonitor::Terminate(void)
+0x180043de0 RdvVmEventMonitor::WaitForSingleObject(void *,uint)
+0x180043e54 RdvVmEventMonitor::WaitForTimeout(uint)
+0x180043f18 CRdvVmNamedPipe::~CRdvVmNamedPipe(void)
+0x180043f90 [thunk]:CRdvVmNamedPipe::`vector deleting destructor'`adjustor{8}' (uint)
+0x180043fa0 [thunk]:CRdvVmNamedPipe::`vector deleting destructor'`adjustor{32}' (uint)
+0x180043fb0 CRdvVmNamedPipe::`vector deleting destructor'(uint)
+0x180043ff0 CRdvVmNamedPipe::AsyncCreateVmEndPoint(void *,ushort const *,_GUID *,ulong)
+0x1800444b4 CRdvVmNamedPipe::ConnectToPipe(void)
+0x180044ac4 CRdvVmNamedPipe::CreateNamedPipeClient(void)
+0x180044ba4 CRdvVmNamedPipe::CreateNamedPipeServer(void)
+0x180044fb0 CRdvVmNamedPipe::CreatePipe(void)
+0x1800450f0 CRdvVmNamedPipe::DisconnectPipe(void)
+0x1800451c4 CRdvVmNamedPipe::GetVmWPProcessId(ushort const *,ulong *)
+0x180045718 CRdvVmNamedPipe::MakeVdevRpcCall(void)
+0x180045ad4 CRdvVmNamedPipe::OpenVdevServer(ushort const *,void * *)
+0x180045c90 CRdvVmNamedPipe::Setup(void)
+0x18004606c CRdvVmbusChannel::~CRdvVmbusChannel(void)
+0x1800460c0 [thunk]:CRdvVmbusChannel::`vector deleting destructor'`adjustor{8}' (uint)
+0x1800460d0 [thunk]:CRdvVmbusChannel::`vector deleting destructor'`adjustor{32}' (uint)
+0x1800460e0 CRdvVmbusChannel::`scalar deleting destructor'(uint)
+0x180046120 CRdvVmbusChannel::AsyncGuestWaitChannel(ushort const *,_GUID const *,_GUID const *,uint,_VMBUS_PIPE_CHANNEL_INFO *)
+0x1800465b8 CRdvVmbusChannel::CreateGuestChannel(void)
+0x180046830 CRdvVmbusChannel::CreatePipe(void)
+0x180046924 CRdvVmbusChannel::CreateVdevChannel(void)
+0x180046c60 CRdvVmbusChannel::DeviceNotificationMsgProc(HWND__ *,uint,unsigned __int64,__int64)
+0x180046f80 CRdvVmbusChannel::DisconnectPipe(void)
+0x180046fe0 CRdvVmbusChannel::InternalOnOfferNotification(void *,uchar *,_VMBUS_PIPE_CHANNEL_INFO *,_GUID const *)
+0x180047068 CRdvVmbusChannel::OfferChannel(void)
+0x180047288 CRdvVmbusChannel::OnOfferNotificationForClient(_VMBUS_PIPE_CHANNEL_INFO *,_GUID const *)
+0x1800473e0 CRdvVmbusChannel::Trace(ushort *,ulong)
+0x180047584 CRdvVmPipeBase::~CRdvVmPipeBase(void)
+0x180047630 [thunk]:CRdvVmPipeBase::`vector deleting destructor'`adjustor{8}' (uint)
+0x180047640 [thunk]:CRdvVmPipeBase::`vector deleting destructor'`adjustor{32}' (uint)
+0x180047650 CRdvVmPipeBase::`vector deleting destructor'(uint)
+0x180047690 CRdvVmPipeBase::Initialize(RdvVmEventMonitor *,IRdvVmEndPointSink *,ushort const *)
+0x180047968 CRdvVmPipeBase::Read(void)
+0x180047c70 CRdvVmPipeBase::SetState(tagRdvVmEndpointState,tagRdvVmEndpointState *)
+0x180047d40 CRdvVmPipeBase::Terminate(void)
+0x180047e74 CRdvVmPipeBase::Write(void const *,ulong)
+0x180047efc CRdvVmChannelIo::~CRdvVmChannelIo(void)
+0x180047f74 CRdvVmOverlapped::~CRdvVmOverlapped(void)
+0x180047fb0 [thunk]:CRdvVmChannelIo::`vector deleting destructor'`adjustor{8}' (uint)
+0x180047fc0 [thunk]:CRdvVmChannelIo::`vector deleting destructor'`adjustor{32}' (uint)
+0x180047fd0 CRdvVmChannelIo::`scalar deleting destructor'(uint)
+0x180048010 CRdvVmChannelIo::Close(void *)
+0x180048180 CRdvVmChannelIo::CreateInstance(RdvVmEventMonitor *,CRdvVmChannelIo * *)
+0x180048310 CRdvVmChannelIo::FlagSetting(tagRDVVM_FLAG_SETTING,uchar)
+0x180048400 CRdvVmChannelIo::IoCancel(void *)
+0x180048580 CRdvVmChannelIo::IoStart(ulong)
+0x1800486ec CRdvVmOverlapped::OverlappedCancel(void *)
+0x180048800 CRdvVmChannelIo::Read(void *,ulong,void *,uint,ulong &,uint)
+0x180048aec CRdvVmOverlapped::Renew(void)
+0x180048b98 CRdvVmChannelIo::Terminate(void)
+0x180048c24 CRdvVmChannelIo::Write(void *,ulong,void const *,uint,ulong &,uint)
+0x180048f18 ATL::CComSafeArray<uchar,17>::~CComSafeArray<uchar,17>(void)
+0x180048f60 CRdvVmTaskManagerTransport::~CRdvVmTaskManagerTransport(void)
+0x180049050 [thunk]:CRdvVmTaskManagerTransport::`vector deleting destructor'`adjustor{16}' (uint)
+0x180049060 [thunk]:CRdvVmTaskManagerTransport::`vector deleting destructor'`adjustor{56}' (uint)
+0x180049070 [thunk]:CRdvVmTaskManagerTransport::`vector deleting destructor'`adjustor{80}' (uint)
+0x180049080 CRdvVmTaskManagerTransport::`scalar deleting destructor'(uint)
+0x1800490c0 ATL::CComSafeArray<uchar,17>::Add(ulong,uchar const *,int)
+0x1800492a0 CRdvVmTaskManagerTransport::AddRef(void)
+0x1800492c0 [thunk]:CRdvVmTaskManagerTransport::AddRef`adjustor{8}' (void)
+0x1800492d0 CRdvVmTaskManagerTransport::CreateInstance(_GUID *,CRdvVmTaskManagerTransport * *)
+0x1800496b0 CRdvVmTaskManagerTransport::DeleteSchedule(ushort *)
+0x18004998c CRdvVmTaskManagerTransport::Initialize(_GUID *)
+0x180049e20 CRdvVmTaskManagerTransport::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x180049ed0 CRdvVmTaskManagerTransport::OnDataReceived(ulong,void const *)
+0x18004a160 CRdvVmTaskManagerTransport::OnEpStateChange(tagRdvVmEndpointState,long)
+0x18004a200 CRdvVmTaskManagerTransport::OnTaskStateChange(ushort *,_RDV_TASK_STATUS)
+0x18004a4e0 CRdvVmTaskManagerTransport::OnTerminated(long)
+0x18004a588 CRdvVmTaskManagerTransport::ProcessNewRequest(ulong,void const *)
+0x18004aa00 CRdvVmTaskManagerTransport::QueryInterface(_GUID const &,void * *)
+0x18004aa20 [thunk]:CRdvVmTaskManagerTransport::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x18004aa30 CRdvVmTaskManagerTransport::Release(void)
+0x18004aa50 [thunk]:CRdvVmTaskManagerTransport::Release`adjustor{8}' (void)
+0x18004aa60 CRdvVmTaskManagerTransport::ScheduleTask(_FILETIME,_FILETIME,_FILETIME,ushort *,ushort *,ushort *,tagSAFEARRAY *)
+0x18004b06c CRdvVmTaskManagerTransport::SendAndWaitForResponse(ulong,ulong,void const *,ushort,ulong &,uchar * *,long &)
+0x18004b568 CRdvVmTaskManagerTransport::SendErrorResponse(ulong,ulong)
+0x18004b6ec CRdvVmTaskManagerTransport::Terminate(void)
+0x18004b9e0 CRdvVmTaskManagerTransport::ThreadProc(void)
+0x18004be5c CTaskManager::~CTaskManager(void)
+0x18004bf20 CTaskManager::`scalar deleting destructor'(uint)
+0x18004bf60 CTaskManager::AddRef(void)
+0x18004bf80 [thunk]:CTaskManager::AddRef`adjustor{8}' (void)
+0x18004bf90 CTaskManager::CreateInstance(IRDVTaskManagerCallbackPrivate *,IRDVTaskManagerPrivate * *)
+0x18004c130 CTaskManager::DeleteSchedule(ushort *)
+0x18004c150 CTaskManager::Initialize(void)
+0x18004c2a4 CTaskManager::LoadPlugin(void)
+0x18004c454 CTaskManager::LoadRegisteredPlugin(int *)
+0x18004c8c8 CTaskManager::LoadWindowsUpdatePlugin(void)
+0x18004c9e0 CTaskManager::OnTaskStateChange(ushort *,_RDV_TASK_STATUS)
+0x18004ca00 CTaskManager::OnTerminated(long)
+0x18004ca20 CTaskManager::QueryInterface(_GUID const &,void * *)
+0x18004cac0 [thunk]:CTaskManager::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x18004cad0 CTaskManager::RegisterForPluginRegChanges(void)
+0x18004cbb0 CTaskManager::Release(void)
+0x18004cbf0 [thunk]:CTaskManager::Release`adjustor{8}' (void)
+0x18004cc00 CTaskManager::ScheduleTask(_FILETIME,_FILETIME,_FILETIME,ushort *,ushort *,tagSAFEARRAY *)
+0x18004cc60 CTaskManager::StartTask(ushort *,ushort *,tagSAFEARRAY *)
+0x18004cdb0 CTaskManager::Terminate(long)
+0x18004ce50 CPluginRegWatcher::ThreadProc(void)
+0x18004d0b0 CTaskManagerInitializer::ThreadProc(void)
+0x18004d1b4 CWindowsUpdate::~CWindowsUpdate(void)
+0x18004d220 CWindowsUpdate::`vector deleting destructor'(uint)
+0x18004d260 CWindowsUpdate::ApplyUpdates(IUpdateSession *,IUpdateCollection *)
+0x18004d664 CWindowsUpdate::DownloadUpdates(ISearchResult *,IUpdateCollection *)
+0x18004d988 CWindowsUpdate::GenerateIdentifierForSchedule(ushort * *)
+0x18004dab0 CWindowsUpdate::GetCurrentTaskIdentifier(ushort * *)
+0x18004dbe8 CWindowsUpdate::GetRebootRegKey(int *,ushort * *)
+0x18004df00 CWindowsUpdate::Initialize(IRDVTaskPluginNotifySink *)
+0x18004e068 CWindowsUpdate::ModifyPrivilege(ushort *,int)
+0x18004e274 CWindowsUpdate::OrcToHresult(tagOperationResultCode,IUpdateExceptionCollection *)
+0x18004e4b0 CWindowsUpdate::QueryInterface(_GUID const &,void * *)
+0x18004e520 CWindowsUpdate::Reboot(void)
+0x18004e614 CWindowsUpdate::RecordScheduledTask(_FILETIME,ushort *)
+0x18004e810 CWindowsUpdate::Release(void)
+0x18004e848 CWindowsUpdate::SearchForUpdates(IUpdateSession *,ISearchResult * *,IUpdateCollection * *)
+0x18004eb7c CWindowsUpdate::SetNextScheduleIfNeeded(ushort *)
+0x18004ece4 CWindowsUpdate::SetNextScheduleIfNeeded(void)
+0x18004f01c CWindowsUpdate::SetNextScheduleWin7(ushort *)
+0x18004f44c CWindowsUpdate::SetNextScheduleWin8(ushort *)
+0x18004f99c CWindowsUpdate::SetRebootRegKey(int,ushort *)
+0x18004fb90 CWindowsUpdate::StartTask(ushort *,ushort *,tagSAFEARRAY *)
+0x180050000 CWindowsUpdate::Terminate(long)
+0x180050030 CWindowsUpdate::get_PluginName(ushort * *)
+0x1800500dc Singleton::CTUnknownSingletonBase<CGuestRpcServer,0>::~CTUnknownSingletonBase<CGuestRpcServer,0>(void)
+0x180050118 CGuestRpcServer::~CGuestRpcServer(void)
+0x1800501c0 Singleton::CTUnknownSingletonBase<CGuestRpcServer,0>::`scalar deleting destructor'(uint)
+0x180050220 CGuestRpcServer::`vector deleting destructor'(uint)
+0x180050260 CGuestRpcServer::CopyVmbusAppEntryToRPCAppEntry(VmAllowListAppInfo const *,__MIDL_RdvAllowListRpc_0001 *)
+0x18005040c CGuestRpcServer::DoStopRpcServer(bool,bool)
+0x1800505c8 CGuestRpcServer::Initialize(CAllowList *)
+0x180050698 CGuestRpcServer::IsExpectedProtSeq(void *)
+0x180050890 Singleton::CTUnknownSingletonBase<CGuestRpcServer,0>::Release(void)
+0x180050910 CGuestRpcServer::RpcSecurityCallback(void *,void *)
+0x180050ab8 CGuestRpcServer::SetServerIsRunning(bool)
+0x180050b5c CGuestRpcServer::ShouldBeStarted(void)
+0x180050c90 CGuestRpcServer::StartRpcServer(void)
+0x180051040 CGuestRpcServer::StopRpcServer(void)
+0x1800511d8 CGuestRpcServer::Terminate(void)
+0x180051308 CGuestRpcServer::VmGetAppAllowListEntryByAlias(ushort const *,__MIDL_RdvAllowListRpc_0001 *)
+0x1800514b0 CGuestRpcServer::VmVerifyIsAppAllowed(ushort const *,ushort const *,bool,bool *)
+0x1800515e0 VmGetAppAllowListEntryByAlias
+0x1800517d0 VmVerifyAppAllowed
+0x180051a00 std::_Iostream_error_category::`scalar deleting destructor'(uint)
+0x180051a34 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Copy(unsigned __int64,unsigned __int64)
+0x180051b34 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Tidy(bool,unsigned __int64)
+0x180051b9c std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Xlen(void)
+0x180051bb4 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Xran(void)
+0x180051bcc std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &,unsigned __int64,unsigned __int64)
+0x180051cd8 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign(char const *,unsigned __int64)
+0x180051de0 std::_System_error_category::default_error_condition(int)
+0x180051e30 std::error_category::default_error_condition(int)
+0x180051e50 std::error_category::equivalent(std::error_code const &,int)
+0x180051e70 std::error_category::equivalent(int,std::error_condition const &)
+0x180051eb0 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::erase(unsigned __int64,unsigned __int64)
+0x180051f50 std::_Generic_error_category::message(int)
+0x180051fc0 std::_Iostream_error_category::message(int)
+0x180052050 std::_System_error_category::message(int)
+0x1800520c0 std::_Generic_error_category::name(void)
+0x1800520d0 std::_Iostream_error_category::name(void)
+0x1800520e0 std::_System_error_category::name(void)
+0x1800520f0 __delayLoadHelper2
+0x180052134 IsValidAliasName(ushort const *)
+0x180052198 __GSHandlerCheck
+0x1800521bc __GSHandlerCheckCommon
+0x180052220 __GSHandlerCheck_EH4
+0x1800522a8 __GSHandlerCheck_SEH
+0x180052336 memcmp_0
+0x180052342 memset_0
+0x180052370 __security_check_cookie
+0x1800523b0 _guard_dispatch_icall
+0x1800523e0 _guard_dispatch_icall_nop
+0x180052410 _guard_xfg_dispatch_icall_nop
+0x180052430 _alloca_probe
+0x1800527c7 `operator new'::`1'::catch$0
+0x1800527ed `CTRdvVmGuestChannelBase<RdvVmTraceChannel::CRdvVmTraceGuest>::PostMessageW'::`1'::dtor$2
+0x1800527ff `CWindowsUpdate::StartTask'::`1'::dtor$1
+0x180052811 `CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0> >::DrainMessageQueues'::`1'::dtor$1
+0x180052823 `Queue::CTPtrQueue<CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0> >::CRdvVmDataBlock>::Enqueue'::`1'::dtor$0
+0x180052835 `CWindowsUpdate::SetNextScheduleWin8'::`1'::dtor$0
+0x180052847 `CWindowsUpdate::StartTask'::`1'::dtor$2
+0x180052859 `CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0> >::InternalOpen'::`1'::dtor$1
+0x18005286b `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$2
+0x18005287d `UvhdControlChannel::CUvhdControlGuest::Open'::`1'::dtor$2
+0x18005288f `CWindowsUpdate::SetNextScheduleWin7'::`1'::dtor$0
+0x1800528a1 `CRdvVmbusTransport::InternalCreateVmEndPoint'::`1'::dtor$0
+0x1800528b3 `CRdvVmZeroConfig::EnableRDPConnections'::`1'::dtor$1
+0x1800528c5 `CWindowsUpdate::SetNextScheduleWin8'::`1'::dtor$1
+0x1800528d7 `CRdvVmZeroConfig::RetrieveObjectAttrFileTime'::`1'::dtor$0
+0x1800528e9 `CWindowsUpdate::StartTask'::`1'::dtor$0
+0x1800528fb `CRdvVmZeroConfig::RetrieveObjectAttrFileTime'::`1'::dtor$2
+0x18005290d `CRdvVmZeroConfig::SearchNGetCompObjectDn'::`1'::dtor$2
+0x18005291f `CRdvVmZeroConfig::Terminate'::`1'::dtor$1
+0x180052931 `CRdvVmTaskManagerTransport::Initialize'::`1'::dtor$0
+0x180052943 `CUnifiedApiEndpoint::SetupPermissions'::`1'::dtor$0
+0x180052955 `CRdvVmChannelIo::Write'::`1'::dtor$1
+0x180052967 `Singleton::CTUnknownSingletonBase<CGuestRpcServer,0>::GetInstance'::`1'::dtor$2
+0x180052980 `Singleton::CTUnknownSingletonBase<CGuestRpcServer,0>::GetInstance'::`1'::dtor$3
+0x180052992 `UvhdControlChannel::CUvhdControlGuest::Process_UvhdProfileDisconnectMessage'::`1'::dtor$0
+0x1800529a4 `CTRdvVmChannelBaseInternal<Singleton::CTUnknownSingletonBase<UvhdControlChannel::CUvhdControlGuest,0> >::PostMessageW'::`1'::dtor$0
+0x1800529b6 `UvhdControlChannel::CUvhdControlGuest::RemoveUserFromRdvGroup'::`1'::dtor$0
+0x1800529c8 `UvhdControlChannel::CUvhdControlGuest::Process_UvhdProfileConnectMessage'::`1'::dtor$1
+0x1800529da `UvhdControlChannel::CUvhdControlGuest::Process_UvhdProfileConnectMessage'::`1'::dtor$0
+0x1800529ec `std::_Tree_buy<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *> > >::_Buynode0'::`1'::catch$0
+0x180052a12 `std::_Tree<std::_Tmap_traits<unsigned short *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *> >,0> >::_Insert_nohint<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *>,std::_Nil>'::`1'::catch$0
+0x180052a2f `CRdvVmbusTransport::CRdvVmbusTransport'::`1'::dtor$0
+0x180052a45 `CRdvVmbusTransport::CRdvVmbusTransport'::`1'::dtor$1
+0x180052a5b `CRdvVmbusTransport::CreateInstance'::`1'::dtor$1
+0x180052a74 `CRdvVmbusTransport::CreateVmEndPoint'::`1'::dtor$0
+0x180052a86 `CRdvVmTransactionTbl::QueueTransaction'::`1'::dtor$0
+0x180052a98 `CRdvVmChannelEndPoint::RegisterSink'::`1'::dtor$2
+0x180052ab1 `CRdvVmChannelEndPoint::RegisterSink'::`1'::dtor$6
+0x180052ac7 `CRdvVmChannelEndPoint::RegisterSink'::`1'::dtor$7
+0x180052add `CWindowsUpdate::StartTask'::`1'::dtor$3
+0x180052aef `std::_Tree_alloc<0,std::_Tree_base_types<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *> > > >::_Buyheadnode'::`1'::catch$0
+0x180052b15 `CRdvVmbusChannel::CreateVdevChannel'::`1'::dtor$1
+0x180052b27 `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$0
+0x180052b39 `RdvVmbusFuncs::GetVmNameFromGuid'::`1'::dtor$4
+0x180052b4b `CWindowsUpdate::SearchForUpdates'::`1'::dtor$2
+0x180052b5d `RdvVmbusFuncs::GetVmNameFromGuid'::`1'::dtor$7
+0x180052b6f `CWindowsUpdate::SearchForUpdates'::`1'::dtor$1
+0x180052b81 `CRdvVmNamedPipe::CreateNamedPipeServer'::`1'::dtor$0
+0x180052b93 `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$4
+0x180052ba5 `CWindowsUpdate::DownloadUpdates'::`1'::dtor$2
+0x180052bb7 `CRdvVmTaskManagerTransport::ProcessNewRequest'::`1'::dtor$1
+0x180052bc9 `CRdvVmbusChannel::CreateVdevChannel'::`1'::dtor$0
+0x180052bdb `CWindowsUpdate::ApplyUpdates'::`1'::dtor$0
+0x180052bed `CRdvVmChannelIo::Write'::`1'::dtor$0
+0x180052bff `CRdvVmTaskManagerTransport::ProcessNewRequest'::`1'::dtor$0
+0x180052c11 `CRdvVmTaskManagerTransport::ProcessNewRequest'::`1'::dtor$2
+0x180052c23 `CRdvVmTaskManagerTransport::Terminate'::`1'::dtor$1
+0x180052c35 `CWindowsUpdate::DownloadUpdates'::`1'::dtor$0
+0x180052c47 `CWindowsUpdate::Initialize'::`1'::dtor$0
+0x180052c59 `CWindowsUpdate::SearchForUpdates'::`1'::dtor$3
+0x180052c8c `CWindowsUpdate::SearchForUpdates'::`1'::dtor$4
+0x180052cbf `CWindowsUpdate::SetNextScheduleIfNeeded'::`1'::dtor$0
+0x180052cd1 `CWindowsUpdate::SetNextScheduleWin7'::`1'::dtor$2
+0x180052ce3 `CWindowsUpdate::SetNextScheduleWin8'::`1'::dtor$2
+0x180052cf5 `CWindowsUpdate::SetNextScheduleWin8'::`1'::dtor$3
+0x180052d07 `CWindowsUpdate::SetNextScheduleWin8'::`1'::dtor$4
+0x180052d19 `CWindowsUpdate::SetNextScheduleWin8'::`1'::dtor$5
+0x180052d2b `CWindowsUpdate::SetNextScheduleWin8'::`1'::dtor$6
+0x180052d3d `CWindowsUpdate::StartTask'::`1'::dtor$4
+0x180052d4f `std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0
+0x180052d7a `std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1
+0x180052dd0 `Singleton::CTSingletonBase<CGuestRpcServer,0>::GetLock(void)'::`2'::`dynamic atexit destructor for 'cs''(void)
+0x180052df0 `Singleton::CTSingletonBase<RdvVmTraceChannel::CRdvVmTraceGuest,0>::GetLock(void)'::`2'::`dynamic atexit destructor for 'cs''(void)
+0x180052e10 `Singleton::CTSingletonBase<UvhdControlChannel::CUvhdControlGuest,0>::GetLock(void)'::`2'::`dynamic atexit destructor for 'cs''(void)
+0x180052e30 `dynamic atexit destructor for 'RdVhd::Uvhd::CUvhdProfileManager::g_AdjustPrivilegeCS''
+0x180052e70 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x180052ec0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x180052ef0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x180052f10 `dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''
+0x180052f30 `dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''
+0x180052f50 `dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''
+0x180053010 _guard_dispatch_icall$thunk$10345483385596137414

@@ -1,0 +1,460 @@
+// Binary: storvsp.sys (sub_=0/457)
+// Total: 457 | Decompiled: 398
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapSz<ushort>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapBuffer<_UNICODE_STRING>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapBuffer<_UNICODE_STRING> const &)
+0x14000114c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapSz<ushort>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &)
+0x14000124c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<4> const &)
+0x1400012b0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapSz<ushort>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<4>,_tlgWrapperByVal<2>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<2> const &)
+0x1400013ec _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapBuffer<_STRING>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapBuffer<_STRING> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<4> const &)
+0x1400014b0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &)
+0x1400015a4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &)
+0x140001678 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<1> const &)
+0x140001760 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperByRef<16>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &)
+0x14000184c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<4> const &)
+0x140001934 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &)
+0x1400019b8 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,void const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteAgg(_tlgProvider_t const *,void const *,void const *,uint,_EVENT_DATA_DESCRIPTOR *),void const *>::Write<_tlgWrapperByVal<8>,_tlgWrapBuffer<_STRING>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,void const *,_tlgWrapperByVal<8> const &,_tlgWrapBuffer<_STRING> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<4> const &)
+0x140001a84 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<4> const &)
+0x140001b28 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &)
+0x140001bcc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001c8c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &)
+0x1400020d0 VspDeviceProcessQoSStatusResponse(_VDEVICE_OBJECT *,unsigned __int64)
+0x1400022f8 VspVsmbImpersonateSecurityContext(_SECURITY_SUBJECT_CONTEXT *,_SECURITY_QUALITY_OF_SERVICE *,_VVSMB_CLIENT_IMPERSONATION_CONTEXT *)
+0x1400023ec VspVsmbFileDelete(_VVSMB_SHARE_ROOT_OBJECT *)
+0x140002490 VspHandleSCSIRequest(_VADAPTER_OBJECT *,_VDEVICE_OBJECT *,_VSP_REQUEST_PRIVATE *,uchar,_VMSCSI_REQUEST *,_MDL *,_VADAPTER_CHANNEL_CONTEXT *)
+0x140002570 VspDeviceQoSStatusRequestCompletion(long,_STORAGE_QOS_CONTROL_RESPONSE * const,void *)
+0x140002690 VspDeviceIssueQoSStatusRequest(_VDEVICE_OBJECT *)
+0x140002ab0 VspStartProcessingJobs(_VADAPTER_CHANNEL_CONTEXT *)
+0x140002d60 VspKickJobsList(_VADAPTER_CHANNEL_CONTEXT *,_LIST_ENTRY *,ulong)
+0x140002fd0 VspPvtKmclProcessingComplete(VMBCHANNEL__ *,uint)
+0x140003290 VspWorker(void *,void *,_IO_WORKITEM *)
+0x140003910 VspStartJob(_VSP_REQUEST_PRIVATE *,_LARGE_INTEGER *)
+0x140003c70 VspValidateRequest(_VSP_REQUEST_PRIVATE *)
+0x140003e40 StorVspTrace
+0x1400049c0 VspStartNewThread(_VADAPTER_CHANNEL_CONTEXT *)
+0x140004a90 VspCalculateChannelAffinity(_VADAPTER_CHANNEL_CONTEXT *)
+0x140004b2c VspUpdateChannelStats(_VADAPTER_CHANNEL_CONTEXT *)
+0x140004b8c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x140004ce0 VspSchedulerProcessJobs(_VADAPTER_CHANNEL_CONTEXT *,_LIST_ENTRY *,uchar)
+0x140004ec0 VspAdapterHandleReportLuns(_VADAPTER_OBJECT *,_VMSCSI_REQUEST *,_LUN_LIST *)
+0x140005120 VstorCompleteScsiRequest
+0x140005140 VspRequestComplete(_VSP_REQUEST_PRIVATE *)
+0x140005950 IoPerfBucketizeBytesCounter
+0x1400059a0 VspUpdateDeviceQoSMetrics(_VDEVICE_OBJECT *)
+0x140005af0 IoPerfPrivBucketizeImpl
+0x140005ca8 IoPerfCheckForSleepSince
+0x140005e10 WPP_RECORDER_SF_sds
+0x140006030 VspAdapterFindDeviceLocked(_VADAPTER_OBJECT *,uchar,uchar,uchar)
+0x140006100 VspPvtKmclProcessPacket(VMBCHANNEL__ *,VMBPACKETCOMPLETION__ *,void *,uint,uint)
+0x140006910 VspAdapterCompareDevice(void *,_RTL_BALANCED_NODE *)
+0x140006934 VspHandleAbsentLun0Inquiry(_VSP_REQUEST_PRIVATE *,_INQUIRYDATA *,_MDL *)
+0x140006b30 VspExecuteScsiRequest(_VSP_REQUEST_PRIVATE *,_VDEVICE_OBJECT *)
+0x140006bc0 VspGetRequestType(_VSP_REQUEST_PRIVATE *)
+0x140006c20 VspCompleteRequestToInitiator(_VSP_REQUEST_PRIVATE *)
+0x140006d40 McTemplateK0zzzxqxxxzzxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_EtwWriteTransfer
+0x140007430 McGenEventWrite_EtwWriteTransfer
+0x140007494 DvAppendList
+0x140007500 VspGetChannelContext(VMBCHANNEL__ *)
+0x14000751c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<2>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperArray<8>,_tlgWrapperArray<8>,_tlgWrapperArray<8>,_tlgWrapperArray<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperArray<8> const &,_tlgWrapperArray<8> const &,_tlgWrapperArray<8> const &,_tlgWrapperArray<8> const &)
+0x1400076bc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &)
+0x140007760 _tlgWriteTransfer_EtwWriteTransfer
+0x140007804 IoPerfComputeLargeRatio
+0x1400078e8 _tlgKeywordOn
+0x140007920 VspIoPerfTimerHandler(_KDPC *,void *,void *,void *)
+0x14000799c RtlStringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x140007a18 wistd::function<long (_ECP_LIST *)>::~function<long (_ECP_LIST *)>(void)
+0x140007a40 wistd::function<long (_ECP_LIST *)>::function<long (_ECP_LIST *)>(wistd::function<long (_ECP_LIST *)> const &)
+0x140007a84 VspVsmbStopImpersonatingSecurityContext(_VVSMB_CLIENT_IMPERSONATION_CONTEXT *)
+0x140007ad4 VspFreeChannelContext(_VADAPTER_CHANNEL_CONTEXT *)
+0x140007bcc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<ushort>,_tlgWrapSz<ushort>,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &)
+0x140007d5c wistd::function<long (_ECP_LIST *)>::operator()(_ECP_LIST *)
+0x140007d94 VspObjectAcquireRundown(_VSP_OBJECT_HEADER *,uchar)
+0x140007dc4 VspDeviceCleanNameString(_UNICODE_STRING *)
+0x140007e2c VspObjectReleaseRundown(_VSP_OBJECT_HEADER *)
+0x140007e50 VspDeviceControl(WDFDEVICE__ *,_IRP *)
+0x140007f34 VspEmulatedRequestComplete(_VSP_REQUEST_PRIVATE *)
+0x140007ff4 ConvertSrbStatusToNtStatus(uchar)
+0x140008090 VspIoPerfSendDeviceData(_VDEVICE_OBJECT *)
+0x1400080e4 RtlStringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x1400081c0 VspDeviceAcquireNotificationCsqLock(_IO_CSQ *,uchar *)
+0x1400081e8 RtlUShortAdd(ushort,ushort,ushort *)
+0x140008210 VspDeviceReleaseNotificationCsqLock(_IO_CSQ *,uchar)
+0x140008230 VspAllocateChannelContext(_VADAPTER_OBJECT *,ulong,_VADAPTER_CHANNEL_CONTEXT * *)
+0x1400083a4 VspLogBase2(ulong)
+0x1400083b8 VspObjectInitializeHeader(_VSP_OBJECT_HEADER *,_VSP_OBJECT_TYPE)
+0x1400083f0 VspDevicePeekNextNotificationIrp(_IO_CSQ *,_IRP *,void *)
+0x140008400 VspVsmbFileIoctlVstorVsmbOpenFileValidate(_VSTOR_VSMB_OPEN_FILE_REQUEST const *,uint,uint)
+0x140008680 RtlUnicodeStringPrintf(_UNICODE_STRING *,ushort const *,...)
+0x140008720 McTemplateK0zzzxqxxxzzxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_EtwWriteTransfer
+0x140008c1c VspVsmbImpersonateRootSecurityContext(_VVSMB_SHARE_ROOT_OBJECT *,_VVSMB_CLIENT_IMPERSONATION_CONTEXT *)
+0x140008c74 VspDeviceRequiresFsQoSSupport(_VSTOR_DEVICE_QOS_CONFIGURATION const *)
+0x140008ca4 VspDeviceWriteErrorLog(_VDEVICE_OBJECT *,long,_VSP_REQUEST_PRIVATE const *)
+0x1400090b8 VspObjectInitialized(_VSP_OBJECT_HEADER *)
+0x1400090e0 __report_gsfailure
+0x1400090ed __C_specific_handler_0
+0x140009100 _purecall_0
+0x140009114 RtlStringCchCopyW(ushort *,unsigned __int64,ushort const *)
+0x140009188 VspAdapterActivateQoSIdleDeviceDetectionTimer(_VADAPTER_OBJECT *)
+0x1400091f0 VspAdapterCancelQoSIdleDeviceDetectionTimer(_VADAPTER_OBJECT *)
+0x140009238 VspAdapterHandleInquiry(_VMSCSI_REQUEST *,_INQUIRYDATA *)
+0x140009440 VspAdapterQoSIdleDeviceDetectionDpc(_KDPC *,void *,void *,void *)
+0x140009474 VspAdapterSetStorageSettingsInternal(_VADAPTER_OBJECT *,_ADAPTER_STORAGE_SETTINGS *,uchar)
+0x14000954c VspAdapterUnlinkDeviceNotificationPacket(_VADAPTER_OBJECT *,_VSTOR_RESERVED_PACKET *)
+0x140009608 VspCleanupReservedPacket(_VSTOR_RESERVED_PACKET *)
+0x140009640 VspIncreaseChannelRequestContextSize(_VADAPTER_OBJECT *,uint)
+0x1400096cc VspInitializeReservedPacket(_VADAPTER_OBJECT *,_VSTOR_RESERVED_PACKET *)
+0x1400097d0 VspPvtKmclChannelClosed(VMBCHANNEL__ *)
+0x1400097e8 VspPvtKmclChannelClosedInternal(VMBCHANNEL__ *,uchar)
+0x140009a60 VspPvtKmclChannelOpened(VMBCHANNEL__ *)
+0x140009b60 VspPvtKmclChannelStarted(VMBCHANNEL__ *)
+0x140009d90 VspPvtKmclChannelSuspend(VMBCHANNEL__ *)
+0x140009df0 VspReservedPacketCompletionRoutine(VMBPACKET__ *,long,void *,uint)
+0x140009e84 VspSendReservedPacket(_VSTOR_RESERVED_PACKET *,uchar)
+0x14000a044 McTemplateK0zq_EtwWriteTransfer
+0x14000a0dc StorVspSendClientMediaNotification(_VDEVICE_OBJECT *)
+0x14000a180 VspDeviceAcquireMetaOperationCsqLock(_IO_CSQ *,uchar *)
+0x14000a1a8 VspDeviceChangeRecoveryState(_VDEVICE_OBJECT *,ulong,ulong)
+0x14000a424 VspDeviceCheckValidity(_VDEVICE_OBJECT *,_IRP *)
+0x14000a610 VspDeviceCompleteCanceledMetaOperationIrp(_IO_CSQ *,_IRP *)
+0x14000a6b0 VspDeviceCompleteCanceledNotificationIrp(_IO_CSQ *,_IRP *)
+0x14000a72c VspDeviceCompleteRetryRequests(_VDEVICE_OBJECT *,_LIST_ENTRY *)
+0x14000a784 VspDeviceDisableRetryList(_VDEVICE_OBJECT *)
+0x14000a810 VspDeviceEnableRetryList(_VDEVICE_OBJECT *)
+0x14000a860 VspDeviceGetRecoveryStatus(_VDEVICE_OBJECT *,_IRP *)
+0x14000a900 VspDeviceInsertMetaOperationIrp(_IO_CSQ *,_IRP *)
+0x14000a930 VspDeviceInsertNotificationIrp(_IO_CSQ *,_IRP *,void *)
+0x14000a950 VspDeviceKsdNotification(_VDEVICE_OBJECT *,_VSTOR_DEVICE_KSD_EVENT_NOTIFICATION *)
+0x14000a9f0 VspDeviceMetaOperationCompletionRoutine(void *)
+0x14000aa74 VspDeviceMetaOperationContextCleanup(_VSP_META_OPERATION_IRP_CONTEXT *)
+0x14000aad0 VspDevicePeekNextMetaOperationIrp(_IO_CSQ *,_IRP *,void *)
+0x14000ab1c VspDeviceQueryMetaOperationProgress(_VDEVICE_OBJECT *,_IRP *)
+0x14000ac60 VspDeviceRecoverDiskCompletionRoutine(void *,long)
+0x14000adc0 VspDeviceRecoveryCleanup(_VDEVICE_OBJECT *)
+0x14000aec0 VspDeviceRecoveryTimerDpc(_KDPC *,void *,void *,void *)
+0x14000af80 VspDeviceReleaseMetaOperationCsqLock(_IO_CSQ *,uchar)
+0x14000afa0 VspDeviceRemoveMetaOperationIrp(_IO_CSQ *,_IRP *)
+0x14000afd0 VspDeviceRemoveNotificationIrp(_IO_CSQ *,_IRP *)
+0x14000aff0 VspDeviceReplayFailedRequestsWorkItemRoutine(_DEVICE_OBJECT *,void *)
+0x14000b0c4 VspDeviceSetMaximumByteRate(_VDEVICE_OBJECT *,unsigned __int64)
+0x14000b198 VspDeviceSetMaximumIoRate(_VDEVICE_OBJECT *,unsigned __int64)
+0x14000b26c VspDeviceUpdateAndNotifyQoSStatus(_VDEVICE_OBJECT *,_STORAGE_QOS_LOGICAL_FLOW_STATUS)
+0x14000b340 Feature_3183101241__private_IsEnabledDeviceUsageNoInline
+0x14000b378 Feature_3183101241__private_IsEnabledFallback
+0x14000b394 Feature_841901371__private_IsEnabledDeviceUsageNoInline
+0x14000b3cc Feature_841901371__private_IsEnabledFallback
+0x14000b3e8 McTemplateK0zqq_EtwWriteTransfer
+0x14000b490 McTemplateK0zqqq_EtwWriteTransfer
+0x14000b554 wil_details_AreDependenciesEnabled
+0x14000b5f4 wil_details_FeatureReporting_IncrementOpportunityInCache
+0x14000b6d8 wil_details_FeatureReporting_IncrementUsageInCache
+0x14000b7c8 wil_details_FeatureReporting_RecordUsageInCache
+0x14000b94c wil_details_FeatureReporting_ReportUsageToService
+0x14000b9d0 wil_details_FeatureReporting_ReportUsageToServiceDirect
+0x14000bac0 wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState
+0x14000bbd4 wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath
+0x14000bc38 wil_details_GetCurrentFeatureEnabledState
+0x14000bd50 wil_details_IsEnabledFallback
+0x14000bde4 wil_details_MapReportingKind
+0x14000be90 VstorRegisterParser
+0x14000beb0 VstorSendKsdNotification
+0x14000bed0 VstorSendMediaNotification
+0x14000bef0 VstorSendNotification
+0x14000bf80 VStorProtocolInitializedV2(_VADAPTER_OBJECT *,void *,_VSTOR_PROTOCOL_STATE *)
+0x14000bfb0 VStorProtocolInitializedV4(_VADAPTER_OBJECT *,void *,_VSTOR_PROTOCOL_STATE *)
+0x14000bfe0 VStorProtocolPropertiesQueried(_VADAPTER_OBJECT *,void *,_VSTOR_PROTOCOL_STATE *)
+0x14000c028 VStorProtocolSetVersionPacketSize
+0x14000c08c VStorProtocolStateMachineRestore(_VADAPTER_OBJECT *,_SAVED_STATE_INFO *)
+0x14000c138 VStorProtocolStateMachineRun(_VADAPTER_OBJECT *,_VSTOR_PROTOCOL_EVENT,void *)
+0x14000c1e0 VStorProtocolStateMachineSave(_VADAPTER_OBJECT *,_SAVED_STATE_INFO_EXT *)
+0x14000c240 VStorProtocolUninitialized(_VADAPTER_OBJECT *,void *,_VSTOR_PROTOCOL_STATE *)
+0x14000c260 VStorProtocolVersionRequested(_VADAPTER_OBJECT *,void *,_VSTOR_PROTOCOL_STATE *)
+0x14000c31c VspQueueSchedulerAndUnlock(_VADAPTER_CHANNEL_CONTEXT *,ulong,uchar)
+0x14000c424 VspReplenishDeviceQuotas(_VADAPTER_CHANNEL_CONTEXT *,uchar)
+0x14000c5c8 VspSchedulerEvaluateJobs(_VADAPTER_CHANNEL_CONTEXT *,_LIST_ENTRY *,_LIST_ENTRY *,ulong *,_LIST_ENTRY *,_LIST_ENTRY *)
+0x14000c810 VspSchedulerTimerDpc(_KDPC *,void *,void *,void *)
+0x14000c860 VspSchedulerWorkItemRoutine(void *,void *,_IO_WORKITEM *)
+0x14000c894 McTemplateK0z_EtwWriteTransfer
+0x14000c91c RtlStringCbPrintfExA(char *,unsigned __int64,char * *,unsigned __int64 *,ulong,char const *,...)
+0x14000caec RtlStringCbPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x14000cb68 RtlStringExHandleOtherFlagsA
+0x14000cc24 VStorProtocolLogMismatchedVersion(ushort *,ushort *,ushort)
+0x14000ccf0 VspAttemptRecoveryWorkItemRoutine(_DEVICE_OBJECT *,void *)
+0x14000cd70 VspCompleteLun0Inquiry(_VSP_REQUEST_PRIVATE *)
+0x14000ce10 VspDriverUnload(WDFDRIVER__ *)
+0x14000ce90 VspDriverUnloadInternal(_DRIVER_OBJECT *)
+0x14000cfa0 VspFailJobs(_LIST_ENTRY *)
+0x14000cffc VspFindDeviceForLun0Inquiry(_VADAPTER_OBJECT *,_VMSCSI_REQUEST *)
+0x14000d0b4 VspObjectAcquireRundownFromFileObject(_FILE_OBJECT *,_VSP_OBJECT_TYPE,uchar)
+0x14000d0ec VspObjectBeginInitialization(_VSP_OBJECT_HEADER *)
+0x14000d104 VspObjectEndInitialization(_VSP_OBJECT_HEADER *,uchar)
+0x14000d120 VspQueryInformation(WDFDEVICE__ *,_IRP *)
+0x14000d1a4 VspQueueRetriableRequest(_VDEVICE_OBJECT *,_VSP_REQUEST_PRIVATE *)
+0x14000d340 VspTelemetryTimer(WDFTIMER__ *)
+0x14000d3f8 Feature_3406529850__private_IsEnabledDeviceUsageNoInline
+0x14000d430 Feature_3406529850__private_IsEnabledFallback
+0x14000d450 McGenControlCallbackV2
+0x14000d560 McGenEventRegister_EtwRegister
+0x14000d5a0 McGenEventUnregister_EtwUnregister
+0x14000d5d4 McTemplateK0zqqqq_EtwWriteTransfer
+0x14000d6a0 McTemplateK0zqqqxxjq_EtwWriteTransfer
+0x14000d7a4 McTemplateK0zzzz_EtwWriteTransfer
+0x14000d8f0 WppClassicProviderCallback
+0x14000d94c _tlgDefineProvider_annotation__TlgStorVspTraceLoggingProviderProv
+0x14000d958 wil_details_FeatureDescriptors_SkipPadding
+0x14000d980 wil_details_RecordCachedUsage
+0x14000dad0 wil_details_RecordFeatureUsageReporting
+0x14000db54 McTemplateK0sqs_EtwWriteTransfer
+0x14000dc28 VspAuthCreateAdapterCreationSecurityDescriptor(void * *)
+0x14000e05c VspAuthCreateBaseAcl(void *,void *,ulong,_ACL * *)
+0x14000e32c VspAuthCreateDeviceAcl(ulong,_ACL * *)
+0x14000e528 VspAuthCreateRestrictedSecurityDescriptor(void * *)
+0x14000e8c8 VspAuthGetVmGroupSid(void * *)
+0x14000ea1c VspAuthGetVmWorkerProcessCapabilitySid(void * *)
+0x14000ec14 VspAuthUpdateDeviceSecurity(_DEVICE_OBJECT *)
+0x14000ee84 VspInitializeIoPerf(void)
+0x14000ef7c VspInitializeIoPerfCheckpoint(void)
+0x14000f02c VspIoPerfCleanup(void)
+0x14000f0b4 McTemplateK0zxhzqx_EtwWriteTransfer
+0x14000f1c4 McTemplateK0zxhzx_EtwWriteTransfer
+0x14000f2c4 wistd::function<long __cdecl(_ECP_LIST *)>::operator=<<lambda_c80036cad109b3b65aa306236f6808c8>,void>
+0x14000f338 operator delete(void *)
+0x14000f360 wistd::__function::__func<<lambda_c80036cad109b3b65aa306236f6808c8>,long __cdecl(_ECP_LIST *)>::operator()
+0x14000f380 wistd::__function::__base<long (_ECP_LIST *)>::`scalar deleting destructor'(uint)
+0x14000f3b0 wistd::__function::__func<<lambda_c80036cad109b3b65aa306236f6808c8>,long __cdecl(_ECP_LIST *)>::`scalar deleting destructor'
+0x14000f3e0 VspVsmbFileCleanup(_VVSMB_SHARE_ROOT_OBJECT *)
+0x14000f434 VspVsmbFileCreate(WDFREQUEST__ *,_UNICODE_STRING const *,uchar,_FILE_OBJECT *)
+0x14000fab0 VspVsmbFileSaveReparseData(_REPARSE_DATA_BUFFER *,_VSTOR_VSMB_OPEN_FILE_RESPONSE *,uint,uint *)
+0x14000fbe4 VspVsmbIsUserTrusted(_IRP *)
+0x14000fd50 wistd::__function::__func<<lambda_c80036cad109b3b65aa306236f6808c8>,long __cdecl(_ECP_LIST *)>::__move
+0x14000fd90 _guard_check_icall_nop
+0x14000fd9c Feature_2604106040__private_IsEnabledDeviceUsageNoInline
+0x14000fdd4 Feature_2604106040__private_IsEnabledFallback
+0x14000fdf0 FxStubDriverUnloadCommon(void)
+0x14000fe30 FxDriverEntry
+0x14000fe64 FxDriverEntryWorker
+0x14000fff0 FxStubDriverUnload
+0x140010024 FxStubBindClasses(_WDF_BIND_INFO *)
+0x140010184 FxStubUnbindClasses(_WDF_BIND_INFO *)
+0x140010240 FxGetNextClassBindInfo
+0x140010288 FxStubInitTypes(void)
+0x140010350 IoPerfEntityEnable
+0x14001035c AggregateField
+0x14001039c CBufferGetNextOffset
+0x1400103d0 CompareEventEntry
+0x14001045c ComputeEventEntryHash
+0x1400104ec CreateNewEventEntry
+0x14001072c DestroyEventEntry
+0x140010754 EnableFlushTimer
+0x1400107b0 FinishHash
+0x1400107cc FlushLookUpTableBucket
+0x1400108e0 InsertEventEntryInLookUpTable
+0x140010be8 RunningHash
+0x140010c1c TlgAggregateAbsorbEvent
+0x140010d20 TlgAggregateInternalFlushTimerCallbackKernelMode(_EX_TIMER *,void *)
+0x140010d64 _tlgWriteAgg
+0x140010df8 __GSHandlerCheck
+0x140010e1c __GSHandlerCheckCommon
+0x140010e86 strcmp_0
+0x140010ea0 __cpu_features_init
+0x140010f70 __security_check_cookie
+0x140010fb0 _guard_dispatch_icall
+0x140010fe0 _guard_dispatch_icall_nop
+0x140011010 _guard_xfg_dispatch_icall_nop
+0x140011060 memcmp
+0x140011180 memmove
+0x140011480 memset
+0x1400115c0 __memset_repmovs
+0x140011640 __memset_query
+0x1400116c0 __memset_spec_ermsb
+0x140011800 __memset_spec_ermsb_repmovsb
+0x140011880 __memset_spec_plain
+0x140012010 _guard_dispatch_icall$thunk$10345483385596137414
+0x140012020 memset$thunk$772440563353939046
+0x140024008 VspGetRegistryUINT32(_UNICODE_STRING const *,ushort const *,uint *)
+0x140024170 VspDeviceGetAdapterFromHandle(void *,_FILE_OBJECT * *,_VADAPTER_OBJECT * *)
+0x140024240 VspAdapterIoControl(_VADAPTER_OBJECT *,_IRP *)
+0x140024490 IoPerfEntityDisable
+0x1400244d8 IoPerfPcwRemoveEntityFromCache(_IO_PERF_ENTITY_DATA *)
+0x140024520 ParserSystemFindParserContextLocked(_GUID const *)
+0x140024560 VspAdapterBeginRestore(_VADAPTER_OBJECT *,_IRP *)
+0x1400245ec VspAdapterBeginSave(_VADAPTER_OBJECT *,_IRP *)
+0x140024694 VspAdapterCreate(_FILE_OBJECT *)
+0x1400249dc VspAdapterDelete(_VADAPTER_OBJECT *)
+0x140024c2c VspAdapterDissociateDevice(_VADAPTER_OBJECT *,_VDEVICE_OBJECT *)
+0x140024e8c VspAdapterEndSave(_VADAPTER_OBJECT *,_IRP *)
+0x140024ef0 VspAdapterGetInternalStats(_VADAPTER_OBJECT *,_IRP *)
+0x140025054 VspAdapterGetSaveStateData(_VADAPTER_OBJECT *,_IRP *)
+0x140025114 VspAdapterGetStorageSettings(_VADAPTER_OBJECT *,_IRP *)
+0x140025190 VspAdapterPause(_VADAPTER_OBJECT *)
+0x1400253b0 VspAdapterQoSIdleDeviceDetectionRoutine(_DEVICE_OBJECT *,void *)
+0x1400254b0 VspAdapterReset(_VADAPTER_OBJECT *)
+0x1400256bc VspAdapterRestoreSaveStateData(_VADAPTER_OBJECT *,_IRP *)
+0x140025750 VspAdapterResume(_VADAPTER_OBJECT *)
+0x140025988 VspAdapterScsiTest(_VADAPTER_OBJECT *,_IRP *)
+0x140025a64 VspAdapterSetMaxQueueDepth(_VADAPTER_OBJECT *,_IRP *)
+0x140025b14 VspAdapterStart(_VADAPTER_OBJECT *,_IRP *)
+0x140026008 VspAdapterTestProcessBatchedIo(_VADAPTER_OBJECT *)
+0x140026098 VspOfferSubChannel(_VADAPTER_OBJECT *,ulong)
+0x140026448 VspOpenChannel(_VADAPTER_OBJECT *,_STORAGE_TRACELOGGING_ACTIVITY *)
+0x140026a80 VspPvtKmclSubChannelOpened(VMBCHANNEL__ *)
+0x140026b1c VspPvtSetInterruptPreferredProcessor(VMBCHANNEL__ *)
+0x140026c0c VspSetChannelQuota(_VADAPTER_OBJECT *,uint)
+0x140026ca8 VspDeviceBeginRestore(_VDEVICE_OBJECT *,_IRP *)
+0x140026d14 VspDeviceBeginSave(_VDEVICE_OBJECT *,_IRP *)
+0x140026dac VspDeviceCancelDiskRecovery(_VDEVICE_OBJECT *)
+0x140026e60 VspDeviceChangeTrackingGetParameters(_VDEVICE_OBJECT *,_IRP *)
+0x140026ec0 VspDeviceChangeTrackingStart(_VDEVICE_OBJECT *,_IRP *)
+0x140026f34 VspDeviceChangeTrackingStop(_VDEVICE_OBJECT *,_IRP *)
+0x140026f9c VspDeviceChangeTrackingSwitchLogs(_VDEVICE_OBJECT *,_IRP *)
+0x14002702c VspDeviceCleanup(_VDEVICE_OBJECT *,_GUID const *)
+0x1400275cc VspDeviceCreate(_FILE_OBJECT *,_GUID const *,_UNICODE_STRING const *,ulong,CreateStorageDeviceFlags,_GUID const *,uchar)
+0x140027df0 VspDeviceDelete(_VDEVICE_OBJECT *)
+0x140027e68 VspDeviceDissociateAdapter(_VDEVICE_OBJECT *)
+0x1400280a4 VspDeviceDuplicateUnicodeString(_UNICODE_STRING const *,_UNICODE_STRING *)
+0x140028154 VspDeviceEnableResiliency(_VDEVICE_OBJECT *,_IRP *)
+0x140028204 VspDeviceFreeUnicodeString(_UNICODE_STRING *)
+0x14002823c VspDeviceGetInformation(_VDEVICE_OBJECT *,_IRP *)
+0x1400282e0 VspDeviceGetQoSInformation(_VDEVICE_OBJECT *,_IRP *)
+0x1400283d8 VspDeviceGetSaveStateData(_VDEVICE_OBJECT *,_IRP *)
+0x1400285fc VspDeviceMetaOperationCompletionHelper(_VSP_META_OPERATION_IRP_CONTEXT *)
+0x140028650 VspDeviceMetaOperationCompletionWorkItemRoutine(void *,void *,_IO_WORKITEM *)
+0x140028668 VspDeviceNotifyMediaEvent(_VDEVICE_OBJECT *,_IRP *)
+0x1400286b8 VspDeviceQueryBehavior(_VDEVICE_OBJECT *,_IRP *)
+0x140028768 VspDeviceQueryChanges(_VDEVICE_OBJECT *,_IRP *)
+0x1400287cc VspDeviceRecoverDisk(_VDEVICE_OBJECT *)
+0x1400288e0 VspDeviceRegisterRecoveryStatusNotification(_VDEVICE_OBJECT *,_IRP *)
+0x1400289c4 VspDeviceRestoreSaveStateData(_VDEVICE_OBJECT *,ulong,_IRP *)
+0x140028c3c VspDeviceSetAnsiDeviceName(_VDEVICE_OBJECT *)
+0x140028ce0 VspDeviceSetBehavior(_VDEVICE_OBJECT *,_IRP *)
+0x140028f6c VspDeviceStartMetaOperation(_VDEVICE_OBJECT *,ulong,_IRP *)
+0x140029224 wil_RtlStagingConfig_QueryFeatureState
+0x1400292f0 FcGetNpivInstance(_VADAPTER_OBJECT *)
+0x140029674 FcRescanVirtualPortWmi(_VADAPTER_OBJECT *)
+0x14002979c FcVirtualPortRescan(_VADAPTER_OBJECT *)
+0x1400298e8 ParserSystemDereferenceParserContextLocked(_LOADED_PARSER_CONTEXT *)
+0x140029924 ParserSystemFreeContext(_LOADED_PARSER_CONTEXT *)
+0x140029960 ParserSystemGetOverrideParserId(_GUID *)
+0x140029b2c ParserSystemInitialize(void)
+0x140029ba0 ParserSystemRegister(_VSTOR_PARSER_REGISTRATION_TABLE *)
+0x140029f24 ParserSystemUnloadAll(void)
+0x14002a110 VspBeginRestore(_VADAPTER_OBJECT *,void *,uint)
+0x14002a444 VspBeginSave(_VADAPTER_OBJECT *,_SAVED_STATE_INFO_EXT *)
+0x14002a6f4 VspEndSave(_VADAPTER_OBJECT *)
+0x14002a71c VspValidateAdapterSavedStateInfo(void *,uint,_STORAGE_TRACELOGGING_ACTIVITY *)
+0x14002a91c VspCheckAndRemovePrefix(_UNICODE_STRING const *,_UNICODE_STRING const *,_UNICODE_STRING *)
+0x14002a990 VspCleanupTelemetryData(void)
+0x14002aa60 VspDeviceAdd(WDFDRIVER__ *,WDFDEVICE_INIT *)
+0x14002b030 VspFileCreate(WDFDEVICE__ *,WDFREQUEST__ *,WDFFILEOBJECT__ *)
+0x14002b3e4 VspInitializeTelemetry(void)
+0x14002b4c0 VspParseAndRemoveGuidComponent(_UNICODE_STRING const *,_GUID *,_UNICODE_STRING *)
+0x14002b550 VspResetChannel(_VADAPTER_OBJECT *)
+0x14002b7cc TraceLoggingRegisterEx_EtwRegister_EtwSetInformation
+0x14002b878 WppCleanupKm
+0x14002b928 WppInitKm
+0x14002ba04 WppLoadTracingSupport
+0x14002bb50 WppTraceCallback
+0x14002bdd8 wil_UninitializeFeatureStaging
+0x14002be30 wil_details_BuildFeatureStateCacheFromQueryResults
+0x14002be98 wil_details_EvaluateFeatureDependencies
+0x14002bf50 wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState
+0x14002bf88 wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState
+0x14002c0a0 wil_details_OnFeatureUsageProviderFlushNotification
+0x14002c0f4 wil_details_RecordFeatureUsageCallback
+0x14002c110 wil_details_ReevaluateOnFeatureConfigurationChange
+0x14002c12c wil_details_RegisterFeatureUsageProvider
+0x14002c1e0 wil_details_UpdateFeatureConfiguredStates
+0x14002c2a0 StorVspPcGetDeviceName(_IO_PERF_ENTITY_DATA *,_UNICODE_STRING *,uchar *)
+0x14002c2d0 VspIoPerfWriteIoSummaryToEventLog(_VDEVICE_OBJECT *)
+0x14002c8d8 <lambda_c80036cad109b3b65aa306236f6808c8>::<lambda_c80036cad109b3b65aa306236f6808c8>
+0x14002c928 <lambda_c80036cad109b3b65aa306236f6808c8>::operator()
+0x14002cb70 VspVsmbCreateFileWorker(void *,void *,_IO_WORKITEM *)
+0x14002cbfc VspVsmbDelayCreate(WDFREQUEST__ *,_UNICODE_STRING const *,uchar,_FILE_OBJECT *)
+0x14002cd5c VspVsmbDispatchIoControl(_VVSMB_SHARE_ROOT_OBJECT *,_IRP *)
+0x14002cec8 VspVsmbFileQueryReparseData(void *,ulong *,_REPARSE_DATA_BUFFER * *)
+0x14002d1b8 VspVsmbHandleOplockBreakRequest(_VVSMB_SHARE_ROOT_OBJECT *,_VSTOR_VSMB_BREAK_OPLOCK_REQUEST *,ulong)
+0x14002d3ec VspVsmbHandleSetInfoRequest(_VVSMB_SHARE_ROOT_OBJECT *,char,_VSTOR_VSMB_SET_INFO_REQUEST const *,ulong,_EPROCESS *,_IO_STATUS_BLOCK *)
+0x14002d674 VspVsmbHandleSetInformationFileRequest(_VVSMB_SHARE_ROOT_OBJECT *,char,_VSTOR_VSMB_SET_INFORMATION_FILE_REQUEST const *,ulong,_EPROCESS *,_IO_STATUS_BLOCK *)
+0x14002dc50 VspVsmbIoControlWorker(void *,void *,_IO_WORKITEM *)
+0x14002dcc0 IoPerfAddEntityToEntityList(_IO_PERF_ENTITY_DATA *)
+0x14002dd48 IoPerfCleanupLatencyInfo(void)
+0x14002dd8c IoPerfCleanup
+0x14002de50 IoPerfFreeEntityData
+0x14002dfac IoPerfRegistryUpdateConfig
+0x14002e078 IoPerfPcwAddEntityToCache(_IO_PERF_ENTITY_DATA *)
+0x14002e154 IoPerfPcwBuildInstancesForEntity(_IO_PERF_ENTITY_DATA *)
+0x14002e4c4 IoPerfPcwCollectAllInstances(_PCW_MASK_INFORMATION *)
+0x14002e5c0 IoPerfPcwCollectData(_PCW_MASK_INFORMATION *)
+0x14002e618 IoPerfPcwCollectOneInstance(_PCW_MASK_INFORMATION *)
+0x14002e74c IoPerfPcwEnumerateInstances(_PCW_MASK_INFORMATION *)
+0x14002e86c IoPerfPcwFreeEntityInstances(_IO_PERF_ENTITY_DATA *)
+0x14002e908 IoPerfPcwGetIoTypeCounters(_IO_PERF_ENTITY_DATA *,ushort,_IO_PERF_PCW_BUCKETIZED_DATA *)
+0x14002eb38 IoPerfPcwRemoveCounter(void)
+0x14002ebd0 CancelTimerCallbacksAndDeleteTimer
+0x14002ec60 ComputeFlushPeriod
+0x14002ed04 CreateTlgAggregateSession
+0x14002ee5c DestroyAggregateSession
+0x14002eea8 FlushEventEntryList
+0x14002ef48 LookUpTableFlushPartial
+0x14002efc0 TlgAggregateInternalFlushWorkItemRoutineKernelMode(void *)
+0x14002f04c UpdateInternalStatsOnFlush
+0x14002f098 TlgRegisterAggregateProviderEx
+0x14002f1b4 TlgUnregisterAggregateProvider
+0x14002f2d4 IoPerfSummarizeEntityData
+0x14002f500 IoPerfSnapshotEntityCounters(_IO_PERF_ENTITY_DATA *)
+0x14002f830 IoPerfGetAndResetMaxLatency(_IO_PERF_COUNTERS_DATA *)
+0x14002f8c4 VspVsmbDispatchIoControlForProcess(_VVSMB_SHARE_ROOT_OBJECT *,ulong,char,void *,ulong,void *,ulong,_EPROCESS *,_IO_STATUS_BLOCK *)
+0x14002f9f0 VspVsmbHandleRelativeCreateFileRequest(_VVSMB_SHARE_ROOT_OBJECT *,_VSTOR_VSMB_OPEN_FILE_REQUEST const *,ulong,_VSTOR_VSMB_OPEN_FILE_RESPONSE *,ulong,_EPROCESS *,_IO_STATUS_BLOCK *)
+0x140030410 VspVsmbCommonRelativeCreate(_VVSMB_SHARE_ROOT_OBJECT *,ulong,_UNICODE_STRING *,ulong,_LARGE_INTEGER *,ulong,ulong,ulong,ulong,void *,ulong,ulong,wistd::function<long (_ECP_LIST *)>,void * *,_REPARSE_DATA_BUFFER * *,_FILE_STAT_INFORMATION *,_IO_STATUS_BLOCK *)
+0x140031224 VspVsmbHandleQuerySecurityInfoRequest(_VVSMB_SHARE_ROOT_OBJECT *,char,_VSTOR_VSMB_QUERY_SECURITY_INFO_REQUEST const *,ulong,_VSTOR_VSMB_QUERY_SECURITY_INFO_RESPONSE *,ulong,_EPROCESS *,_IO_STATUS_BLOCK *)
+0x1400314e0 IoPerfPrintLatencyLevels
+0x1400315c8 IoPerfSummarizeIoTypeData(_IO_PERF_IO_TYPE_SUMMARY *,void const *,void *,_IO_PERF_BUCKETS_INFO const *)
+0x140031858 IoPerfPrintTimeInterval
+0x1400319c0 IoPerfGetLatencyNsBucket(__int64)
+0x140031a00 VspIoPerfTimerWorkerRoutine(_DEVICE_OBJECT *,void *)
+0x140031b0c IoPerfPrepareToSendData
+0x140031d10 IoPerfCleanupPeriodicData
+0x140031d94 IoPerfCleanupSummaryData(_IO_PERF_SUMMARY_DATA *,ulong)
+0x140031e20 VspUpdateTelemetryDataWorker(WDFWORKITEM__ *)
+0x140031fd8 VspAdapterPauseChannelAndAcquireMountLock(_VADAPTER_OBJECT *,_GUID const *)
+0x140032014 VspDeviceMountAndAssociateAdapter(_VDEVICE_OBJECT *,_IRP *,ulong)
+0x14003243c VspDeviceParserMount(_VDEVICE_OBJECT *,_VADAPTER_OBJECT *,_DEVICE_MOUNT *)
+0x1400327f4 VspAdapterAssociateDevice(_VADAPTER_OBJECT *,_DEVICE_MOUNT * const,_VDEVICE_OBJECT *,_GUID const *)
+0x140032b7c VspAdapterReleaseMountLockAndResumeChannel(_VADAPTER_OBJECT *)
+0x140032bbc VspResumeChannelProcessing(_VADAPTER_OBJECT *)
+0x140032dc8 VspPauseChannelProcessing(_VADAPTER_OBJECT *,_GUID const *)
+0x140032fdc StorVspPcCreateDeviceCounterSet
+0x14003305c VspVsmbShouldDelayFileIoControl(_VVSMB_SHARE_ROOT_OBJECT *,ulong)
+0x14003308c VspDeviceIoControl(_VDEVICE_OBJECT *,_IRP *)
+0x140033540 VspDeviceSetQoSConfiguration(_VDEVICE_OBJECT *,_IRP *)
+0x140033ae0 _tlgEnableCallback
+0x140033b5c VspIoPerfTelemetrySendDevicePerfData(_VDEVICE_OBJECT *)
+0x140033cec VspDeviceSendPacket(_VDEVICE_OBJECT *,_IRP *)
+0x140033ea8 IoPerfInitializeCountersData(_IO_PERF_ENTITY_DATA *,ushort,_POOL_TYPE)
+0x140033fdc IoPerfFreeCountersData(_IO_PERF_COUNTERS_DATA *)
+0x140034074 VspAdapterCleanup(_VADAPTER_OBJECT *)
+0x140034270 VspReportTelemetryWorker(WDFWORKITEM__ *)
+0x14003447c IoPerfInitializeEntityData
+0x140034690 VspDeviceTeardownNotificationCsq(_VDEVICE_OBJECT *)
+0x140034714 ParserSystemRetrieveTable(_UNICODE_STRING const *,_STORAGE_TRACELOGGING_ACTIVITY *,_GUID *,_VSTOR_PARSER_REGISTRATION_TABLE * *)
+0x140034c04 ParserSystemLoadAndReferenceParserById(_GUID const *,_LOADED_PARSER_CONTEXT * *)
+0x140035004 ParserSystemAllocateParserContext(_GUID const *,_LOADED_PARSER_CONTEXT * *)
+0x140035160 ParserSystemGetRegistryPathByParserId(_GUID const *,_UNICODE_STRING *)
+0x1400353b0 VspFileClose(WDFFILEOBJECT__ *)
+0x140035430 TlgAggregateInternalRegisteredProviderEtwCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x1400354ac LookUpTableFlushComplete
+0x140035850 TlgAggregateInternalProviderCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x1400358c0 VspPvtKmclSubChannelClosed(VMBCHANNEL__ *)
+0x1400358e0 IoPerfPcwBucketizedPerfCounterSetCallback
+0x140035960 VspFileCleanup(WDFFILEOBJECT__ *)
+0x140035a44 IoPerfInitializeSummaryData(_IO_PERF_SUMMARY_DATA *,_POOL_TYPE)
+0x140035b68 VspVsmbDelayIoControl(_VVSMB_SHARE_ROOT_OBJECT *,_DEVICE_OBJECT *,ulong,char,void *,ulong,void *,ulong,_EPROCESS *,_IO_STATUS_BLOCK *)
+0x140035d30 VspFastIoDeviceControl(_FILE_OBJECT *,uchar,void *,ulong,void *,ulong,ulong,_IO_STATUS_BLOCK *,_DEVICE_OBJECT *)
+0x140036030 VspGetSettingsFromRegistry(_UNICODE_STRING *)
+0x140038008 __security_init_cookie
+0x14003803c DriverEntry
+0x140038424 wil_InitializeFeatureStaging
+0x1400384e8 wil_details_PopulateInitialConfiguredFeatureStates
+0x1400385d0 IoPerfInitializeBucketsInfo(int const *,ushort)
+0x1400386ec IoPerfInitializeLatencyInfo(__int64 const *,ushort)
+0x140038798 IoPerfInitializeSleepDetection(void)
+0x14003882c IoPerfValidateConfig(_IO_PERF_IO_TYPE_CONFIG const *,ushort,__int64 const *,ushort,int const *,ushort)
+0x1400388bc IoPerfInitialize

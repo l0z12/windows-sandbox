@@ -1,0 +1,11 @@
+// Binary: gpupvdev.dll
+// Group:  Concurrency/details/RefCounter.c
+// Functions: 1
+
+// ==================== 0x180028ad0: Concurrency::details::_RefCounter::_Destroy(void) ====================
+void __fastcall Concurrency::details::_RefCounter::_Destroy(Concurrency::details::_RefCounter *this)
+{
+  if ( this != nullptr )
+    (**(void (__fastcall ***)(Concurrency::details::_RefCounter *, __int64))this)(this, 1);
+}
+

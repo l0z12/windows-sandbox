@@ -1,0 +1,893 @@
+// Binary: WindowsSandboxClient.exe
+// Total functions: 890 | Decompiled (non-boilerplate): 422
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &)
+0x1400012c0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x1400015d4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001664 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &)
+0x140001908 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x140001c00 _tlgEnableCallback
+0x140001c7c _tlgWriteTransfer_EventWriteTransfer
+0x140001d20 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapperByRef<16>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<1> const &)
+0x140001dc0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapperByRef<16>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &)
+0x140001e4c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapperByRef<16>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<4> const &)
+0x140001eec _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapperByRef<16>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001f90 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x140001fd0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x140002010 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x140002090 wil::details::`dynamic initializer for 'g_processLocalData''
+0x1400020b0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x1400020d0 `dynamic initializer for 'ATL::IDispEventImpl<1001,Sandbox::Client::RemoteSession,&GUID_NULL,&GUID_NULL,0,0,ATL::CComTypeInfoHolder>::m_InnerIid''
+0x1400020f0 `dynamic initializer for 'ATL::IDispEventImpl<1001,Sandbox::Client::RemoteSession,&GUID_NULL,&GUID_NULL,0,0,ATL::CComTypeInfoHolder>::m_InnerLibid''
+0x140002110 `dynamic atexit destructor for 'g_orchestrator''
+0x140002130 ATL::`dynamic initializer for '_AtlComModule''
+0x140002170 ATL::`dynamic initializer for '_AtlBaseModule''
+0x1400021b0 ATL::`dynamic initializer for '_AtlWinModule''
+0x1400021f0 ATL::`dynamic initializer for 'g_strheap''
+0x140002240 ATL::`dynamic initializer for 'g_strmgr''
+0x140002260 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x140002300 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x140002340 CComStdCallThunkHelper
+0x140002360 initialize_legacy_wide_specifiers
+0x140002384 __local_stdio_printf_options
+0x140002394 __local_stdio_scanf_options
+0x1400023b0 initialize_msvcrt_compatibility
+0x1400023e0 pre_c_initialization
+0x140002490 post_pgo_initialization
+0x1400024b0 pre_cpp_initialization
+0x1400024d0 __scrt_common_main_seh
+0x140002650 wWinMainCRTStartup
+0x140002668 operator delete(void *)
+0x140002680 __security_check_cookie
+0x1400026a4 operator delete[](void *,unsigned __int64)
+0x1400026b0 `eh vector destructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x140002720 __ArrayUnwind(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x140002788 __scrt_acquire_startup_lock
+0x1400027c8 __scrt_initialize_crt
+0x140002808 __scrt_initialize_onexit_tables
+0x14000289c __scrt_is_nonwritable_in_current_image
+0x14000293c __scrt_release_startup_lock
+0x140002968 __scrt_uninitialize_crt
+0x140002998 _onexit
+0x1400029d8 atexit
+0x1400029f8 operator delete(void *,std::nothrow_t const &)
+0x140002a10 type_info::`scalar deleting destructor'(uint)
+0x140002a3c operator new(unsigned __int64)
+0x140002a80 __scrt_initialize_thread_safe_statics
+0x140002b60 __scrt_uninitialize_thread_safe_statics
+0x140002b90 _Init_thread_footer
+0x140002bf8 _Init_thread_header
+0x140002c60 _Init_thread_notify
+0x140002ca8 _Init_thread_wait_v2
+0x140002d0c `eh vector constructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *),void (*)(void *))
+0x140002d80 operator new[](unsigned __int64)
+0x140002d8c operator new(unsigned __int64,std::nothrow_t const &)
+0x140002db0 _guard_check_icall_nop
+0x140002dbc __security_init_cookie
+0x140002e74 _get_startup_argv_mode
+0x140002e80 __scrt_initialize_winrt
+0x140002e8c _get_startup_file_mode
+0x140002e98 __scrt_initialize_type_info(void)
+0x140002eac __scrt_stub_for_acrt_uninitialize
+0x140002eb8 __scrt_initialize_default_local_stdio_options
+0x140002edc __scrt_get_dyn_tls_init_callback
+0x140002eec __scrt_get_dyn_tls_dtor_callback
+0x140002efc __crt_debugger_hook
+0x140002f0c __scrt_fastfail
+0x140003074 __scrt_get_show_window_mode
+0x1400030b4 __scrt_initialize_mta
+0x1400030c0 __scrt_is_managed_app
+0x140003118 __scrt_set_unhandled_exception_filter
+0x140003130 __scrt_unhandled_exception_filter
+0x140003194 _RTC_Initialize
+0x1400031e0 _RTC_Terminate
+0x140003228 __raise_securityfailure
+0x140003270 __report_gsfailure
+0x140003348 capture_previous_context
+0x1400033d4 __isa_available_init
+0x140003588 __scrt_is_ucrt_dll_in_use
+0x14000359c std::bad_alloc::bad_alloc(void)
+0x1400035c0 __scrt_throw_std_bad_alloc(void)
+0x1400035e6 _initterm_0
+0x1400035f2 _initterm_e_0
+0x1400035fe _c_exit_0
+0x14000360a _register_thread_local_exe_atexit_callback_0
+0x140003616 __CxxFrameHandler4_0
+0x140003622 __std_terminate_0
+0x14000362e __C_specific_handler_0
+0x14000363a __p__commode
+0x140003646 _o___std_exception_copy_0
+0x140003652 _o___std_exception_destroy_0
+0x14000365e _o___stdio_common_vswprintf_0
+0x14000366a __stdio_common_vswprintf_s
+0x140003676 _o__callnewh_0
+0x140003682 _o__cexit_0
+0x14000368e _configthreadlocale
+0x14000369a _o__configure_wide_argv_0
+0x1400036a6 _crt_atexit
+0x1400036b2 _o__exit_0
+0x1400036be _o__get_wide_winmain_command_line_0
+0x1400036ca _initialize_onexit_table
+0x1400036d6 _o__initialize_wide_environment_0
+0x1400036e2 _invalid_parameter_noinfo
+0x1400036f0 _purecall
+0x1400036fc _o__register_onexit_function_0
+0x140003708 _seh_filter_exe
+0x140003714 _set_app_type
+0x140003720 _o__set_fmode_0
+0x14000372c _o__set_new_mode_0
+0x140003738 _o_exit_0
+0x140003744 free
+0x140003750 _o_malloc_0
+0x14000375c memcpy_s
+0x140003768 _o_terminate_0
+0x140003774 _o_wmemcpy_s_0
+0x140003780 __current_exception_0
+0x14000378c __current_exception_context_0
+0x140003798 __CxxFrameHandler3_0
+0x1400037a4 memset_0
+0x1400037b0 _CxxThrowException_0
+0x1400037bc _vsnwprintf
+0x140003824 swprintf_s
+0x140003876 __tailMerge_ext_ms_win_com_ole32_l1_1_0_dll
+0x1400038f5 __imp_load_OleLockRunning
+0x140003907 __imp_load_OleUninitialize
+0x140003919 __imp_load_OleInitialize
+0x140003925 __tailMerge_ext_ms_win_com_sta_l1_1_0_dll
+0x1400039a4 __imp_load_CoInitialize
+0x1400039b8 operator new[](unsigned __int64,std::nothrow_t const &)
+0x1400039bd __tailMerge_ext_ms_win_appmodel_shellexecute_l1_1_0_dll
+0x140003a3c __imp_load_ShellExecuteW
+0x140003a50 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140003a5c wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140003aa4 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140003adc wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x140003b60 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x140003c2c wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003c84 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003ce8 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003d4c wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140003fe0 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x1400042a0 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x1400043bc wil::details::WriteResultString<wchar_t const *>(uchar *,uchar *,wchar_t const *,wchar_t const * *)
+0x140004444 wil::ResultException::ResultException(wil::FailureInfo const &)
+0x140004498 wil::ResultException::ResultException(wil::ResultException const &)
+0x1400045ac std::exception::exception(std::exception const &)
+0x1400045e8 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x140004664 wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x1400046f0 ATL::CComBSTR::~CComBSTR(void)
+0x140004708 wil::ResultException::~ResultException(void)
+0x140004790 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x1400047f8 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x140004868 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x140004930 wil::ResultException::`scalar deleting destructor'(uint)
+0x140004970 std::bad_alloc::`vector deleting destructor'(uint)
+0x1400049bc wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x140004db0 wil::details_abi::SemaphoreValue::CreateFromPointer(wchar_t const *,void *)
+0x140004f80 wil::details::DebugBreak(void)
+0x140004f94 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x140004fd0 wil::details::FormatNtStatusMsg(long,wchar_t *,ulong)
+0x140005050 wil::details::ResultStatus::FromResult(long)
+0x140005080 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x140005200 wil::details::GetCurrentModuleName(void)
+0x140005244 wil::GetFailureLogString(wchar_t *,unsigned __int64,wil::FailureInfo const &)
+0x14000550c wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x140005578 wil::details::GetLastErrorFailHr(void)
+0x1400055d4 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::GetLocal(bool)
+0x140005690 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x1400057d4 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x1400058cc wil::details_abi::GetThreadLocalDataCache(bool)
+0x140005998 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x140005b20 wil::details::HrToNtStatus(long)
+0x140005cf0 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,wchar_t const *,bool,wchar_t *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x140006008 wil::details::LogStringPrintf(wchar_t *,wchar_t const *,wchar_t const *,...)
+0x140006090 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x1400061b0 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x140006270 wil::details::RecognizeCaughtExceptionFromCallback(wchar_t *,unsigned __int64)
+0x1400062bc wil::details::RecordException(long)
+0x1400062e0 wil::details::RecordFailFast(long)
+0x1400062f4 wil::details::RecordLog(long)
+0x140006314 wil::details::RecordReturn(long)
+0x140006334 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x1400064d0 wil::details::ResultFromCaughtExceptionInternal(wchar_t *,unsigned __int64,bool *)
+0x1400065d0 wil::details::Rethrow(void)
+0x1400065e4 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x140006604 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x140006630 wil::details::RtlDllShutdownInProgress(void)
+0x1400066b0 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x140006730 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x140006944 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x140006e74 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x140006f78 StringCchCatW(wchar_t *,unsigned __int64,wchar_t const *)
+0x140007020 StringCchPrintfW(wchar_t *,unsigned __int64,wchar_t const *,...)
+0x140007094 wil::ThrowResultException(wil::FailureInfo const &)
+0x1400070c0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x1400070ec wil::details_abi::SemaphoreValue::TryGetValueInternal(wchar_t const *,bool,unsigned __int64 *,bool *)
+0x1400073e0 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x14000744c wil::details::WilFailFast(wil::FailureInfo const &)
+0x140007500 wil::details::WilInternalTelAssertUM(char const *,void const *)
+0x1400075b8 wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x1400075e4 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x1400075eb nullsub_1
+0x1400075f4 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x140007610 wil::details::shared_buffer::create(unsigned __int64)
+0x14000770c ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x140007790 wil::ResultException::what(void)
+0x1400078a0 std::exception::what(void)
+0x1400078bc memcpy_s_0
+0x140007960 `DisposableVmProvider::Instance(void)'::`2'::<lambda_1>::<lambda_invoker_cdecl>(void)
+0x1400079bc ATL::CComPtr<ITypeInfo>::operator=<ITypeInfo2>(ATL::CComPtr<ITypeInfo2> const &)
+0x140007ac8 ATL::AtlAdviseSinkMap<Sandbox::Client::RemoteSession>(Sandbox::Client::RemoteSession *,bool)
+0x140007ca8 ATL::AtlConvAllocMemory<wchar_t>(wchar_t * *,int,wchar_t *,int)
+0x140007d6c ATL::AtlModuleRegisterWndClassInfoT<ATL::AtlModuleRegisterWndClassInfoParamW>(ATL::_ATL_BASE_MODULE70 *,ATL::_ATL_WIN_MODULE70 *,ATL::_ATL_WNDCLASSINFOW *,__int64 (**)(HWND__ *,uint,unsigned __int64,__int64),ATL::AtlModuleRegisterWndClassInfoParamW)
+0x140007f9c Marshal::Details::FormatString<39>(wchar_t (&)[39],wchar_t const *,...)
+0x140007fe4 Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration,>(std::basic_string_view<wchar_t,std::char_traits<wchar_t>>,wchar_t const *,bool,WindowsSandbox::RdpConfig::Configuration *,Marshal::UnmarshalFlags)
+0x140008338 Marshal::Details::HexToUInt<ushort>(wchar_t const *,ushort *)
+0x140008400 Marshal::Details::IsDefaultVoid<uint>(void const *,unsigned __int64)
+0x140008410 Marshal::Details::IsDefaultVoid<_GUID>(void const *,unsigned __int64)
+0x140008480 Marshal::Details::IsDefaultVoid<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>>(void const *,unsigned __int64)
+0x1400084f0 Marshal::Details::IsDefaultVoid<bool>(void const *,unsigned __int64)
+0x140008504 wil::MakeOrThrow<Marshal::Details::ByteArrayReader,gsl::span<gsl::byte const,-1>>(gsl::span<gsl::byte const,-1> &&)
+0x1400085d0 Marshal::Details::ReadXmlGeneric<uint,>(Marshal::XmlReader &,uint *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140008698 Marshal::Details::ReadXmlGeneric<_GUID,>(Marshal::XmlReader &,_GUID *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140008770 Marshal::Details::ReadXmlGeneric<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,>(Marshal::XmlReader &,std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140008804 Marshal::Details::ReadXmlGeneric<bool,>(Marshal::XmlReader &,bool *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140008950 Marshal::Details::ReadXmlVoid<uint,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x140008960 Marshal::Details::ReadXmlVoid<_GUID,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x140008970 Marshal::Details::ReadXmlVoid<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x140008980 Marshal::Details::ReadXmlVoid<bool,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x14000898c wil::details::ReportFailure_Base<0,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x1400089b8 wil::details::ReportFailure_CaughtException<1>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x140008b10 wil::details::ReportFailure_GetLastErrorMsg<2>(void *,uint,char const *,char const *,char const *,void *,char const *,char *)
+0x140008c30 wil::details::ReportFailure_Hr<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140008c8c wil::details::ReportFailure_NoReturn<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140008f50 Marshal::Details::SetDefaultVoid<uint>(void *,unsigned __int64)
+0x140008f60 Marshal::Details::SetDefaultVoid<_GUID>(void *,unsigned __int64)
+0x140008f90 Marshal::Details::SetDefaultVoid<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>>(void *,unsigned __int64)
+0x140009020 Marshal::Details::SetDefaultVoid<bool>(void *,unsigned __int64)
+0x140009030 TraceFailureFromProvider<DisposableVmProvider>(wil::FailureInfo const &)
+0x140009230 Marshal::Details::WriteXmlVoid<uint,>(Marshal::XmlWriter &,wchar_t const *,bool,void const *,Marshal::MarshalContext const &)
+0x1400093e0 Marshal::Details::WriteXmlVoid<_GUID,>(Marshal::XmlWriter &,wchar_t const *,bool,void const *,Marshal::MarshalContext const &)
+0x140009550 Marshal::Details::WriteXmlVoid<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,>(Marshal::XmlWriter &,wchar_t const *,bool,void const *,Marshal::MarshalContext const &)
+0x140009590 Marshal::Details::WriteXmlVoid<bool,>(Marshal::XmlWriter &,wchar_t const *,bool,void const *,Marshal::MarshalContext const &)
+0x14000965c std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Allocate_for_capacity<0>(std::allocator<wchar_t> &,unsigned __int64 &)
+0x1400096dc std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Construct<1,wchar_t const *>(wchar_t const * const,unsigned __int64)
+0x1400097a8 std::_Destroy_range<std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>>>(std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError> *,std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError> * const,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>> &)
+0x1400097e0 std::vector<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>>>::_Emplace_reallocate<std::basic_string_view<wchar_t,std::char_traits<wchar_t>> &,Marshal::UnmarshalError &>(std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError> * const,std::basic_string_view<wchar_t,std::char_traits<wchar_t>> &,Marshal::UnmarshalError &)
+0x140009b38 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Reallocate_for<`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::assign(wchar_t const * const,unsigned __int64)'::`2'::<lambda_1>,wchar_t const *>(unsigned __int64,`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::assign(wchar_t const * const,unsigned __int64)'::`2'::<lambda_1>,wchar_t const *)
+0x140009c34 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Reallocate_grow_by<`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::append(wchar_t const * const,unsigned __int64)'::`2'::<lambda_1>,wchar_t const *,unsigned __int64>(unsigned __int64,`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::append(wchar_t const * const,unsigned __int64)'::`2'::<lambda_1>,wchar_t const *,unsigned __int64)
+0x140009d8c std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Reallocate_grow_by<`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::push_back(wchar_t)'::`2'::<lambda_1>,wchar_t>(unsigned __int64,`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::push_back(wchar_t)'::`2'::<lambda_1>,wchar_t)
+0x140009ec4 _tlgWriteActivityAutoStop<70368744177664,5>(_tlgProvider_t const *,_GUID const *)
+0x140009f38 wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>(char const *,bool)
+0x140009ffc ATL::CA2WEX<128>::CA2WEX<128>(char const *)
+0x14000a10c ATL::CComPolyObject<ATL::CAxHostWindow>::CComPolyObject<ATL::CAxHostWindow>(void *)
+0x14000a2dc ATL::CAtlException::CAtlException(long)
+0x14000a2ec ATL::CComBSTR::CComBSTR(wchar_t const *)
+0x14000a330 Sandbox::Client::Orchestrator::Orchestrator(void)
+0x14000a66c std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x14000a6b0 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x14000a6f4 std::bad_array_new_length::bad_array_new_length(void)
+0x14000a720 ATL::CComTypeInfoHolder::stringdispid::stringdispid(void)
+0x14000a738 wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>(void)
+0x14000a7b4 wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityData<DisposableVmProvider,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<DisposableVmProvider,_TlgReflectorTag_Param0IsProviderType>(void)
+0x14000a83c ATL::CAtlExeModuleT<Sandbox::Client::Orchestrator>::~CAtlExeModuleT<Sandbox::Client::Orchestrator>(void)
+0x14000a920 ATL::_ATL_SAFE_ALLOCA_IMPL::CAtlSafeAllocBufferManager<ATL::CCRTAllocator>::~CAtlSafeAllocBufferManager<ATL::CCRTAllocator>(void)
+0x14000a958 ATL::CAutoStackPtr<wchar_t>::~CAutoStackPtr<wchar_t>(void)
+0x14000a994 ATL::CComCritSecLock<ATL::CComCriticalSection>::~CComCritSecLock<ATL::CComCriticalSection>(void)
+0x14000a9c4 ATL::CComEnumImpl<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>>::~CComEnumImpl<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>>(void)
+0x14000aa34 ATL::CComObject<ATL::CAxFrameWindow>::~CComObject<ATL::CAxFrameWindow>(void)
+0x14000aad0 ATL::CComObject<ATL::CAxUIWindow>::~CComObject<ATL::CAxUIWindow>(void)
+0x14000ab6c ATL::CComPtr<IOleClientSite>::~CComPtr<IOleClientSite>(void)
+0x14000ab94 ATL::CSimpleStringT<wchar_t,0>::~CSimpleStringT<wchar_t,0>(void)
+0x14000abc8 Microsoft::WRL::ComPtr<Marshal::Details::ByteArrayReader>::~ComPtr<Marshal::Details::ByteArrayReader>(void)
+0x14000abf4 wil::details::ScopeExitFn<`Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration,>(std::basic_string_view<wchar_t,std::char_traits<wchar_t>>,wchar_t const *,bool,WindowsSandbox::RdpConfig::Configuration *,Marshal::UnmarshalFlags)'::`2'::<lambda_1>>::~ScopeExitFn<`Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration,>(std::basic_string_view<wchar_t,std::char_traits<wchar_t>>,wchar_t const *,bool,WindowsSandbox::RdpConfig::Configuration *,Marshal::UnmarshalFlags)'::`2'::<lambda_1>>(void)
+0x14000ac14 std::_Tidy_guard<std::vector<uint,std::allocator<uint>>>::~_Tidy_guard<std::vector<uint,std::allocator<uint>>>(void)
+0x14000ac84 std::vector<bool,std::allocator<bool>>::~vector<bool,std::allocator<bool>>(void)
+0x14000ac90 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::~basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>(void)
+0x14000ad00 wil::com_ptr_t<IUnknown,wil::err_exception_policy>::~com_ptr_t<IUnknown,wil::err_exception_policy>(void)
+0x14000ad28 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>(void)
+0x14000ad4c std::vector<uint,std::allocator<uint>>::~vector<uint,std::allocator<uint>>(void)
+0x14000adb8 std::vector<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>>>::~vector<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>>>(void)
+0x14000ae68 ATL::CAxHostWindow::~CAxHostWindow(void)
+0x14000afcc wil::details::static_lazy<DisposableVmProvider>::Completer::~Completer(void)
+0x14000b0cc Sandbox::Client::Orchestrator::~Orchestrator(void)
+0x14000b184 Sandbox::Client::RemoteSession::~RemoteSession(void)
+0x14000b220 Marshal::Details::UnmarshalRootContext::~UnmarshalRootContext(void)
+0x14000b22c Marshal::XmlReader::~XmlReader(void)
+0x14000b23c std::bad_array_new_length::~bad_array_new_length(void)
+0x14000b258 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::operator=(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> &&)
+0x14000b300 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::`vector deleting destructor'`adjustor{112}' (uint)
+0x14000b310 ATL::CComContainedObject<ATL::CAxHostWindow>::`vector deleting destructor'(uint)
+0x14000b350 ATL::CComObject<ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>>::`vector deleting destructor'(uint)
+0x14000b3c0 ATL::CComObject<ATL::CAxFrameWindow>::`scalar deleting destructor'(uint)
+0x14000b400 ATL::CComObject<ATL::CAxUIWindow>::`vector deleting destructor'(uint)
+0x14000b440 ATL::CComObjectStack<Sandbox::Client::RemoteSession>::`vector deleting destructor'(uint)
+0x14000b4a0 ATL::CComPolyObject<ATL::CAxHostWindow>::`scalar deleting destructor'(uint)
+0x14000b520 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<6>,ISequentialStream>::`scalar deleting destructor'(uint)
+0x14000b550 Marshal::Details::ByteArrayReader::`scalar deleting destructor'(uint)
+0x14000b580 DisposableVmProvider::`vector deleting destructor'(uint)
+0x14000b5f0 Sandbox::Client::Orchestrator::`vector deleting destructor'(uint)
+0x14000b630 Sandbox::Client::RemoteSession::`vector deleting destructor'(uint)
+0x14000b670 wil::TraceLoggingProvider::`vector deleting destructor'(uint)
+0x14000b6d4 ATL::CAxHostWindow::ActivateAx(IUnknown *,bool,IStream *)
+0x14000bd7c ATL::CSimpleArray<ushort,ATL::CSimpleArrayEqualHelper<ushort>>::Add(ushort const &)
+0x14000be30 ATL::CAtlModuleT<Sandbox::Client::Orchestrator>::AddCommonRGSReplacements(IRegistrarBase *)
+0x14000be60 ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef(void)
+0x14000be90 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{8}' (void)
+0x14000bea0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{16}' (void)
+0x14000beb0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{24}' (void)
+0x14000bec0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{32}' (void)
+0x14000bed0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{40}' (void)
+0x14000bee0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{56}' (void)
+0x14000bef0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{64}' (void)
+0x14000bf00 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{72}' (void)
+0x14000bf10 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::AddRef`adjustor{80}' (void)
+0x14000bf20 ATL::CComObject<ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>>::AddRef(void)
+0x14000bf40 ATL::CComObject<ATL::CAxUIWindow>::AddRef(void)
+0x14000bf60 ATL::CAxFrameWindow::SetMenu(HMENU__ *,void *,HWND__ *)
+0x14000bf70 [thunk]:ATL::CComObjectStack<Sandbox::Client::RemoteSession>::Release`adjustor{48}' (void)
+0x14000bf80 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::AddRef(void)
+0x14000bfb0 wil_StagingConfig_LogFeatureProcessUsage
+0x14000bfc0 Marshal::Details::UnmarshalFieldContext::AppendKeySuffix(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> &)
+0x14000c078 ATL::AtlAdvise(IUnknown *,IUnknown *,_GUID const &,ulong *)
+0x14000c160 ATL::AtlAxWindowProc2
+0x14000c620 ATL::AtlAxWindowProc
+0x14000ca58 ATL::AtlGetFuncInfoFromId(ITypeInfo *,_GUID const &,long,ulong,ATL::_ATL_FUNC_INFO &)
+0x14000cc24 ATL::AtlGetObjectSourceInterface(IUnknown *,_GUID *,_GUID *,ushort *,ushort *)
+0x14000d028 ATL::AtlGetUserDefinedType(ITypeInfo *,ulong)
+0x14000d13c ATL::AtlHresultFromLastError(void)
+0x14000d164 ATL::AtlModuleAddTermFunc(ATL::_ATL_MODULE70 *,void (*)(unsigned __int64),unsigned __int64)
+0x14000d21c ATL::AtlPixelToHiMetric(tagSIZE const *,tagSIZE *)
+0x14000d300 ATL::AtlThrowImpl(long)
+0x14000d328 ATL::AtlThrowLastWin32(void)
+0x14000d354 ATL::AtlUnadvise(IUnknown *,_GUID const &,ulong)
+0x14000d420 ATL::CAxHostWindow::AttachControl(IUnknown *,HWND__ *)
+0x14000d520 ATL::CAxHostWindow::CanWindowlessActivate(void)
+0x14000d534 Marshal::XmlReader::CaptureNodeName(bool)
+0x14000d600 ATL::CComTypeInfoHolder::Cleanup(unsigned __int64)
+0x14000d680 ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>::Clone(IEnumUnknown * *)
+0x14000d68c ATL::CComEnumImpl<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>>::Clone(IEnumUnknown * *)
+0x14000d7f0 ATL::CAxHostWindow::ContextSensitiveHelp(int)
+0x14000d800 ATL::CWindowImplBaseT<ATL::CWindow,ATL::CWinTraits<1442840576,0>>::Create(HWND__ *,ATL::_U_RECT,wchar_t const *,ulong,ulong,ATL::_U_MENUorID,ushort,void *)
+0x14000d990 ATL::CAxDialogImpl<Sandbox::Client::RemoteSession,ATL::CWindow>::CreateActiveXControls(uint)
+0x14000df50 ATL::CAxHostWindow::CreateControl(wchar_t const *,HWND__ *,IStream *)
+0x14000dfb0 ATL::CAxHostWindow::CreateControlEx(wchar_t const *,HWND__ *,IStream *,IUnknown * *,_GUID const &,IUnknown *)
+0x14000dff8 ATL::CAxWindow2T<ATL::CWindow>::CreateControlLic(wchar_t const *,IStream *,IUnknown * *,wchar_t *)
+0x14000e170 ATL::CAxHostWindow::CreateControlLic(wchar_t const *,HWND__ *,IStream *,wchar_t *)
+0x14000e1e0 ATL::CAxHostWindow::CreateControlLicEx(wchar_t const *,HWND__ *,IStream *,IUnknown * *,_GUID const &,IUnknown *,wchar_t *)
+0x14000e788 ATL::CComCreator<ATL::CComPolyObject<ATL::CAxHostWindow>>::CreateInstance(void *,_GUID const &,void * *)
+0x14000e850 ATL::CComObject<ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>>::CreateInstance(ATL::CComObject<ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>> * *)
+0x14000e900 ATL::CComObject<ATL::CAxFrameWindow>::CreateInstance(ATL::CComObject<ATL::CAxFrameWindow> * *)
+0x14000e9cc ATL::CComObject<ATL::CAxUIWindow>::CreateInstance(ATL::CComObject<ATL::CAxUIWindow> * *)
+0x14000ea98 ATL::CreateNormalizedObject
+0x14000ed14 wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x14000ee2c ATL::CComBSTR::Detach(void)
+0x14000ee40 ATL::CAxDialogImpl<Sandbox::Client::RemoteSession,ATL::CWindow>::DialogProc(HWND__ *,uint,unsigned __int64,__int64)
+0x14000eed8 ATL::CDialogImplBaseT<ATL::CWindow>::DialogProc(HWND__ *,uint,unsigned __int64,__int64)
+0x14000f030 ATL::CAxHostWindow::EnableModeless(int)
+0x14000f060 ATL::CAxHostWindow::EnumObjects(ulong,IEnumUnknown * *)
+0x14000f17c ATL::CDialogImplBaseT<ATL::CWindow>::ExecuteDlgInit(int)
+0x14000f374 ATL::CAtlWinModule::ExtractCreateWndData(void)
+0x14000f404 Marshal::Details::FailFast(void)
+0x14000f40b nullsub_2
+0x14000f420 ATL::CAxHostWindow::FilterDataObject(IDataObject *,IDataObject * *)
+0x14000f4d4 Marshal::Details::FindField(Marshal::ClassData const &,std::basic_string_view<wchar_t,std::char_traits<wchar_t>>,Marshal::UnmarshalContext const &)
+0x14000f6f4 ATL::_DialogSplitHelper::FindFirstDlgItem(DLGTEMPLATE const *)
+0x14000f780 ATL::CAxHostWindow::FireAmbientPropertyChange(long)
+0x14000f800 ATL::CAxHostWindow::GetCapture(void)
+0x14000f820 ATL::CAxHostWindow::GetContainer(IOleContainer * *)
+0x14000f890 ATL::CComContainedObject<ATL::CAxHostWindow>::GetControllingUnknown(void)
+0x14000f8a0 ATL::CAxHostWindow::GetDC(tagRECT const *,ulong,HDC__ * *)
+0x14000fa20 ATL::CAxDialogImpl<Sandbox::Client::RemoteSession,ATL::CWindow>::GetDialogProc(void)
+0x14000fa30 ATL::CAxHostWindow::GetDropTarget(IDropTarget *,IDropTarget * *)
+0x14000fae0 ATL::CAxHostWindow::GetExtendedControl(IDispatch * *)
+0x14000fb20 ATL::CAxHostWindow::GetExternal(IDispatch * *)
+0x14000fb90 ATL::CAxHostWindow::GetFocus(void)
+0x14000fbb0 ATL::IDispEventImpl<1001,Sandbox::Client::RemoteSession,&_GUID const GUID_NULL,&_GUID const GUID_NULL,0,0,ATL::CComTypeInfoHolder>::GetFuncInfoFromId(_GUID const &,long,ulong,ATL::_ATL_FUNC_INFO &)
+0x14000fcf0 ATL::CAtlModule::GetGITPtr(IGlobalInterfaceTable * *)
+0x14000fd80 ATL::CAxHostWindow::GetHostInfo(_DOCHOSTUIINFO *)
+0x14000fdd0 ATL::IDispEventImpl<1001,Sandbox::Client::RemoteSession,&_GUID const GUID_NULL,&_GUID const GUID_NULL,0,0,ATL::CComTypeInfoHolder>::GetIDsOfNames(_GUID const &,wchar_t * *,uint,ulong,long *)
+0x14000fdf0 ATL::IDispatchImpl<IAxWinAmbientDispatchEx,&__s_GUID const _GUID_b2d0778b_ac99_4c58_a5c8_e7724e5316b5,&_GUID ATL::CAtlModule::m_libid,65535,65535,ATL::CComTypeInfoHolder>::GetIDsOfNames(_GUID const &,wchar_t * *,uint,ulong,long *)
+0x14000fe04 ATL::CComTypeInfoHolder::GetIDsOfNames(_GUID const &,wchar_t * *,uint,ulong,long *)
+0x14000ff18 Marshal::UnmarshalContext::GetKey(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> &)
+0x14000ff90 ATL::CAtlModule::GetLockCount(void)
+0x14000ffa0 ATL::CAxHostWindow::GetOptionKeyPath(wchar_t * *,ulong)
+0x1400100c0 ATL::IObjectWithSiteImpl<ATL::CAxHostWindow>::GetSite(_GUID const &,void * *)
+0x140010100 ATL::CComTypeInfoHolder::GetTI(ulong)
+0x1400103a0 ATL::IDispEventImpl<1001,Sandbox::Client::RemoteSession,&_GUID const GUID_NULL,&_GUID const GUID_NULL,0,0,ATL::CComTypeInfoHolder>::GetTypeInfo(uint,ulong,ITypeInfo * *)
+0x140010410 ATL::IDispatchImpl<IAxWinAmbientDispatchEx,&__s_GUID const _GUID_b2d0778b_ac99_4c58_a5c8_e7724e5316b5,&_GUID ATL::CAtlModule::m_libid,65535,65535,ATL::CComTypeInfoHolder>::GetTypeInfo(uint,ulong,ITypeInfo * *)
+0x140010480 ATL::IDispEventImpl<1001,Sandbox::Client::RemoteSession,&_GUID const GUID_NULL,&_GUID const GUID_NULL,0,0,ATL::CComTypeInfoHolder>::GetTypeInfoCount(uint *)
+0x1400104a0 ATL::CAxFrameWindow::GetWindow(HWND__ * *)
+0x140010540 ATL::CAxHostWindow::GetWindow(HWND__ * *)
+0x140010560 ATL::CAxUIWindow::GetWindow(HWND__ * *)
+0x1400105f0 ATL::CAxHostWindow::GetWindowContext(IOleInPlaceFrame * *,IOleInPlaceUIWindow * *,tagRECT *,tagRECT *,tagOIFI *)
+0x1400107c0 ATL::CWindowImplBaseT<ATL::CWindow,ATL::CWinTraits<1442840576,0>>::GetWindowProc(void)
+0x1400107d0 Marshal::Details::GetXmlString(Marshal::XmlReader &)
+0x1400109b8 Marshal::Details::HexToArray(wchar_t const *,uchar *,unsigned __int64)
+0x140010a70 ATL::CAxHostWindow::HideUI(void)
+0x140010a98 ATL::CComEnumImpl<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>>::Init(IUnknown * *,IUnknown * *,IUnknown *,ATL::CComEnumFlags)
+0x140010c2c ATL::CComCriticalSection::Init(void)
+0x140010c5c InitializeExecutable(WindowsSandbox::RdpConfig::Configuration &,Sandbox::Common::InteractiveDialog &,DisposableVmProvider::WindowsSandboxClientExe const &)
+0x140010e68 ATL::CComObjectRootBase::InternalQueryInterface(void *,ATL::_ATL_INTMAP_ENTRY const *,_GUID const &,void * *)
+0x140010f90 ATL::CAxHostWindow::InvalidateRect(tagRECT const *,int)
+0x140010fc0 ATL::CAxHostWindow::InvalidateRgn(HRGN__ *,int)
+0x140010ff0 ATL::IDispEventSimpleImpl<1001,Sandbox::Client::RemoteSession,&_GUID const GUID_NULL>::Invoke(long,_GUID const &,ulong,ushort,tagDISPPARAMS *,tagVARIANT *,tagEXCEPINFO *,uint *)
+0x140011100 ATL::IDispatchImpl<IAxWinAmbientDispatchEx,&__s_GUID const _GUID_b2d0778b_ac99_4c58_a5c8_e7724e5316b5,&_GUID ATL::CAtlModule::m_libid,65535,65535,ATL::CComTypeInfoHolder>::Invoke(long,_GUID const &,ulong,ushort,tagDISPPARAMS *,tagVARIANT *,tagEXCEPINFO *,uint *)
+0x1400111b0 ATL::CAxHostWindow::Invoke(long,_GUID const &,ulong,ushort,tagDISPPARAMS *,tagVARIANT *,tagEXCEPINFO *,uint *)
+0x1400112a4 ATL::IDispEventSimpleImpl<1001,Sandbox::Client::RemoteSession,&_GUID const GUID_NULL>::InvokeFromFuncInfo(void (Sandbox::Client::RemoteSession::*)(void),ATL::_ATL_FUNC_INFO &,tagDISPPARAMS *,tagVARIANT *)
+0x140011478 ATL::CComTypeInfoHolder::LoadNameCache(ITypeInfo *)
+0x1400116e0 ATL::CAtlModule::Lock(void)
+0x140011700 ATL::CAxHostWindow::LockContainer(int)
+0x140011724 wil::ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(void)
+0x1400117d0 wil::details::in1diag3::Log_IfWin32BoolFalseMsg(void *,uint,char const *,int,char const *,...)
+0x140011810 ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>::Next(ulong,IUnknown * *,ulong *)
+0x14001181c ATL::CComEnumImpl<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>>::Next(ulong,IUnknown * *,ulong *)
+0x140011900 wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x140011c70 wil::TraceLoggingProvider::NotifyFailure(wil::FailureInfo const &)
+0x140011cb0 ATL::CAxHostWindow::OnDefWindowMessage(uint,unsigned __int64,__int64,__int64 *)
+0x140011cf0 ATL::CAxHostWindow::OnDocWindowActivate(int)
+0x140011d20 wil::TraceLoggingProvider::OnErrorReported(bool,wil::FailureInfo const &)
+0x140011d60 ATL::CAxHostWindow::OnFinalMessage(HWND__ *)
+0x140011d90 ATL::CAxHostWindow::OnFocus(int)
+0x140011db0 ATL::CAxHostWindow::OnFrameWindowActivate(int)
+0x140011de0 ATL::CAxHostWindow::OnInPlaceActivate(void)
+0x140011e40 ATL::CAxHostWindow::OnInPlaceActivateEx(int *,ulong)
+0x140011f00 ATL::CAxHostWindow::OnInPlaceDeactivate(void)
+0x140011f40 ATL::CAxHostWindow::OnPaint(uint,unsigned __int64,__int64,int &)
+0x140012200 ATL::CAxHostWindow::OnPosRectChange(tagRECT const *)
+0x1400122fc ATL::CAxHostWindow::OnSetFocus(uint,unsigned __int64,__int64,int &)
+0x140012440 ATL::CAxHostWindow::OnUIActivate(void)
+0x140012460 ATL::CAxHostWindow::OnUIDeactivate(int)
+0x140012474 ATL::_DialogSplitHelper::ParseInitData(IStream *,wchar_t * *)
+0x1400126a8 Marshal::Details::ParseSizeCheckedGuid(wchar_t const *,_GUID *)
+0x1400127e0 wil::details::PrintLoggingMessage(wchar_t *,unsigned __int64,char const *,char *)
+0x140012890 ATL::CAxHostWindow::ProcessWindowMessage(HWND__ *,uint,unsigned __int64,__int64,__int64 &,ulong)
+0x140013030 Sandbox::Client::RemoteSession::ProcessWindowMessage(HWND__ *,uint,unsigned __int64,__int64,__int64 &,ulong)
+0x140013284 DisposableVmProvider::Provider(void)
+0x140013340 ATL::CAxHostWindow::QueryControl(_GUID const &,void * *)
+0x140013370 ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface(_GUID const &,void * *)
+0x140013390 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400133a0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x1400133b0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{24}' (_GUID const &,void * *)
+0x1400133c0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{32}' (_GUID const &,void * *)
+0x1400133d0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{40}' (_GUID const &,void * *)
+0x1400133e0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{56}' (_GUID const &,void * *)
+0x1400133f0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{64}' (_GUID const &,void * *)
+0x140013400 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{72}' (_GUID const &,void * *)
+0x140013410 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::QueryInterface`adjustor{80}' (_GUID const &,void * *)
+0x140013420 ATL::CComObject<ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>>::QueryInterface(_GUID const &,void * *)
+0x140013440 ATL::CComObject<ATL::CAxFrameWindow>::QueryInterface(_GUID const &,void * *)
+0x140013460 ATL::CComObject<ATL::CAxUIWindow>::QueryInterface(_GUID const &,void * *)
+0x140013480 ATL::CComObjectStack<Sandbox::Client::RemoteSession>::QueryInterface(_GUID const &,void * *)
+0x140013490 ATL::CComPolyObject<ATL::CAxHostWindow>::QueryInterface(_GUID const &,void * *)
+0x140013500 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::QueryInterface(_GUID const &,void * *)
+0x140013580 ATL::CAxHostWindow::QueryService(_GUID const &,_GUID const &,void * *)
+0x1400135c0 Marshal::Details::ByteArrayReader::Read(void *,ulong,ulong *)
+0x1400136d0 Marshal::Details::ReadObjectXml(Marshal::XmlReader &,int,void *,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::XmlTypeData const *>)
+0x140013ba4 Marshal::Details::ReadXmlElement(Marshal::XmlReader &,void *,std::vector<bool,std::allocator<bool>> &,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::XmlTypeData const *>)
+0x140013e14 ATL::CAxHostWindow::ReflectNotifications(uint,unsigned __int64,__int64,int &)
+0x140014030 ATL::CComContainedObject<ATL::CAxHostWindow>::Release(void)
+0x140014060 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{8}' (void)
+0x140014070 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{16}' (void)
+0x140014080 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{24}' (void)
+0x140014090 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{32}' (void)
+0x1400140a0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{40}' (void)
+0x1400140b0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{56}' (void)
+0x1400140c0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{64}' (void)
+0x1400140d0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{72}' (void)
+0x1400140e0 [thunk]:ATL::CComContainedObject<ATL::CAxHostWindow>::Release`adjustor{80}' (void)
+0x1400140f0 ATL::CComObject<ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>>::Release(void)
+0x140014170 ATL::CComObject<ATL::CAxUIWindow>::Release(void)
+0x1400141f0 ATL::CComPolyObject<ATL::CAxHostWindow>::Release(void)
+0x140014270 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::Release(void)
+0x1400142d8 ATL::CAxHostWindow::ReleaseAll(void)
+0x1400144f0 ATL::CAxHostWindow::ReleaseDC(HDC__ *)
+0x1400145d0 ATL::CAxHostWindow::ReleaseWindow(void)
+0x140014664 Marshal::UnmarshalContext::ReportError(Marshal::UnmarshalError)
+0x14001477c wil::TraceLoggingProvider::ReportTelemetryFailure(wil::FailureInfo const &)
+0x1400148e0 wil::TraceLoggingProvider::ReportTraceLoggingFailure(wil::FailureInfo const &)
+0x140014a50 ATL::CAxFrameWindow::RequestBorderSpace(tagRECT const *)
+0x140014a60 ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>::Reset(void)
+0x140014a80 ATL::CAxHostWindow::ResizeBorder(tagRECT const *,IOleInPlaceUIWindow *,int)
+0x140014ad0 wil::details::in1diag3::Return_CaughtException(void *,uint,char const *)
+0x140014af0 ATL::CAxFrameWindow::SetActiveObject(IOleInPlaceActiveObject *,wchar_t const *)
+0x140014b50 ATL::CAxHostWindow::SetCapture(int)
+0x140014ba0 ATL::CAxHostWindow::SetExternalDispatch(IDispatch *)
+0x140014c00 ATL::CAxHostWindow::SetExternalUIHandler(IDocHostUIHandlerDispatch *)
+0x140014c60 ATL::CAxHostWindow::SetFocus(int)
+0x140014c80 ATL::CAxHostWindow::SetSite(IUnknown *)
+0x140014d50 ATL::CAxHostWindow::ShowContextMenu(ulong,tagPOINT *,IUnknown *,IDispatch *)
+0x140014db0 ATL::CAxHostWindow::ShowObject(void)
+0x140014e60 ATL::CAxHostWindow::ShowUI(ulong,IOleInPlaceActiveObject *,IOleCommandTarget *,IOleInPlaceFrame *,IOleInPlaceUIWindow *)
+0x140014ec0 ATL::CComEnum<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>,ATL::CComSingleThreadModel>::Skip(ulong)
+0x140014ecc ATL::CComEnumImpl<IEnumUnknown,&__s_GUID const _GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown>>::Skip(ulong)
+0x140014f14 Marshal::Details::SkipElement(Marshal::XmlReader &)
+0x140014fb4 DisposableVmProvider::WindowsSandboxClientExe::StartActivity(wchar_t const *)
+0x14001511c wil::details::ThreadFailureCallbackHolder::StartWatching(void)
+0x1400151a0 ATL::CWindowImplBaseT<ATL::CWindow,ATL::CWinTraits<1442840576,0>>::StartWindowProc(HWND__ *,uint,unsigned __int64,__int64)
+0x140015264 wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x1400153c0 DisposableVmProvider::RdpOrchestrator::StopActivity(void)
+0x140015660 DisposableVmProvider::RdpSession::StopActivity(void)
+0x140015900 DisposableVmProvider::WindowsSandboxClientExe::StopActivity(void)
+0x140015b9c wil::details::ThreadFailureCallbackHolder::StopWatching(void)
+0x140015c0c Marshal::Details::StringCompareCaseInsensitive(std::basic_string_view<wchar_t,std::char_traits<wchar_t>>,std::basic_string_view<wchar_t,std::char_traits<wchar_t>>)
+0x140015cb4 Marshal::Details::StringEqual(std::basic_string_view<wchar_t,std::char_traits<wchar_t>>,std::basic_string_view<wchar_t,std::char_traits<wchar_t>>,Marshal::UnmarshalContext const &)
+0x140015d7c ATL::CAxHostWindow::SubclassWindow(HWND__ *)
+0x140015e2c ATL::CAtlModule::Term(void)
+0x140015f00 ATL::CAxFrameWindow::TranslateAcceleratorW(tagMSG *,ushort)
+0x140015f10 ATL::CAxHostWindow::TranslateAcceleratorW(tagMSG *,_GUID const *,ulong)
+0x140016010 ATL::CAxHostWindow::TranslateUrl(ulong,wchar_t *,wchar_t * *)
+0x140016190 ATL::CAtlExeModuleT<Sandbox::Client::Orchestrator>::Unlock(void)
+0x1400161f0 ATL::CAxHostWindow::UpdateUI(void)
+0x140016220 DisposableVmProvider::RemoteSessionNamedPipeConnectionCompleted::WasAlreadyReportedToTelemetry(long)
+0x140016240 ATL::CWindowImplBaseT<ATL::CWindow,ATL::CWinTraits<1442840576,0>>::WindowProc(HWND__ *,uint,unsigned __int64,__int64)
+0x1400163e0 Marshal::Details::ByteArrayReader::Write(void const *,ulong,ulong *)
+0x1400163f4 Marshal::Details::WriteTextNode(Marshal::XmlWriter &,wchar_t const *,bool,wchar_t const *,std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x140016574 ATL::_AtlRaiseException(ulong,ulong)
+0x140016590 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x1400165b4 Sandbox::Client::RemoteSession::_GetSinkMap(void)
+0x140016f90 ATL::IDispEventSimpleImpl<1001,Sandbox::Client::RemoteSession,&_GUID const GUID_NULL>::_LocDEQueryInterface(_GUID const &,void * *)
+0x140017084 wil::details::in1diag3::_Log_Hr(void *,uint,char const *,long)
+0x1400170b4 wil::details::in1diag3::_Throw_Hr(void *,uint,char const *,long)
+0x1400170dc wil::details::in1diag3::_Throw_NullAlloc(void *,uint,char const *)
+0x14001710c __scrt_throw_std_bad_array_new_length(void)
+0x140017134 std::_Xlen_string(void)
+0x140017154 std::vector<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>>>::_Xlength(void)
+0x140017174 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::c_str(void)
+0x14001718c std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError>>::deallocate(std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,Marshal::UnmarshalError> * const,unsigned __int64)
+0x1400171e0 ATL::CAxHostWindow::get_AllowContextMenu(short *)
+0x140017210 ATL::CAxHostWindow::get_AllowShowUI(short *)
+0x140017240 ATL::CAxHostWindow::get_AllowWindowlessActivation(short *)
+0x140017270 ATL::CAxHostWindow::get_BackColor(ulong *)
+0x140017290 ATL::CAxHostWindow::get_DisplayAsDefault(short *)
+0x1400172c0 ATL::CAxHostWindow::get_DocHostDoubleClickFlags(ulong *)
+0x1400172e0 ATL::CAxHostWindow::get_DocHostFlags(ulong *)
+0x140017300 ATL::CAxHostWindow::get_Font(IFontDisp * *)
+0x140017520 ATL::CAxHostWindow::get_ForeColor(ulong *)
+0x140017540 ATL::CAxHostWindow::get_LocaleID(ulong *)
+0x140017560 ATL::CAxHostWindow::get_MessageReflect(short *)
+0x140017590 ATL::CAxHostWindow::get_OptionKeyPath(wchar_t * *)
+0x140017630 ATL::CAxHostWindow::get_ShowGrabHandles(short *)
+0x140017640 ATL::CAxHostWindow::get_ShowHatching(short *)
+0x140017660 ATL::CAxHostWindow::get_UserMode(short *)
+0x140017690 ATL::CAxHostWindow::put_AllowContextMenu(short)
+0x1400176c0 ATL::CAxHostWindow::put_AllowShowUI(short)
+0x1400176f0 ATL::CAxHostWindow::put_AllowWindowlessActivation(short)
+0x140017720 ATL::CAxHostWindow::put_BackColor(ulong)
+0x140017770 ATL::CAxHostWindow::put_DisplayAsDefault(short)
+0x1400177c0 ATL::CAxHostWindow::put_DocHostDoubleClickFlags(ulong)
+0x1400177d0 ATL::CAxHostWindow::put_DocHostFlags(ulong)
+0x140017800 ATL::CAxHostWindow::put_Font(IFontDisp *)
+0x140017880 ATL::CAxHostWindow::put_ForeColor(ulong)
+0x1400178b0 ATL::CAxHostWindow::put_LocaleID(ulong)
+0x1400178e0 ATL::CAxHostWindow::put_MessageReflect(short)
+0x140017930 ATL::CAxHostWindow::put_OptionKeyPath(wchar_t *)
+0x140017a00 ATL::CAxHostWindow::put_UserMode(short)
+0x140017a44 gsl::details::terminate(void)
+0x140017a5c wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::zInternalStart(void)
+0x140017ae8 AtlAxCreateControlLicEx
+0x140017c54 AtlAxWinInit
+0x140017e64 wWinMain
+0x1400181a8 Sandbox::Rpc::InvokeStubFunction<long (*)(void *),void * &>(long (*)(void *),void * &)
+0x14001820c Sandbox::Rpc::InvokeStubFunction<long (*)(void *,_GUID,void * *),void *,_GUID &,void * *>(long (*)(void *,_GUID,void * *),void * &&,_GUID &,void * * &&)
+0x140018284 DisposableVmProvider::RdpOrchestrator::RdpClientUnexpectedExit<long &>(long &)
+0x140018304 DisposableVmProvider::RdpOrchestrator::RdpOrchestratorInitialized<_GUID &>(_GUID &)
+0x1400183f8 wil::details::ReportFailure_GetLastError<2>(void *,uint,char const *,char const *,char const *,void *)
+0x1400184dc wil::details::ReportFailure_HrMsg<2>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x1400185a0 wil::details::ReportFailure_Win32<1>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x14001860c wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>(wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType> &&,bool)
+0x1400187f0 ATL::CStringT<wchar_t,ATL::StrTraitATL<wchar_t,ATL::ChTraitsCRT<wchar_t>>>::CStringT<wchar_t,ATL::StrTraitATL<wchar_t,ATL::ChTraitsCRT<wchar_t>>>(wchar_t const *)
+0x14001885c wil::ActivityThreadWatcher::~ActivityThreadWatcher(void)
+0x1400188c0 wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::operator=(wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType> &&)
+0x140018b00 ATL::CStringT<wchar_t,ATL::StrTraitATL<wchar_t,ATL::ChTraitsCRT<wchar_t>>>::operator=(wchar_t const *)
+0x140018c80 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>::operator=(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>> &&)
+0x140018d08 wil::details::StoredCallContextInfo::operator=(wil::details::StoredCallContextInfo &&)
+0x140018d9c wil::ActivityBase<DisposableVmProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ContinueOnCurrentThread(void)
+0x140018eb0 ATL::CSimpleStringT<wchar_t,0>::Fork(int)
+0x140018f70 Sandbox::Client::Orchestrator::GetResourceString(int const &)
+0x140019060 Sandbox::Client::Orchestrator::Initialize(WindowsSandbox::RdpConfig::Configuration &,Sandbox::Common::InteractiveDialog &,DisposableVmProvider::WindowsSandboxClientExe const &)
+0x140019600 ATL::CStringT<wchar_t,ATL::StrTraitATL<wchar_t,ATL::ChTraitsCRT<wchar_t>>>::LoadStringW(uint)
+0x1400196bc ATL::CStringT<wchar_t,ATL::StrTraitATL<wchar_t,ATL::ChTraitsCRT<wchar_t>>>::LoadStringW(HINSTANCE__ *,uint)
+0x1400197d4 wil::details::in1diag3::Log_IfFailedMsg(void *,uint,char const *,long,char const *,...)
+0x140019818 ATL::CSimpleStringT<wchar_t,0>::PrepareWrite2(int)
+0x140019880 Sandbox::Client::Orchestrator::PromptAndQuit(void)
+0x140019b4c ATL::CSimpleStringT<wchar_t,0>::Reallocate(int)
+0x140019ba0 wil::details::in1diag3::Return_Win32(void *,uint,char const *,ulong)
+0x140019bc8 Sandbox::Client::Orchestrator::Start(void)
+0x140019fd0 DisposableVmProvider::RdpOrchestrator::StartActivity(void)
+0x14001a104 ATL::CSimpleStringT<wchar_t,0>::ThrowMemoryException(void)
+0x14001a11c ATL::_AtlGetStringResourceImage(HINSTANCE__ *,HRSRC__ *,uint)
+0x14001a1c4 wil::details::in1diag3::_Log_GetLastError(void *,uint,char const *)
+0x14001a1e4 wil::operator==<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>> const &,std::nullptr_t)
+0x14001a1f4 utl::vector<Sandbox::Common::DisplayInformation,utl::allocator<Sandbox::Common::DisplayInformation>>::_PushBackOne2<Sandbox::Common::DisplayInformation const &>(Sandbox::Common::DisplayInformation const &)
+0x14001a2e8 tlx::assign_guid<wchar_t,utl::char_traits<wchar_t>,utl::allocator<wchar_t>>(utl::basic_string<wchar_t,utl::char_traits<wchar_t>,utl::allocator<wchar_t>> &,_GUID const &,bool)
+0x14001a3dc tlx::guid_to_string_lower<wchar_t>(wchar_t *,_GUID const &,bool)
+0x14001a630 wil::unique_struct<tagVARIANT,long (*)(tagVARIANT *),&VariantClear(tagVARIANT *),void (*)(tagVARIANT *),&VariantInit(tagVARIANT *)>::unique_struct<tagVARIANT,long (*)(tagVARIANT *),&VariantClear(tagVARIANT *),void (*)(tagVARIANT *),&VariantInit(tagVARIANT *)>(void)
+0x14001a658 ATL::CComBSTR::CComBSTR(ATL::CComBSTR const &)
+0x14001a6c0 utl::basic_string<wchar_t,utl::char_traits<wchar_t>,utl::allocator<wchar_t>>::~basic_string<wchar_t,utl::char_traits<wchar_t>,utl::allocator<wchar_t>>(void)
+0x14001a6e8 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>(void)
+0x14001a70c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>::operator=(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>> &&)
+0x14001a794 ATL::CComBSTR::Append(wchar_t const *)
+0x14001a904 Sandbox::Client::RemoteSession::EndRemoteSession(void)
+0x14001aaa4 Sandbox::Client::RemoteSession::Initialize(WindowsSandbox::RdpConfig::Configuration const &,uint const &,DisposableVmProvider::RdpOrchestrator const &)
+0x14001b3b8 Sandbox::Client::RemoteSession::InitializeConnectionPolicies(WindowsSandbox::RdpConfig::Configuration const &)
+0x140022848 ATL::CComBSTR::LoadStringW(uint)
+0x140022910 Sandbox::Common::DisplayInformation::MonitorEnumProc(HMONITOR__ *,HDC__ *,tagRECT *,__int64)
+0x1400229d4 ATL::_DialogSplitHelper::SplitDialogTemplate(DLGTEMPLATE *,uchar *)
+0x140022ca0 DisposableVmProvider::RdpSession::StartActivity(_GUID const &,_GUID const &)
+0x140022e00 ATL::CDialogImplBaseT<ATL::CWindow>::StartDialogProc(HWND__ *,uint,unsigned __int64,__int64)
+0x140022ec4 Sandbox::Client::RemoteSession::StartRemoteSession(void)
+0x1400233c0 utl::basic_string<wchar_t,utl::char_traits<wchar_t>,utl::allocator<wchar_t>>::_Grow(unsigned __int64)
+0x1400234bc utl::vector<Sandbox::Common::DisplayInformation,utl::allocator<Sandbox::Common::DisplayInformation>>::_SetCapacity(unsigned __int64)
+0x14002359c wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>::is_valid(void)
+0x1400235ac wil::make_bstr_nothrow(wchar_t const *)
+0x1400235d8 DisposableVmProvider::RdpSessionConfirmClose<_GUID &,_GUID &,bool>(_GUID &,_GUID &,bool &&)
+0x140023690 _tlgWriteActivityAutoStop<0,5>(_tlgProvider_t const *,_GUID const *)
+0x1400236e8 wil::ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>(char const *,bool)
+0x1400237ac wil::ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>(void)
+0x140023828 wil::ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>::ActivityData<DisposableVmProvider,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<DisposableVmProvider,_TlgReflectorTag_Param0IsProviderType>(void)
+0x1400238b0 wil::ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x1400239c8 Sandbox::Client::RemoteSession::EnterFullScreen(void)
+0x140024000 Sandbox::Client::RemoteSession::FullScreenSpansMonitors(long,long)
+0x140024120 Sandbox::Client::RemoteSession::LeaveFullScreen(void)
+0x140024300 Sandbox::Client::MonitorAreaEnumProc(HMONITOR__ *,HDC__ *,tagRECT *,__int64)
+0x140024398 Sandbox::Client::RemoteSession::MonitorRectFromNearestRect(tagRECT const &,tagRECT *)
+0x140024490 wil::ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x14002466c Sandbox::Client::RemoteSession::NotifyShellOfFullScreen(HWND__ *,int,ITaskbarList2 * *,int *)
+0x140024780 Sandbox::Client::RemoteSession::OnDpiChange(uint,unsigned __int64,__int64,int &)
+0x1400248c0 Sandbox::Client::RemoteSession::OnQueryEndSession(uint,unsigned __int64,__int64,int &)
+0x14002497c Sandbox::Client::RemoteSession::OnSize(uint,unsigned __int64,__int64,int &)
+0x140024a40 Sandbox::Client::RemoteSession::OnSysCommand(uint,unsigned __int64,__int64,int &)
+0x140024b1c DisposableVmProvider::RdpSession::RdpSessionWindowCloseInitiated(void)
+0x140024bc4 DisposableVmProvider::MonitorDpiChanged::StartActivity(_GUID,_GUID,uint)
+0x140024d54 wil::ActivityBase<DisposableVmProvider,0,0,5,0,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x140024e90 DisposableVmProvider::MonitorDpiChanged::StopActivity(void)
+0x14002512c Sandbox::Client::RemoteSession::UpdateSessionDisplay(bool)
+0x1400252c0 wil::details::in1diag3::Log_HrIfNullMsg<ATL::CComPtr<IMsRdpClient10>,0>(void *,uint,char const *,long,ATL::CComPtr<IMsRdpClient10> const &,char const *,...)
+0x140025304 DisposableVmProvider::RdpSessionAutoReconnected<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x140025398 DisposableVmProvider::RdpSessionAutoReconnecting2<_GUID &,_GUID &,long &,long &>(_GUID &,_GUID &,long &,long &)
+0x14002546c DisposableVmProvider::RdpSessionAutoReconnecting<_GUID &,_GUID &,long &,long &>(_GUID &,_GUID &,long &,long &)
+0x140025540 DisposableVmProvider::RdpSessionChannelReceivedData<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x1400255d4 DisposableVmProvider::RdpSessionChannelWriteCompleted<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x140025668 DisposableVmProvider::RdpSessionConfirmClose<_GUID &,_GUID &,short &>(_GUID &,_GUID &,short &)
+0x140025724 DisposableVmProvider::RdpSessionConnected<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x1400257b8 DisposableVmProvider::RdpSessionConnecting<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x14002584c DisposableVmProvider::RdpSessionConnectionBarDevices<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x1400258e0 DisposableVmProvider::RdpSessionConnectionBarPulldown<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x140025974 DisposableVmProvider::RdpSession::RdpSessionDisconnected<long &,__MIDL___MIDL_itf_mstsax_0000_0000_0001 &>(long &,__MIDL___MIDL_itf_mstsax_0000_0000_0001 &)
+0x140025a70 DisposableVmProvider::RdpSessionFatalError<_GUID &,_GUID &,long &>(_GUID &,_GUID &,long &)
+0x140025b28 DisposableVmProvider::RdpSessionFocusReleased<_GUID &,_GUID &,int &>(_GUID &,_GUID &,int &)
+0x140025be0 DisposableVmProvider::RdpSessionIdleTimeoutNotification<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x140025c74 DisposableVmProvider::RdpSessionInternalDialogDismissed<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x140025d08 DisposableVmProvider::RdpSessionInternalDialogDisplayed<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x140025d9c DisposableVmProvider::RdpSession::RdpSessionLoginCompleteNotifyServer<long>(long &&)
+0x140025e80 DisposableVmProvider::RdpSession::RdpSessionLogonError<long &>(long &)
+0x140025f64 DisposableVmProvider::RdpSessionMouseInputModeChanged<_GUID &,_GUID &,short &>(_GUID &,_GUID &,short &)
+0x140026020 DisposableVmProvider::RdpSession::RdpSessionNamedPipeConnectorError<long &>(long &)
+0x140026104 DisposableVmProvider::RdpSessionNetworkStatusChanged<_GUID &,_GUID &,ulong &,long &,long &>(_GUID &,_GUID &,ulong &,long &,long &)
+0x14002621c DisposableVmProvider::RdpSessionReceivedTSPublicKey<_GUID &,_GUID &,short * &>(_GUID &,_GUID &,short * &)
+0x1400262d8 DisposableVmProvider::RdpSessionRecordingError<_GUID &,_GUID &,long &>(_GUID &,_GUID &,long &)
+0x140026390 DisposableVmProvider::RdpSessionRemoteDesktopSizeChange<_GUID &,_GUID &,long &,long &>(_GUID &,_GUID &,long &,long &)
+0x140026464 DisposableVmProvider::RdpSessionRemoteProgramDisplayed<_GUID &,_GUID &,ulong &,short &>(_GUID &,_GUID &,ulong &,short &)
+0x140026564 DisposableVmProvider::RdpSessionRemoteProgramResult<_GUID &,_GUID &,int,short &>(_GUID &,_GUID &,int &&,short &)
+0x140026664 DisposableVmProvider::RdpSessionRemoteWindowDisplayed<_GUID &,_GUID &,short &,__MIDL___MIDL_itf_mstsax_0000_0058_0002 &>(_GUID &,_GUID &,short &,__MIDL___MIDL_itf_mstsax_0000_0058_0002 &)
+0x140026764 DisposableVmProvider::RdpSessionRequestContainerMinimize<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x1400267f8 DisposableVmProvider::RdpSessionServiceMessageReceived<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x14002688c DisposableVmProvider::RdpSessionStatusInfo<_GUID &,_GUID &,ulong &>(_GUID &,_GUID &,ulong &)
+0x140026944 DisposableVmProvider::RdpSessionUsernameAcquired<_GUID &,_GUID &>(_GUID &,_GUID &)
+0x1400269d8 DisposableVmProvider::RdpSessionWarning<_GUID &,_GUID &,long &>(_GUID &,_GUID &,long &)
+0x140026a90 Sandbox::Client::RemoteSession::OnConnectionCompleted(IRDPENCNetStream *)
+0x140026dd0 Sandbox::Client::RemoteSession::OnConnectorError(long)
+0x140026e50 Sandbox::Client::RemoteSession::OnMstscaxAutoReconnected(void)
+0x140026e70 Sandbox::Client::RemoteSession::OnMstscaxAutoReconnecting2(long,short,long,long)
+0x140026eb0 Sandbox::Client::RemoteSession::OnMstscaxAutoReconnecting(long,long,__MIDL___MIDL_itf_mstsax_0000_0044_0001 *)
+0x140026ef0 Sandbox::Client::RemoteSession::OnMstscaxChannelReceivedData(wchar_t *,wchar_t *)
+0x140026f10 Sandbox::Client::RemoteSession::OnMstscaxChannelWriteCompleted(wchar_t *,wchar_t *,long)
+0x140026f30 Sandbox::Client::RemoteSession::OnMstscaxConfirmClose(short *)
+0x140026f90 Sandbox::Client::RemoteSession::OnMstscaxConnected(void)
+0x1400270a0 Sandbox::Client::RemoteSession::OnMstscaxConnecting(void)
+0x1400270c0 Sandbox::Client::RemoteSession::OnMstscaxConnectionBarDevices(void)
+0x1400270e0 Sandbox::Client::RemoteSession::OnMstscaxConnectionBarPulldown(void)
+0x140027100 Sandbox::Client::RemoteSession::OnMstscaxDisconnected(long)
+0x140027230 Sandbox::Client::RemoteSession::OnMstscaxEnterFullScreenMode(void)
+0x1400272a0 Sandbox::Client::RemoteSession::OnMstscaxFatalError(long)
+0x1400272d0 Sandbox::Client::RemoteSession::OnMstscaxFocusReleased(int)
+0x140027300 Sandbox::Client::RemoteSession::OnMstscaxIdleTimeoutNotification(void)
+0x140027320 Sandbox::Client::RemoteSession::OnMstscaxInternalDialogDismissed(void)
+0x140027340 Sandbox::Client::RemoteSession::OnMstscaxInternalDialogDisplayed(void)
+0x140027360 Sandbox::Client::RemoteSession::OnMstscaxLeaveFullScreenMode(void)
+0x1400273d0 Sandbox::Client::RemoteSession::OnMstscaxLoginComplete(void)
+0x140027450 Sandbox::Client::RemoteSession::OnMstscaxLogonError(long)
+0x1400274d0 Sandbox::Client::RemoteSession::OnMstscaxMouseInputModeChanged(short)
+0x140027500 Sandbox::Client::RemoteSession::OnMstscaxNetworkStatusChanged(ulong,long,long)
+0x140027540 Sandbox::Client::RemoteSession::OnMstscaxReceivedTSPublicKey(wchar_t *,short *)
+0x140027570 Sandbox::Client::RemoteSession::OnMstscaxRecordingError(long)
+0x1400275a0 Sandbox::Client::RemoteSession::OnMstscaxRemoteDesktopSizeChange(long,long)
+0x1400275e0 Sandbox::Client::RemoteSession::OnMstscaxRemoteProgramDisplayed(short,ulong)
+0x140027660 Sandbox::Client::RemoteSession::OnMstscaxRemoteProgramResult(wchar_t *,__MIDL___MIDL_itf_mstsax_0000_0058_0001,short)
+0x1400276a0 Sandbox::Client::RemoteSession::OnMstscaxRemoteWindowDisplayed(short,HWND__ *,__MIDL___MIDL_itf_mstsax_0000_0058_0002)
+0x1400276e0 Sandbox::Client::RemoteSession::OnMstscaxRequestContainerMinimize(void)
+0x140027740 Sandbox::Client::RemoteSession::OnMstscaxRequestGoFullScreen(void)
+0x1400278f0 Sandbox::Client::RemoteSession::OnMstscaxRequestLeaveFullScreen(void)
+0x1400279f0 Sandbox::Client::RemoteSession::OnMstscaxServiceMessageReceived(wchar_t *)
+0x140027a10 Sandbox::Client::RemoteSession::OnMstscaxStatusInfo(ulong)
+0x140027a40 Sandbox::Client::RemoteSession::OnMstscaxUsernameAcquired(wchar_t *)
+0x140027a60 Sandbox::Client::RemoteSession::OnMstscaxWarning(long)
+0x140027a8c DisposableVmProvider::RdpSession::RdpSessionEnterFullScreenMode(void)
+0x140027b34 DisposableVmProvider::RdpSession::RdpSessionLeaveFullScreenMode(void)
+0x140027bdc DisposableVmProvider::RdpSession::RdpSessionRequestGoFullScreen(void)
+0x140027c84 DisposableVmProvider::RdpSession::RdpSessionRequestLeaveFullScreen(void)
+0x140027d2c DisposableVmProvider::RemoteSessionNamedPipeConnectionCompleted::StartActivity(_GUID,_GUID)
+0x140027eb0 DisposableVmProvider::RemoteSessionNamedPipeConnectionCompleted::StopActivity(void)
+0x14002814c ATL::CAtlComModule::~CAtlComModule(void)
+0x1400281c4 ATL::CAtlBaseModule::~CAtlBaseModule(void)
+0x140028208 ATL::CAtlWinModule::~CAtlWinModule(void)
+0x1400282e0 ATL::CAtlBaseModule::GetHInstanceAt(int)
+0x140028370 ATL::CAtlStringMgr::`scalar deleting destructor'(uint)
+0x1400283a0 ATL::CWin32Heap::`vector deleting destructor'(uint)
+0x140028400 ATL::CAtlStringMgr::Allocate(int,int)
+0x140028490 ATL::CWin32Heap::Allocate(unsigned __int64)
+0x1400284b0 ATL::CAtlStringMgr::Clone(void)
+0x1400284c0 ATL::CAtlStringMgr::Free(ATL::CStringData *)
+0x1400284e0 ATL::CWin32Heap::Free(void *)
+0x140028510 ATL::CAtlStringMgr::GetNilString(void)
+0x140028520 ATL::CWin32Heap::GetSize(void *)
+0x140028540 ATL::CAtlStringMgr::Reallocate(ATL::CStringData *,int,int)
+0x1400285c0 ATL::CWin32Heap::Reallocate(void *,unsigned __int64)
+0x140028618 GetProcAddressAll<__int64 (__cdecl*(__cdecl*)(AtlThunkData_t *))(HWND__ *,unsigned int,unsigned __int64,__int64)>
+0x1400286ec GetProcAddressAll<AtlThunkData_t * (__cdecl*)(void)>
+0x1400287c0 GetProcAddressAll<void (__cdecl*)(AtlThunkData_t *)>
+0x140028894 GetProcAddressAll<void (__cdecl*)(AtlThunkData_t *,void *,unsigned __int64)>
+0x140028968 GetProcAddressSingle
+0x1400289a4 __AllocStdCallThunk_cmn(void)
+0x140028a8c __InitializeThunkPool
+0x140028b20 AtlThunk_AllocateData
+0x140028bb4 AtlThunk_DataToCode
+0x140028c04 AtlThunk_FreeData
+0x140028c74 AtlThunk_InitData
+0x140028d1c wil::make_unique_string_nothrow<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>>(wchar_t const *,unsigned __int64)
+0x140028e20 Sandbox::Common::InteractiveDialog::InteractiveDialog(void)
+0x140028e98 Sandbox::Common::InteractiveDialog::DisplayError(wchar_t const *)
+0x140028f00 Sandbox::Common::InteractiveDialog::DisplayErrorHr(wchar_t const *,long)
+0x1400291d0 Sandbox::Common::InteractiveDialog::DisplayWarning(wchar_t const *)
+0x140029238 Sandbox::Common::GetCurrentMonitorRect(HWND__ *,tagRECT *)
+0x1400292d4 Sandbox::Common::GetResourceString(int,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>> &)
+0x140029388 Sandbox::Common::GetSandboxWindowTitle(wchar_t const * const,int,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>> &)
+0x140029578 Sandbox::Common::LaunchFeedbackHub(wchar_t const *,long)
+0x1400296b4 Sandbox::Common::InteractiveDialog::PromptYesNo(wchar_t const *,bool *)
+0x140029734 wil::details::in1diag3::_FailFast_Hr(void *,uint,char const *,long)
+0x140029760 Sandbox::Common::AddControlFlowGuardValidTargets
+0x140029840 Sandbox::Common::EnableSecurityMitigationPolicies(void)
+0x140029da0 `wil::details::FeatureStateManager::EnsureSubscribedToProcessWideUsageFlushUnderLock(void)'::`5'::<lambda_1>::<lambda_invoker_cdecl>(void *)
+0x140029dd0 `wil::details::FeatureStateManager::EnsureSubscribedToStateChangesUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (*)(void *),&wil::details::UnregisterWilFeatureConfigurationChange(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>> &,void *)'::`5'::<lambda_1>::<lambda_invoker_cdecl>(void *)
+0x140029e00 `wil::details::EnsureCoalescedTimer<wil::details::FeatureStateManager>(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>> &,bool &,wil::details::FeatureStateManager *)'::`8'::<lambda_1>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140029ea0 `wil::details::EnsureCoalescedTimerSRUM<wil::details::FeatureStateManager>(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>> &,bool &,wil::details::FeatureStateManager *)'::`8'::<lambda_1>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140029f20 wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x140029fe0 wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x14002a0c8 wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x14002a2a4 wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x14002a360 wistd::__function::__func<`wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)'::`4'::<lambda_1>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x14002a3d0 wistd::__function::__func<`wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)'::`4'::<lambda_1>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`scalar deleting destructor'(uint)
+0x14002a400 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x14002a81c wil::details::FeatureStateManager::EnsureStateData(void)
+0x14002a8fc wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x14002a9ac wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x14002ac68 Sandbox::Common::IsSawModeEnabled(void)
+0x14002ae2c Sandbox::Common::IsSawThumbprint(_CERT_CONTEXT const *)
+0x14002af2c wil::details::in1diag3::Log_GetLastError(void *,uint,char const *)
+0x14002af58 wil::details::NtStatusToHr(long)
+0x14002afb4 wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x14002b0dc wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x14002b228 wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x14002b314 wil::details_abi::UsageIndexes::Record(void)
+0x14002b424 wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x14002b570 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x14002b5a8 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x14002b5e0 wil::details_abi::FeatureStateData::RecordUsage(void)
+0x14002b684 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x14002b7fc wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x14002bba0 wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x14002bf50 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x14002c168 wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x14002c29c wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x14002c3b0 wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x14002c4e4 wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x14002c57c wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x14002c670 wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x14002c6e4 wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x14002c790 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x14002c8d0 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x14002c910 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x14002c968 wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x14002ca60 wistd::__function::__func<`wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)'::`4'::<lambda_1>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__clone(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x14002ca84 wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x14002cb28 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x14002cc18 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x14002ccb0 wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x14002cea4 wil_details_NtQueryWnfStateData
+0x14002cf4c wil_details_NtUpdateWnfStateData
+0x14002d008 Sandbox::Rpc::ConnectToServer(void *,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (*)(void *),&wil::details::WpRpcBindingFree(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>> &,_GUID const *)
+0x14002d1f0 MIDL_user_allocate
+0x14002d230 MIDL_user_free
+0x14002d26c WsbRpcClt_WsbRemoteClientInitialize
+0x14002d2b0 WsbRpcClt_WsbRemoteSessionConnected
+0x14002d2e0 __delayLoadHelper2
+0x14002d324 __GSHandlerCheck
+0x14002d348 __GSHandlerCheckCommon
+0x14002d3ac __GSHandlerCheck_EH4
+0x14002d440 _alloca_probe
+0x14002d494 __C_specific_handler_noexcept_0
+0x14002d4a0 memcmp_0
+0x14002d4ac memcpy_0
+0x14002d4b8 memmove_0
+0x14002d4e0 _guard_dispatch_icall
+0x14002d500 _guard_dispatch_icall_nop
+0x14002d520 _guard_xfg_dispatch_icall_nop
+0x14002d637 `operator new'::`1'::catch$0
+0x14002d658 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x14002d6bd `ATL::CComEnumImpl<IEnumUnknown,&_GUID_00000100_0000_0000_c000_000000000046,IUnknown *,ATL::_CopyInterface<IUnknown> >::Init'::`1'::catch$0
+0x14002d6e1 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x14002d74a `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x14002d7bd `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x14002d815 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x14002d87e `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x14002d8f1 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x14002d964 `ATL::CComObject<ATL::CAxUIWindow>::CreateInstance'::`1'::catch$2
+0x14002d988 `ATL::AtlAdviseSinkMap<Sandbox::Client::RemoteSession>'::`1'::dtor$0
+0x14002d99a `Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration>'::`1'::dtor$0
+0x14002d9ac `Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration>'::`1'::dtor$1
+0x14002d9be `Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration>'::`1'::dtor$8
+0x14002d9d0 `Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration>'::`1'::dtor$9
+0x14002d9fd `Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration>'::`1'::dtor$14
+0x14002da0f `Marshal::FromXmlString<WindowsSandbox::RdpConfig::Configuration>'::`1'::dtor$15
+0x14002da21 `wil::MakeOrThrow<Marshal::Details::ByteArrayReader,gsl::span<enum gsl::byte const ,-1> >'::`1'::dtor$0
+0x14002da4e `Marshal::UnmarshalContext::ReportError'::`1'::dtor$0
+0x14002da60 `Marshal::Details::ReadXmlGeneric<unsigned int>'::`1'::catch$1
+0x14002da91 `Marshal::Details::ReadXmlGeneric<bool>'::`1'::dtor$0
+0x14002daa3 `Marshal::Details::ReadXmlGeneric<_GUID>'::`1'::dtor$1
+0x14002dab5 `Marshal::Details::ReadXmlGeneric<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> > >'::`1'::catch$5
+0x14002dae6 `Marshal::Details::ReadXmlGeneric<bool>'::`1'::catch$1
+0x14002db17 `Marshal::Details::WriteXmlVoid<bool>'::`1'::dtor$0
+0x14002db29 `Marshal::Details::WriteXmlVoid<_GUID>'::`1'::dtor$0
+0x14002db3b `std::vector<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> >,enum Marshal::UnmarshalError> > >::_Emplace_reallocate<std::basic_string_view<wchar_t,std::char_traits<wchar_t> > &,enum Marshal::UnmarshalError &>'::`1'::catch$19
+0x14002db78 `ATL::CAxWindow2T<ATL::CWindow>::CreateControlLic'::`1'::dtor$0
+0x14002db8a `ATL::CComTypeInfoHolder::GetTI'::`1'::dtor$4
+0x14002db9c `ATL::CAxHostWindow::ReleaseAll'::`1'::dtor$0
+0x14002dbae `ATL::CAxWindow2T<ATL::CWindow>::CreateControlLic'::`1'::dtor$1
+0x14002dbc0 `ATL::AtlAxWindowProc2'::`1'::dtor$0
+0x14002dbd2 `ATL::AtlAxWindowProc2'::`1'::dtor$2
+0x14002dbe4 `ATL::AtlAxWindowProc2'::`1'::dtor$3
+0x14002dbf6 `ATL::AtlAxWindowProc'::`1'::dtor$0
+0x14002dc08 `ATL::AtlAxWindowProc'::`1'::dtor$2
+0x14002dc1a `ATL::CComTypeInfoHolder::GetTI'::`1'::dtor$3
+0x14002dc2c `ATL::CAxHostWindow::OnSetFocus'::`1'::dtor$0
+0x14002dc3e `ATL::CAxDialogImpl<Sandbox::Client::RemoteSession,ATL::CWindow>::CreateActiveXControls'::`1'::dtor$1
+0x14002dc50 `ATL::CAxWindow2T<ATL::CWindow>::CreateControlLic'::`1'::dtor$3
+0x14002dc62 `ATL::CAxHostWindow::EnumObjects'::`1'::catch$2
+0x14002dc86 `ATL::CComTypeInfoHolder::GetTI'::`1'::dtor$0
+0x14002dc98 `Marshal::Details::GetXmlString'::`1'::dtor$0
+0x14002dcc8 `ATL::CComCriticalSection::Init'::`1'::filt$0
+0x14002dcee `InitializeExecutable'::`1'::dtor$0
+0x14002dd00 `InitializeExecutable'::`1'::catch$5
+0x14002dd33 `ATL::CComTypeInfoHolder::LoadNameCache'::`1'::dtor$0
+0x14002dd78 `ATL::CComTypeInfoHolder::LoadNameCache'::`1'::dtor$1
+0x14002dd8a `ATL::CComTypeInfoHolder::LoadNameCache'::`1'::catch$2
+0x14002ddae `ATL::_DialogSplitHelper::ParseInitData'::`1'::dtor$0
+0x14002ddc0 `Sandbox::Client::RemoteSession::ProcessWindowMessage'::`1'::dtor$0
+0x14002ddd2 `Marshal::Details::ReadObjectXml'::`1'::dtor$0
+0x14002dde4 `Sandbox::Rpc::InvokeStubFunction<long (__cdecl*)(void *,_GUID,void * *),void *,_GUID &,void * *>'::`1'::filt$0
+0x14002de0c `ATL::CStringT<wchar_t,ATL::StrTraitATL<wchar_t,ATL::ChTraitsCRT<wchar_t> > >::CStringT<wchar_t,ATL::StrTraitATL<wchar_t,ATL::ChTraitsCRT<wchar_t> > >'::`1'::dtor$0
+0x14002de1e `Sandbox::Client::Orchestrator::GetResourceString'::`1'::dtor$0
+0x14002de4b `Sandbox::Client::Orchestrator::GetResourceString'::`1'::dtor$1
+0x14002de5d `Sandbox::Client::RemoteSession::OnQueryEndSession'::`1'::dtor$1
+0x14002de6f `Sandbox::Client::RemoteSession::OnMstscaxRequestGoFullScreen'::`1'::dtor$0
+0x14002de90 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x14002dec0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x14002dee0 `dynamic atexit destructor for 'g_orchestrator''_0
+0x14002df20 ATL::`dynamic atexit destructor for '_AtlComModule''
+0x14002df40 ATL::`dynamic atexit destructor for '_AtlBaseModule''
+0x14002df60 ATL::`dynamic atexit destructor for '_AtlWinModule''
+0x14002df80 ATL::`dynamic atexit destructor for 'g_strheap''
+0x14002dfc0 ATL::`dynamic atexit destructor for 'g_strmgr''
+0x14002dfe0 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x14002f010 _guard_dispatch_icall$thunk$10345483385596137414

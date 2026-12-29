@@ -1,0 +1,1488 @@
+// Binary: vmsmb.dll
+// Total functions: 1485 | Decompiled (non-boilerplate): 390
+
+0x180001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &)
+0x1800012c0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x1800015d4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x180001664 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x18000195c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &)
+0x1800019f4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &)
+0x180001ab8 TraceLoggingRegisterEx_EventRegister_EventSetInformation
+0x180001b80 _tlgEnableCallback
+0x180001bfc _tlgWriteTransfer_EventWriteTransfer
+0x180001cbc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &)
+0x180001fe8 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x180002330 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x180002690 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapperByRef<16>,_tlgWrapperByRef<16>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &)
+0x180002778 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &)
+0x180002828 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapSz<ushort>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &)
+0x180002930 `dynamic initializer for '_VML_ETW_TRACE::tls_TraceContext''
+0x180002990 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x1800029b0 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x180002a50 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180002a90 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180002ad0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x180002b30 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x180002b50 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x180002bd0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180002bf0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x180002c10 `dynamic initializer for 'Vml::VmSingletonObject<Vml::VmComClassObject<VSmb>,Vml::VmComClassObject<VSmb> >::gm_SingletonLock''
+0x180002c40 `dynamic initializer for 'g_Module''
+0x180002c60 `dynamic initializer for 'g_VSmbVmlEtwTrace''
+0x180002d50 `dynamic initializer for 'VmbfsServer::ValidPathRegex''
+0x180002d70 `dynamic initializer for 'Vml::VmSingletonObject<VMBusPipeIOStats,VMBusPipeIOStats>::gm_SingletonLock''
+0x180002da0 `dynamic initializer for 'Vml::VmSingletonObject<VMBusPipeIOTracer,VMBusPipeIOTracer>::gm_SingletonLock''
+0x180002dd0 std::`dynamic initializer for 'initlocks''
+0x180002e00 std::`dynamic initializer for 'classic_locale''
+0x180002e20 std::`dynamic atexit destructor for '_Fac_tidy_reg''
+0x180002e40 std::`dynamic initializer for 'initlocks''_0
+0x180002e70 `dynamic atexit destructor for 'init_atexit''
+0x180002e90 initialize_legacy_wide_specifiers
+0x180002eb4 __local_stdio_printf_options
+0x180002ec4 __local_stdio_scanf_options
+0x180002ee0 initialize_msvcrt_compatibility
+0x180002f10 dllmain_crt_dispatch
+0x180002f68 dllmain_crt_process_attach
+0x180003080 dllmain_crt_process_detach
+0x180003108 dllmain_dispatch
+0x180003240 _DllMainCRTStartup
+0x180003290 __dyn_tls_init
+0x180003310 __security_check_cookie
+0x180003334 __scrt_acquire_startup_lock
+0x180003374 __scrt_dllmain_after_initialize_c
+0x1800033b0 __scrt_dllmain_before_initialize_c
+0x1800033cc __scrt_dllmain_crt_thread_attach
+0x1800033fc __scrt_dllmain_crt_thread_detach
+0x180003418 __scrt_dllmain_exception_filter
+0x180003480 __scrt_dllmain_uninitialize_c
+0x1800034b8 __scrt_dllmain_uninitialize_critical
+0x1800034d4 __scrt_initialize_crt
+0x180003514 __scrt_initialize_onexit_tables
+0x1800035a8 __scrt_is_nonwritable_in_current_image
+0x180003648 __scrt_release_startup_lock
+0x180003674 __scrt_uninitialize_crt
+0x1800036a4 _onexit
+0x1800036e4 atexit
+0x180003704 operator delete(void *,unsigned __int64)
+0x180003710 type_info::`scalar deleting destructor'(uint)
+0x18000373c operator new(unsigned __int64)
+0x180003780 `eh vector constructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *),void (*)(void *))
+0x1800037f4 `eh vector destructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x180003864 __ArrayUnwind(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x1800038cc operator new(unsigned __int64,std::nothrow_t const &)
+0x1800038f0 __security_init_cookie
+0x1800039a8 __scrt_initialize_type_info(void)
+0x1800039bc __scrt_uninitialize_type_info(void)
+0x1800039d0 __scrt_initialize_default_local_stdio_options
+0x1800039f4 __scrt_get_dyn_tls_init_callback
+0x180003a04 __crt_debugger_hook
+0x180003a14 __scrt_fastfail
+0x180003b7c _RTC_Initialize
+0x180003bc0 _RTC_Terminate
+0x180003c08 __raise_securityfailure
+0x180003c50 __report_gsfailure
+0x180003d28 capture_previous_context
+0x180003db4 __isa_available_init
+0x180003f68 _get_startup_argv_mode
+0x180003f74 __scrt_is_ucrt_dll_in_use
+0x180003f88 operator delete(void *)
+0x180003fa0 _guard_check_icall_nop
+0x180003fac __castguard_check_failure_fastfail
+0x180003fd6 _initterm_0
+0x180003fe2 _initterm_e_0
+0x180003fee __CxxFrameHandler4_0
+0x180003ffa __C_specific_handler_0
+0x180004006 __std_terminate_0
+0x180004012 ___lc_codepage_func
+0x18000401e _o____lc_collate_cp_func_0
+0x18000402a _o____lc_locale_name_func_0
+0x180004036 _o____mb_cur_max_func_0
+0x180004042 _o___pctype_func_0
+0x18000404e _o___std_exception_copy_0
+0x18000405a _o___std_exception_destroy_0
+0x180004066 __std_type_info_destroy_list
+0x180004072 __stdio_common_vsnwprintf_s
+0x18000407e _o___stdio_common_vswprintf_0
+0x18000408a __stdio_common_vswprintf_s
+0x180004096 _o__callnewh_0
+0x1800040a2 _calloc_base
+0x1800040ae _o__cexit_0
+0x1800040ba _o__configure_narrow_argv_0
+0x1800040c6 _crt_atexit
+0x1800040d2 _o__errno_0
+0x1800040de _execute_onexit_table
+0x1800040ea _free_base
+0x1800040f6 _initialize_narrow_environment
+0x180004102 _initialize_onexit_table
+0x18000410e _invalid_parameter_noinfo
+0x18000411a _malloc_base
+0x180004130 _purecall
+0x18000413c _o__register_onexit_function_0
+0x180004148 _o__seh_filter_dll_0
+0x180004154 _wcsdup
+0x180004160 abort
+0x18000416c free
+0x180004178 _o_malloc_0
+0x180004184 _o_setlocale_0
+0x180004190 _o_terminate_0
+0x18000419c wcscpy_s
+0x1800041a8 __CxxFrameHandler3_0
+0x1800041b4 __current_exception_0
+0x1800041c0 __current_exception_context_0
+0x1800041cc memset_0
+0x1800041d8 _CxxThrowException_0
+0x1800041e4 _vsnwprintf_s
+0x180004254 _vsnwprintf
+0x1800042bc vswprintf_s
+0x180004320 operator new[](unsigned __int64,std::nothrow_t const &)
+0x18000432c __scrt_stub_for_acrt_uninitialize_critical
+0x180004338 __scrt_stub_for_is_c_termination_complete
+0x180004350 <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *)
+0x180004380 <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *)
+0x1800043b0 <lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x180004430 <lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x1800044d0 <lambda_fee8cea507d2413a58be13acfb66740a>::<lambda_invoker_cdecl>(void *)
+0x1800044dc wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800044e8 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180004530 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180004568 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x1800045ec wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x1800046b4 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000470c wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180004770 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800047d4 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180004a68 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180004d28 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180004e44 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x180004ecc swprintf_s<10>(ushort (&)[10],ushort const *,...)
+0x180004f18 wil::verify_hresult<long>(long)
+0x180004f24 wil::ResultException::ResultException(wil::FailureInfo const &)
+0x180004f78 wil::ResultException::ResultException(wil::ResultException const &)
+0x18000508c wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x18000514c std::exception::exception(std::exception const &)
+0x180005188 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x180005204 wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x180005288 wistd::function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::~function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>(void)
+0x1800052b0 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x1800052d4 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockShared(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockShared(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x1800052f8 ??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x180005330 wil::details::EnabledStateManager::~EnabledStateManager(void)
+0x18000547c wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x1800054f8 wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x1800056d8 wil::details_abi::RawUsageIndex::~RawUsageIndex(void)
+0x18000571c wil::ResultException::~ResultException(void)
+0x1800057a4 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x18000580c wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x18000587c wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x180005930 wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x1800059e0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x180005a50 wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x180005a90 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x180005ad0 wil::ResultException::`scalar deleting destructor'(uint)
+0x180005b10 std::length_error::`scalar deleting destructor'(uint)
+0x180005b5c wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x180005f5c wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x180006370 wil::details_abi::SemaphoreValue::CreateFromPointer(ushort const *,void *)
+0x180006540 wil::details::DebugBreak(void)
+0x180006554 wil::details::FeatureStateManager::EnsureStateData(void)
+0x180006634 wil::details::EnsureSubscribedToFeatureConfigurationChanges(void)
+0x180006708 wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x1800067d4 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x1800067f8 wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x180006a90 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x180006b10 wil::details::ResultStatus::FromResult(long)
+0x180006b40 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x180006cc0 wil::details::GetCurrentModuleName(void)
+0x180006d04 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x180006fcc wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x180007038 wil::details::GetLastErrorFailHr(void)
+0x180007094 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::GetLocal(bool)
+0x180007150 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x180007248 wil::details_abi::GetThreadLocalDataCache(bool)
+0x180007314 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x1800074b0 wil::details::HrToNtStatus(long)
+0x180007680 wil::details::IsFeatureConfigured(wil_FeatureState *,uint,bool,wil_FeatureStore,int *)
+0x18000775c wil::details::K32GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x1800078a0 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x180007bb8 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x180007c54 wil::details_abi::RawUsageIndex::LowerBound(uchar *,unsigned __int64,void *,unsigned __int64)
+0x180007d60 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x180007e9c wil::details::NtStatusToHr(long)
+0x180007ef8 wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x18000800c wil::details::EnabledStateManager::OnStateChange(void)
+0x1800080a0 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x180008160 wil::details::EnabledStateManager::ProcessShutdown(void)
+0x180008230 wil::details_abi::FeatureStateData::ProcessShutdown(void)
+0x1800082d8 wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x180008424 wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x18000856c wil::details::RecognizeCaughtExceptionFromCallback(ushort *,unsigned __int64)
+0x1800085b8 wil::details_abi::UsageIndexes::Record(void)
+0x1800086c8 wil::details::EnabledStateManager::RecordCachedUsageUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> const &)
+0x18000889c wil::details::RecordException(long)
+0x1800088c0 wil::details::RecordFailFast(long)
+0x1800088d4 wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x180008a10 wil::details::RecordLog(long)
+0x180008a30 wil::details::RecordReturn(long)
+0x180008a50 wil::details::RecordSRUMFeatureUsage(uint,uint,uint)
+0x180008a84 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x180008ad8 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x180008b30 wil::details_abi::FeatureStateData::RecordUsage(void)
+0x180008bf4 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x180008d70 wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x180009188 wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x180009540 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x1800096dc wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x180009890 wil::details::ResultFromCaughtExceptionInternal(ushort *,unsigned __int64,bool *)
+0x180009990 wil::details::Rethrow(void)
+0x1800099a4 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x1800099c4 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x1800099f0 wil::details::RtlDllShutdownInProgress(void)
+0x180009a70 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x180009af0 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x180009d04 wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x180009e38 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x18000a368 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x18000a45c StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x18000a504 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x18000a594 wil::details::SubscribeFeatureStateCacheToConfigurationChanges(wil_details_FeatureStateCache *,wil_FeatureChangeTime,uint)
+0x18000a63c wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x18000a734 wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x18000a848 wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x18000a8e0 wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x18000a9c4 wil::ThrowResultException(wil::FailureInfo const &)
+0x18000a9f0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x18000aa1c wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x18000acf4 wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x18000ad68 wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x18000adf4 VmlDebugSetDefaultTraceFilter(void)
+0x18000b110 VmlpTraceWilFailure(wil::FailureInfo const &)
+0x18000b1b0 wil::details::WilApiImpl_GetFeatureEnabledState(uint,FEATURE_CHANGE_TIME,int *)
+0x18000b220 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x18000b370 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x18000b3b0 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x18000b408 wil::details::WilApi_RecordFeatureUsageReports(__WIL_RTL_FEATURE_USAGE_DATA *,unsigned __int64)
+0x18000b470 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x18000b4dc wil::details::WilFailFast(wil::FailureInfo const &)
+0x18000b590 wil::details::WilInternalTelAssertUM(char const *,void const *)
+0x18000b660 wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x18000b68c wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x18000b798 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x18000b79f nullsub_1
+0x18000b7a8 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x18000b7d0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__move(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x18000b7f4 wil::details::shared_buffer::create(unsigned __int64)
+0x18000b8f0 Vml::VmDelegate::QuiesceSelf(void)
+0x18000b8fc wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x18000b9a0 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x18000ba90 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x18000bb28 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x18000bbb0 wil::ResultException::what(void)
+0x18000bcc0 std::exception::what(void)
+0x18000bcdc wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x18000bed0 VmlDebugTrace
+0x18000bfa4 VmlDebugTraceEx
+0x18000c0bc VmlDebugTraceWithError
+0x18000c2b4 VmlIsDebugTraceEnabled
+0x18000c32c VmlpDebugTraceCaptureStackTrace
+0x18000c384 memcpy_s
+0x18000c420 wil_QueryFeatureState
+0x18000c590 wil_StagingConfig_LogStagedFeatureUsage
+0x18000c634 wil_details_NtQueryWnfStateData
+0x18000c6dc wil_details_NtUpdateWnfStateData
+0x18000c7a0 <lambda_5656116f64dd377d0991f5301c2fbdf9>::<lambda_invoker_cdecl>(void)
+0x18000c818 std::operator+<ushort,std::char_traits<ushort>,std::allocator<ushort>>(ushort const * const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x18000c91c std::operator<<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x18000c98c Marshal::Details::ParseJsonVariant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>::operator()<0>(void)
+0x18000cb90 Marshal::Details::ClearArrayVoid<std::vector<uint,std::allocator<uint>>>(void *)
+0x18000cbb0 Marshal::Details::ClearArrayVoid<std::vector<Schema::VirtualMachines::Resources::Storage::Plan9Share,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>>>(void *)
+0x18000cc20 Marshal::Details::ClearArrayVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>>(void *)
+0x18000cc70 Marshal::Details::ClearArrayVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>>(void *)
+0x18000ccf0 Marshal::Details::ClearArrayVoid<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>(void *)
+0x18000cd40 Marshal::Details::FormatString<32>(ushort (&)[32],ushort const *,...)
+0x18000cda4 Marshal::FromConfigurationXml<Config::Devices::Storage::VirtualSMB,>(ISequentialStream *,bool,Config::Devices::Storage::VirtualSMB *,Marshal::UnmarshalFlags)
+0x18000d05c Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>,>(Marshal::JsonParser &,std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> *,Marshal::UnmarshalFlags)
+0x18000d234 Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>,>(ushort const *,std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> *,Marshal::UnmarshalFlags)
+0x18000d34c Marshal::Details::FromJsonGeneric<uint,>(Marshal::JsonParser &,uint *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000d398 Marshal::Details::FromJsonGeneric<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::JsonParser &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000d40c Marshal::Details::FromJsonGeneric<std::vector<uchar,std::allocator<uchar>>,>(Marshal::JsonParser &,std::vector<uchar,std::allocator<uchar>> *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000d554 Marshal::Details::FromJsonGeneric<Schema::VirtualMachines::Resources::Storage::Plan9ShareFlags,Marshal::AsUncheckedInteger>(Marshal::JsonParser &,Schema::VirtualMachines::Resources::Storage::Plan9ShareFlags *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>,Marshal::AsUncheckedInteger)
+0x18000d57c Marshal::Details::FromJsonGeneric<bool,>(Marshal::JsonParser &,bool *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000d5d8 Marshal::FromJsonValue<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,>(Marshal::JsonParser &,Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream *,Marshal::UnmarshalContext const &)
+0x18000d650 Marshal::FromJsonValue<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,>(Marshal::JsonParser &,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,Marshal::UnmarshalContext const &)
+0x18000d6d0 Marshal::Details::FromJsonVoid<uint,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000d6e0 Marshal::Details::FromJsonVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000d6f0 Marshal::Details::FromJsonVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000d700 Marshal::Details::FromJsonVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShareOptions,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000d780 Marshal::Details::FromJsonVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000d790 Marshal::Details::FromJsonVoid<std::vector<uchar,std::allocator<uchar>>,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000d7a0 Marshal::Details::FromJsonVoid<std::vector<uint,std::allocator<uint>>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000d8f0 Marshal::Details::FromJsonVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000da30 Marshal::Details::FromJsonVoid<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000dbd0 Marshal::Details::FromJsonVoid<Schema::VirtualMachines::Resources::Storage::Plan9ShareFlags,Marshal::AsUncheckedInteger>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000dbf0 Marshal::Details::FromJsonVoid<bool,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000dbfc Marshal::FromRepositoryXml<IVirtualDeviceRepository * &,Config::Devices::Storage::VirtualSMB,>(IVirtualDeviceRepository * &,Config::Devices::Storage::VirtualSMB *,Marshal::UnmarshalFlags)
+0x18000dd60 ??$InvokeFunctionWithActivityTransfer@VVSmbVdevResume@VSmbVDevTraceProvider@@P6AJPEAU_VMUSRV_CONTEXT@@@ZAEAPEAU3@@@YA?A_TAEAVVSmbVdevResume@VSmbVDevTraceProvider@@P6AJPEAU_VMUSRV_CONTEXT@@@ZAEAPEAU2@@Z
+0x18000de30 Marshal::Details::IsDefaultVoid<Schema::VirtualMachines::Resources::Storage::VSmbShareFlags>(void const *,unsigned __int64)
+0x18000de40 Marshal::Details::IsDefaultVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShareOptions>(void const *,unsigned __int64)
+0x18000de60 Marshal::Details::IsDefaultVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(void const *,unsigned __int64)
+0x18000ded0 Marshal::Details::IsDefaultVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>>(void const *,unsigned __int64)
+0x18000df00 Marshal::Details::IsDefaultVoid<bool>(void const *,unsigned __int64)
+0x18000df14 wil::MakeOrThrow<Marshal::Details::ByteArrayReader,gsl::span<gsl::byte const,-1>>(gsl::span<gsl::byte const,-1> &&)
+0x18000dfec wil::MakeOrThrow<Marshal::Details::UTF16StringWriter,>(void)
+0x18000e0d0 Marshal::ReadXml<Schema::VirtualMachines::Resources::Storage::Plan9Share,>(Marshal::XmlReader &,Schema::VirtualMachines::Resources::Storage::Plan9Share *,Marshal::UnmarshalContext const &)
+0x18000e150 Marshal::ReadXml<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,>(Marshal::XmlReader &,Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream *,Marshal::UnmarshalContext const &)
+0x18000e1d0 Marshal::ReadXml<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,>(Marshal::XmlReader &,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,Marshal::UnmarshalContext const &)
+0x18000e250 Marshal::Details::ReadXmlGeneric<uint,>(Marshal::XmlReader &,uint *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e318 Marshal::Details::ReadXmlGeneric<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::XmlReader &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e388 Marshal::Details::ReadXmlGeneric<std::vector<uchar,std::allocator<uchar>>,>(Marshal::XmlReader &,std::vector<uchar,std::allocator<uchar>> *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e59c Marshal::Details::ReadXmlGeneric<Schema::VirtualMachines::Resources::Storage::Plan9ShareFlags,Marshal::AsUncheckedInteger>(Marshal::XmlReader &,Schema::VirtualMachines::Resources::Storage::Plan9ShareFlags *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>,Marshal::AsUncheckedInteger)
+0x18000e64c Marshal::Details::ReadXmlGeneric<bool,>(Marshal::XmlReader &,bool *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e780 Marshal::Details::ReadXmlVoid<uint,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e790 Marshal::Details::ReadXmlVoid<Schema::VirtualMachines::Resources::Storage::Plan9Share,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e7a0 Marshal::Details::ReadXmlVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e7b0 Marshal::Details::ReadXmlVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e7c0 Marshal::Details::ReadXmlVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShareOptions,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e840 Marshal::Details::ReadXmlVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e850 Marshal::Details::ReadXmlVoid<std::vector<uchar,std::allocator<uchar>>,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e860 Marshal::Details::ReadXmlVoid<std::vector<uint,std::allocator<uint>>,Marshal::ModifierList<>>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e8d0 Marshal::Details::ReadXmlVoid<std::vector<Schema::VirtualMachines::Resources::Storage::Plan9Share,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>>,Marshal::ModifierList<>>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000e9d0 Marshal::Details::ReadXmlVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>,Marshal::ModifierList<>>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000ea80 Marshal::Details::ReadXmlVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>,Marshal::ModifierList<>>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000ebc0 Marshal::Details::ReadXmlVoid<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,Marshal::ModifierList<>>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000ec60 Marshal::Details::ReadXmlVoid<Schema::VirtualMachines::Resources::Storage::VSmbShareFlags,Marshal::AsUncheckedInteger>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000ec80 Marshal::Details::ReadXmlVoid<bool,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000ec8c wil::details::ReportFailure_Base<0,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18000ecc4 wil::details::ReportFailure_CaughtException<1>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x18000ee0c wil::details::ReportFailure_CaughtException<2>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x18000ef68 wil::details::ReportFailure_GetLastError<0>(void *,uint,char const *,char const *,char const *,void *)
+0x18000efe8 wil::details::ReportFailure_Hr<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000f04c wil::details::ReportFailure_HrMsg<0>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x18000f0c4 wil::details::ReportFailure_Msg<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x18000f134 wil::details::ReportFailure_NoReturn<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18000f414 wil::details::ReportFailure_Win32<0>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x18000f490 Marshal::Details::SetDefaultVoid<Schema::VirtualMachines::Resources::Storage::VSmbShareFlags>(void *,unsigned __int64)
+0x18000f4a0 Marshal::Details::SetDefaultVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShareOptions>(void *,unsigned __int64)
+0x18000f520 Marshal::Details::SetDefaultVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(void *,unsigned __int64)
+0x18000f560 Marshal::Details::SetDefaultVoid<std::vector<uchar,std::allocator<uchar>>>(void *,unsigned __int64)
+0x18000f5e0 Marshal::Details::SetDefaultVoid<std::vector<uint,std::allocator<uint>>>(void *,unsigned __int64)
+0x18000f620 Marshal::Details::SetDefaultVoid<std::vector<Schema::VirtualMachines::Resources::Storage::Plan9Share,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>>>(void *,unsigned __int64)
+0x18000f680 Marshal::Details::SetDefaultVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>>(void *,unsigned __int64)
+0x18000f6e0 Marshal::Details::SetDefaultVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>>(void *,unsigned __int64)
+0x18000f740 Marshal::Details::SetDefaultVoid<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>(void *,unsigned __int64)
+0x18000f7a0 Marshal::Details::SetDefaultVoid<bool>(void *,unsigned __int64)
+0x18000f7b0 Marshal::ToJson<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &,>(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &,Marshal::MarshalFlags)
+0x18000f828 Marshal::ToJson<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>> const &,>(std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>> const &,Marshal::MarshalFlags)
+0x18000f8c0 Marshal::ToJsonValue<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,>(Marshal::JsonWriter &,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &,Marshal::MarshalContext const &)
+0x18000f950 Marshal::Details::ToJsonVoid<Schema::VirtualMachines::Resources::Storage::VSmbShareFlags,Marshal::AsUncheckedInteger>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000f980 Marshal::Details::ToJsonVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fa10 Marshal::Details::ToJsonVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fa20 Marshal::Details::ToJsonVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShareOptions,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fab0 Marshal::Details::ToJsonVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fb00 Marshal::Details::ToJsonVoid<std::vector<uchar,std::allocator<uchar>>,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fbd0 Marshal::Details::ToJsonVoid<std::vector<uint,std::allocator<uint>>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fc10 Marshal::Details::ToJsonVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fc60 Marshal::Details::ToJsonVoid<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fca0 Marshal::Details::ToJsonVoid<bool,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18000fce4 Marshal::Details::WriteJson<unsigned __int64>(Marshal::JsonWriter &,unsigned __int64 const &)
+0x18000fd50 Marshal::Details::WriteXmlVoid<Schema::VirtualMachines::Resources::Storage::VSmbShareFlags,Marshal::AsUncheckedInteger>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x18000fde0 Marshal::Details::WriteXmlVoid<Schema::VirtualMachines::Resources::Storage::Plan9Share,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x18000ff30 Marshal::Details::WriteXmlVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180010080 Marshal::Details::WriteXmlVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x1800101d0 Marshal::Details::WriteXmlVoid<Schema::VirtualMachines::Resources::Storage::VirtualSmbShareOptions,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180010320 Marshal::Details::WriteXmlVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180010360 Marshal::Details::WriteXmlVoid<std::vector<uchar,std::allocator<uchar>>,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180010440 Marshal::Details::WriteXmlVoid<std::vector<uint,std::allocator<uint>>,Marshal::ModifierList<>>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180010490 Marshal::Details::WriteXmlVoid<std::vector<Schema::VirtualMachines::Resources::Storage::Plan9Share,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>>,Marshal::ModifierList<>>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x1800104e0 Marshal::Details::WriteXmlVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>,Marshal::ModifierList<>>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180010540 Marshal::Details::WriteXmlVoid<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>,Marshal::ModifierList<>>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x1800105a0 Marshal::Details::WriteXmlVoid<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,Marshal::ModifierList<>>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x1800105f0 Marshal::Details::WriteXmlVoid<bool,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x1800106b0 std::_Allocate_at_least_helper<std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>(std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> &,unsigned __int64 &)
+0x18001072c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Allocate_for_capacity<0>(std::allocator<ushort> &,unsigned __int64 &)
+0x1800107ac std::vector<uint,std::allocator<uint>>::_Assign_counted_range<uint *>(uint *,unsigned __int64)
+0x1800108e8 std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::_Assign_counted_range<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream *>(Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream *,unsigned __int64)
+0x180010a44 std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>::_Assign_counted_range<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *>(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,unsigned __int64)
+0x180010b78 std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Assign_counted_range<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,unsigned __int64)
+0x180010cf4 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Construct<1,ushort const *>(ushort const * const,unsigned __int64)
+0x180010db4 std::_Destroy_range<std::allocator<VmbfsServer::MOUNT_POINT>>(VmbfsServer::MOUNT_POINT *,VmbfsServer::MOUNT_POINT * const,std::allocator<VmbfsServer::MOUNT_POINT> &)
+0x180010dec std::_Destroy_range<std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>>(Schema::VirtualMachines::Resources::Storage::Plan9Share *,Schema::VirtualMachines::Resources::Storage::Plan9Share * const,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share> &)
+0x180010e44 std::_Destroy_range<std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>(Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream *,Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream * const,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream> &)
+0x180010e7c std::_Destroy_range<std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare * const,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> &)
+0x180010eec std::_Destroy_range<std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> * const,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>> &)
+0x180010f24 std::_Uninitialized_backout_al<std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::_Emplace_back<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream &>(Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream &)
+0x180011034 std::vector<uint,std::allocator<uint>>::_Emplace_reallocate<>(uint * const)
+0x180011194 std::vector<Schema::VirtualMachines::Resources::Storage::Plan9Share,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>>::_Emplace_reallocate<>(Schema::VirtualMachines::Resources::Storage::Plan9Share * const)
+0x1800113e4 std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::_Emplace_reallocate<>(Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream * const)
+0x1800115a8 std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>::_Emplace_reallocate<>(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare * const)
+0x18001175c std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Emplace_reallocate<>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> * const)
+0x1800119c0 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Emplace_reallocate<std::basic_string_view<ushort,std::char_traits<ushort>> &,Marshal::UnmarshalError &>(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> * const,std::basic_string_view<ushort,std::char_traits<ushort>> &,Marshal::UnmarshalError &)
+0x180011d1c std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>::_Emplace_reallocate<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &>(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare * const,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &)
+0x180011e6c std::vector<ushort const *,std::allocator<ushort const *>>::_Emplace_reallocate<ushort const *>(ushort const * * const,ushort const * &&)
+0x180012024 std::vector<_VMUSRV_ALTERNATE_DATA_STREAM_INFO,std::allocator<_VMUSRV_ALTERNATE_DATA_STREAM_INFO>>::_Emplace_reallocate<_VMUSRV_ALTERNATE_DATA_STREAM_INFO>(_VMUSRV_ALTERNATE_DATA_STREAM_INFO * const,_VMUSRV_ALTERNATE_DATA_STREAM_INFO &&)
+0x1800121d4 std::_Tree_val<std::_Tree_simple_types<std::pair<ulong const,VSmb::Plan9Server>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<ulong const,VSmb::Plan9Server>,void *>>>(std::allocator<std::_Tree_node<std::pair<ulong const,VSmb::Plan9Server>,void *>> &,std::_Tree_node<std::pair<ulong const,VSmb::Plan9Server>,void *> *)
+0x180012244 std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>,void *>>>(std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>,void *>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>,void *> *)
+0x1800122bc std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned __int64 const,IUnknown *>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,IUnknown *>,void *>>>(std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,IUnknown *>,void *>> &,std::_Tree_node<std::pair<unsigned __int64 const,IUnknown *>,void *> *)
+0x180012308 std::vector<ushort const *,std::allocator<ushort const *>>::_Reallocate<0>(unsigned __int64 &)
+0x18001241c std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>::_Reallocate<0>(unsigned __int64 &)
+0x180012494 std::vector<_VMUSRV_ALTERNATE_DATA_STREAM_INFO,std::allocator<_VMUSRV_ALTERNATE_DATA_STREAM_INFO>>::_Reallocate<0>(unsigned __int64 &)
+0x180012574 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_3fdb14453883e86a37ebade6a7a0ebb0>,ushort>(unsigned __int64,<lambda_3fdb14453883e86a37ebade6a7a0ebb0>,ushort)
+0x1800126a8 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_7030d12a21dba11210293044e97fe9c7>,ushort const *,unsigned __int64>(unsigned __int64,<lambda_7030d12a21dba11210293044e97fe9c7>,ushort const *,unsigned __int64)
+0x1800127f8 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort>(unsigned __int64,<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort)
+0x18001293c std::vector<uint,std::allocator<uint>>::_Resize_reallocate<uint>(unsigned __int64,uint const &)
+0x180012a94 std::vector<uchar,std::allocator<uchar>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x180012bf4 std::vector<uint,std::allocator<uint>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x180012d1c std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x180012eb0 std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x180013044 std::_Uninitialized_copy_n<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,unsigned __int64,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> &)
+0x1800130e0 std::_Uninitialized_move<Schema::VirtualMachines::Resources::Storage::Plan9Share *,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>>(Schema::VirtualMachines::Resources::Storage::Plan9Share * const,Schema::VirtualMachines::Resources::Storage::Plan9Share * const,Schema::VirtualMachines::Resources::Storage::Plan9Share *,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share> &)
+0x180013214 std::_Uninitialized_move<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream *,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>(Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream * const,Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream * const,Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream *,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream> &)
+0x1800132a4 std::_Uninitialized_move<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare * const,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare * const,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> &)
+0x180013454 _tlgWriteActivityAutoStop<16777216,4>(_tlgProvider_t const *,_GUID const *)
+0x1800134c4 std::copy<std::_Vb_iterator<std::_Wrap_alloc<std::allocator<uint>>>,std::_Vb_iterator<std::_Wrap_alloc<std::allocator<uint>>>>(std::_Vb_iterator<std::_Wrap_alloc<std::allocator<uint>>>,std::_Vb_iterator<std::_Wrap_alloc<std::allocator<uint>>>,std::_Vb_iterator<std::_Wrap_alloc<std::allocator<uint>>>)
+0x180013570 std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>::emplace<1,,0>(void)
+0x180013678 std::_Tree<std::_Tmap_traits<ulong,VSmb::Plan9Server,std::less<ulong>,std::allocator<std::pair<ulong const,VSmb::Plan9Server>>,0>>::erase<std::_Tree_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<ulong const,VSmb::Plan9Server>>>>,0>(std::_Tree_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<ulong const,VSmb::Plan9Server>>>>)
+0x180013718 std::map<ulong,VSmb::Plan9Server,std::less<ulong>,std::allocator<std::pair<ulong const,VSmb::Plan9Server>>>::try_emplace<VSmb::Plan9Server>(ulong &&,VSmb::Plan9Server &&)
+0x18001381c std::map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>,std::less<void>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>>>::try_emplace<wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>> &&)
+0x180013940 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>(char const *,bool)
+0x180013a10 Microsoft::WRL::ComPtr<IUnknown>::ComPtr<IUnknown>(void)
+0x180013a20 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180013ae8 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(unsigned __int64,ushort)
+0x180013bb0 std::vector<uint,std::allocator<uint>>::vector<uint,std::allocator<uint>>(std::vector<uint,std::allocator<uint>> const &)
+0x180013c48 std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>(std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>> const &)
+0x180013d80 std::vector<bool,std::allocator<bool>>::vector<bool,std::allocator<bool>>(unsigned __int64,std::allocator<bool> const &)
+0x180013e5c VSmb::VSmb(void)
+0x1800142e8 Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::VirtualSmbShare(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &)
+0x1800144b0 Vml::VmSharableObject::VmSharableObject(void)
+0x180014554 std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x180014598 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x1800145dc std::bad_array_new_length::bad_array_new_length(void)
+0x180014604 std::bad_variant_access::bad_variant_access(std::bad_variant_access const &)
+0x180014648 std::bad_variant_access::bad_variant_access(void)
+0x180014664 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>(void)
+0x1800146d8 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::ActivityData<VSmbVDevTraceProvider,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<VSmbVDevTraceProvider,_TlgReflectorTag_Param0IsProviderType>(void)
+0x180014760 Microsoft::WRL::ComPtr<Marshal::Details::ByteArrayReader>::~ComPtr<Marshal::Details::ByteArrayReader>(void)
+0x18001478c ServiceDependencies<IVmbusServices,IVmGuestMemoryAccess,IVmMemoryManagement,IVmVidMemoryManagement,IVmProcessorServices,IVmHandleBrokerServices,IVmTimeSource>::Mixin<ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>>::~Mixin<ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>>(void)
+0x180014810 VirtualDevice<ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>,ServiceDependencies<IVmbusServices,IVmGuestMemoryAccess,IVmMemoryManagement,IVmVidMemoryManagement,IVmProcessorServices,IVmHandleBrokerServices,IVmTimeSource>>::~VirtualDevice<ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>,ServiceDependencies<IVmbusServices,IVmGuestMemoryAccess,IVmMemoryManagement,IVmVidMemoryManagement,IVmProcessorServices,IVmHandleBrokerServices,IVmTimeSource>>(void)
+0x18001481c Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::~VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>(void)
+0x18001487c std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<ulong const,VSmb::Plan9Server>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<ulong const,VSmb::Plan9Server>,void *>>>(void)
+0x1800148a0 std::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>,void *>>>::~_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>,void *>>>(void)
+0x1800148c4 std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,IUnknown *>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,IUnknown *>,void *>>>(void)
+0x1800148e8 std::_Tidy_guard<std::vector<uchar,std::allocator<uchar>>>::~_Tidy_guard<std::vector<uchar,std::allocator<uchar>>>(void)
+0x180014954 std::_Tidy_guard<std::vector<uint,std::allocator<uint>>>::~_Tidy_guard<std::vector<uint,std::allocator<uint>>>(void)
+0x1800149c4 std::_Tidy_guard<std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>::~_Tidy_guard<std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>(void)
+0x1800149e4 std::_Tidy_guard<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>>::~_Tidy_guard<std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>>(void)
+0x180014a04 std::_Tidy_guard<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>::~_Tidy_guard<std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>(void)
+0x180014a24 std::_Tree<std::_Tmap_traits<ulong,VSmb::Plan9Server,std::less<ulong>,std::allocator<std::pair<ulong const,VSmb::Plan9Server>>,0>>::~_Tree<std::_Tmap_traits<ulong,VSmb::Plan9Server,std::less<ulong>,std::allocator<std::pair<ulong const,VSmb::Plan9Server>>,0>>(void)
+0x180014aa0 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>,std::less<void>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>>,0>>::~_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>,std::less<void>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>>,0>>(void)
+0x180014b34 std::_Uninitialized_backout_al<std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::~_Uninitialized_backout_al<std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(void)
+0x180014b6c std::_Uninitialized_backout_al<std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::~_Uninitialized_backout_al<std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>(void)
+0x180014ba4 std::_Uninitialized_backout_al<std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>::~_Uninitialized_backout_al<std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>(void)
+0x180014c10 std::_Uninitialized_backout_al<std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::~_Uninitialized_backout_al<std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>(void)
+0x180014c48 std::_Variant_destroy_layer_<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>::~_Variant_destroy_layer_<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>(void)
+0x180014cc0 std::vector<bool,std::allocator<bool>>::~vector<bool,std::allocator<bool>>(void)
+0x180014ccc std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x180014d3c wil::com_ptr_t<IUnknown,wil::err_exception_policy>::~com_ptr_t<IUnknown,wil::err_exception_policy>(void)
+0x180014d64 wil::details::lambda_call<<lambda_060744a61d6cd515d9e250beadab1796> >::~lambda_call<<lambda_060744a61d6cd515d9e250beadab1796> >
+0x180014dcc wil::details::lambda_call<<lambda_0e7676428c36d22fad20d4a19834da11> >::~lambda_call<<lambda_0e7676428c36d22fad20d4a19834da11> >
+0x180014e04 wil::details::lambda_call<<lambda_17d1f3f5b8a3b1bcf46fdf07850bb295> >::~lambda_call<<lambda_17d1f3f5b8a3b1bcf46fdf07850bb295> >
+0x180014e44 wil::details::lambda_call<<lambda_17d5f2342e4595ae9f33e86e45fe1163> >::~lambda_call<<lambda_17d5f2342e4595ae9f33e86e45fe1163> >
+0x180014e70 wil::details::lambda_call<<lambda_3a478ee597c0f16f0480a492395ba4be> >::~lambda_call<<lambda_3a478ee597c0f16f0480a492395ba4be> >
+0x180014f14 wil::details::lambda_call<<lambda_561d75cc3cae6652fb7aecbdfea22e14> >::~lambda_call<<lambda_561d75cc3cae6652fb7aecbdfea22e14> >
+0x180014f60 std::map<ulong,VSmb::Plan9Server,std::less<ulong>,std::allocator<std::pair<ulong const,VSmb::Plan9Server>>>::~map<ulong,VSmb::Plan9Server,std::less<ulong>,std::allocator<std::pair<ulong const,VSmb::Plan9Server>>>(void)
+0x180014f6c std::map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>,std::less<void>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>>>::~map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>,std::less<void>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>>>(void)
+0x180014f78 std::map<unsigned __int64,IUnknown *,std::less<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const,IUnknown *>>>::~map<unsigned __int64,IUnknown *,std::less<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const,IUnknown *>>>(void)
+0x180014fd0 std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>::~pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>(void)
+0x180014fdc std::pair<bool,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>::~pair<bool,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>(void)
+0x180014fec wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>(void)
+0x180015018 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void (*)(void *),&CoTaskMemFree(void *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void (*)(void *),&CoTaskMemFree(void *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>(void)
+0x18001503c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void (*)(void *),&wil::details::FreeProcessHeap(void *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void (*)(void *),&wil::details::FreeProcessHeap(void *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>(void)
+0x180015078 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HINSTANCE__ *,int (*)(HINSTANCE__ *),&FreeLibrary(HINSTANCE__ *),wistd::integral_constant<unsigned __int64,0>,HINSTANCE__ *,HINSTANCE__ *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HINSTANCE__ *,int (*)(HINSTANCE__ *),&FreeLibrary(HINSTANCE__ *),wistd::integral_constant<unsigned __int64,0>,HINSTANCE__ *,HINSTANCE__ *,0,std::nullptr_t>>>(void)
+0x18001509c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<unsigned __int64,int (*)(unsigned __int64),&closesocket(unsigned __int64),wistd::integral_constant<unsigned __int64,0>,unsigned __int64,unsigned __int64,-1,unsigned __int64>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<unsigned __int64,int (*)(unsigned __int64),&closesocket(unsigned __int64),wistd::integral_constant<unsigned __int64,0>,unsigned __int64,unsigned __int64,-1,unsigned __int64>>>(void)
+0x1800150c4 std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>::~variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>(void)
+0x1800150d0 std::vector<uchar,std::allocator<uchar>>::~vector<uchar,std::allocator<uchar>>(void)
+0x180015138 std::vector<uint,std::allocator<uint>>::~vector<uint,std::allocator<uint>>(void)
+0x1800151a4 std::vector<ushort const *,std::allocator<ushort const *>>::~vector<ushort const *,std::allocator<ushort const *>>(void)
+0x180015210 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::~vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(void)
+0x18001521c std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Tidy(void)
+0x1800152cc std::vector<_VMUSRV_ALTERNATE_DATA_STREAM_INFO,std::allocator<_VMUSRV_ALTERNATE_DATA_STREAM_INFO>>::~vector<_VMUSRV_ALTERNATE_DATA_STREAM_INFO,std::allocator<_VMUSRV_ALTERNATE_DATA_STREAM_INFO>>(void)
+0x18001534c std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::~vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>(void)
+0x180015358 AutoCloseRepository::~AutoCloseRepository(void)
+0x180015380 Marshal::JsonParser::~JsonParser(void)
+0x1800153a8 VSmb::Plan9Server::~Plan9Server(void)
+0x1800153d0 wil::details::ThreadFailureCallbackHolder::~ThreadFailureCallbackHolder(void)
+0x180015444 TraceLoggingThreadActivityIdSetter::~TraceLoggingThreadActivityIdSetter(void)
+0x180015460 VSmb::~VSmb(void)
+0x180015670 VSmbVDevTraceProvider::VSmbVdevAdd9PShare::~VSmbVdevAdd9PShare(void)
+0x18001569c VSmbVDevTraceProvider::VSmbVdevAddResource::~VSmbVdevAddResource(void)
+0x1800156c8 VSmbVDevTraceProvider::VSmbVdevAddShare::~VSmbVdevAddShare(void)
+0x1800156f4 VSmbVDevTraceProvider::VSmbVdevModify9PShare::~VSmbVdevModify9PShare(void)
+0x180015720 VSmbVDevTraceProvider::VSmbVdevModifyResource::~VSmbVdevModifyResource(void)
+0x18001574c VSmbVDevTraceProvider::VSmbVdevModifyShare::~VSmbVdevModifyShare(void)
+0x180015778 VSmbVDevTraceProvider::VSmbVdevPause::~VSmbVdevPause(void)
+0x1800157a4 VSmbVDevTraceProvider::VSmbVdevPowerOnCommon::~VSmbVdevPowerOnCommon(void)
+0x1800157d0 VSmbVDevTraceProvider::VSmbVdevRemove9PShare::~VSmbVdevRemove9PShare(void)
+0x1800157fc VSmbVDevTraceProvider::VSmbVdevRemoveResource::~VSmbVdevRemoveResource(void)
+0x180015828 VSmbVDevTraceProvider::VSmbVdevRemoveShare::~VSmbVdevRemoveShare(void)
+0x180015854 VSmbVDevTraceProvider::VSmbVdevResume::~VSmbVdevResume(void)
+0x180015880 VSmbVDevTraceProvider::VSmbVdevSave::~VSmbVdevSave(void)
+0x1800158ac VirtualDeviceBase::~VirtualDeviceBase(void)
+0x1800158dc Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream::~VirtualSmbAlternateDataStream(void)
+0x18001594c Vml::VmAutoLock::~VmAutoLock(void)
+0x18001597c Vml::VmBstr::~VmBstr(void)
+0x1800159a0 Vml::VmCriticalSection::~VmCriticalSection(void)
+0x1800159b4 Vml::VmSharableObject::~VmSharableObject(void)
+0x180015ac0 VmbfsServer::~VmbfsServer(void)
+0x180015b24 std::pair<void *,Vml::VmpModuleInfo>::~pair<void *,Vml::VmpModuleInfo>(void)
+0x180015b34 std::bad_cast::~bad_cast(void)
+0x180015b50 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::operator=(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &&)
+0x180015bf0 std::vector<uchar,std::allocator<uchar>>::operator=(std::vector<uchar,std::allocator<uchar>> &&)
+0x180015c90 std::vector<uint,std::allocator<uint>>::operator=(std::vector<uint,std::allocator<uint>> &&)
+0x180015d34 Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream::operator=(Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream const &)
+0x180015e14 Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::operator=(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &)
+0x180015f30 [thunk]:VSmb::`vector deleting destructor'`adjustor{344}' (uint)
+0x180015f50 [thunk]:VSmb::`vector deleting destructor'`adjustor{26296}' (uint)
+0x180015f70 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<6>,ISequentialStream>::`scalar deleting destructor'(uint)
+0x180015fa0 Marshal::Details::ByteArrayReader::`scalar deleting destructor'(uint)
+0x180015fd0 wil::TraceLoggingProvider::`vector deleting destructor'(uint)
+0x180016040 Marshal::Details::UTF16StringWriter::`vector deleting destructor'(uint)
+0x180016090 VSmb::`scalar deleting destructor'(uint)
+0x1800160e0 VmbfsTraceProvider::`scalar deleting destructor'(uint)
+0x180016150 Vml::VmAutoLock::`scalar deleting destructor'(uint)
+0x1800161a8 VSmb::Add9PShare(Schema::VirtualMachines::Resources::Storage::Plan9Share const &,bool,void *,_GUID const *)
+0x180016720 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::AddRef(void)
+0x180016750 VSmb::AddRef(void)
+0x1800167a0 [thunk]:VSmb::AddRef`adjustor{368}' (void)
+0x1800167c0 [thunk]:VSmb::AddRef`adjustor{376}' (void)
+0x1800167e0 [thunk]:VSmb::AddRef`adjustor{384}' (void)
+0x180016800 VSmb::AddResource(ushort const *,IVmHandleBroker *)
+0x180016bd4 VSmb::AddShare(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &,void *,_GUID const *)
+0x180017270 Vml::VmSharableObject::AddWeakUserInternal(type_info const &)
+0x1800173ac Marshal::Details::AppendDecodedBase64(gsl::span<ushort const,-1>,std::vector<uchar,std::allocator<uchar>> &)
+0x1800176e8 Marshal::Details::AppendEncodedBase64(gsl::span<uchar const,-1>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x1800178f0 Marshal::Details::UnmarshalFieldContext::AppendKeySuffix(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x180017958 Marshal::Details::ArrayToJson(Marshal::JsonWriter &,void const *,unsigned __int64,Marshal::MarshalContext const &,Marshal::Details::BaseTypeData const *,Marshal::Details::JsonTypeData const *,unsigned __int64)
+0x180017a90 Marshal::JsonParser::BeginAggregate(char,char,Marshal::JsonParser::ParseError)
+0x180017bb4 Marshal::XmlReader::CaptureNodeName(bool)
+0x180017c60 Vml::VmSharableObject::ComposeWithInternal(Vml::VmSharableObject *,type_info const &,bool)
+0x180017cec VSmb::CreateDirectMappedSectionView(void *,unsigned __int64,_VMUSRV_DIRECT_MAP_FLAGS,unsigned __int64,uint,unsigned __int64 *,uchar *,unsigned __int64 *)
+0x180018290 Vml::VmSharableObject::DecrementContainedObjectCount(void)
+0x180018384 Vml::VmSharableObject::DecrementUserCount(void)
+0x18001849c Vml::VmSharableObject::DecrementWeakUserCount(void)
+0x1800185f8 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x180018740 VSmb::DirectMappingCreateCallback(void *,void *,unsigned __int64,_VMUSRV_DIRECT_MAP_FLAGS,unsigned __int64,uint,unsigned __int64 *,uchar *,unsigned __int64 *)
+0x1800187a0 VSmb::DirectMappingDestroyCallback(void *,unsigned __int64)
+0x1800188d0 VSmb::EnableOptimizations(VDEVStateFlags)
+0x180018938 Marshal::Details::FailFast(void)
+0x18001893f nullsub_2
+0x180018948 Marshal::Details::FindField(Marshal::ClassData const &,std::basic_string_view<ushort,std::char_traits<ushort>>,Marshal::UnmarshalContext const &)
+0x180018b70 VSmb::FinishDisableOptimizations(VDEVStateFlags)
+0x180018be0 VirtualDeviceBaseLegacy::FinishReservingResources(int)
+0x180018c50 VirtualDeviceBaseLegacy::FreeReservedResources(void)
+0x180018cc0 ServiceDependencies<IVmbusServices,IVmGuestMemoryAccess,IVmMemoryManagement,IVmVidMemoryManagement,IVmProcessorServices,IVmHandleBrokerServices,IVmTimeSource>::Mixin<ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>>::GetDependencies(IVirtualDeviceRepository *,uint *,_GUID * *,uint *)
+0x180018d9c VSmb::GetDirectMappedSectionWorkingSetInfo(unsigned __int64,ulong,ulong *)
+0x180018e60 VSmb::GetDirectMappedSectionWorkingSetInfoCallback(void *,unsigned __int64,ulong,ulong *)
+0x180018e6c Marshal::UnmarshalContext::GetKey(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x180018ec4 Marshal::Details::GetXmlString(Marshal::XmlReader &)
+0x180019054 CommonUtilities::GuidToString(_GUID const &,bool)
+0x180019560 Vml::GuidToString(_GUID const &,bool)
+0x18001963c wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::IgnoreCurrentThread(void)
+0x1800196b8 Vml::VmSharableObject::IncrementWeakUserCount(void)
+0x1800197e4 ServiceDependencies<IVmbusServices,IVmGuestMemoryAccess,IVmMemoryManagement,IVmVidMemoryManagement,IVmProcessorServices,IVmHandleBrokerServices,IVmTimeSource>::Mixin<ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>>::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x1800199ac ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x180019b50 VSmb::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x180019efc VirtualDeviceBase::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x18001a048 VirtualDeviceBaseLegacy::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x18001a0a0 VSmb::InnerAddRef(void)
+0x18001a0d0 VSmb::InnerQueryInterface(_GUID const &,void * *)
+0x18001a1e0 VSmb::InnerRelease(void)
+0x18001a224 VSmbVDevTraceProvider::Instance(void)
+0x18001a340 VSmb::IsPauseSupported(VDEVStateFlags)
+0x18001a360 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(void)
+0x18001a40c wil::details::in1diag3::Log_CaughtException(void *,uint,char const *)
+0x18001a42c wil::details::in1diag3::Log_Hr(void *,uint,char const *,long)
+0x18001a460 MakeCStrVector(gsl::span<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,-1>)
+0x18001a550 VSmb::Modify9PShare(Schema::VirtualMachines::Resources::Storage::Plan9Share const &,_GUID const *)
+0x18001a780 VSmb::ModifyResource(ushort const *,IVmHandleBroker *)
+0x18001aa40 VSmb::ModifyShare(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &,_GUID const *)
+0x18001abe4 Marshal::JsonParser::NextElement(char,Marshal::JsonParser::ParseError)
+0x18001ac90 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x18001aec0 wil::TraceLoggingProvider::NotifyFailure(wil::FailureInfo const &)
+0x18001aefc Vml::VmSharableObject::NotifyUnprepared(void)
+0x18001afa4 Marshal::Details::ObjectFromJson(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::JsonTypeData const *>)
+0x18001b3e0 Marshal::Details::ObjectToJson(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &,Marshal::Details::ArrayView<Marshal::FieldData>,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::JsonTypeData const *>)
+0x18001b620 Vml::VmComObject::OnAddRefBounce(void)
+0x18001b660 wil::TraceLoggingProvider::OnErrorReported(bool,wil::FailureInfo const &)
+0x18001b69c Vml::VmSharableObject::OnFirstContainedObjectAdded(void)
+0x18001b750 Vml::VmSharableObject::OnLastUserRemoved(void)
+0x18001b870 Vml::VmComObject::OnReleaseUnderflow(void)
+0x18001b8b0 VSmb::OnTimerExpired(IVmTimer *)
+0x18001b8d0 Marshal::JsonParser::ParseBoolean(void)
+0x18001ba98 Marshal::Details::ParseJsonSimple(Marshal::JsonParser &,Marshal::Details::Tag<unsigned __int64>)
+0x18001bb2c Marshal::JsonParser::ParseNull(void)
+0x18001bbfc Marshal::JsonParser::ParseNumber(void)
+0x18001bff8 Marshal::JsonParser::ParseObjectKey(void)
+0x18001c0b4 Marshal::JsonParser::ParseString(void)
+0x18001c470 VSmb::Pause(VDEVStateFlags)
+0x18001c680 Marshal::JsonParser::PeekValueType(void)
+0x18001c710 VSmb::PostReset(VDEVStateFlags)
+0x18001c790 VSmb::PowerOff(VDEVStateFlags)
+0x18001c970 VSmb::PowerOnCold(VDEVStateFlags)
+0x18001c9e4 VSmb::PowerOnCommon(IVirtualDeviceRepository *)
+0x18001d170 VSmb::PowerOnRestore(IVirtualDeviceRepository *,VDEVStateFlags)
+0x18001d1e4 VSmb::PrefetchDirectMapRanges(uint,unsigned __int64 *,unsigned __int64 *,ulong * *)
+0x18001d2c0 VSmb::PrefetchDirectMapRangesCallback(void *,uint,unsigned __int64 *,unsigned __int64 *,ulong * *)
+0x18001d2cc wil::details::PrintLoggingMessage(ushort *,unsigned __int64,char const *,char *)
+0x18001d370 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::QueryInterface(_GUID const &,void * *)
+0x18001d3f0 VSmb::QueryInterface(_GUID const &,void * *)
+0x18001d430 [thunk]:VSmb::QueryInterface`adjustor{368}' (_GUID const &,void * *)
+0x18001d450 [thunk]:VSmb::QueryInterface`adjustor{376}' (_GUID const &,void * *)
+0x18001d470 [thunk]:VSmb::QueryInterface`adjustor{384}' (_GUID const &,void * *)
+0x18001d490 VSmb::QueryShareState(__MIDL___MIDL_itf_ivirtualstorage_0000_0000_0004,ushort const *,ushort * *)
+0x18001d780 Vml::VmSharableObject::QuiesceSelf(void)
+0x18001d7f0 Marshal::Details::ByteArrayReader::Read(void *,ulong,ulong *)
+0x18001d8f0 Marshal::Details::UTF16StringWriter::Read(void *,ulong,ulong *)
+0x18001d928 Marshal::Details::ReadObjectXml(Marshal::XmlReader &,int,void *,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::XmlTypeData const *>)
+0x18001dd98 Marshal::Details::ReadXmlElement(Marshal::XmlReader &,void *,std::vector<bool,std::allocator<bool>> &,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::XmlTypeData const *>)
+0x18001e010 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::Release(void)
+0x18001e080 VSmb::Release(void)
+0x18001e0f0 [thunk]:VSmb::Release`adjustor{368}' (void)
+0x18001e110 [thunk]:VSmb::Release`adjustor{376}' (void)
+0x18001e130 [thunk]:VSmb::Release`adjustor{384}' (void)
+0x18001e150 VSmb::RemoveResource(ushort const *)
+0x18001e7fc Marshal::UnmarshalContext::ReportError(Marshal::UnmarshalError)
+0x18001e914 wil::TraceLoggingProvider::ReportTelemetryFailure(wil::FailureInfo const &)
+0x18001ea74 wil::TraceLoggingProvider::ReportTraceLoggingFailure(wil::FailureInfo const &)
+0x18001ebe0 VSmb::Reset(VDEVStateFlags)
+0x18001ec84 wil::ResultFromCaughtException(void)
+0x18001ecf0 VSmb::Resume(VDEVStateFlags)
+0x18001ef70 wil::details::in1diag3::Return_CaughtException(void *,uint,char const *)
+0x18001ef90 VSmb::Save(IVirtualDeviceRepository *,VDEVStateFlags)
+0x18001f290 VSmb::SaveReservedResources(IVirtualDeviceRepository *)
+0x18001f2d4 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::SetRelatedActivityId(_GUID const *)
+0x18001f34c Marshal::Details::SimpleValueToXmlString(unsigned __int64)
+0x18001f4ac Marshal::Details::SkipElement(Marshal::XmlReader &)
+0x18001f570 Marshal::JsonParser::SkipValue(void)
+0x18001f824 VSmbVDevTraceProvider::VSmbVdevAdd9PShare::StartActivity(_GUID const &,ushort const *,_GUID const *)
+0x18001f93c VSmbVDevTraceProvider::VSmbVdevAddResource::StartActivity(_GUID const &,_GUID const *)
+0x18001fa30 VSmbVDevTraceProvider::VSmbVdevAddShare::StartActivity(_GUID const &,ushort const *,_GUID const *)
+0x18001fb48 VSmbVDevTraceProvider::VSmbVdevModify9PShare::StartActivity(_GUID const &,ushort const *,_GUID const *)
+0x18001fc60 VSmbVDevTraceProvider::VSmbVdevModifyResource::StartActivity(_GUID const &,_GUID const *)
+0x18001fd54 VSmbVDevTraceProvider::VSmbVdevModifyShare::StartActivity(_GUID const &,ushort const *,_GUID const *)
+0x18001fe6c VSmbVDevTraceProvider::VSmbVdevPause::StartActivity(_GUID const &,_GUID const *)
+0x18001ff60 VSmbVDevTraceProvider::VSmbVdevPowerOff::StartActivity(_GUID const &,_GUID const *)
+0x180020054 VSmbVDevTraceProvider::VSmbVdevPowerOnCommon::StartActivity(_GUID const &,_GUID const *)
+0x180020148 VSmbVDevTraceProvider::VSmbVdevRemove9PShare::StartActivity(_GUID const &,ushort const *,_GUID const *)
+0x180020260 VSmbVDevTraceProvider::VSmbVdevRemoveResource::StartActivity(_GUID const &,_GUID const *)
+0x180020354 VSmbVDevTraceProvider::VSmbVdevRemoveShare::StartActivity(_GUID const &,ushort const *,_GUID const *)
+0x18002046c VSmbVDevTraceProvider::VSmbVdevResume::StartActivity(_GUID const &,_GUID const *)
+0x180020560 VSmbVDevTraceProvider::VSmbVdevSave::StartActivity(_GUID const &,_GUID const *)
+0x180020660 VSmb::StartDisableOptimizations(VDEVStateFlags)
+0x1800206d0 VirtualDeviceBaseLegacy::StartReservingResources(IVirtualDeviceRepository *,VDEVStateFlags)
+0x180020738 wil::details::ThreadFailureCallbackHolder::StartWatching(void)
+0x1800207d4 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x180020930 VSmbVDevTraceProvider::VSmbVdevAdd9PShare::StopActivity(void)
+0x180020c30 VSmbVDevTraceProvider::VSmbVdevAddResource::StopActivity(void)
+0x180020f30 VSmbVDevTraceProvider::VSmbVdevAddShare::StopActivity(void)
+0x180021230 VSmbVDevTraceProvider::VSmbVdevModify9PShare::StopActivity(void)
+0x180021530 VSmbVDevTraceProvider::VSmbVdevModifyResource::StopActivity(void)
+0x180021830 VSmbVDevTraceProvider::VSmbVdevModifyShare::StopActivity(void)
+0x180021b30 VSmbVDevTraceProvider::VSmbVdevPause::StopActivity(void)
+0x180021e30 VSmbVDevTraceProvider::VSmbVdevPowerOff::StopActivity(void)
+0x180022130 VSmbVDevTraceProvider::VSmbVdevPowerOnCommon::StopActivity(void)
+0x180022430 VSmbVDevTraceProvider::VSmbVdevRemove9PShare::StopActivity(void)
+0x180022730 VSmbVDevTraceProvider::VSmbVdevRemoveResource::StopActivity(void)
+0x180022a30 VSmbVDevTraceProvider::VSmbVdevRemoveShare::StopActivity(void)
+0x180022d30 VSmbVDevTraceProvider::VSmbVdevResume::StopActivity(void)
+0x180023030 VSmbVDevTraceProvider::VSmbVdevSave::StopActivity(void)
+0x180023328 Marshal::Details::StringCompareCaseInsensitive(std::basic_string_view<ushort,std::char_traits<ushort>>,std::basic_string_view<ushort,std::char_traits<ushort>>)
+0x1800233d0 Marshal::Details::StringEqual(std::basic_string_view<ushort,std::char_traits<ushort>>,std::basic_string_view<ushort,std::char_traits<ushort>>,Marshal::UnmarshalContext const &)
+0x180023498 ServiceDependencies<IVmbusServices,IVmGuestMemoryAccess,IVmMemoryManagement,IVmVidMemoryManagement,IVmProcessorServices,IVmHandleBrokerServices,IVmTimeSource>::Mixin<ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>>::Teardown(void)
+0x180023510 VSmb::Teardown(void)
+0x180023630 wil::details::in1diag3::Throw_Hr(void *,uint,char const *,long)
+0x180023650 wil::details::in1diag3::Throw_HrIfMsg(void *,uint,char const *,long,bool,char const *,...)
+0x1800236b8 wil::details::in1diag3::Throw_Win32(void *,uint,char const *,ulong)
+0x1800236d8 VmCreateDataDescriptor(_EVENT_DATA_DESCRIPTOR *,uint &,ushort const *)
+0x180023770 VmbfsTraceProvider::VmbfsVersionRequest::WasAlreadyReportedToTelemetry(long)
+0x180023790 Marshal::Details::ByteArrayReader::Write(void const *,ulong,ulong *)
+0x1800237b0 Marshal::Details::UTF16StringWriter::Write(void const *,ulong,ulong *)
+0x180023818 Marshal::Details::WriteArrayXml(Marshal::XmlWriter &,ushort const *,bool,void const *,unsigned __int64,Marshal::MarshalContext const &,Marshal::Details::BaseTypeData const *,Marshal::Details::XmlTypeData const *,unsigned __int64)
+0x1800238cc Marshal::Details::WriteObjectXml(Marshal::XmlWriter &,void const *,Marshal::MarshalContext const &,Marshal::Details::ArrayView<Marshal::FieldData>,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::XmlTypeData const *>)
+0x180023ab4 Marshal::Details::WriteTextNode(Marshal::XmlWriter &,ushort const *,bool,ushort const *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180023c58 Marshal::JsonWriter::WriteValue(std::basic_string_view<ushort,std::char_traits<ushort>>)
+0x180023ee8 Vml::VmComObject::_AddRef(Vml::VmSharableObject *)
+0x180023f84 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Buy_nonzero(unsigned __int64)
+0x180024024 std::vector<uint,std::allocator<uint>>::_Buy_raw(unsigned __int64)
+0x1800240b8 std::vector<uint,std::allocator<uint>>::_Change_array(uint * const,unsigned __int64,unsigned __int64)
+0x180024150 std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::_Change_array(Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream * const,unsigned __int64,unsigned __int64)
+0x180024220 std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>::_Change_array(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare * const,unsigned __int64,unsigned __int64)
+0x180024334 std::vector<_VMUSRV_ALTERNATE_DATA_STREAM_INFO,std::allocator<_VMUSRV_ALTERNATE_DATA_STREAM_INFO>>::_Change_array(_VMUSRV_ALTERNATE_DATA_STREAM_INFO * const,unsigned __int64,unsigned __int64)
+0x1800243ec std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Change_array(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> * const,unsigned __int64,unsigned __int64)
+0x1800244ac std::vector<uchar,std::allocator<uchar>>::_Clear_and_reserve_geometric(unsigned __int64)
+0x1800245ac std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::_Clear_and_reserve_geometric(unsigned __int64)
+0x180024704 std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>::_Clear_and_reserve_geometric(unsigned __int64)
+0x180024874 std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Clear_and_reserve_geometric(unsigned __int64)
+0x1800249ac std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned __int64 const,IUnknown *>>>::_Extract(std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned __int64 const,IUnknown *>>>,std::_Iterator_base0>)
+0x180024e20 wil::details::in1diag3::_FailFast_Hr(void *,uint,char const *,long)
+0x180024e4c std::vector<bool,std::allocator<bool>>::_Insert_n(std::_Vb_const_iterator<std::_Wrap_alloc<std::allocator<uint>>>,unsigned __int64,bool const &)
+0x1800251a8 std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned __int64 const,IUnknown *>>>::_Insert_node(std::_Tree_id<std::_Tree_node<std::pair<unsigned __int64 const,IUnknown *>,void *> *>,std::_Tree_node<std::pair<unsigned __int64 const,IUnknown *>,void *> * const)
+0x1800253d8 wil::details::in1diag3::Throw_GetLastError(void *,uint,char const *)
+0x1800253f4 wil::details::in1diag3::_Throw_HrMsg(void *,uint,char const *,void *,long,char const *,char *)
+0x180025430 wil::details::in1diag3::_Throw_NullAlloc(void *,uint,char const *)
+0x180025454 __scrt_throw_std_bad_array_new_length(void)
+0x18002547c std::_Throw_bad_variant_access(void)
+0x1800254b4 std::_Throw_tree_length_error(void)
+0x1800254cc std::vector<Schema::VirtualMachines::Resources::Storage::Plan9Share,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>>::_Tidy(void)
+0x180025580 std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::_Tidy(void)
+0x18002562c std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>>::_Tidy(void)
+0x180025710 std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Tidy(void)
+0x1800257a8 std::vector<bool,std::allocator<bool>>::_Xlen(void)
+0x1800257c0 std::_Xlen_string(void)
+0x1800257d8 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Xlength(void)
+0x1800257f0 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::append(ushort const * const,unsigned __int64)
+0x180025868 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::assign(ushort const * const,unsigned __int64)
+0x180025984 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::c_str(void)
+0x18002599c std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>,std::less<void>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>>,0>>::clear(void)
+0x180025a30 std::allocator<uchar>::deallocate(uchar * const,unsigned __int64)
+0x180025a7c std::allocator<uint>::deallocate(uint * const,unsigned __int64)
+0x180025acc std::allocator<ushort const *>::deallocate(ushort const * * const,unsigned __int64)
+0x180025b1c std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>::deallocate(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> * const,unsigned __int64)
+0x180025b6c std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share>::deallocate(Schema::VirtualMachines::Resources::Storage::Plan9Share * const,unsigned __int64)
+0x180025bbc std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>::deallocate(Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream * const,unsigned __int64)
+0x180025c08 std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare>::deallocate(Schema::VirtualMachines::Resources::Storage::VirtualSmbShare * const,unsigned __int64)
+0x180025c58 std::allocator<_VMUSRV_ALTERNATE_DATA_STREAM_INFO>::deallocate(_VMUSRV_ALTERNATE_DATA_STREAM_INFO * const,unsigned __int64)
+0x180025ca8 std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>::deallocate(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> * const,unsigned __int64)
+0x180025cf8 std::vector<bool,std::allocator<bool>>::end(void)
+0x180025d78 std::vector<bool,std::allocator<bool>>::erase(std::_Vb_const_iterator<std::_Wrap_alloc<std::allocator<uint>>>)
+0x180025f6c std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>,std::less<void>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>>>,0>>::find(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180026000 wil::make_cotaskmem_string(ushort const *,unsigned __int64)
+0x180026108 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::resize(unsigned __int64,ushort)
+0x18002618c std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream>>::resize(unsigned __int64)
+0x18002627c gsl::details::terminate(void)
+0x1800262a0 std::bad_variant_access::what(void)
+0x1800262b0 wil::ActivityBase<VSmbVDevTraceProvider,0,16777216,4,0,_TlgReflectorTag_Param0IsProviderType>::zInternalStart(void)
+0x18002635c wil::details::ReportFailure_NtStatus<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800263c8 wil::details::ReportFailure_NtStatusMsg<0>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x180026448 wil::details::ReportFailure_Win32Msg<0>(void *,uint,char const *,char const *,char const *,void *,ulong,char const *,char *)
+0x1800264cc std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Emplace_reallocate<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> * const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &&)
+0x180026744 VSmbVDevTraceProvider::VSmbVdevQueryDirectoryFile::~VSmbVdevQueryDirectoryFile(void)
+0x180026770 VSmbVDevTraceProvider::VSmbVdevQueryDirectoryFileLoop::~VSmbVdevQueryDirectoryFileLoop(void)
+0x18002679c VmbfsServerHandler::~VmbfsServerHandler(void)
+0x1800267f4 VmbfsServerHandler::CloseVmbfsFile(void)
+0x1800268e4 wil::details::ResultStatus::FromStatus(long)
+0x180026920 VmbfsServerHandler::OnVmbfsFileInfoRequest(ushort const *,ushort const *,VMBFS_SERVER_FILE_INFO *)
+0x180026b10 VmbfsServerHandler::OnVmbfsQueryDirectoryFileRequest(ushort const *,ushort const *,std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>> &)
+0x1800271f0 VmbfsServerHandler::OnVmbfsReadFileRdmaRequest(ushort const *,ushort const *,unsigned __int64,uint,uint,unsigned __int64,uint *)
+0x180027390 VmbfsServerHandler::OnVmbfsReadFileRequest(ushort const *,ushort const *,unsigned __int64,uint,void *,uint *)
+0x180027650 VmbfsServerHandler::OpenVmbfsFile(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x18002788c VSmbVDevTraceProvider::VSmbVdevQueryDirectoryFile::StartActivity(_GUID const &,ushort const *)
+0x180027994 VSmbVDevTraceProvider::VSmbVdevQueryDirectoryFileLoop::StartActivity(_GUID const &,ushort const *)
+0x180027a9c VSmbVDevTraceProvider::VSmbVdevQueryDirectoryFile::Stop(uint)
+0x180027e04 VSmbVDevTraceProvider::VSmbVdevQueryDirectoryFileLoop::Stop(uint,uint)
+0x1800281b0 VSmbVDevTraceProvider::VSmbVdevQueryDirectoryFile::StopActivity(void)
+0x1800284b0 VSmbVDevTraceProvider::VSmbVdevQueryDirectoryFileLoop::StopActivity(void)
+0x1800287a8 wil::details::in1diag3::Throw_HrMsg(void *,uint,char const *,long,char const *,...)
+0x1800287dc wil::details::in1diag3::Throw_IfFailedMsg(void *,uint,char const *,long,char const *,...)
+0x180028840 wil::details::in1diag3::Throw_IfWin32ErrorMsg(void *,uint,char const *,ulong,char const *,...)
+0x1800288a0 wil::details::in1diag3::Throw_NtStatusMsg(void *,uint,char const *,long,char const *,...)
+0x1800288d4 wil::details::in1diag3::_Throw_NtStatus(void *,uint,char const *,long)
+0x1800288f4 wil::details::in1diag3::_Throw_Win32Msg(void *,uint,char const *,void *,ulong,char const *,char *)
+0x180028930 <lambda_1ce2d1e3d380a8b9dcb6f8a6b6070439>::<lambda_invoker_cdecl>(void)
+0x1800289a8 std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,Vml::VmpModuleInfo>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>(std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>> &,std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *> *)
+0x180028a0c std::map<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>>::insert<std::pair<void *,Vml::VmpModuleInfo>,0>(std::pair<void *,Vml::VmpModuleInfo> &&)
+0x180028b40 Vml::VmComPtr<IUnknown>::~VmComPtr<IUnknown>(void)
+0x180028b64 std::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>::~_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>(void)
+0x180028b88 std::_Tree<std::_Tmap_traits<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>,0>>::~_Tree<std::_Tmap_traits<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>,0>>(void)
+0x180028bf8 Vml::VmRegistryKey::~VmRegistryKey(void)
+0x180028c28 wil::details::init_once_completer::~init_once_completer(void)
+0x180028c44 Vml::VmDllModule<VSmbModule>::AttachToProcess(HINSTANCE__ *)
+0x180028e0c Vml::Details::CacheModulePath(void)
+0x180028f38 Vml::VmRegistryKey::Create(HKEY__ *,ushort const *,ulong,ulong,_SECURITY_ATTRIBUTES *)
+0x180028fcc Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule>>::DllGetClassObject(_GUID const &,_GUID const &,void * *)
+0x1800290d8 Vml::VmDllModule<VSmbModule>::DllMain(HINSTANCE__ *,ulong,void *)
+0x18002913c Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule>>::DllRegisterServer(void)
+0x1800292d8 Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule>>::DllUnregisterServer(void)
+0x180029320 VsmbTelemetryProvider::FallbackTelemetryCallback(bool,wil::FailureInfo const &)
+0x18002935c Vml::VmModule<VSmbModule>::Finalize(void)
+0x180029450 Vml::GetCurrentModuleName(void)
+0x18002946c Vml::VmpModuleInfo::GetModuleInfoFromPc(void *)
+0x180029768 Vml::VmpModuleInfo::Initalize(void)
+0x1800297f4 VsmbTelemetryProvider::Instance(void)
+0x180029910 Vml::RaiseExceptionAndTerminate(uint,uint,unsigned __int64 *)
+0x1800299b0 VmlEtwTraceFilterCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x180029a40 VmlIsEtwTraceEnabled(ushort)
+0x180029b24 VmlpEtwInitializeModuleDescriptors(void * *,ulong,VmlEventDataForStackTrace *)
+0x180029c90 VmlpEtwUnifiedTraceOutput(ushort,ushort const *)
+0x18002a04c Vml::VmSharableObject::WaitUntilAllocatedObjectCountIsZero(void)
+0x18002a258 wil::details::in1diag3::_Throw_Win32(void *,uint,char const *,ulong)
+0x18002a280 DllCanUnloadNow
+0x18002a2b0 DllGetClassObject
+0x18002a2c4 DllMain
+0x18002a2e0 DllRegisterServer
+0x18002a2f0 DllUnregisterServer
+0x18002a2fc RtlpImageNtHeader
+0x18002a358 Vml::VmRegistryKey::VmRegistryKey(HKEY__ *,ushort const *,ulong)
+0x18002a3d4 Vml::VmComClassObject<VSmb>::~VmComClassObject<VSmb>(void)
+0x18002a470 [thunk]:Vml::VmComClassObject<VSmb>::`vector deleting destructor'`vtordisp{4294967292,32}' (uint)
+0x18002a490 Vml::VmComClassObject<VSmb>::`scalar deleting destructor'(uint)
+0x18002a4e0 VSmbModule::`vector deleting destructor'(uint)
+0x18002a520 Vml::VmComClassObject<VSmb>::AddRef(void)
+0x18002a544 Vml::VmSharableObject::AddUserInternal(type_info const &)
+0x18002a6d0 Vml::VmComClassObject<VSmb>::CreateInstance(IUnknown *,_GUID const &,void * *)
+0x18002a870 Vml::VmComSingletonObject<Vml::VmComClassObject<VSmb>>::CreateUnknown(void)
+0x18002a910 Vml::VmModuleBase::GetDelegateThreadState(void)
+0x18002a91c Vml::VmSharableObject::IncrementUserCount(void)
+0x18002aaa0 Vml::VmComClassObject<VSmb>::InnerAddRef(void)
+0x18002aad0 Vml::VmComClassObject<VSmb>::InnerQueryInterface(_GUID const &,void * *)
+0x18002ab50 Vml::VmComClassObject<VSmb>::InnerRelease(void)
+0x18002ab90 Vml::VmComClassObject<VSmb>::LockServer(int)
+0x18002ac00 Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule>>::LockServerForClassObject(int)
+0x18002ac18 Vml::VmSharableObject::OnFirstUserAdded(void)
+0x18002aca0 Vml::VmSingletonObject<Vml::VmComClassObject<VSmb>,Vml::VmComClassObject<VSmb>>::OpenSharedInternal(void)
+0x18002adf0 Vml::VmComClassObject<VSmb>::QueryInterface(_GUID const &,void * *)
+0x18002ae00 [thunk]:Vml::VmComSingletonObject<Vml::VmComClassObject<VSmb>>::QuiesceSelf`vtordisp{4294967292,8}' (void)
+0x18002ae18 Vml::VmComSingletonObject<Vml::VmComClassObject<VSmb>>::QuiesceSelf(void)
+0x18002ae90 Vml::VmComClassObject<VSmb>::Release(void)
+0x18002aed0 Vml::VmSharableObject::TryAddUser(ulong *)
+0x18002af60 [thunk]:Vml::VmComSingletonObject<Vml::VmComClassObject<VSmb>>::UnprepareSelf`vtordisp{4294967292,8}' (void)
+0x18002af78 Vml::VmComSingletonObject<Vml::VmComClassObject<VSmb>>::UnprepareSelf(void)
+0x18002af84 Vml::VmSingletonObject<Vml::VmComClassObject<VSmb>,Vml::VmComClassObject<VSmb>>::UnprepareSelf(void)
+0x18002afe0 Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_RegisterClass(void)
+0x18002b460 Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_UnregisterClass(void)
+0x18002b860 std::bad_alloc::bad_alloc(void)
+0x18002b888 std::invalid_argument::invalid_argument(std::invalid_argument const &)
+0x18002b8cc std::invalid_argument::invalid_argument(char const *)
+0x18002b930 std::length_error::length_error(std::length_error const &)
+0x18002b974 std::length_error::length_error(char const *)
+0x18002b9d0 std::logic_error::logic_error(std::logic_error const &)
+0x18002ba14 std::out_of_range::out_of_range(std::out_of_range const &)
+0x18002ba58 std::out_of_range::out_of_range(char const *)
+0x18002bab4 std::regex_error::regex_error(std::regex_error const &)
+0x18002bb08 std::regex_error::regex_error(std::regex_constants::error_type)
+0x18002bc68 std::runtime_error::runtime_error(std::runtime_error const &)
+0x18002bcac std::runtime_error::runtime_error(char const *)
+0x18002bd10 std::regex_error::`vector deleting destructor'(uint)
+0x18002bd5c std::_Xbad_alloc(void)
+0x18002bd84 std::_Xinvalid_argument(char const *)
+0x18002bdac std::_Xlength_error(char const *)
+0x18002bdd8 std::_Xout_of_range(char const *)
+0x18002be04 std::_Xregex_error(std::regex_constants::error_type)
+0x18002be2c std::_Xruntime_error(char const *)
+0x18002be60 <lambda_8cc991cc9cfcdf99cc1a8cc96bb77b48>::<lambda_invoker_cdecl>(void)
+0x18002bed8 std::_Compare<ushort const *,ushort const *,std::regex_traits<ushort>>(ushort const *,ushort const *,ushort const *,ushort const *,std::regex_traits<ushort> const &,std::regex_constants::syntax_option_type)
+0x18002c030 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct<1,char const *>(char const * const,unsigned __int64)
+0x18002c130 std::vector<VmbfsServer::MOUNT_POINT,std::allocator<VmbfsServer::MOUNT_POINT>>::_Emplace_reallocate<VmbfsServer::MOUNT_POINT>(VmbfsServer::MOUNT_POINT * const,VmbfsServer::MOUNT_POINT &&)
+0x18002c488 std::_Lookup_equiv<ushort,std::regex_traits<ushort>>(ushort,std::_Sequence<ushort> const *,std::regex_traits<ushort> const &)
+0x18002c61c std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Match<std::allocator<std::sub_match<ushort const *>>>(std::match_results<ushort const *,std::allocator<std::sub_match<ushort const *>>> *,bool)
+0x18002c70c std::vector<std::_Tgt_state_t<ushort const *>::_Grp_t,std::allocator<std::_Tgt_state_t<ushort const *>::_Grp_t>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x18002c888 _tlgWriteActivityAutoStop<33554432,4>(_tlgProvider_t const *,_GUID const *)
+0x18002c8f8 std::_Regex_traits<ushort>::lookup_classname<ushort const *>(ushort const *,ushort const *,bool)
+0x18002ca40 std::regex_match<ushort const *,ushort,std::regex_traits<ushort>>(ushort const *,ushort const *,std::basic_regex<ushort,std::regex_traits<ushort>> const &,std::regex_constants::match_flag_type)
+0x18002cb40 swprintf_s<66>(ushort (&)[66],ushort const *,...)
+0x18002cb8c std::_Regex_traits<ushort>::transform_primary<std::_String_iterator<std::_String_val<std::_Simple_types<ushort>>>>(std::_String_iterator<std::_String_val<std::_Simple_types<ushort>>>,std::_String_iterator<std::_String_val<std::_Simple_types<ushort>>>)
+0x18002ccd8 std::use_facet<std::collate<ushort>>(std::locale const &)
+0x18002cdf4 std::use_facet<std::ctype<ushort>>(std::locale const &)
+0x18002cf10 wil::ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>(char const *,bool)
+0x18002cfd4 std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>(ushort const *,ushort const *,std::regex_traits<ushort> const &,std::_Root_node *,uint,std::regex_constants::syntax_option_type,std::regex_constants::match_flag_type)
+0x18002d10c std::_Tgt_state_t<ushort const *>::_Tgt_state_t<ushort const *>(std::_Tgt_state_t<ushort const *> const &)
+0x18002d234 std::basic_regex<ushort,std::regex_traits<ushort>>::basic_regex<ushort,std::regex_traits<ushort>>(ushort const *,std::regex_constants::syntax_option_type)
+0x18002d478 std::_Locinfo::_Locinfo(char const *)
+0x18002d544 std::bad_cast::bad_cast(std::bad_cast const &)
+0x18002d588 std::bad_cast::bad_cast(void)
+0x18002d5b0 wil::ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>(void)
+0x18002d624 wil::ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>::ActivityData<VmbfsTraceProvider,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<VmbfsTraceProvider,_TlgReflectorTag_Param0IsProviderType>(void)
+0x18002d6ac std::_Bt_state_t<ushort const *>::~_Bt_state_t<ushort const *>(void)
+0x18002d6bc std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::~_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>(void)
+0x18002d700 std::_Node_class<ushort,std::regex_traits<ushort>>::~_Node_class<ushort,std::regex_traits<ushort>>(void)
+0x18002d800 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::~_Parser<ushort const *,ushort,std::regex_traits<ushort>>(void)
+0x18002d810 std::_Tgt_state_t<ushort const *>::~_Tgt_state_t<ushort const *>(void)
+0x18002d838 std::_Tidy_guard<std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>>::~_Tidy_guard<std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>>(void)
+0x18002d888 std::_Tidy_guard<std::vector<ushort,std::allocator<ushort>>>::~_Tidy_guard<std::vector<ushort,std::allocator<ushort>>>(void)
+0x18002d8fc std::_Tidy_guard<std::vector<std::_Tgt_state_t<ushort const *>::_Grp_t,std::allocator<std::_Tgt_state_t<ushort const *>::_Grp_t>>>::~_Tidy_guard<std::vector<std::_Tgt_state_t<ushort const *>::_Grp_t,std::allocator<std::_Tgt_state_t<ushort const *>::_Grp_t>>>(void)
+0x18002d96c std::_Yarn<char>::~_Yarn<char>(void)
+0x18002d99c std::basic_regex<ushort,std::regex_traits<ushort>>::~basic_regex<ushort,std::regex_traits<ushort>>(void)
+0x18002da2c std::basic_string<char,std::char_traits<char>,std::allocator<char>>::~basic_string<char,std::char_traits<char>,std::allocator<char>>(void)
+0x18002da98 std::regex_traits<ushort>::~regex_traits<ushort>(void)
+0x18002dad8 std::unique_ptr<std::_Facet_base,std::default_delete<std::_Facet_base>>::~unique_ptr<std::_Facet_base,std::default_delete<std::_Facet_base>>(void)
+0x18002db00 std::vector<ushort,std::allocator<ushort>>::~vector<ushort,std::allocator<ushort>>(void)
+0x18002db6c std::vector<std::_Loop_vals_t,std::allocator<std::_Loop_vals_t>>::~vector<std::_Loop_vals_t,std::allocator<std::_Loop_vals_t>>(void)
+0x18002dbd8 VmbfsTraceProvider::VmbfsInitialize::~VmbfsInitialize(void)
+0x18002dc04 VmbfsTraceProvider::VmbfsQueryDirectoryFileRequest::~VmbfsQueryDirectoryFileRequest(void)
+0x18002dc30 VmbfsTraceProvider::VmbfsVersionRequest::~VmbfsVersionRequest(void)
+0x18002dc5c std::_Locinfo::~_Locinfo(void)
+0x18002dd24 std::_Node_if::~_Node_if(void)
+0x18002ddb4 std::locale::~locale(void)
+0x18002ddf4 std::_Tgt_state_t<ushort const *>::operator=(std::_Tgt_state_t<ushort const *> const &)
+0x18002df04 std::locale::id::operator unsigned __int64(void)
+0x18002df80 std::_Node_class<ushort,std::regex_traits<ushort>>::`scalar deleting destructor'(uint)
+0x18002dfc0 std::_Node_str<ushort>::`vector deleting destructor'(uint)
+0x18002e010 std::collate<ushort>::`scalar deleting destructor'(uint)
+0x18002e070 std::ctype<ushort>::`vector deleting destructor'(uint)
+0x18002e0f0 VmbfsServer::`vector deleting destructor'(uint)
+0x18002e180 std::_Facet_base::`scalar deleting destructor'(uint)
+0x18002e1c0 std::_Node_assert::`scalar deleting destructor'(uint)
+0x18002e240 std::_Node_capture::`vector deleting destructor'(uint)
+0x18002e280 std::_Node_endif::`scalar deleting destructor'(uint)
+0x18002e2c0 std::_Node_if::`vector deleting destructor'(uint)
+0x18002e300 std::_Node_rep::`scalar deleting destructor'(uint)
+0x18002e340 std::_Root_node::`vector deleting destructor'(uint)
+0x18002e374 wil::ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x18002e4b4 VmbfsServer::FindFileInfo(ushort const *,uint,VMBFS_SERVER_FILE_INFO *,VmbfsServer::MOUNT_POINT const * *,ushort const * *)
+0x18002e774 VmbfsServer::Initialize(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,_GUID const &,_GUID const &,_GUID const &,IVMBusTransport *,uint)
+0x18002e950 wil::ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x18002eb80 VmbfsServer::OnClientConnected(void)
+0x18002ec20 VmbfsServer::OnClientDisconnected(void)
+0x18002ec7c VmbfsServer::OnFileInfoRequestMessage(_VMBFS_MESSAGE_GET_FILE_INFO const &,uint)
+0x18002ed38 VmbfsServer::OnFileReadMessage(_VMBFS_MESSAGE_READ_FILE const &,uint)
+0x18002ee88 VmbfsServer::OnFileReadRdmaMessage(_VMBFS_MESSAGE_READ_FILE_RDMA const &,uint)
+0x18002f000 VmbfsServer::OnMessageReceived(uchar *,unsigned __int64,uint *)
+0x18002f160 VmbfsServer::OnMessageSent(uchar *,unsigned __int64)
+0x18002f1b8 VmbfsServer::OnQueryDirectoryFileMessage(_VMBFS_MESSAGE_QUERY_DIRECTORY_FILE const &,uint)
+0x18002f6dc VmbfsServer::OnVersionRequestMessage(_VMBFS_MESSAGE_VERSION_REQUEST const &)
+0x18002f810 VmbfsServer::ProcessPendingRequest(void)
+0x18002f890 VmbfsTraceProvider::Provider(void)
+0x18002f9a4 VmbfsServer::RegisterFileRequestHandler(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,IVmbfsServerHandler *)
+0x18002fab4 VmbfsServer::Restore(IVirtualDeviceRepository *)
+0x18002fd28 VmbfsServer::Save(IVirtualDeviceRepository *)
+0x18002fee4 VmbfsTraceProvider::VmbfsInitialize::StartActivity(_GUID const &,_GUID const &,_GUID const &,uint)
+0x180030054 VmbfsTraceProvider::VmbfsQueryDirectoryFileRequest::StartActivity(_GUID const &,ushort const *)
+0x18003015c VmbfsTraceProvider::VmbfsVersionRequest::StartActivity(_GUID const &,uint)
+0x1800302b8 wil::ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x180030408 VmbfsTraceProvider::VmbfsQueryDirectoryFileRequest::Stop(uint,uint,uint)
+0x1800307c8 VmbfsTraceProvider::VmbfsVersionRequest::Stop(uint)
+0x180030b30 VmbfsTraceProvider::VmbfsInitialize::StopActivity(void)
+0x180030e30 VmbfsTraceProvider::VmbfsQueryDirectoryFileRequest::StopActivity(void)
+0x180031130 VmbfsTraceProvider::VmbfsVersionRequest::StopActivity(void)
+0x180031428 VmbfsServer::Teardown(void)
+0x180031490 VmbfsServer::ValidateIncomingMessage(_VMBFS_MESSAGE_HEADER const &,uint)
+0x180031518 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Add_char(ushort)
+0x180031630 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Add_char_to_array(ushort)
+0x1800316f4 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Add_char_to_class(ushort)
+0x18003179c std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Add_class(void)
+0x180031818 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Add_equiv(ushort const *,ushort const *,__int64)
+0x180031b4c std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Add_named_class(short,bool)
+0x180031c44 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Add_range(ushort,ushort)
+0x180031de8 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Add_rep(int,int,bool)
+0x180032100 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Alternative(void)
+0x1800322d4 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_AtomEscape(void)
+0x180032430 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Begin_capture_group(uint)
+0x180032498 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Begin_if(std::_Node_base *)
+0x180032574 std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Better_match(void)
+0x180032638 std::vector<ushort,std::allocator<ushort>>::_Buy_nonzero(unsigned __int64)
+0x1800326d0 std::_Calculate_loop_simplicity(std::_Node_base *,std::_Node_base *,std::_Node_rep *)
+0x1800327a4 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Char_to_elts(ushort const *,ushort const *,__int64,std::_Sequence<ushort> * *)
+0x180032890 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_CharacterClass(void)
+0x180032a00 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_CharacterClassEscape(bool)
+0x180032aac std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_CharacterEscape(void)
+0x180032c60 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_ClassAtom(void)
+0x180032dcc std::vector<std::_Tgt_state_t<ushort const *>::_Grp_t,std::allocator<std::_Tgt_state_t<ushort const *>::_Grp_t>>::_Clear_and_reserve_geometric(unsigned __int64)
+0x180032ee0 std::locale::facet::_Decref(void)
+0x180032ef8 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Disjunction(void)
+0x18003303c std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Do_assert_group(bool)
+0x180033144 std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Do_class(std::_Node_base *)
+0x180033354 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Do_digits(int,int,std::regex_constants::error_type)
+0x180033424 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Do_ex_class(std::_Meta_type)
+0x180033580 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Do_ffn(ushort)
+0x1800335d8 std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Do_if(std::_Node_if *)
+0x18003373c std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Do_noncapture_group(void)
+0x180033788 std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Do_rep0(std::_Node_rep *,bool)
+0x180033988 std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Do_rep(std::_Node_rep *,bool,int)
+0x180033b40 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_End_group(std::_Node_base *)
+0x180033bcc std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Error(std::regex_constants::error_type)
+0x180033be0 std::collate<ushort>::_Getcat(std::locale::facet const * *,std::locale const *)
+0x180033cc4 std::ctype<ushort>::_Getcat(std::locale::facet const * *,std::locale const *)
+0x180033dac std::_Locinfo::_Getctype(void)
+0x180033ea4 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_IdentityEscape(void)
+0x180033f70 std::locale::facet::_Incref(void)
+0x180033f7c std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Is_esc(void)
+0x180033fcc std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Is_wbound(void)
+0x18003407c std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_Link_node(std::_Node_base *)
+0x1800340b8 std::_Matcher<ushort const *,ushort,std::regex_traits<ushort>,ushort const *>::_Match_pat(std::_Node_base *)
+0x1800345c8 std::_Builder<ushort const *,ushort,std::regex_traits<ushort>>::_New_node(std::_Node_type)
+0x180034628 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Next(void)
+0x180034668 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Quantifier(void)
+0x1800347b4 std::_Throw_bad_cast(void)
+0x1800347dc std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Trans(void)
+0x1800349a8 std::_Parser<ushort const *,ushort,std::regex_traits<ushort>>::_Wrapped_disjunction(void)
+0x180034acc std::allocator<std::_Tgt_state_t<ushort const *>::_Grp_t>::deallocate(std::_Tgt_state_t<ushort const *>::_Grp_t * const,unsigned __int64)
+0x180034b20 std::collate<ushort>::do_compare(ushort const *,ushort const *,ushort const *,ushort const *)
+0x180034b70 std::collate<ushort>::do_hash(ushort const *,ushort const *)
+0x180034bc0 std::ctype<ushort>::do_is(ushort const *,ushort const *,short *)
+0x180034bf0 std::ctype<ushort>::do_is(short,ushort)
+0x180034c50 std::ctype<ushort>::do_narrow(ushort,char)
+0x180034ca0 std::ctype<ushort>::do_narrow(ushort const *,ushort const *,char,char *)
+0x180034d30 std::ctype<ushort>::do_scan_is(short,ushort const *,ushort const *)
+0x180034d90 std::ctype<ushort>::do_scan_not(short,ushort const *,ushort const *)
+0x180034df0 std::ctype<ushort>::do_tolower(ushort)
+0x180034e10 std::ctype<ushort>::do_tolower(ushort *,ushort const *)
+0x180034e60 std::ctype<ushort>::do_toupper(ushort)
+0x180034e80 std::ctype<ushort>::do_toupper(ushort *,ushort const *)
+0x180034ed0 std::collate<ushort>::do_transform(ushort const *,ushort const *)
+0x180034f90 std::ctype<ushort>::do_widen(char)
+0x180035000 std::ctype<ushort>::do_widen(char const *,char const *,ushort *)
+0x180035098 std::vector<bool,std::allocator<bool>>::erase(std::_Vb_const_iterator<std::_Wrap_alloc<std::allocator<uint>>>,std::_Vb_const_iterator<std::_Wrap_alloc<std::allocator<uint>>>)
+0x1800352fc std::locale::name(void)
+0x1800353d0 std::vector<bool,std::allocator<bool>>::resize(unsigned __int64,bool)
+0x1800354c0 std::_Regex_traits<ushort>::translate(ushort)
+0x180035544 wil::ActivityBase<VmbfsTraceProvider,0,33554432,4,0,_TlgReflectorTag_Param0IsProviderType>::zInternalStart(void)
+0x1800355f0 <lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x180035650 <lambda_aa194dc0bf891154933407eb98fb868a>::<lambda_invoker_cdecl>(void *)
+0x1800356b0 wil::details::ReportFailure_HrMsg<1>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x18003576c wil::details::ReportFailure_Win32<2>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x1800357e8 VMBusPipeIO::VMBusPipeIO(void)
+0x180035b5c std::future_error::future_error(std::future_error const &)
+0x180035bb4 std::future_error::future_error(std::future_errc)
+0x180035c30 Vml::VmMethodDelegate<VMBusPipeIO,void,>::~VmMethodDelegate<VMBusPipeIO,void,>(void)
+0x180035c3c Vml::VmReferencePtr<VMBusPipeIO,Vml::VmUserReferenceTraits>::~VmReferencePtr<VMBusPipeIO,Vml::VmUserReferenceTraits>(void)
+0x180035c60 Vml::VmReferencePtr<Vml::VmSharableObject,Vml::VmUserReferenceTraits>::~VmReferencePtr<Vml::VmSharableObject,Vml::VmUserReferenceTraits>(void)
+0x180035c80 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WORK *,void (*)(_TP_WORK *),&wil::details::DestroyThreadPoolWork<0>::Destroy(_TP_WORK *),wistd::integral_constant<unsigned __int64,0>,_TP_WORK *,_TP_WORK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WORK *,void (*)(_TP_WORK *),&wil::details::DestroyThreadPoolWork<0>::Destroy(_TP_WORK *),wistd::integral_constant<unsigned __int64,0>,_TP_WORK *,_TP_WORK *,0,std::nullptr_t>>>(void)
+0x180035cc0 std::unique_lock<std::mutex>::~unique_lock<std::mutex>(void)
+0x180035cf4 VMBusPipeIO::~VMBusPipeIO(void)
+0x180035dc0 [thunk]:VMBusPipeIOStats::`vector deleting destructor'`vtordisp{4294967292,40}' (uint)
+0x180035de0 [thunk]:Vml::VmTraceProvider<VMBusPipeIOTracer>::`vector deleting destructor'`vtordisp{4294967292,0}' (uint)
+0x180035e00 [thunk]:VMBusPipeIO::`vector deleting destructor'`adjustor{8}' (uint)
+0x180035e10 [thunk]:Vml::VmNewThreadpool::`vector deleting destructor'`vtordisp{4294967292,0}' (uint)
+0x180035e30 Vml::VmMethodDelegate<VMBusPipeIO,void,>::`scalar deleting destructor'(uint)
+0x180035e70 VMBusPipeIOStats::`vector deleting destructor'(uint)
+0x180035ee8 VMBusPipeIOTracer::`scalar deleting destructor'(uint)
+0x180035f50 IStatisticsRegistrar::`scalar deleting destructor'(uint)
+0x180035f84 VMBusPipeIO::`vector deleting destructor'(uint)
+0x180035fc0 Vml::VmNewThreadpool::`vector deleting destructor'(uint)
+0x180036060 Vml::VmThreadpool::`vector deleting destructor'(uint)
+0x180036090 std::_Generic_error_category::`vector deleting destructor'(uint)
+0x1800360c0 std::_System_error::`scalar deleting destructor'(uint)
+0x180036110 Vml::VmNewThreadpool::AssociateIoHandler(Vml::VmCompletionHandlerIo *)
+0x180036190 Vml::VmNewThreadpool::BeforeStartIo(Vml::VmCompletionHandlerIo *)
+0x1800361bc Vml::VmDelegate::BeginDispatch(void)
+0x18003629c Vml::VmDelegate::CompleteDispatch(void)
+0x1800362d0 VMBusPipeIO::CompletionDispatcher(void)
+0x180036370 Vml::VmNewThreadpool::CreateFastDispatchContext(Vml::VmDelegate *)
+0x180036440 VMBusPipeIO::DelayedReceiveThunk(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x1800364f0 Vml::VmNewThreadpool::DeleteFastDispatchContext(void *)
+0x180036530 Vml::VmNewThreadpool::Dispatch(std::unique_ptr<Vml::VmDispatchContext,std::default_delete<Vml::VmDispatchContext>>)
+0x1800365b0 Vml::VmNewThreadpool::DispatchSimpleCallback(_TP_CALLBACK_INSTANCE *,void *)
+0x180036670 Vml::VmMethodDelegate<VMBusPipeIO,void,>::DispatchWithContext(std::unique_ptr<Vml::VmDispatchContext,std::default_delete<Vml::VmDispatchContext>>)
+0x180036760 Vml::VmNewThreadpool::DissociateIoHandler(Vml::VmCompletionHandlerIo *)
+0x180036790 Vml::VmMethodDelegate<VMBusPipeIO,void,>::Execute(Vml::VmDispatchContext *)
+0x180036840 Vml::VmNewThreadpool::FastDispatch(Vml::VmDelegate *,void *)
+0x180036870 Vml::VmNewThreadpool::FastDispatchWorkCallback(_TP_CALLBACK_INSTANCE *,void *,_TP_WORK *)
+0x180036914 wil::details::FeatureImpl<__WilFeatureTraits_Feature_2119304504>::GetCachedFeatureEnabledState(void)
+0x180036ae4 VMBusPipeIO::HandleCompletions(void)
+0x180036b5c VMBusPipeIO::Initialize(VMBusPipeIO::Configuration const &)
+0x180036fe8 VMBusPipeIO::InitializePerformanceCounters(ushort const *,_GUID const &,ushort const *,_GUID const &)
+0x1800372c0 Vml::VmNewThreadpool::IoCompletionCallback(_TP_CALLBACK_INSTANCE *,void *,void *,ulong,unsigned __int64,_TP_IO *)
+0x180037304 VMBusPipeIO::IssueIoJob(IO_JOB *)
+0x180037510 wil::details::in1diag3::Log_Win32(void *,uint,char const *,ulong)
+0x180037540 VMBusPipeIO::OnCompletion(int,ulong,unsigned __int64,_OVERLAPPED *)
+0x1800376c4 VMBusPipeIO::OnReadCompletion(ulong,ulong)
+0x180037870 Vml::VmThreadpool::OpenShared(void)
+0x1800379f4 Vml::VmSingletonObject<VMBusPipeIOStats,VMBusPipeIOStats>::OpenSharedInternal(void)
+0x180037b10 Vml::VmSingletonObject<VMBusPipeIOTracer,VMBusPipeIOTracer>::OpenSharedInternal(void)
+0x180037c08 VMBusPipeIO::PipePause(void)
+0x180037e1c VMBusPipeIO::PipeReset(void)
+0x180037f90 VMBusPipeIO::PipeResume(void)
+0x180038048 VMBusPipeIO::PipeSendMessage(void *,ulong)
+0x180038190 [thunk]:Vml::VmPerfCounterSet<VMBusPipeIOStats>::PrepareSelf`vtordisp{4294967292,0}' (void)
+0x1800381a4 Vml::VmPerfCounterSet<VMBusPipeIOStats>::PrepareSelf(void)
+0x180038240 [thunk]:Vml::VmTraceProvider<VMBusPipeIOTracer>::PrepareSelf`vtordisp{4294967292,0}' (void)
+0x180038254 Vml::VmTraceProvider<VMBusPipeIOTracer>::PrepareSelf(void)
+0x180038270 Vml::VmDelegate::PrepareSelf(void)
+0x1800382ec VMBusPipeIO::ProcessCompletionList(void)
+0x180038678 wil::details::EnabledStateManager::QueueBackgroundUsageReporting(uint,wil_details_FeatureReportingCache *)
+0x1800387ec VMBusPipeIO::QueueReceiveJob(void)
+0x180038a58 Vml::VmDelegate::RawDispatch(std::unique_ptr<Vml::VmDispatchContext,std::default_delete<Vml::VmDispatchContext>>)
+0x180038b38 VMBusPipeIO::RdmaFile(void *,uint,unsigned __int64,uint,unsigned __int64,bool,uint *)
+0x180038cb8 VMBusPipeIO::ReceiveQosConfigure(VMBusPipeIO::Configuration const &)
+0x180038e00 Vml::VmPerfCounterSet<VMBusPipeIOStats>::RegisterInstance(ushort const *,ushort const *,uint,IStatisticsRegistrar::StatisticsDescriptor const *,uint,InstanceHandle_ * &)
+0x180038eb8 wil::details::FeatureImpl<__WilFeatureTraits_Feature_2119304504>::ReportUsage(bool,wil::ReportingKind,unsigned __int64)
+0x180038fb0 wil::details::ReportUsageToServiceDirect(wil_details_FeatureReportingCache *,uint,int,int,wil_details_ServiceReportingKind,uint,unsigned __int64,uchar)
+0x180039184 VMBusPipeIO::RetireIo(void)
+0x1800392b8 wil::details::in1diag3::Return_HrMsg(void *,uint,char const *,long,char const *,...)
+0x180039310 Vml::VmNewThreadpool::SetMaximumThreadCount(ulong)
+0x1800393a8 VMBusPipeIO::SetState(VMBusPipeIO::State)
+0x1800394c0 Vml::VmNewThreadpool::StartIoFailed(Vml::VmCompletionHandlerIo *)
+0x1800394ec VMBusPipeIO::Teardown(void)
+0x180039808 VMBusPipeIO::Terminate(void)
+0x1800398d0 VMBusPipeIO::TerminateWorkCallback(_TP_CALLBACK_INSTANCE *,void *,_TP_WORK *)
+0x180039990 [thunk]:Vml::VmPerfCounterSet<VMBusPipeIOStats>::UnprepareSelf`vtordisp{4294967292,0}' (void)
+0x1800399a4 Vml::VmPerfCounterSet<VMBusPipeIOStats>::UnprepareSelf(void)
+0x1800399dc Vml::VmSingletonObject<VMBusPipeIOStats,VMBusPipeIOStats>::UnprepareSelf(void)
+0x180039a38 Vml::VmSingletonObject<VMBusPipeIOTracer,VMBusPipeIOTracer>::UnprepareSelf(void)
+0x180039a90 [thunk]:Vml::VmTraceProvider<VMBusPipeIOTracer>::UnprepareSelf`vtordisp{4294967292,0}' (void)
+0x180039aa4 Vml::VmTraceProvider<VMBusPipeIOTracer>::UnprepareSelf(void)
+0x180039ae0 Vml::VmDelegate::UnprepareSelf(void)
+0x180039b30 [thunk]:Vml::VmNewThreadpool::UnprepareSelf`vtordisp{4294967292,0}' (void)
+0x180039b44 Vml::VmNewThreadpool::UnprepareSelf(void)
+0x180039ba0 Vml::VmPerfCounterSet<VMBusPipeIOStats>::UnregisterInstance(InstanceHandle_ *)
+0x180039bd0 Vml::VmDelegate::WaitForPendingDispatches(void)
+0x180039c30 wil::details::in1diag3::_Log_Hr(void *,uint,char const *,long)
+0x180039c68 std::_Associated_state<int>::_Set_value(int &&,bool)
+0x180039d5c std::_Throw_future_error2(std::future_errc)
+0x180039d84 wil::details::FeatureImpl<__WilFeatureTraits_Feature_2119304504>::__private_IsEnabled(void)
+0x180039df0 std::error_category::default_error_condition(int)
+0x180039e10 std::error_category::equivalent(std::error_code const &,int)
+0x180039e40 std::error_category::equivalent(int,std::error_condition const &)
+0x180039e90 std::_Future_error_category2::message(int)
+0x180039f50 std::_Future_error_category2::name(void)
+0x180039f60 std::future_error::what(void)
+0x180039fa8 IoShaperRtlFree
+0x180039fe4 IoShaperRtlTimestamp
+0x18003a02c _tlgDefineProvider_annotation__TlgVMBusPipeIOTraceHandleProv
+0x18003a038 wil_details_FeatureReporting_RecordUsageInCache
+0x18003a320 `anonymous namespace'::UnpackVmHandleWrapper<wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (__cdecl*)(void *),&CloseHandle> > > >
+0x18003a370 VmHandleBrokerUtils::GetHandle(IVmHandleBrokerServices *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x18003a404 _Mbrtowc
+0x18003a5b4 _Wcscoll
+0x18003a674 wmemcmp
+0x18003a7a4 std::_Init_locks::_Init_locks(void)
+0x18003a800 std::_Init_locks::~_Init_locks(void)
+0x18003a84c std::_Lockit::~_Lockit(void)
+0x18003a894 std::locale::_Locimp::~_Locimp(void)
+0x18003a954 std::_Yarn<char>::operator=(char const *)
+0x18003a9e0 std::locale::_Locimp::`scalar deleting destructor'(uint)
+0x18003aa1c std::_Facet_Register(std::_Facet_base *)
+0x18003aa58 std::locale::_Init(bool)
+0x18003aaf0 std::locale::_Locimp::_New_Locimp(bool)
+0x18003ab50 std::locale::_Setgloballocale(void *)
+0x18003abc0 tidy_global
+0x18003ac30 __std_find_trivial_2
+0x18003ad00 __std_find_trivial_4
+0x18003adb8 _Towlower
+0x18003ae34 _Wcsxfrm
+0x18003af4c _Getcvt
+0x18003afec _Wcrtomb
+0x18003b0b8 _Towupper
+0x18003b138 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(char const * const,unsigned __int64)'::`2'::<lambda_1>,char const *,unsigned __int64>(unsigned __int64,`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(char const * const,unsigned __int64)'::`2'::<lambda_1>,char const *,unsigned __int64)
+0x18003b2bc std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<char,std::char_traits<char>,std::allocator<char>>(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x18003b3dc std::_System_error::_System_error(std::error_code,std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x18003b584 std::_System_error::_System_error(std::_System_error const &)
+0x18003b5dc std::system_error::system_error(std::system_error const &)
+0x18003b63c std::system_error::system_error(int,std::error_category const &,char const *)
+0x18003b6f8 std::_Throw_Cpp_error(int)
+0x18003b740 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x18003b7d4 std::generic_category(void)
+0x18003b7f0 std::_Generic_error_category::message(int)
+0x18003b860 std::_Generic_error_category::name(void)
+0x18003b870 mtx_do_lock
+0x18003b900 __crtCompareStringW
+0x18003b9d0 __crtLCMapStringW
+0x18003ba6c TokenBucketConstructor
+0x18003bb80 TokenBucketFlowConfigure
+0x18003bc20 TokenBucketFlowCreate
+0x18003bd00 TokenBucketFlowDelete
+0x18003bd60 TokenBucketFlowSetState
+0x18003bdd0 TokenBucketMeter
+0x18003bf14 LwLogAllocateEvent
+0x18003bfc0 StringCchPrintfW
+0x18003c034 VmPerfCreateInstance2
+0x18003c200 VmPerfDeleteInstance
+0x18003c2bc __GSHandlerCheck
+0x18003c2e0 __GSHandlerCheckCommon
+0x18003c344 __GSHandlerCheck_EH4
+0x18003c3cc __GSHandlerCheck_SEH
+0x18003c470 _alloca_probe
+0x18003c4c4 memcmp_0
+0x18003c4d0 memcpy_0
+0x18003c4dc memmove_0
+0x18003c510 _guard_dispatch_icall
+0x18003c530 _guard_dispatch_icall_nop
+0x18003c550 _guard_xfg_dispatch_icall_nop
+0x18003c6cf `operator new'::`1'::catch$0
+0x18003c6f0 `wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0
+0x18003c702 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x18003c767 `Vml::VmThreadpool::OpenShared'::`1'::catch$8
+0x18003c78b `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x18003c79d `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x18003c7af `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x18003c818 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x18003c88b `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x18003c8e3 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x18003c94c `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x18003c9bf `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x18003ca32 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6
+0x18003caa2 `Marshal::FromConfigurationXml<Config::Devices::Storage::VirtualSMB>'::`1'::dtor$2
+0x18003cab4 `Marshal::FromConfigurationXml<Config::Devices::Storage::VirtualSMB>'::`1'::dtor$3
+0x18003cae1 `Marshal::FromConfigurationXml<Config::Devices::Storage::VirtualSMB>'::`1'::dtor$8
+0x18003caf3 `Marshal::FromConfigurationXml<Config::Devices::Storage::VirtualSMB>'::`1'::dtor$9
+0x18003cb05 `Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::dtor$0
+0x18003cb17 `Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::dtor$2
+0x18003cb44 `Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::dtor$4
+0x18003cb75 `Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::dtor$5
+0x18003cb87 `Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::dtor$16
+0x18003cb99 `Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::dtor$17
+0x18003cbab `Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::catch$20
+0x18003cd1f `Marshal::FromJson<std::variant<Schema::VirtualMachines::Resources::Storage::Plan9Share,Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::dtor$0_0
+0x18003cd31 `Marshal::Details::FromJsonGeneric<enum Schema::VirtualMachines::Resources::Storage::VSmbShareFlags,Marshal::AsUncheckedInteger>'::`1'::catch$0
+0x18003cd62 `Marshal::Details::ReadXmlGeneric<enum Schema::VirtualMachines::Resources::Storage::VSmbShareFlags,Marshal::AsUncheckedInteger>'::`1'::catch$1
+0x18003cd93 `Marshal::Details::FromJsonGeneric<std::vector<unsigned char,std::allocator<unsigned char> > >'::`1'::dtor$1
+0x18003cdc0 `Marshal::Details::FromJsonGeneric<std::vector<unsigned char,std::allocator<unsigned char> > >'::`1'::catch$2
+0x18003cdf1 `Marshal::Details::FromJsonGeneric<bool>'::`1'::catch$0
+0x18003ce22 `Marshal::FromRepositoryXml<IVirtualDeviceRepository * &,Config::Devices::Storage::VirtualSMB>'::`1'::dtor$0
+0x18003ce34 `Marshal::FromRepositoryXml<IVirtualDeviceRepository * &,Config::Devices::Storage::VirtualSMB>'::`1'::dtor$9
+0x18003ce46 `Marshal::FromRepositoryXml<IVirtualDeviceRepository * &,Config::Devices::Storage::VirtualSMB>'::`1'::dtor$10
+0x18003ce73 `InvokeFunctionWithActivityTransfer<VSmbVDevTraceProvider::VSmbVdevResume,long (__cdecl*)(_VMUSRV_CONTEXT *),_VMUSRV_CONTEXT * &>'::`1'::dtor$0
+0x18003ce85 `wil::MakeOrThrow<Marshal::Details::UTF16StringWriter>'::`1'::dtor$0
+0x18003ceb2 `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$2
+0x18003cec4 `Marshal::Details::ReadXmlGeneric<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$5
+0x18003cef8 `VmbfsServerHandler::OnVmbfsQueryDirectoryFileRequest'::`1'::dtor$6
+0x18003cf0a `Marshal::Details::ReadXmlGeneric<std::vector<unsigned char,std::allocator<unsigned char> > >'::`1'::dtor$3
+0x18003cf37 `Marshal::Details::ReadXmlGeneric<std::vector<unsigned char,std::allocator<unsigned char> > >'::`1'::catch$4
+0x18003cf68 `CommonUtilities::GuidToString'::`1'::dtor$0
+0x18003cf7a `Marshal::Details::ReadXmlGeneric<bool>'::`1'::catch$1
+0x18003cfae `Vml::GuidToString'::`1'::dtor$0
+0x18003cfdb `Marshal::ToJson<std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > const &>'::`1'::dtor$0
+0x18003d008 `Marshal::Details::WriteXmlVoid<std::vector<unsigned char,std::allocator<unsigned char> > >'::`1'::dtor$1
+0x18003d035 `std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream> >::_Assign_counted_range<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream *>'::`1'::dtor$1
+0x18003d047 `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Assign_counted_range<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > *>'::`1'::dtor$1
+0x18003d059 `Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::VirtualSmbShare'::`1'::dtor$0
+0x18003d06b `std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x18003d095 `std::vector<Schema::VirtualMachines::Resources::Storage::Plan9Share,std::allocator<Schema::VirtualMachines::Resources::Storage::Plan9Share> >::_Emplace_reallocate<>'::`1'::catch$11
+0x18003d0cc `std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream> >::_Emplace_reallocate<>'::`1'::catch$3
+0x18003d106 `std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >::_Emplace_reallocate<>'::`1'::catch$6
+0x18003d13d `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<>'::`1'::catch$12
+0x18003d174 `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::_Emplace_reallocate<std::basic_string_view<unsigned short,std::char_traits<unsigned short> > &,enum Marshal::UnmarshalError &>'::`1'::catch$19
+0x18003d1ab `std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >::_Emplace_reallocate<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare const &>'::`1'::catch$0
+0x18003d1e5 `std::vector<unsigned short const *,std::allocator<unsigned short const *> >::_Emplace_reallocate<unsigned short const *>'::`1'::catch$0
+0x18003d20f `std::vector<_VMUSRV_ALTERNATE_DATA_STREAM_INFO,std::allocator<_VMUSRV_ALTERNATE_DATA_STREAM_INFO> >::_Emplace_reallocate<_VMUSRV_ALTERNATE_DATA_STREAM_INFO>'::`1'::catch$0
+0x18003d239 `std::vector<unsigned short const *,std::allocator<unsigned short const *> >::_Reallocate<0>'::`1'::catch$0
+0x18003d266 `std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >::_Reallocate<0>'::`1'::catch$0
+0x18003d293 `std::vector<_VMUSRV_ALTERNATE_DATA_STREAM_INFO,std::allocator<_VMUSRV_ALTERNATE_DATA_STREAM_INFO> >::_Reallocate<0>'::`1'::catch$0
+0x18003d2c0 `std::vector<unsigned char,std::allocator<unsigned char> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x18003d2ea `std::vector<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbAlternateDataStream> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$3
+0x18003d321 `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$6
+0x18003d358 `std::_Uninitialized_copy_n<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare *,std::allocator<Schema::VirtualMachines::Resources::Storage::VirtualSmbShare> >'::`1'::dtor$0
+0x18003d36a `std::map<unsigned long,VSmb::Plan9Server,std::less<unsigned long>,std::allocator<std::pair<unsigned long const ,VSmb::Plan9Server> > >::try_emplace<VSmb::Plan9Server>'::`1'::dtor$2
+0x18003d37c `std::map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (__cdecl*)(void *),&CloseHandle> > >,std::less<void>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (__cdecl*)(void *),&CloseHandle> > > > > >::try_emplace<wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (__cdecl*)(void *),&CloseHandle> > > >'::`1'::dtor$1
+0x18003d38e `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >'::`1'::dtor$0
+0x18003d3a0 `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >'::`1'::dtor$1
+0x18003d3b2 `std::vector<bool,std::allocator<bool> >::vector<bool,std::allocator<bool> >'::`1'::dtor$0
+0x18003d3c4 `VSmb::VSmb'::`1'::dtor$0
+0x18003d3f8 `VSmb::VSmb'::`1'::dtor$1
+0x18003d40a `VSmb::VSmb'::`1'::dtor$2
+0x18003d423 `VSmb::VSmb'::`1'::dtor$3
+0x18003d43c `VSmb::VSmb'::`1'::dtor$4
+0x18003d455 `VSmb::VSmb'::`1'::dtor$5
+0x18003d46e `VSmb::VSmb'::`1'::dtor$6
+0x18003d487 `VSmb::VSmb'::`1'::dtor$7
+0x18003d4a0 `VSmb::VSmb'::`1'::dtor$8
+0x18003d4b9 `VSmb::VSmb'::`1'::dtor$9
+0x18003d4d2 `VSmb::VSmb'::`1'::dtor$10
+0x18003d4eb `VSmb::VSmb'::`1'::dtor$19
+0x18003d4fd `VSmb::VSmb'::`1'::dtor$20
+0x18003d516 `VSmb::VSmb'::`1'::dtor$37
+0x18003d528 `VSmb::VSmb'::`1'::dtor$38
+0x18003d53e `Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::VirtualSmbShare'::`1'::dtor$1
+0x18003d554 `Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::VirtualSmbShare'::`1'::dtor$2
+0x18003d56a `Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::VirtualSmbShare'::`1'::dtor$3
+0x18003d580 `Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::VirtualSmbShare'::`1'::dtor$4
+0x18003d596 `Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::VirtualSmbShare'::`1'::dtor$6
+0x18003d5a8 `Schema::VirtualMachines::Resources::Storage::VirtualSmbShare::VirtualSmbShare'::`1'::dtor$7
+0x18003d5ba `VSmb::Add9PShare'::`1'::dtor$0
+0x18003d5cc `VSmb::Add9PShare'::`1'::dtor$1
+0x18003d5de `VSmb::Add9PShare'::`1'::dtor$2
+0x18003d5f0 `VSmb::Add9PShare'::`1'::dtor$3
+0x18003d602 `VSmb::Add9PShare'::`1'::dtor$4
+0x18003d614 `VSmb::Add9PShare'::`1'::dtor$6
+0x18003d626 `VSmb::Add9PShare'::`1'::dtor$7
+0x18003d638 `VSmb::Add9PShare'::`1'::dtor$8
+0x18003d64a `VSmb::AddResource'::`1'::dtor$0
+0x18003d65c `VSmb::AddResource'::`1'::dtor$1
+0x18003d66e `VSmb::AddResource'::`1'::dtor$2
+0x18003d680 `VSmb::AddResource'::`1'::dtor$4
+0x18003d692 `VSmb::AddResource'::`1'::dtor$5
+0x18003d6a4 `VSmb::AddResource'::`1'::catch$41
+0x18003d6e3 `VSmb::AddShare'::`1'::dtor$0
+0x18003d6f5 `VSmb::AddShare'::`1'::dtor$1
+0x18003d707 `VSmb::AddShare'::`1'::dtor$3
+0x18003d719 `VSmb::AddShare'::`1'::dtor$4
+0x18003d72b `VSmb::AddShare'::`1'::dtor$6
+0x18003d73d `VSmb::AddShare'::`1'::dtor$18
+0x18003d74f `VSmb::CreateDirectMappedSectionView'::`1'::dtor$0
+0x18003d761 `VSmb::CreateDirectMappedSectionView'::`1'::dtor$3
+0x18003d773 `VSmb::CreateDirectMappedSectionView'::`1'::catch$6
+0x18003d7b2 `Vml::VmSharableObject::DecrementUserCount'::`1'::catch$0
+0x18003d7ec `VSmb::DirectMappingDestroyCallback'::`1'::dtor$0
+0x18003d7fe `VSmb::GetDirectMappedSectionWorkingSetInfo'::`1'::catch$0
+0x18003d83a `ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Initialize'::`1'::dtor$0
+0x18003d84c `ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Initialize'::`1'::catch$4
+0x18003d8aa `ConfigurationSchema<Config::Devices::Storage::VirtualSMB,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Initialize'::`1'::catch$5
+0x18003d8e9 `VSmb::Initialize'::`1'::dtor$0
+0x18003d8fb `std::_Lookup_equiv<unsigned short,std::regex_traits<unsigned short> >'::`1'::dtor$1
+0x18003d90d `VSmb::Initialize'::`1'::dtor$4
+0x18003d91f `VSmb::Initialize'::`1'::catch$12
+0x18003d95e `VirtualDeviceBase::Initialize'::`1'::dtor$0
+0x18003d970 `VirtualDeviceBase::Initialize'::`1'::catch$3
+0x18003d9ac `VirtualDeviceBaseLegacy::Initialize'::`1'::catch$0
+0x18003d9e8 `MakeCStrVector'::`1'::dtor$0
+0x18003da15 `VSmb::Modify9PShare'::`1'::dtor$0
+0x18003da27 `VSmb::Modify9PShare'::`1'::dtor$1
+0x18003da39 `VSmb::Modify9PShare'::`1'::dtor$2
+0x18003da4b `VSmb::ModifyResource'::`1'::dtor$0
+0x18003da5d `VSmb::RemoveResource'::`1'::dtor$1
+0x18003da6f `VSmb::RemoveResource'::`1'::dtor$2
+0x18003da81 `VSmb::RemoveResource'::`1'::dtor$4
+0x18003da93 `VSmb::ModifyResource'::`1'::catch$34
+0x18003dad2 `VSmb::ModifyShare'::`1'::dtor$0
+0x18003dae4 `VSmb::ModifyShare'::`1'::dtor$1
+0x18003daf6 `Marshal::Details::ObjectFromJson'::`1'::dtor$0
+0x18003db08 `Marshal::JsonParser::ParseNumber'::`1'::catch$0
+0x18003db33 `VSmb::Pause'::`1'::dtor$0
+0x18003db45 `VSmb::Pause'::`1'::catch$3
+0x18003db84 `VSmb::PowerOnCold'::`1'::catch$0
+0x18003dbc0 `VSmb::PowerOnCommon'::`1'::dtor$0
+0x18003dbd2 `VSmb::PowerOnCommon'::`1'::dtor$1
+0x18003dbe4 `VSmb::PowerOnCommon'::`1'::dtor$2
+0x18003dbf6 `VSmb::PowerOnCommon'::`1'::dtor$3
+0x18003dc08 `VSmb::PowerOnCommon'::`1'::dtor$6
+0x18003dc1a `VSmb::PowerOnCommon'::`1'::dtor$5
+0x18003dc2c `VSmb::PowerOnCommon'::`1'::dtor$7
+0x18003dc3e `VSmb::PowerOnCommon'::`1'::dtor$8
+0x18003dc50 `VSmb::PowerOnCommon'::`1'::dtor$14
+0x18003dc62 `VSmb::PowerOnRestore'::`1'::catch$0
+0x18003dc9e `VSmb::PrefetchDirectMapRanges'::`1'::catch$0
+0x18003dcda `VSmb::QueryShareState'::`1'::dtor$0
+0x18003dcec `VmbfsServerHandler::OnVmbfsReadFileRdmaRequest'::`1'::dtor$1
+0x18003dcfe `VSmb::QueryShareState'::`1'::dtor$8
+0x18003dd2b `VSmb::QueryShareState'::`1'::catch$20
+0x18003dd6a `Marshal::Details::ReadObjectXml'::`1'::dtor$0
+0x18003dd7c `VSmb::RemoveResource'::`1'::dtor$0
+0x18003dd8e `VSmb::RemoveResource'::`1'::dtor$3
+0x18003dda0 `VSmb::RemoveResource'::`1'::dtor$5
+0x18003ddb2 `VSmb::RemoveResource'::`1'::catch$46
+0x18003ddf1 `VmbfsServerHandler::OnVmbfsFileInfoRequest'::`1'::dtor$1
+0x18003de03 `VSmb::Resume'::`1'::dtor$0
+0x18003de15 `VSmb::Resume'::`1'::dtor$1
+0x18003de27 `VSmb::Resume'::`1'::dtor$2
+0x18003de39 `VMBusPipeIO::RdmaFile'::`1'::dtor$1
+0x18003de4b `VSmb::Resume'::`1'::catch$9
+0x18003de8a `VSmb::Save'::`1'::dtor$0
+0x18003de9c `VSmb::Save'::`1'::dtor$1
+0x18003deae `VSmb::Save'::`1'::dtor$2
+0x18003dec0 `VSmb::Save'::`1'::catch$11
+0x18003deff `Marshal::JsonParser::SkipValue'::`1'::dtor$0
+0x18003df11 `Marshal::Details::UTF16StringWriter::Write'::`1'::catch$0
+0x18003df4d `wil::make_cotaskmem_string'::`1'::dtor$1
+0x18003df7a `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Emplace_reallocate<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$12
+0x18003dfb1 `VmbfsServerHandler::OnVmbfsFileInfoRequest'::`1'::dtor$0
+0x18003dfc3 `VmbfsServerHandler::OnVmbfsFileInfoRequest'::`1'::catch$4
+0x18003e002 `VmbfsServerHandler::OnVmbfsQueryDirectoryFileRequest'::`1'::dtor$0
+0x18003e014 `VmbfsServerHandler::OnVmbfsQueryDirectoryFileRequest'::`1'::dtor$1
+0x18003e026 `VmbfsServerHandler::OnVmbfsQueryDirectoryFileRequest'::`1'::dtor$3
+0x18003e038 `VmbfsServerHandler::OnVmbfsQueryDirectoryFileRequest'::`1'::dtor$4
+0x18003e04a `VmbfsServerHandler::OnVmbfsQueryDirectoryFileRequest'::`1'::dtor$5
+0x18003e05c `VmbfsServerHandler::OnVmbfsQueryDirectoryFileRequest'::`1'::catch$24
+0x18003e09b `VmbfsServerHandler::OnVmbfsReadFileRdmaRequest'::`1'::dtor$0
+0x18003e0ad `VmbfsServerHandler::OnVmbfsReadFileRdmaRequest'::`1'::catch$4
+0x18003e0ec `VmbfsServerHandler::OnVmbfsReadFileRequest'::`1'::dtor$0
+0x18003e0fe `VmbfsServer::OnQueryDirectoryFileMessage'::`1'::dtor$1
+0x18003e110 `VmbfsServerHandler::OnVmbfsReadFileRequest'::`1'::dtor$2
+0x18003e122 `VmbfsServerHandler::OnVmbfsReadFileRequest'::`1'::catch$9
+0x18003e164 `std::map<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo> > >::insert<std::pair<void *,Vml::VmpModuleInfo>,0>'::`1'::dtor$1
+0x18003e176 `Vml::VmDllModule<VSmbModule>::AttachToProcess'::`1'::catch$0
+0x18003e19e `Vml::Details::CacheModulePath'::`1'::dtor$0
+0x18003e1b0 `Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule> >::DllGetClassObject'::`1'::dtor$0
+0x18003e1c2 `Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule> >::DllGetClassObject'::`1'::catch$1
+0x18003e1fe `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_UnregisterClass'::`1'::dtor$2
+0x18003e210 `Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule> >::DllRegisterServer'::`1'::dtor$1
+0x18003e222 `Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule> >::DllRegisterServer'::`1'::catch$2
+0x18003e25e `Vml::VmComDllModule<VSmbModule,Vml::VmDllModule<VSmbModule> >::DllUnregisterServer'::`1'::catch$0
+0x18003e29a `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$0
+0x18003e2ac `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$1
+0x18003e2be `Vml::VmpModuleInfo::Initalize'::`1'::dtor$0
+0x18003e2e2 `Vml::VmComClassObject<VSmb>::CreateInstance'::`1'::dtor$0
+0x18003e306 `Vml::VmComClassObject<VSmb>::CreateInstance'::`1'::catch$1
+0x18003e342 `Vml::VmComClassObject<VSmb>::LockServer'::`1'::catch$0
+0x18003e37e `Vml::VmSharableObject::OnFirstUserAdded'::`1'::catch$0
+0x18003e3b9 `Vml::VmSingletonObject<Vml::VmComClassObject<VSmb>,Vml::VmComClassObject<VSmb> >::OpenSharedInternal'::`1'::catch$0
+0x18003e433 `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_UnregisterClass'::`1'::dtor$4
+0x18003e445 `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_RegisterClass'::`1'::dtor$1
+0x18003e457 `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_RegisterClass'::`1'::dtor$3
+0x18003e469 `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_RegisterClass'::`1'::dtor$4
+0x18003e47b `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_UnregisterClass'::`1'::dtor$1
+0x18003e48d `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_RegisterClass'::`1'::dtor$6
+0x18003e49f `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_UnregisterClass'::`1'::dtor$0
+0x18003e4b1 `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_UnregisterClass'::`1'::dtor$3
+0x18003e4c3 `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_RegisterClass'::`1'::catch$9
+0x18003e503 `Vml::VmComObjectBase<VSmb,Vml::VmComMultiInstanceObject<VSmb>,0>::_UnregisterClass'::`1'::catch$5
+0x18003e53d `std::vector<VmbfsServer::MOUNT_POINT,std::allocator<VmbfsServer::MOUNT_POINT> >::_Emplace_reallocate<VmbfsServer::MOUNT_POINT>'::`1'::catch$20
+0x18003e574 `std::vector<std::_Loop_vals_t,std::allocator<std::_Loop_vals_t> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x18003e59e `std::regex_match<unsigned short const *,unsigned short,std::regex_traits<unsigned short> >'::`1'::dtor$0
+0x18003e5b0 `std::_Regex_traits<unsigned short>::transform_primary<std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > > >'::`1'::dtor$0
+0x18003e5dd `std::_Regex_traits<unsigned short>::transform_primary<std::_String_iterator<std::_String_val<std::_Simple_types<unsigned short> > > >'::`1'::dtor$1
+0x18003e5ef `std::use_facet<std::ctype<unsigned short> >'::`1'::dtor$0
+0x18003e601 `std::use_facet<std::ctype<unsigned short> >'::`1'::dtor$1
+0x18003e613 `std::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>'::`1'::dtor$0
+0x18003e625 `std::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>'::`1'::dtor$1
+0x18003e63b `std::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>'::`1'::dtor$2
+0x18003e654 `std::_Tgt_state_t<unsigned short const *>::_Tgt_state_t<unsigned short const *>'::`1'::dtor$0
+0x18003e666 `std::basic_regex<unsigned short,std::regex_traits<unsigned short> >::basic_regex<unsigned short,std::regex_traits<unsigned short> >'::`1'::dtor$0
+0x18003e67c `std::basic_regex<unsigned short,std::regex_traits<unsigned short> >::basic_regex<unsigned short,std::regex_traits<unsigned short> >'::`1'::dtor$2
+0x18003e692 `std::basic_regex<unsigned short,std::regex_traits<unsigned short> >::basic_regex<unsigned short,std::regex_traits<unsigned short> >'::`1'::dtor$4
+0x18003e6a4 `std::basic_regex<unsigned short,std::regex_traits<unsigned short> >::basic_regex<unsigned short,std::regex_traits<unsigned short> >'::`1'::dtor$5
+0x18003e6ba `std::basic_regex<unsigned short,std::regex_traits<unsigned short> >::basic_regex<unsigned short,std::regex_traits<unsigned short> >'::`1'::dtor$7
+0x18003e6cc `std::_Locinfo::_Locinfo'::`1'::dtor$0
+0x18003e6de `std::_Locinfo::_Locinfo'::`1'::dtor$1
+0x18003e6f4 `std::_Locinfo::_Locinfo'::`1'::dtor$2
+0x18003e70a `std::_Locinfo::_Locinfo'::`1'::dtor$3
+0x18003e720 `std::_Locinfo::_Locinfo'::`1'::dtor$4
+0x18003e736 `std::_Locinfo::_Locinfo'::`1'::dtor$5
+0x18003e74c `std::_Locinfo::_Locinfo'::`1'::dtor$6
+0x18003e762 `VmbfsServer::Initialize'::`1'::dtor$0
+0x18003e774 `VMBusPipeIO::TerminateWorkCallback'::`1'::dtor$0
+0x18003e786 `VmbfsServer::OnQueryDirectoryFileMessage'::`1'::dtor$0
+0x18003e798 `VmbfsServer::OnQueryDirectoryFileMessage'::`1'::catch$10
+0x18003e7d7 `VmbfsServer::OnVersionRequestMessage'::`1'::dtor$0
+0x18003e7e9 `VmbfsServer::RegisterFileRequestHandler'::`1'::dtor$2
+0x18003e7fb `VmbfsServer::RegisterFileRequestHandler'::`1'::catch$8
+0x18003e874 `std::_Builder<unsigned short const *,unsigned short,std::regex_traits<unsigned short> >::_Add_equiv'::`1'::dtor$3
+0x18003e8a4 `std::_Builder<unsigned short const *,unsigned short,std::regex_traits<unsigned short> >::_Add_equiv'::`1'::dtor$12
+0x18003e8b6 `std::_Builder<unsigned short const *,unsigned short,std::regex_traits<unsigned short> >::_Add_equiv'::`1'::dtor$11
+0x18003e8e3 `std::_Parser<unsigned short const *,unsigned short,std::regex_traits<unsigned short> >::_Do_assert_group'::`1'::dtor$0
+0x18003e8f5 `std::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>::_Do_if'::`1'::dtor$0
+0x18003e907 `std::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>::_Do_if'::`1'::dtor$1
+0x18003e919 `std::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>::_Do_rep'::`1'::dtor$0
+0x18003e92b `std::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>::_Do_rep0'::`1'::dtor$1
+0x18003e93d `std::collate<unsigned short>::_Getcat'::`1'::dtor$0
+0x18003e964 `std::collate<unsigned short>::_Getcat'::`1'::dtor$1
+0x18003e997 `std::ctype<unsigned short>::_Getcat'::`1'::dtor$0
+0x18003e9be `std::_Matcher<unsigned short const *,unsigned short,std::regex_traits<unsigned short>,unsigned short const *>::_Match_pat'::`1'::dtor$0
+0x18003e9d0 `std::collate<unsigned short>::do_transform'::`1'::dtor$0
+0x18003e9fd `VMBusPipeIO::VMBusPipeIO'::`1'::dtor$0
+0x18003ea13 `VMBusPipeIO::VMBusPipeIO'::`1'::dtor$1
+0x18003ea2c `VMBusPipeIO::VMBusPipeIO'::`1'::dtor$2
+0x18003ea45 `VMBusPipeIO::VMBusPipeIO'::`1'::dtor$3
+0x18003ea5e `VMBusPipeIO::VMBusPipeIO'::`1'::dtor$4
+0x18003ea77 `VMBusPipeIO::VMBusPipeIO'::`1'::dtor$5
+0x18003ea90 `VMBusPipeIO::VMBusPipeIO'::`1'::dtor$6
+0x18003eaa9 `Vml::VmNewThreadpool::Dispatch'::`1'::dtor$0
+0x18003eabb `Vml::VmDelegate::RawDispatch'::`1'::dtor$0
+0x18003eacd `Vml::VmMethodDelegate<VMBusPipeIO,void>::DispatchWithContext'::`1'::dtor$1
+0x18003eadf `Vml::VmMethodDelegate<VMBusPipeIO,void>::Execute'::`1'::dtor$0
+0x18003eaf1 `VMBusPipeIO::Initialize'::`1'::catch$1
+0x18003eb3a `VMBusPipeIO::OnCompletion'::`1'::dtor$0
+0x18003eb4c `Vml::VmThreadpool::OpenShared'::`1'::dtor$0
+0x18003eb5e `Vml::VmSingletonObject<VMBusPipeIOStats,VMBusPipeIOStats>::OpenSharedInternal'::`1'::catch$1
+0x18003ebd8 `Vml::VmSingletonObject<VMBusPipeIOTracer,VMBusPipeIOTracer>::OpenSharedInternal'::`1'::catch$1
+0x18003ec52 `VMBusPipeIO::PipeReset'::`1'::dtor$0
+0x18003ec64 `Vml::VmDelegate::RawDispatch'::`1'::catch$2
+0x18003ec86 `VMBusPipeIO::Teardown'::`1'::dtor$0
+0x18003ec98 `std::_Associated_state<int>::_Set_value'::`1'::dtor$0
+0x18003ecaa `std::locale::_Init'::`1'::dtor$0
+0x18003ecbc `std::_System_error::_System_error'::`1'::dtor$3
+0x18003ecce `std::_System_error::_System_error'::`1'::dtor$4
+0x18003ece0 `std::system_error::system_error'::`1'::dtor$0
+0x18003ed00 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x18003ed50 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x18003edb0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x18003ede0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x18003ee00 `dynamic atexit destructor for 'Vml::VmSingletonObject<Vml::VmComClassObject<VSmb>,Vml::VmComClassObject<VSmb> >::gm_SingletonLock''
+0x18003ee20 `dynamic atexit destructor for 'g_Module''
+0x18003ee40 `dynamic atexit destructor for 'g_VSmbVmlEtwTrace''
+0x18003ee50 `dynamic atexit destructor for 'VmbfsServer::ValidPathRegex''
+0x18003ee70 `dynamic atexit destructor for 'Vml::VmSingletonObject<VMBusPipeIOStats,VMBusPipeIOStats>::gm_SingletonLock''
+0x18003ee90 `dynamic atexit destructor for 'Vml::VmSingletonObject<VMBusPipeIOTracer,VMBusPipeIOTracer>::gm_SingletonLock''
+0x18003eeb0 std::`dynamic atexit destructor for 'initlocks''
+0x18003eed0 std::`dynamic atexit destructor for '_Fac_tidy_reg''_0
+0x18003ef30 std::`dynamic atexit destructor for 'classic_locale''
+0x18003ef80 `dynamic atexit destructor for 'init_atexit''_0
+0x18003efd0 std::`dynamic atexit destructor for 'initlocks''_0
+0x18003f010 _guard_dispatch_icall$thunk$10345483385596137414

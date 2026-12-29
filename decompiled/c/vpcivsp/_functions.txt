@@ -1,0 +1,461 @@
+// Binary: vpcivsp.sys (sub_=0/458)
+// Total: 458 | Decompiled: 352
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapperByRef<16>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &)
+0x1400010dc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapperByRef<16>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<char> const &)
+0x1400011ec _tlgWriteTransfer_EtwWriteTransfer
+0x1400012a0 __report_gsfailure
+0x1400012ad __C_specific_handler_0
+0x1400012c0 _purecall_0
+0x1400012e0 ext_ms_win_ntos_ksr_l1_1_2_KsrClaimPersistedMemory
+0x1400012f0 VpciAllocatePool<ushort>(unsigned __int64,unsigned __int64)
+0x140001318 VpciAllocatePool<_VF_ALLOCATION_ENTRY>(unsigned __int64)
+0x140001344 VpciRequestRetrieveInputBuffer<_VPCI_ALLOCATE_HARDWARE_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_ALLOCATE_HARDWARE_INPUT * *,unsigned __int64 *)
+0x140001380 VpciRequestRetrieveInputBuffer<_VPCI_BACK_CHANNEL_READ_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_BACK_CHANNEL_READ_INPUT * *,unsigned __int64 *)
+0x1400013bc VpciRequestRetrieveInputBuffer<_VPCI_BACK_CHANNEL_WRITE_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_BACK_CHANNEL_WRITE_INPUT * *,unsigned __int64 *)
+0x1400013f8 VpciRequestRetrieveInputBuffer<_VPCI_MAP_INTERRUPT_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_MAP_INTERRUPT_INPUT * *,unsigned __int64 *)
+0x140001434 VpciRequestRetrieveInputBuffer<_VPCI_CONNECT_PARTITION_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_CONNECT_PARTITION_INPUT * *,unsigned __int64 *)
+0x140001470 VpciRequestRetrieveInputBuffer<_VPCI_CREATE_DEVICE_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_CREATE_DEVICE_INPUT * *,unsigned __int64 *)
+0x1400014ac VpciRequestRetrieveInputBuffer<_VPCI_FREE_HARDWARE_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_FREE_HARDWARE_INPUT * *,unsigned __int64 *)
+0x1400014e8 VpciRequestRetrieveInputBuffer<_VPCI_MAP_MMIO_RESOURCES_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_MAP_MMIO_RESOURCES_INPUT * *,unsigned __int64 *)
+0x140001524 VpciRequestRetrieveInputBuffer<_VPCI_SET_DEVICE_POWER_STATE_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_SET_DEVICE_POWER_STATE_INPUT * *,unsigned __int64 *)
+0x140001560 VpciRequestRetrieveInputBuffer<_VPCI_RESTORE_MAPPED_INTERRUPT_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_RESTORE_MAPPED_INTERRUPT_INPUT * *,unsigned __int64 *)
+0x14000159c VpciRequestRetrieveInputBuffer<_VPCI_UNMAP_INTERRUPT_INPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_UNMAP_INTERRUPT_INPUT * *,unsigned __int64 *)
+0x1400015d8 VpciRequestRetrieveInputBuffer<void *>(WDFREQUEST__ *,unsigned __int64,void * *,unsigned __int64 *)
+0x140001610 VpciRequestRetrieveOutputBuffer<_VPCI_QUERY_MITIGATIONS_OUTPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_QUERY_MITIGATIONS_OUTPUT * *,unsigned __int64 *)
+0x14000164c VpciRequestRetrieveOutputBuffer<_VPCI_ALLOCATE_HARDWARE_OUTPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_ALLOCATE_HARDWARE_OUTPUT * *,unsigned __int64 *)
+0x140001684 VpciRequestRetrieveOutputBuffer<_VPCI_CREATE_DEVICE_OUTPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_CREATE_DEVICE_OUTPUT * *,unsigned __int64 *)
+0x1400016c0 VpciRequestRetrieveOutputBuffer<_VPCI_MAPPED_INTERRUPT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_MAPPED_INTERRUPT * *,unsigned __int64 *)
+0x1400016fc VpciRequestRetrieveOutputBuffer<_VPCI_MAP_INTERRUPT_OUTPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_MAP_INTERRUPT_OUTPUT * *,unsigned __int64 *)
+0x140001738 VpciRequestRetrieveOutputBuffer<_VPCI_MAP_MMIO_RESOURCES_OUTPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_MAP_MMIO_RESOURCES_OUTPUT * *,unsigned __int64 *)
+0x140001774 VpciRequestRetrieveOutputBuffer<_VPCI_QUERY_ERRATA_OUTPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_QUERY_ERRATA_OUTPUT * *,unsigned __int64 *)
+0x1400017b0 VpciRequestRetrieveOutputBuffer<_VPCI_QUERY_PF_LUID_OUTPUT *>(WDFREQUEST__ *,unsigned __int64,_VPCI_QUERY_PF_LUID_OUTPUT * *,unsigned __int64 *)
+0x1400017ec VpciRequestRetrieveOutputBuffer<_VPCI_RESTORED_STATE *>(WDFREQUEST__ *,unsigned __int64,_VPCI_RESTORED_STATE * *,unsigned __int64 *)
+0x140001828 VpciAcquireLock
+0x140001878 VpciIoctlClientNotificationRequest(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x140001a6c VpciIoctlFastSaveDevice(WDFDEVICE__ *,WDFREQUEST__ *)
+0x140001ea0 VspFastIoDeviceControl(_FILE_OBJECT *,uchar,void *,ulong,void *,ulong,ulong,_IO_STATUS_BLOCK *,_DEVICE_OBJECT *)
+0x140001f70 gsl::details::default_terminate_handler(void)
+0x140001f74 nullsub_1
+0x140001f7c gsl::details::terminate(void)
+0x140001f98 WPP_RECORDER_SF_qDd
+0x14000209c WPP_RECORDER_SF_qDq
+0x140002190 WPP_RECORDER_SF_qZ
+0x1400022f0 WPP_RECORDER_SF_qd
+0x14000241c WPP_RECORDER_SF_qi
+0x140002548 MuxFinalize(_PROXY_MUX_CONTEXT *)
+0x1400025cc MuxFreeFlexIovDevice(_PROXY_MUX_CONTEXT *,_LUID,_LUID)
+0x140002630 MuxGetSriovVersion(_PROXY_MUX_CLIENT *)
+0x14000265c MuxHasFullFlexIoHardware(_PROXY_MUX_CLIENT *)
+0x140002684 WPP_RECORDER_SF_q
+0x140002780 VpciAllocatePool<_VPCI_INTERRUPT_TARGET>(unsigned __int64,unsigned __int64)
+0x1400027a4 VpciAllocatePool<_VIRTUAL_DEVICE_MITIGATED_PAGE_LIST>(unsigned __int64,unsigned __int64)
+0x1400027cc VpciAllocatePool<_VIRTUAL_PCI_DEVICE>(unsigned __int64)
+0x1400027f8 wistd::invoke<void (*)(_VPCI_INTERNAL_INTERFACE_STANDARD_V1 *),_VPCI_INTERNAL_INTERFACE_STANDARD_V1 * &>(void (*&&)(_VPCI_INTERNAL_INTERFACE_STANDARD_V1 *),_VPCI_INTERNAL_INTERFACE_STANDARD_V1 * &)
+0x140002814 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_MDL *,void (_MDL *),&IoFreeMdl(_MDL *),wistd::integral_constant<unsigned __int64,0>,_MDL *,_MDL *,0,std::nullptr_t>>>::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_MDL *,void (_MDL *),&IoFreeMdl(_MDL *),wistd::integral_constant<unsigned __int64,0>,_MDL *,_MDL *,0,std::nullptr_t>>>(void)
+0x140002824 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_MDL *,void (_MDL *),&IoFreeMdl(_MDL *),wistd::integral_constant<unsigned __int64,0>,_MDL *,_MDL *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_MDL *,void (_MDL *),&IoFreeMdl(_MDL *),wistd::integral_constant<unsigned __int64,0>,_MDL *,_MDL *,0,std::nullptr_t>>>(void)
+0x140002848 VirtualDeviceAttach(_VIRTUAL_PCI_DEVICE *)
+0x140002a58 VirtualDeviceAttachHv(_VIRTUAL_PCI_DEVICE *,_HV_DEVICE_ID,_HV_ATTACH_DEVICE_FLAGS,unsigned __int64,_HV_DEVICE_PCI_CAPABILITIES,ushort)
+0x140002c80 VirtualDeviceBeginSave(_VIRTUAL_PCI_DEVICE *,_VIRTUAL_PCI_DEVICE_SAVE_FLAGS)
+0x140002d34 VirtualDeviceCollectMmioMappings(_VIRTUAL_PCI_DEVICE *)
+0x140002f28 VirtualDeviceCollectResourceRequirements(_VIRTUAL_PCI_DEVICE *)
+0x14000310c VirtualDeviceCompleteSave(_VIRTUAL_PCI_DEVICE *,uchar)
+0x1400031bc VirtualDeviceContinueSave(_VIRTUAL_PCI_DEVICE *,void *,ulong,ulong *,ulong *,uchar)
+0x140003860 VirtualDeviceDereference(_VIRTUAL_PCI_DEVICE *,_VIRTUAL_PCI_DEVICE_REFERENCE_REASON)
+0x140003890 VirtualDeviceDestroy(_VIRTUAL_PCI_DEVICE *)
+0x140003b30 VirtualDeviceDetach(_VIRTUAL_PCI_DEVICE *)
+0x140003ca8 VirtualDeviceDetachHv(_VIRTUAL_PCI_DEVICE *,unsigned __int64)
+0x140003d84 VirtualDeviceEndPersistedPhu(_VIRTUAL_PCI_DEVICE *,_VID_KM_INTERFACE *)
+0x140003ff8 VirtualDeviceFreeAllPersistedPhu(_VPCI_VSP_DEVICE_CONTEXT *,_GUID,unsigned __int64,_VID_KM_INTERFACE *)
+0x140004398 VirtualDeviceInitializeHvInterruptTarget(uint,uchar,uint,ushort const *,_VPCI_HV_INTERRUPT_TARGET *,ulong *)
+0x1400044f0 VirtualDeviceInvalidateBlock(_PROXY_MUX_CLIENT *,ushort,unsigned __int64)
+0x140004588 VirtualDeviceMapGpaRangeToMemoryBlock(_VSP_FILE_CONTEXT *,uchar,unsigned __int64,_VPCI_MAPPED_MMIO_REGION *)
+0x140004690 VirtualDeviceNotifyRemapRequestAndWait(_VIRTUAL_PCI_DEVICE *)
+0x1400047f8 VirtualDeviceNotifyRemoval(_VIRTUAL_PCI_DEVICE *,_VPCI_DEVICE_REMOVAL_REASON,long)
+0x140004890 VirtualDeviceQueryInterrupts(_VIRTUAL_PCI_DEVICE *,uint,_VPCI_MAPPED_INTERRUPT_ENTRY const *,_VPCI_MAPPED_INTERRUPT_ENTRY *,uchar *)
+0x140004ac0 VirtualDeviceReference(_VIRTUAL_PCI_DEVICE *,_VIRTUAL_PCI_DEVICE_REFERENCE_REASON)
+0x140004ad8 VirtualDeviceRestore(_VIRTUAL_PCI_DEVICE *,void *,ulong,uchar)
+0x1400054a0 VirtualDeviceRunRestoreStateMachine(_VIRTUAL_PCI_DEVICE *)
+0x1400057e8 VirtualDeviceUnmapBARs(_VIRTUAL_PCI_DEVICE *)
+0x1400059d0 VirtualDeviceUpdateIDTTrackingTable(_VPCI_VSP_DEVICE_CONTEXT *,_VIRTUAL_PCI_DEVICE const *,_VPCI_IDT_TRACKING_OPERATION)
+0x140005ba4 VirtualDeviceUpdateInterruptRequest(_VIRTUAL_PCI_DEVICE *,uint)
+0x140005d78 WPP_RECORDER_SF_
+0x140005e50 WPP_RECORDER_SF_d
+0x140005f4c WPP_RECORDER_SF_dIii
+0x140006060 WPP_RECORDER_SF_dIqq
+0x140006178 WPP_RECORDER_SF_qD
+0x1400062a0 WPP_RECORDER_SF_qDD
+0x1400063f4 WPP_RECORDER_SF_qDDDDDD
+0x14000656c WPP_RECORDER_SF_qDDDDDDiDiD
+0x140006780 WPP_RECORDER_SF_qDDDDd
+0x1400068d4 WPP_RECORDER_SF_qDiI
+0x1400069e8 WPP_RECORDER_SF_qIiIId
+0x140006b3c WPP_RECORDER_SF_qIiId
+0x140006c7c WPP_RECORDER_SF_q_guid_
+0x140006d5c WPP_RECORDER_SF_q_guid__guid_q
+0x140006e84 WPP_RECORDER_SF_qdd
+0x140006f84 WPP_RECORDER_SF_qddd
+0x1400070a8 WPP_RECORDER_SF_qdiD
+0x1400071c0 WPP_RECORDER_SF_qiD
+0x1400072b4 WPP_RECORDER_SF_qiDiDD
+0x140007408 WPP_RECORDER_SF_qq_guid_
+0x140007554 WPP_RECORDER_SF_sqd
+0x1400076cc VirtualBusEndPersistedPhu(_VSP_FILE_CONTEXT *,_VID_KM_INTERFACE *)
+0x140007830 VpciFreeAllPersistedPhu(_VPCI_VSP_DEVICE_CONTEXT *,_GUID,unsigned __int64)
+0x140007abc WPP_RECORDER_SF_Dq
+0x140007b90 VpciTraceLoggingActivityFile::VpciTraceLoggingActivityFile(_VSP_FILE_CONTEXT const *,char const *,uint,bool)
+0x140007ca4 wil::details::lambda_call<<lambda_b4310cfa6cc14b43488fd2619fac8fee> >::~lambda_call<<lambda_b4310cfa6cc14b43488fd2619fac8fee> >
+0x140007d40 VpciTraceLoggingActivityFile::~VpciTraceLoggingActivityFile(void)
+0x140007d64 operator new(unsigned __int64)
+0x140007d90 operator delete(void *)
+0x140007dc0 FlexIovGuestMemoryAccess_DereferenceInterface(void *)
+0x140007e70 FlexIovGuestMemoryAccess_LockChildRange(void *,void (*)(void *,long),void *,_LUID,uchar,_PFN_LIST * *,_MDL * *)
+0x1400080a0 FlexIovGuestMemoryAccess_ReferenceInterface(void *)
+0x140008150 FlexIovGuestMemoryAccess_UnlockChildRange(void *,_LUID,uchar,_PFN_LIST * *,_MDL * *)
+0x140008288 RtlUnicodeStringPrintf(_UNICODE_STRING *,ushort const *,...)
+0x140008328 VpciTraceLoggingActivityFile::Stop(long)
+0x140008460 VpciPhupCallback(void *,void *,void *)
+0x140008604 VpciReadSettings(_UNICODE_STRING const *,uint)
+0x1400086dc VpciSriovProviderPathFromGuid(_GUID const &,_UNICODE_STRING *)
+0x140008780 VpciTraceError(char const *,ushort,_VSP_FILE_CONTEXT const *,long)
+0x1400087c8 VpciTraceErrorContext(VpciTraceContext const &)
+0x140008a08 VpciTraceErrorMsg(char const *,ushort,_VSP_FILE_CONTEXT const *,long,char const *,...)
+0x140008b38 VpciTraceInfo(char const *,ushort,_VSP_FILE_CONTEXT const *,char const *,_GUID const &)
+0x140008c78 VpciTraceInfo(char const *,ushort,_VSP_FILE_CONTEXT const *,char const *,_UNICODE_STRING const *)
+0x140008dfc VpciTraceInfoMsg(char const *,ushort,_VSP_FILE_CONTEXT const *,char const *,...)
+0x140008ff4 VpciTraceVerboseMsg(char const *,ushort,_VSP_FILE_CONTEXT const *,char const *,...)
+0x1400091ec VpciUpdateAndTraceHandleCounts(_VSP_FILE_CONTEXT *,int)
+0x140009284 VspCompareFileContext(void *,_RTL_BALANCED_NODE *)
+0x1400092b0 VspEvtDeviceDelete(void *)
+0x140009310 VspEvtPreProcessPower(WDFDEVICE__ *,_IRP *)
+0x140009478 VspFileExitSerializedIoctl(_VSP_FILE_CONTEXT *)
+0x140009498 VspFileTryEnterSerializedIoctl(_VSP_FILE_CONTEXT *)
+0x1400094b8 VspFindSegmentIndexForVirtualDevice(_VPCI_VSP_DEVICE_CONTEXT *,_VIRTUAL_PCI_DEVICE const *,uchar)
+0x140009540 VspGetHvAttachParams(_VIRTUAL_PCI_DEVICE *,_HV_DEVICE_ID *,_HV_PCI_BDF *,_HV_ATTACH_DEVICE_FLAGS *)
+0x140009660 VspKsrNotificationCallback(void *,void *,void *)
+0x140009770 VspLockChildPagesCompletionRoutine(long,void *)
+0x140009818 VspReferenceFileContextByGuestMemoryAccessVfLuid(_VPCI_VSP_DEVICE_CONTEXT *,_LUID)
+0x1400098ec VspRegisterVfLuidForGuestMemoryAccess(_VSP_FILE_CONTEXT *,_LUID)
+0x140009a10 VspUnregisterVfLuidForGuestMemoryAccess(_VSP_FILE_CONTEXT *)
+0x140009a94 WPP_RECORDER_SF_D
+0x140009b40 WPP_RECORDER_SF_DD
+0x140009c10 WPP_RECORDER_SF_qDDd
+0x140009d24 WPP_RECORDER_SF_qq
+0x140009df4 WPP_RECORDER_SF_qq_guid_d
+0x140009f18 WPP_RECORDER_SF_sd_guid__guid_d
+0x14000a0dc WPP_RECORDER_SF_sd_guid__guid_ds
+0x14000a320 WppClassicProviderCallback
+0x14000a37c _tlgDefineProvider_annotation__Tlgmtakm_hTelemetryAssertProv
+0x14000a388 wil_details_RecordCachedUsage
+0x14000a4e0 wil_details_RecordFeatureUsageReporting
+0x14000a570 FreeInterface<_DEVICE_RESET_INTERFACE_STANDARD>(_DEVICE_RESET_INTERFACE_STANDARD *)
+0x14000a5b0 FreeInterface<_FLEXIBLE_IOV_INTERFACE>(_FLEXIBLE_IOV_INTERFACE *)
+0x14000a5f0 FreeInterface<_FLEXIOV_INTERFACE>(_FLEXIOV_INTERFACE *)
+0x14000a630 FreeInterface<_SRIOV_DEVICE_INTERFACE_STANDARD_2>(_SRIOV_DEVICE_INTERFACE_STANDARD_2 *)
+0x14000a668 CommonProxy::CommonProxy(void)
+0x14000a75c CommonProxy::~CommonProxy(void)
+0x14000a818 CommonProxy::DropProxy(void)
+0x14000a8a4 CommonProxy::GetSharedProxy(void)
+0x14000a8b0 wil::details::unique_wdf_wait_lock_storage::create(_WDF_OBJECT_ATTRIBUTES *)
+0x14000a940 FlexiovProxy::FlexiovProxy(void)
+0x14000aa14 FlexiovProxy::~FlexiovProxy(void)
+0x14000ac40 [thunk]:FlexiovProxy::`vector deleting destructor'`adjustor{8}' (uint)
+0x14000ac50 FlexiovProxy::`scalar deleting destructor'(uint)
+0x14000aca0 ISharedProxy::`vector deleting destructor'(uint)
+0x14000ace0 IVirtualFunctionAllocation::`vector deleting destructor'(uint)
+0x14000ad20 FlexiovProxy::GetBackChannelSupportItf(void)
+0x14000ad30 FlexiovProxyV2::GetVirtualFunctionAllocationItf(void)
+0x14000ad50 FlexiovProxy::MmioRangeUpdateCompletion(WDFREQUEST__ *,WDFIOTARGET__ *,_WDF_REQUEST_COMPLETION_PARAMS *,void *)
+0x14000ad80 FlexiovProxy::NotificationCompletion(WDFREQUEST__ *,WDFIOTARGET__ *,_WDF_REQUEST_COMPLETION_PARAMS *,void *)
+0x14000adb0 FlexiovProxyV2::FlexiovProxyV2(void)
+0x14000ae4c FlexiovProxyV2::~FlexiovProxyV2(void)
+0x14000afb0 [thunk]:FlexiovProxyV2::`vector deleting destructor'`adjustor{8}' (uint)
+0x14000afc0 FlexiovProxyV2::`vector deleting destructor'(uint)
+0x14000b010 FlexiovProxyV2::MmioRangeUpdateCompletion(WDFREQUEST__ *,WDFIOTARGET__ *,_WDF_REQUEST_COMPLETION_PARAMS *,void *)
+0x14000b040 VspMemoryBlock::VspMemoryBlock(uint,_KSR_MEMORY_RUN *)
+0x14000b190 VspMemoryBlock::VspMemoryBlock(unsigned __int64)
+0x14000b20c VspMemoryBlock::operator=(VspMemoryBlock &&)
+0x14000b250 VspPersistentState::AcquireProxyState(_LUID)
+0x14000b2e8 VspPersistentState::ClaimPersistedState(void)
+0x14000b5a8 VspPersistentState::Cleanup(void)
+0x14000b61c VspPersistentState::CreateProxyState(_LUID)
+0x14000b88c VspPersistentState::DeleteProxyState(_LUID)
+0x14000b960 VspMemoryBlock::Free(bool)
+0x14000b9a8 VspPersistentState::Initialize(bool)
+0x14000bb40 VspPersistentState::KsrBlockEnumerationCallback(_GUID const *,unsigned __int64,void *)
+0x14000bb50 VspPersistentState::Persist(void)
+0x14000bd38 VspPersistentState::ReleaseProxyState(VspPersistentState::PROXY_STATE const *)
+0x14000bd70 FreeInterface<_PCI_SECURITY_INTERFACE2>(_PCI_SECURITY_INTERFACE2 *)
+0x14000bda8 gsl::copy<ushort,-1,ushort,-1>(gsl::span<ushort,-1>,gsl::span<ushort,-1>)
+0x14000be24 SharedProxyMux::SharedProxyMux(void)
+0x14000be60 wil::details::lambda_call<<lambda_9200415a42701beae7c294c4d198a8ac> >::~lambda_call<<lambda_9200415a42701beae7c294c4d198a8ac> >
+0x14000bed8 SharedProxyMux::~SharedProxyMux(void)
+0x14000bfe4 SharedProxyMux::FreeFlexIovDevice(_LUID,_LUID)
+0x14000c2e8 SharedProxyMux::ResetAnyVf(_LUID,_VPCI_LUID_INDEX,bool)
+0x14000c8e0 FreeInterface<_MITIGABLE_DEVICE_INTERFACE>(_MITIGABLE_DEVICE_INTERFACE *)
+0x14000c918 gsl::copy<ulong,6,ulong,6>(gsl::span<ulong,6>,gsl::span<ulong,6>)
+0x14000c948 SriovProxy::SriovProxy(void)
+0x14000cab8 SriovProxy::~SriovProxy(void)
+0x14000cdd0 [thunk]:SriovProxy::`vector deleting destructor'`adjustor{8}' (uint)
+0x14000cde0 [thunk]:SriovProxy::`vector deleting destructor'`adjustor{16}' (uint)
+0x14000cdf0 [thunk]:SriovProxy::`vector deleting destructor'`adjustor{24}' (uint)
+0x14000ce00 IBackChannelSupport::`scalar deleting destructor'(uint)
+0x14000ce40 IDirectTranslatedP2PSupport::`scalar deleting destructor'(uint)
+0x14000ce80 SriovProxy::`scalar deleting destructor'(uint)
+0x14000ced0 SriovProxy::GetDeviceMitigationSupportItf(void)
+0x14000cef0 SriovProxy::GetDirectTranslatedP2PSupportItf(void)
+0x14000cf10 SriovProxy::InvalidateBlockCompletion(WDFREQUEST__ *,WDFIOTARGET__ *,_WDF_REQUEST_COMPLETION_PARAMS *,void *)
+0x14000cf40 SriovProxy::MmioRangeUpdateCompletion(WDFREQUEST__ *,WDFIOTARGET__ *,_WDF_REQUEST_COMPLETION_PARAMS *,void *)
+0x14000cf70 SriovProxy::NotificationCompletion(WDFREQUEST__ *,WDFIOTARGET__ *,_WDF_REQUEST_COMPLETION_PARAMS *,void *)
+0x14000cfa0 FxStubDriverUnloadCommon(void)
+0x14000d0a0 FxDriverEntry
+0x14000d0d4 FxDriverEntryWorker
+0x14000d260 FxStubDriverUnload
+0x14000d294 FxStubBindClasses(_WDF_BIND_INFO *)
+0x14000d41c FxStubInitTypes(void)
+0x14000d4e4 PciGetLengthFromBar
+0x14000d540 InitializeTelemetryAssertsKMWorkerInternal
+0x14000d5f4 MicrosoftTelemetryAssertTriggeredNoArgsKM
+0x14000d624 MicrosoftTelemetryAssertTriggeredWorker
+0x14000dbdc UninitializeTelemetryAssertsKM
+0x14000dd20 _guard_check_icall_nop
+0x14000dd38 __GSHandlerCheck
+0x14000dd5c __GSHandlerCheckCommon
+0x14000ddc4 __GSHandlerCheck_SEH
+0x14000de60 __cpu_features_init
+0x14000df30 __security_check_cookie
+0x14000df70 _guard_dispatch_icall
+0x14000dfa0 _guard_dispatch_icall_nop
+0x14000dfd0 _guard_xfg_dispatch_icall_nop
+0x14000e040 memmove
+0x14000e340 memset
+0x14000e480 __memset_repmovs
+0x14000e500 __memset_query
+0x14000e580 __memset_spec_ermsb
+0x14000e6c0 __memset_spec_ermsb_repmovsb
+0x14000e740 __memset_spec_plain
+0x14000f010 _guard_dispatch_icall$thunk$10345483385596137414
+0x14000f020 memset$thunk$772440563353939046
+0x14001e008 VpciFastIoctlDeliverInterrupt(_FILE_OBJECT *,void *,ulong)
+0x14001e1bc VpciFastIoctlReadRegister(_FILE_OBJECT *,void const *,uint,void *,uint,uint *)
+0x14001e400 VpciFastIoctlReadWriteConfig(_FILE_OBJECT *,void const *,uint,void *,uint,uint *)
+0x14001e67c VpciFastIoctlWriteRegister(_FILE_OBJECT *,void const *,uint)
+0x14001e880 VpciIoctlAllocateHardware(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x14001efc8 VpciIoctlBackChannelRead(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x14001f1e8 VpciIoctlBackChannelWrite(WDFDEVICE__ *,WDFREQUEST__ *)
+0x14001f3a4 VpciIoctlCompleteMitigations(WDFDEVICE__ *,WDFREQUEST__ *)
+0x14001f544 VpciIoctlConnectPartition(WDFDEVICE__ *,WDFREQUEST__ *,uchar)
+0x14001f9ec VpciIoctlCreateDevice(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x14001fd5c VpciIoctlDisconnectPartition(WDFDEVICE__ *,WDFREQUEST__ *)
+0x14001fe58 VpciIoctlFreeHardware(WDFDEVICE__ *,WDFREQUEST__ *)
+0x1400200e8 VpciIoctlMapInterrupt(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x14002031c VpciIoctlMapMmioResources(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x1400205dc VpciIoctlQueryAllocatedHardware(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x1400207b8 VpciIoctlQueryErrataInfo(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x140020884 VpciIoctlQueryMappedInterrupt(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x140020b74 VpciIoctlQueryMitigations(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x140020d9c VpciIoctlQueryPfLuid(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x1400210e0 VpciIoctlQueryRestoredState(WDFDEVICE__ *,WDFREQUEST__ *,unsigned __int64 *)
+0x14002155c VpciIoctlRemoveDevice(WDFDEVICE__ *,WDFREQUEST__ *)
+0x140021698 VpciIoctlResetDevice(WDFDEVICE__ *,WDFREQUEST__ *)
+0x140021830 VpciIoctlRestoreMappedInterrupt(WDFDEVICE__ *,WDFREQUEST__ *)
+0x140021924 VpciIoctlRestoreState(WDFDEVICE__ *,WDFREQUEST__ *)
+0x140021a88 VpciIoctlSetDevicePowerState(WDFDEVICE__ *,WDFREQUEST__ *)
+0x140021c94 VpciIoctlUnmapInterrupt(WDFDEVICE__ *,WDFREQUEST__ *)
+0x140021dec VpciIoctlUnmapMmioResources(WDFDEVICE__ *,WDFREQUEST__ *)
+0x140021f20 VspEvtIoDeviceControl(WDFQUEUE__ *,WDFREQUEST__ *,unsigned __int64,unsigned __int64,ulong)
+0x140022410 VspEvtIoInCallerContext(WDFDEVICE__ *,WDFREQUEST__ *)
+0x1400225c0 MuxAllocFlexIovDevice(_PROXY_MUX_CONTEXT *,_GUID,ulong,ulong,uchar *,unsigned __int64,_UNICODE_STRING *,_LUID *,_LUID *,_VPCI_HARDWARE_ALLOCATION_ATTRIBUTABLE_FAILURE *)
+0x1400226cc MuxGetMmioMappedPageList(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,uchar,unsigned __int64,void * *)
+0x140022764 MuxInitialize(WDFDEVICE__ *,_PROXY_MUX_CONTEXT *)
+0x1400228e4 MuxQueryDevicePath(_PROXY_MUX_CONTEXT *,_LUID,unsigned __int64,ushort *)
+0x140022944 MuxQueryProbedBars(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,ulong *)
+0x1400229d8 MuxReadVfConfig(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,ulong,ulong,void *)
+0x140022a98 MuxReadVfConfigBlock(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,ulong,ulong,void *)
+0x140022ba4 MuxReadWriteMitigatedRegister(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,uchar,uchar,unsigned __int64,ulong,uchar *)
+0x140022d58 MuxSetVfPowerState(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,_DEVICE_POWER_STATE,uchar)
+0x140022de0 MuxUpdateIntMappings(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,ulong,_VPCI_MAPPED_INTERRUPT_ENTRY const *,_VPCI_MAPPED_INTERRUPT_ENTRY const *)
+0x140022ec0 MuxWriteVfConfig(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,void const *,ulong,ulong)
+0x140022f7c MuxWriteVfConfigBlock(_PROXY_MUX_CLIENT *,_VPCI_LUID_INDEX,ulong,ulong,void *)
+0x140023094 VirtualDeviceCheckFreeIrtEntries(_VPCI_VSP_DEVICE_CONTEXT *,_VIRTUAL_PCI_DEVICE const *,uint,ushort *)
+0x140023148 VirtualDeviceCreate(WDFDEVICE__ *,_VIRTUAL_PCI_DEVICE * *)
+0x140023274 VirtualDeviceCreateMemoryBlocks(_VIRTUAL_PCI_DEVICE *,uchar)
+0x140023804 VirtualDeviceCreateSingleInterrupt(_VIRTUAL_PCI_DEVICE *,_VPCI_MAP_INTERRUPT_INPUT const *,_VPCI_MAP_INTERRUPT_OUTPUT *)
+0x140023d44 VirtualDeviceCriticalFailure(_VIRTUAL_PCI_DEVICE *,_VPCI_DEVICE_REMOVAL_REASON,long)
+0x140023db8 VirtualDeviceDeleteSingleInterrupt(_VIRTUAL_PCI_DEVICE *,unsigned __int64,uint,uint)
+0x140023f98 VirtualDeviceDisableDma(_VIRTUAL_PCI_DEVICE *)
+0x14002401c VirtualDeviceDropProxy(_VIRTUAL_PCI_DEVICE *)
+0x140024080 VirtualDeviceEnableDisableAts(_VIRTUAL_PCI_DEVICE *,uchar)
+0x1400243b8 VirtualDeviceEnableDisableDirectTranslatedP2P(_VIRTUAL_PCI_DEVICE *,uchar)
+0x140024518 VirtualDeviceEnableDisableIommuAts(_VIRTUAL_PCI_DEVICE *,uchar)
+0x140024604 VirtualDeviceEnableEndpointAcs(_VIRTUAL_PCI_DEVICE *)
+0x140024714 VirtualDeviceFinishMappingBARs(_VIRTUAL_PCI_DEVICE *,uint,void * *)
+0x140024a00 VirtualDeviceForwardConfigSpaceWrite(_VIRTUAL_PCI_DEVICE *,uint,uint,ulong)
+0x140024b04 VirtualDeviceFullyMapVirtualBar(unsigned __int64,_VIRTUAL_DEVICE_MITIGATED_PAGE_LIST * *)
+0x140024c60 VirtualDeviceIsEndpointAtsEnabled(_VIRTUAL_PCI_DEVICE *,uchar *)
+0x140024d50 VirtualDeviceLockState(_VIRTUAL_PCI_DEVICE *)
+0x140024d8c VirtualDeviceMapInterrupt(_VIRTUAL_PCI_DEVICE *,ushort,uchar,_VPCI_MAP_INTERRUPT_INPUT const *,_VPCI_MAPPED_INTERRUPT_ENTRY *,_VPCI_MAPPED_INTERRUPT_ENTRY *,_VPCI_INTERRUPT_TARGET *,uchar *)
+0x1400251f8 VirtualDeviceMapMdlMmioSpace(_VSP_FILE_CONTEXT *,_MDL *,ulong,unsigned __int64,unsigned __int64,uchar,void * *,void * *)
+0x140025360 VirtualDeviceMapMmioRangeToClientVA(_VIRTUAL_PCI_DEVICE *,_VIRTUAL_DEVICE_MMIO_RANGE const *,_VPCI_MAPPED_MMIO_REGION *)
+0x140025734 VirtualDeviceMapMmioSpace(_VSP_FILE_CONTEXT *,unsigned __int64,unsigned __int64,unsigned __int64,uchar,void * *,void * *)
+0x1400258d4 VirtualDeviceMinimalRemap(_VIRTUAL_PCI_DEVICE *)
+0x140025cc0 VirtualDeviceNotificationWorkItem(_DEVICE_OBJECT *,void *)
+0x140025e08 VirtualDevicePrepareForHsr(_VIRTUAL_PCI_DEVICE *)
+0x140026254 VirtualDeviceProxyD0(_VIRTUAL_PCI_DEVICE *,_VPCI_DEVICE_POWER_REF)
+0x140026328 VirtualDeviceProxyDx(_VIRTUAL_PCI_DEVICE *,_VPCI_DEVICE_POWER_REF)
+0x14002641c VirtualDeviceRemove(_VIRTUAL_PCI_DEVICE *)
+0x14002651c VirtualDeviceResetFunction(_VIRTUAL_PCI_DEVICE *)
+0x140026698 VirtualDeviceRestoreInterrupts(_VIRTUAL_PCI_DEVICE *,uint,_VPCI_MAPPED_INTERRUPT_ENTRY *,_VPCI_MAPPED_INTERRUPT_ENTRY *,_VPCI_INTERRUPT_TARGET * *,uchar)
+0x140026b44 VirtualDeviceRestoreSingleInterrupt(_VIRTUAL_PCI_DEVICE *,_VPCI_MAPPED_INTERRUPT *)
+0x14002732c VirtualDeviceSendNotificationRequest(_VIRTUAL_PCI_DEVICE *)
+0x14002735c VirtualDeviceSetBusMasterEnable(_VIRTUAL_PCI_DEVICE *,uchar)
+0x14002745c VirtualDeviceStartMappingBARs(_VIRTUAL_PCI_DEVICE *,uchar,bool)
+0x140027734 VirtualDeviceUnLockState(_VIRTUAL_PCI_DEVICE *)
+0x140027770 VirtualDeviceUnmapIDT(_VIRTUAL_PCI_DEVICE *)
+0x1400278b4 VirtualDeviceUnmapInterrupts(_VIRTUAL_PCI_DEVICE *,uint,_VPCI_MAPPED_INTERRUPT_ENTRY *,_VPCI_MAPPED_INTERRUPT_ENTRY *,_VPCI_INTERRUPT_TARGET * *,uchar,uchar,uchar)
+0x140027b30 VirtualDeviceUnmapMmioSpace(_VSP_FILE_CONTEXT *,void *,void *)
+0x140027b8c VirtualDeviceUpdateMitigatedPages(_VIRTUAL_PCI_DEVICE *)
+0x140027d40 GetVidPartitionPath(ushort *,_GUID *,_UNICODE_STRING *)
+0x140027e8c VpciGetDevicePnpIds(_VIRTUAL_PCI_DEVICE *,_VPCI_LUID_INDEX,_VPCI_PNP_ID *)
+0x140028044 VpciGetHypervisorDeviceIds(_VIRTUAL_PCI_DEVICE *)
+0x140028260 VpciInsertDevice(_VSP_FILE_CONTEXT *,_VPCI_CREATE_DEVICE_INPUT const *)
+0x140028ec4 VpciLookupDevice(_VSP_FILE_CONTEXT *)
+0x140028f2c VpciPhuRestoreDevice(_VIRTUAL_PCI_DEVICE *,_VID_KM_INTERFACE *)
+0x1400291a0 VpciPinAllocatedVf(_VSP_FILE_CONTEXT *,bool,_LUID,_VPCI_LUID_INDEX const &,_VF_ALLOCATION_ENTRY * *)
+0x140029324 VpciScanDeviceCapabilities(_VIRTUAL_PCI_DEVICE *,_VPCI_LUID_INDEX)
+0x1400296ec VpciUnpinAllocatedVf(_VSP_FILE_CONTEXT *,_LUID,_VPCI_LUID_INDEX const &)
+0x1400297d0 PickupVidInterfaces(WDFDEVICE__ *,_VID_KM_INTERFACE *)
+0x140029b5c VpciAllocateSriovVf(_VPCI_VSP_DEVICE_CONTEXT *,_GUID const &,gsl::span<gsl::byte const,-1>,_UNICODE_STRING *,_VPCI_VF_DESCRIPTOR *,_VPCI_HARDWARE_ALLOCATION_ATTRIBUTABLE_FAILURE *)
+0x14002a020 VpciFreeSriovVf(_VPCI_VSP_DEVICE_CONTEXT *,_VF_ALLOCATION_ENTRY const *)
+0x14002a3e8 VpciPhuCallbackRegister(void *)
+0x14002a5a4 VpciPhuCallbackTeardown(void)
+0x14002a600 VspDriverUnload(WDFDRIVER__ *)
+0x14002a740 VspEvtDeviceAdd(WDFDRIVER__ *,WDFDEVICE_INIT *)
+0x14002af40 VspEvtDeviceCleanup(void *)
+0x14002afa0 VspEvtDeviceFileCreate(WDFDEVICE__ *,WDFREQUEST__ *,WDFFILEOBJECT__ *)
+0x14002b240 VspEvtFileCleanup(WDFFILEOBJECT__ *)
+0x14002b2b0 VspEvtFileClose(WDFFILEOBJECT__ *)
+0x14002b6f0 VspExposeInterfaces(WDFDEVICE__ *)
+0x14002b89c VspKsrNotifyRegister(_VPCI_VSP_DEVICE_CONTEXT *)
+0x14002b9a0 VspKsrNotifyUnregister(_VPCI_VSP_DEVICE_CONTEXT *)
+0x14002b9f8 TraceLoggingRegister_EtwRegister_EtwSetInformation
+0x14002baa8 WppCleanupKm
+0x14002bb58 WppInitKm
+0x14002bc34 WppLoadTracingSupport
+0x14002bd80 WppTraceCallback
+0x14002c010 _tlgEnableCallback
+0x14002c08c wil_details_EvaluateFeatureDependencies
+0x14002c1a4 wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState
+0x14002c1dc wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState
+0x14002c2f0 wil_details_OnFeatureUsageProviderFlushNotification
+0x14002c370 wil_details_RecordFeatureUsageCallback
+0x14002c390 wil_details_ReevaluateOnFeatureConfigurationChange
+0x14002c4bc CommonProxy::AttachMuxClient(_LUID,_PROXY_MUX_CLIENT *)
+0x14002c818 CommonProxy::CancelWaitForNotification(_PROXY_MUX_CLIENT *)
+0x14002c8e8 CreateSharedProxy(WDFDEVICE__ *,WDFIOTARGET__ *,_LUID,_UNICODE_STRING const &,CommonProxy *,wistd::unique_ptr<ISharedProxy,wistd::default_delete<ISharedProxy>> &,SHARED_PROXY_INFO &)
+0x14002cca4 CommonProxy::DetachMuxClient(_PROXY_MUX_CLIENT *)
+0x14002ced0 CommonProxy::EvtIoTargetQueryRemove(WDFIOTARGET__ *)
+0x14002d0b0 CommonProxy::EvtIoTargetRemoveCanceled(WDFIOTARGET__ *)
+0x14002d2e0 CommonProxy::EvtIoTargetRemoveComplete(WDFIOTARGET__ *)
+0x14002d520 CommonProxy::GetPfDeviceId(_PROXY_MUX_CLIENT *)
+0x14002d6bc CommonProxy::GetSharedProxyInfo(void)
+0x14002d6c8 CommonProxy::Initialize(WDFDEVICE__ *,_LUID,_UNICODE_STRING const &)
+0x14002da48 CommonProxy::InvalidateBlockCompletion(WDFREQUEST__ *,ushort,unsigned __int64,bool *)
+0x14002dc04 CommonProxy::MmioRangeUpdateCompletion(WDFREQUEST__ *,_VPCI_LUID_INDEX,bool,long *)
+0x14002de48 CommonProxy::NotificationStatus(long,_PROXY_MUX_CLIENT *)
+0x14002df80 CommonProxy::PnpNotificationCompletion(WDFREQUEST__ *,_MUX_PF_EVENT)
+0x14002e104 QueryFlexiovInterface(WDFIOTARGET__ *,_UNICODE_STRING const &,wil::unique_struct<_FLEXIBLE_IOV_INTERFACE,void (_FLEXIBLE_IOV_INTERFACE *),&FreeInterface<_FLEXIBLE_IOV_INTERFACE>(_FLEXIBLE_IOV_INTERFACE *),std::nullptr_t,0> &)
+0x14002e150 QueryFlexiovInterfaceV2(WDFIOTARGET__ *,_UNICODE_STRING const &,wil::unique_struct<_FLEXIOV_INTERFACE,void (_FLEXIOV_INTERFACE *),&FreeInterface<_FLEXIOV_INTERFACE>(_FLEXIOV_INTERFACE *),std::nullptr_t,0> &)
+0x14002e1f8 QuerySriovInterface(WDFIOTARGET__ *,_UNICODE_STRING const &,wil::unique_struct<_SRIOV_DEVICE_INTERFACE_STANDARD_2,void (_SRIOV_DEVICE_INTERFACE_STANDARD_2 *),&FreeInterface<_SRIOV_DEVICE_INTERFACE_STANDARD_2>(_SRIOV_DEVICE_INTERFACE_STANDARD_2 *),std::nullptr_t,0> &,ulong *)
+0x14002e2cc CommonProxy::RestoreKsrStates(void)
+0x14002e400 CommonProxy::SendEventToClients(void)
+0x14002e590 CommonProxy::ValidateMitigationRanges(unsigned __int64,_VIRTUAL_DEVICE_MITIGATED_PAGE_LIST const &)
+0x14002e6a4 CommonProxy::WaitForNotification(_PROXY_MUX_CLIENT *)
+0x14002e7a0 FlexiovProxy::AllocateVirtualFunction(_GUID const &,gsl::span<gsl::byte const,-1>,VIRTUAL_FUNCTION_RESOURCES_INFO *,_LUID *,ulong *,ulong *)
+0x14002e880 FlexiovProxy::DropProxy(void)
+0x14002e9b0 FlexiovProxy::EventComplete(void)
+0x14002eac0 FlexiovProxy::FreeVirtualFunction(_LUID)
+0x14002eb30 FlexiovProxy::GetBackingResources(_VPCI_LUID_INDEX,ulong *,wistd::unique_ptr<_VIRTUAL_DEVICE_HOST_RESOURCE [0],wistd::default_delete<_VIRTUAL_DEVICE_HOST_RESOURCE [0]>> &)
+0x14002ecf0 FlexiovProxy::GetDeviceLocation(_VPCI_LUID_INDEX,ulong *,wistd::unique_ptr<_HV_DEVICE_ID [0],wistd::default_delete<_HV_DEVICE_ID [0]>> &)
+0x14002ee50 FlexiovProxy::GetHwVirtLevel(_LUID,ulong *)
+0x14002eed0 FlexiovProxy::GetMmioMappedPageList(_VPCI_LUID_INDEX,uchar,unsigned __int64,_VIRTUAL_DEVICE_MITIGATED_PAGE_LIST * *)
+0x14002f290 FlexiovProxy::QueryProbedBars(_VPCI_LUID_INDEX,gsl::span<ulong,6>)
+0x14002f2a0 FlexiovProxy::Initialize(WDFDEVICE__ *,WDFIOTARGET__ *,_LUID,CommonProxy *)
+0x14002f920 FlexiovProxy::MmioRangeUpdate(void)
+0x14002fbb0 FlexiovProxy::MmioUpdateWorkItem(_DEVICE_OBJECT *,void *)
+0x14002fc70 FlexiovProxy::NotificationWorkItem(_DEVICE_OBJECT *,void *)
+0x14002fd00 FlexiovProxy::QueryLuid(_LUID *)
+0x14002fd70 FlexiovProxy::WriteVfConfig(_VPCI_LUID_INDEX,ulong,gsl::span<gsl::byte const,-1>)
+0x14002fd80 FlexiovProxy::ResetVf(_VPCI_LUID_INDEX)
+0x14002fdf0 FlexiovProxy::SendAttach(void)
+0x14002ffd0 FlexiovProxy::SendDetach(void)
+0x140030110 FlexiovProxy::SendNotificationRequest(void)
+0x1400302c0 FlexiovProxy::SetFunctionVmbus(_LUID,void *)
+0x140030380 FlexiovProxy::SetPowerState(_VPCI_LUID_INDEX,_DEVICE_POWER_STATE,bool)
+0x1400303f0 FlexiovProxy::UpdateInterruptMappings(_VPCI_LUID_INDEX,gsl::span<_VPCI_MAPPED_INTERRUPT_ENTRY const,-1>,gsl::span<_VPCI_MAPPED_INTERRUPT_ENTRY const,-1>)
+0x1400305e0 FlexiovProxyV2::AllocateVirtualFunction(_GUID const &,gsl::span<gsl::byte const,-1>,VIRTUAL_FUNCTION_RESOURCES_INFO *,_LUID *,ulong *,ulong *)
+0x140030680 FlexiovProxyV2::DropProxy(void)
+0x140030790 FlexiovProxyV2::EventComplete(void)
+0x1400307a0 FlexiovProxyV2::FreeVirtualFunction(_LUID)
+0x1400307f0 FlexiovProxyV2::GetBackingResources(_VPCI_LUID_INDEX,ulong *,wistd::unique_ptr<_VIRTUAL_DEVICE_HOST_RESOURCE [0],wistd::default_delete<_VIRTUAL_DEVICE_HOST_RESOURCE [0]>> &)
+0x1400309e0 FlexiovProxyV2::GetDeviceLocation(_VPCI_LUID_INDEX,ulong *,wistd::unique_ptr<_HV_DEVICE_ID [0],wistd::default_delete<_HV_DEVICE_ID [0]>> &)
+0x140030c70 FlexiovProxyV2::GetHwVirtLevel(_LUID,ulong *)
+0x140030d20 FlexiovProxyV2::GetMmioMappedPageList(_VPCI_LUID_INDEX,uchar,unsigned __int64,_VIRTUAL_DEVICE_MITIGATED_PAGE_LIST * *)
+0x1400310e0 FlexiovProxyV2::Initialize(WDFDEVICE__ *,WDFIOTARGET__ *,_LUID,CommonProxy *)
+0x140031420 FlexiovProxyV2::MmioRangeUpdate(void)
+0x1400316b0 FlexiovProxyV2::MmioUpdateWorkItem(_DEVICE_OBJECT *,void *)
+0x140031790 FlexiovProxyV2::QueryLuid(_LUID *)
+0x140031800 FlexiovProxyV2::ResetVf(_VPCI_LUID_INDEX)
+0x140031870 FlexiovProxyV2::SendAttach(void)
+0x140031970 FlexiovProxyV2::SendDetach(void)
+0x1400319d0 FlexiovProxyV2::SetFunctionVmbus(_LUID,void *)
+0x140031a20 FlexiovProxyV2::SetPowerState(_VPCI_LUID_INDEX,_DEVICE_POWER_STATE,bool)
+0x140031a90 FlexiovProxyV2::UpdateInterruptMappings(_VPCI_LUID_INDEX,gsl::span<_VPCI_MAPPED_INTERRUPT_ENTRY const,-1>,gsl::span<_VPCI_MAPPED_INTERRUPT_ENTRY const,-1>)
+0x140031c80 SharedProxyMux::AllocFlexIovDevice(_GUID,ulong,ulong,gsl::span<uchar const,-1>,_UNICODE_STRING *,_LUID *,_LUID *,_VPCI_HARDWARE_ALLOCATION_ATTRIBUTABLE_FAILURE *)
+0x1400322d8 SharedProxyMux::Attach(_LUID,_VPCI_LUID_INDEX,_PROXY_MUX_CLIENT *)
+0x140032670 SharedProxyMux::Detach(_PROXY_MUX_CLIENT *)
+0x1400327b8 SharedProxyMux::DeviceArrivalCallback(_UNICODE_STRING const &)
+0x140032d70 SharedProxyMux::DeviceInterfaceCallback(void *,void *)
+0x140032f38 SharedProxyMux::DevicesCanSleep(void)
+0x140032f78 SharedProxyMux::FindTargetDevice(_LUID)
+0x140032fac SharedProxyMux::QueryDevicePath(_LUID,unsigned __int64,ushort *)
+0x140033130 SriovProxy::BuildSriovMitigationRanges(_VPCI_LUID_INDEX,uchar,unsigned __int64,ulong,wistd::unique_ptr<_VIRTUAL_DEVICE_MITIGATED_PAGE_LIST,wistd::default_delete<_VIRTUAL_DEVICE_MITIGATED_PAGE_LIST>> &)
+0x140033530 SriovProxy::DropProxy(void)
+0x140033750 SriovProxy::EnableDisableAts(bool)
+0x1400337c0 SriovProxy::EnableDisableDirectTranslatedP2P(bool,bool)
+0x140033930 SriovProxy::EventComplete(void)
+0x140033a40 SriovProxy::GetAtsInvalidateQueueDepth(uint *)
+0x140033a90 SriovProxy::GetBackingResources(_VPCI_LUID_INDEX,ulong *,wistd::unique_ptr<_VIRTUAL_DEVICE_HOST_RESOURCE [0],wistd::default_delete<_VIRTUAL_DEVICE_HOST_RESOURCE [0]>> &)
+0x140033d20 SriovProxy::GetDeviceLocation(_VPCI_LUID_INDEX,ulong *,wistd::unique_ptr<_HV_DEVICE_ID [0],wistd::default_delete<_HV_DEVICE_ID [0]>> &)
+0x140033f50 SriovProxy::GetHwVirtLevel(_LUID,ulong *)
+0x140033fa0 SriovProxy::GetMmioMappedPageList(_VPCI_LUID_INDEX,uchar,unsigned __int64,_VIRTUAL_DEVICE_MITIGATED_PAGE_LIST * *)
+0x140034510 SriovProxy::GetSecurityInterface(void)
+0x140034520 SriovProxy::GetSriovMmioRangeCount(_VPCI_LUID_INDEX,gsl::span<ulong,6>)
+0x140034650 SriovProxy::GetVendorAndDevice(_VPCI_LUID_INDEX,ushort *,ushort *)
+0x1400346b0 SriovProxy::Initialize(WDFDEVICE__ *,WDFIOTARGET__ *,_LUID,CommonProxy *)
+0x1400351a0 SriovProxy::InvalidationWorkItem(_DEVICE_OBJECT *,void *)
+0x140035240 SriovProxy::MmioRangeUpdate(void)
+0x1400354f0 SriovProxy::MmioUpdateWorkItem(_DEVICE_OBJECT *,void *)
+0x140035600 SriovProxy::NotificationWorkItem(_DEVICE_OBJECT *,void *)
+0x140035690 SriovProxy::QueryLuid(_LUID *)
+0x140035700 SriovProxy::QueryLuidForVfIndex(_LUID,_VPCI_LUID_INDEX *)
+0x140035780 SriovProxy::QueryProbedBars(_VPCI_LUID_INDEX,gsl::span<ulong,6>)
+0x140035820 SriovProxy::QueryVfIndexForLuid(ushort,_VPCI_LUID_INDEX *)
+0x140035890 SriovProxy::ReadMitigatedRegister(_VPCI_LUID_INDEX,uchar,unsigned __int64,gsl::span<gsl::byte,-1>)
+0x140035950 SriovProxy::ReadVfConfig(_VPCI_LUID_INDEX,ulong,gsl::span<gsl::byte,-1>)
+0x1400359e0 SriovProxy::ReadVfConfigBlock(_VPCI_LUID_INDEX,ulong,gsl::span<gsl::byte,-1>)
+0x140035a80 SriovProxy::ResetVf(_VPCI_LUID_INDEX)
+0x140035b00 SriovProxy::SendAttach(void)
+0x140035ce0 SriovProxy::SendBlockInvalidateRequest(void)
+0x140035f60 SriovProxy::SendDetach(void)
+0x1400360a0 SriovProxy::SendNotificationRequest(void)
+0x140036250 SriovProxy::SetFunctionVmbus(_LUID,void *)
+0x140036320 SriovProxy::SetPowerState(_VPCI_LUID_INDEX,_DEVICE_POWER_STATE,bool)
+0x1400363a0 SriovProxy::UpdateInterruptMappings(_VPCI_LUID_INDEX,gsl::span<_VPCI_MAPPED_INTERRUPT_ENTRY const,-1>,gsl::span<_VPCI_MAPPED_INTERRUPT_ENTRY const,-1>)
+0x1400365b0 SriovProxy::WriteMitigatedRegister(_VPCI_LUID_INDEX,uchar,unsigned __int64,gsl::span<gsl::byte const,-1>)
+0x140036670 SriovProxy::WriteVfConfig(_VPCI_LUID_INDEX,ulong,gsl::span<gsl::byte const,-1>)
+0x140036700 SriovProxy::WriteVfConfigBlock(_VPCI_LUID_INDEX,ulong,gsl::span<gsl::byte const,-1>)
+0x140037008 __security_init_cookie
+0x14003703c DriverEntry
+0x1400372b0 wil_InitializeFeatureStaging
+0x140037440 wil_details_PopulateInitialConfiguredFeatureStates

@@ -1,0 +1,332 @@
+// Binary: cmproxyd.exe
+// Total functions: 329 | Decompiled (non-boilerplate): 78
+
+0x140001010 `dynamic initializer for 'g_ThisContainerId''
+0x140001030 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x140001060 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x1400010d0 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x140001170 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x1400011b0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x1400011f0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x140001210 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x140001230 `dynamic initializer for 'gIdHandleMap''
+0x140001270 `anonymous namespace'::`dynamic initializer for 'IHvsiDns_NDR64__table''
+0x1400012a0 `anonymous namespace'::`dynamic initializer for 'IHvsiDns_table''
+0x1400012d0 `anonymous namespace'::`dynamic initializer for 'IHvsiLsaProxy_NDR64__table''
+0x140001310 `anonymous namespace'::`dynamic initializer for 'IHvsiLsaProxy_table''
+0x140001350 `anonymous namespace'::`dynamic initializer for 'IHvsiWinHttp_NDR64__table''
+0x140001370 `anonymous namespace'::`dynamic initializer for 'IHvsiWinHttp_table''
+0x140001390 `dynamic initializer for 'gLsaHandleMapLock''
+0x1400013d0 `dynamic initializer for 'gLsaHandleToRpcHandleMap''
+0x140001410 `dynamic initializer for 'gRpcHandleToLsaHandleMap''
+0x140001450 initialize_legacy_wide_specifiers
+0x140001474 __local_stdio_printf_options
+0x140001484 __local_stdio_scanf_options
+0x1400014a0 initialize_msvcrt_compatibility
+0x1400014d0 pre_c_initialization
+0x140001580 post_pgo_initialization
+0x1400015a0 pre_cpp_initialization
+0x1400015c0 __scrt_common_main_seh
+0x140001750 wmainCRTStartup
+0x140001780 __security_check_cookie
+0x1400017a4 __scrt_acquire_startup_lock
+0x1400017e4 __scrt_initialize_crt
+0x140001824 __scrt_initialize_onexit_tables
+0x1400018b8 __scrt_is_nonwritable_in_current_image
+0x140001958 __scrt_release_startup_lock
+0x140001984 __scrt_uninitialize_crt
+0x1400019b4 _onexit
+0x1400019f4 atexit
+0x140001a14 operator delete(void *,std::nothrow_t const &)
+0x140001a20 type_info::`scalar deleting destructor'(uint)
+0x140001a4c __security_init_cookie
+0x140001b04 _get_startup_argv_mode
+0x140001b10 __scrt_initialize_winrt
+0x140001b1c _get_startup_file_mode
+0x140001b28 __scrt_initialize_type_info(void)
+0x140001b3c __scrt_stub_for_acrt_uninitialize
+0x140001b50 _guard_check_icall_nop
+0x140001b5c __scrt_initialize_default_local_stdio_options
+0x140001b80 __scrt_get_dyn_tls_init_callback
+0x140001b90 __scrt_get_dyn_tls_dtor_callback
+0x140001ba0 __crt_debugger_hook
+0x140001bb0 __scrt_fastfail
+0x140001d18 __scrt_initialize_mta
+0x140001d24 __scrt_is_managed_app
+0x140001d7c __scrt_set_unhandled_exception_filter
+0x140001d90 __scrt_unhandled_exception_filter
+0x140001df4 _RTC_Initialize
+0x140001e40 _RTC_Terminate
+0x140001e88 __raise_securityfailure
+0x140001ed0 __report_gsfailure
+0x140001fa8 capture_previous_context
+0x140002034 __isa_available_init
+0x1400021e8 __scrt_is_ucrt_dll_in_use
+0x1400021fc operator delete(void *)
+0x140002216 _initterm_0
+0x140002222 _initterm_e_0
+0x14000222e _c_exit_0
+0x14000223a _register_thread_local_exe_atexit_callback_0
+0x140002246 __CxxFrameHandler4_0
+0x140002252 __std_terminate_0
+0x14000225e __p___argc
+0x14000226a __p___wargv
+0x140002276 __p__commode
+0x140002282 _o___std_exception_copy_0
+0x14000228e _o___std_exception_destroy_0
+0x14000229a _o___stdio_common_vswprintf_0
+0x1400022a6 __stdio_common_vswprintf_s
+0x1400022b2 _o__callnewh_0
+0x1400022be _o__cexit_0
+0x1400022ca _configthreadlocale
+0x1400022d6 _o__configure_wide_argv_0
+0x1400022e2 _crt_atexit
+0x1400022ee _o__exit_0
+0x1400022fa _get_initial_wide_environment
+0x140002306 _initialize_onexit_table
+0x140002312 _o__initialize_wide_environment_0
+0x14000231e _invalid_parameter_noinfo
+0x140002330 _purecall
+0x14000233c _o__register_onexit_function_0
+0x140002348 _seh_filter_exe
+0x140002354 _set_app_type
+0x140002360 _o__set_fmode_0
+0x14000236c _o__set_new_mode_0
+0x140002378 _o_exit_0
+0x140002384 free
+0x140002390 _o_malloc_0
+0x14000239c _o_terminate_0
+0x1400023a8 __C_specific_handler_0
+0x1400023b4 __current_exception_0
+0x1400023c0 __current_exception_context_0
+0x1400023cc memset_0
+0x1400023d8 _vsnwprintf
+0x140002440 swprintf_s
+0x140002498 operator new(unsigned __int64,std::nothrow_t const &)
+0x1400024bc operator new(unsigned __int64)
+0x140002500 std::bad_alloc::bad_alloc(void)
+0x140002524 __scrt_throw_std_bad_alloc(void)
+0x14000254c __scrt_throw_std_bad_array_new_length(void)
+0x140002572 __CxxFrameHandler3_0
+0x14000257e _CxxThrowException_0
+0x14000258c wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002598 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1400025dc wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002608 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x140002688 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x14000274c wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1400027a0 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140002800 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x14000285c wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002ad8 wil::details::ReportFailure_NtStatus<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140002b50 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002df8 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002f14 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x140002f9c wil::ResultException::ResultException(wil::FailureInfo const &)
+0x140002ff0 wil::ResultException::ResultException(wil::ResultException const &)
+0x140003104 std::exception::exception(std::exception const &)
+0x140003140 wil::ResultException::~ResultException(void)
+0x1400031c8 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x140003240 wil::ResultException::`scalar deleting destructor'(uint)
+0x140003280 std::exception::`scalar deleting destructor'(uint)
+0x1400032d0 wil::details::DebugBreak(void)
+0x1400032e4 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x140003310 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x140003390 wil::details::ResultStatus::FromResult(long)
+0x1400033c0 wil::details::GetCurrentModuleName(void)
+0x140003404 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x1400036cc wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x140003738 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x14000387c wil::details::HrToNtStatus(long)
+0x140003a50 HvsiIsContainerAllowedCallback(ushort const *)
+0x140003ae0 HvsiIsDnsResolutionAllowedCallback(ushort const *)
+0x140003af0 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x140003e00 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x140003e80 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x140003fa0 wil::details::NtStatusToHr(long)
+0x140003ffc ?ParseAndValidateProcessSyncHandles@@YAJPEBG0AEAV?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@1@Z
+0x140004328 wil::details::RecordException(long)
+0x140004350 wil::details::RecordFailFast(long)
+0x140004364 wil::details::RecordLog(long)
+0x140004384 wil::details::RecordReturn(long)
+0x1400043b0 wil::details::Rethrow(void)
+0x1400043c4 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x1400043e4 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x14000440c wil::details::in1diag3::Return_NtStatus(void *,uint,char const *,long)
+0x140004440 wil::details::RtlDllShutdownInProgress(void)
+0x1400044c0 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x140004540 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x140004a70 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x140004af0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x140004b20 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x140004b8c wil::details::WilFailFast(wil::FailureInfo const &)
+0x140004c3c wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x140004c68 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x140004c6f nullsub_1
+0x140004c78 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x140004c94 wil::details::shared_buffer::create(unsigned __int64)
+0x140004d90 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x140004e10 wil::ResultException::what(void)
+0x140004f20 std::exception::what(void)
+0x140004f3c memcpy_s
+0x140004fd8 wmain
+0x1400052f0 <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *)
+0x140005320 <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *)
+0x140005350 <lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x1400053d0 <lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140005464 wil::details::ReportFailure_Win32<1>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x1400054d0 wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x140005590 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x14000560c wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x140005690 wistd::function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::~function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>(void)
+0x1400056b8 wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x1400057a0 wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x140005980 wil::details_abi::RawUsageIndex::~RawUsageIndex(void)
+0x1400059c4 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x140005a2c wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x140005aec wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x140005b9c utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::operator=(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &&)
+0x140005c80 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x140005cf0 wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x140005d30 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x140005d64 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x14000615c wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x140006568 wil::details_abi::SemaphoreValue::CreateFromPointer(ushort const *,void *)
+0x14000672c wil::details::FeatureStateManager::EnsureStateData(void)
+0x14000680c wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x1400068bc wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x140006ba0 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x140006d14 wil::details::GetLastErrorFailHr(void)
+0x140006d70 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x140006e68 wil::details_abi::GetThreadLocalDataCache(bool)
+0x140006f34 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x1400070bc Csl::GuidToString(_GUID const &,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &)
+0x1400071f8 wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x14000731c wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x1400073dc wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x140007524 wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x140007650 wil::details_abi::UsageIndexes::Record(void)
+0x140007760 wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x1400078ac wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x1400078e4 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x14000791c wil::details_abi::FeatureStateData::RecordUsage(void)
+0x1400079c0 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x140007b38 wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x140007f2c wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x1400082f0 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x140008488 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x1400086ac wil::details::in1diag3::Return_Win32(void *,uint,char const *,ulong)
+0x1400086d4 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x1400088e8 wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x140008a10 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x140008b14 StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x140008bbc Csl::StringToGuid(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &,_GUID &)
+0x140008c24 Csl::StringToULongLongCommon(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &,int,unsigned __int64 &)
+0x140008d7c Csl::StringToUlongCommon(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &,int,ulong &)
+0x140008df0 wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x140008f00 wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x140009024 wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x1400090bc wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x1400091b0 wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x140009498 wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x14000950c wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x1400095b0 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x1400096f0 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x140009730 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x140009788 wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x140009894 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x1400098bc utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::_GrowAlloc(unsigned __int64)
+0x140009970 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__move(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x140009994 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::assign(ushort const *,unsigned __int64)
+0x140009a90 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::destroy(void)
+0x140009a9c wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x140009b40 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x140009c30 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x140009cc8 wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x140009ebc wil_details_NtQueryWnfStateData
+0x140009f64 wil_details_NtUpdateWnfStateData
+0x14000a020 std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned __int64 const,void *>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,void *>,void *>>>(std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,void *>,void *>> &,std::_Tree_node<std::pair<unsigned __int64 const,void *>,void *> *)
+0x14000a07c std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x14000a0c0 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x14000a104 std::bad_array_new_length::bad_array_new_length(void)
+0x14000a12c std::bad_array_new_length::~bad_array_new_length(void)
+0x14000a150 std::bad_alloc::`vector deleting destructor'(uint)
+0x14000a1a0 HvsiSecurityCallback(void *,void *)
+0x14000a330 IsExludeVpnMode(void)
+0x14000a3dc HvsiHvRpcInitialize
+0x14000a864 WPP_SF_
+0x14000a890 WPP_SF_d
+0x14000a8d4 WPP_SF_S
+0x14000a940 MIDL_user_allocate
+0x14000a960 MIDL_user_free
+0x14000a974 std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,void *>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,void *>,void *>>>(void)
+0x14000a998 std::map<unsigned __int64,void *,std::less<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const,void *>>>::operator[](unsigned __int64 const &)
+0x14000aa98 std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned __int64 const,void *>>>::_Extract(std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned __int64 const,void *>>>,std::_Iterator_base0>)
+0x14000af0c std::_Tree_val<std::_Tree_simple_types<std::pair<_SecHandle const,_SecHandleRpc>>>::_Insert_node(std::_Tree_id<std::_Tree_node<std::pair<_SecHandle const,_SecHandleRpc>,void *> *>,std::_Tree_node<std::pair<_SecHandle const,_SecHandleRpc>,void *> * const)
+0x14000b13c std::_Throw_tree_length_error(void)
+0x14000b15c std::_Tree<std::_Tmap_traits<unsigned __int64,void *,std::less<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const,void *>>,0>>::erase(unsigned __int64 const &)
+0x14000b350 WPP_SF_SD
+0x14000b3d4 WPP_SF_SiD
+0x14000b474 WPP_SF_iD
+0x14000b4d0 WPP_SF_iiD
+0x14000b540 s_HvsiR_CloneHandle
+0x14000b740 s_HvsiR_CloseHandle
+0x14000b840 s_HvsiR_JoinHandles
+0x14000b980 s_HvsiR_ResolverQuery
+0x14000bc80 std::_Tree_val<std::_Tree_simple_types<std::pair<_SecHandle const,_SecHandleRpc>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<_SecHandle const,_SecHandleRpc>,void *>>>(std::allocator<std::_Tree_node<std::pair<_SecHandle const,_SecHandleRpc>,void *>> &,std::_Tree_node<std::pair<_SecHandle const,_SecHandleRpc>,void *> *)
+0x14000bcdc std::_Tree_val<std::_Tree_simple_types<std::pair<unsigned __int64 const,_SecHandle>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,_SecHandle>,void *>>>(std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,_SecHandle>,void *>> &,std::_Tree_node<std::pair<unsigned __int64 const,_SecHandle>,void *> *)
+0x14000bd38 NullTerminatedUnicodeString::NullTerminatedUnicodeString(_UNICODE_STRING *)
+0x14000be24 std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<_SecHandle const,_SecHandleRpc>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<_SecHandle const,_SecHandleRpc>,void *>>>(void)
+0x14000be48 std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,_SecHandle>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<unsigned __int64 const,_SecHandle>,void *>>>(void)
+0x14000be6c std::lock_guard<std::mutex>::~lock_guard<std::mutex>(void)
+0x14000be84 std::map<_SecHandle,_SecHandleRpc,HandleComparator<_SecHandle>,std::allocator<std::pair<_SecHandle const,_SecHandleRpc>>>::operator[](_SecHandle const &)
+0x14000bf9c std::map<unsigned __int64,_SecHandle,std::less<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const,_SecHandle>>>::operator[](unsigned __int64 const &)
+0x14000c09c AddLsaHandleMapping(_SecHandle *,_SecHandleRpc *)
+0x14000c360 IsHvsiLsaProxyEnabled(void)
+0x14000c404 RemoveRpcHandleMapping(_SecHandleRpc *,_SecHandle *)
+0x14000c508 RpcToHandle(_SecHandleRpc *,_SecHandle *)
+0x14000c6c4 std::_Tree<std::_Tmap_traits<_SecHandle,_SecHandleRpc,HandleComparator<_SecHandle>,std::allocator<std::pair<_SecHandle const,_SecHandleRpc>>,0>>::erase(_SecHandle const &)
+0x14000c8a8 std::_Tree<std::_Tmap_traits<unsigned __int64,_SecHandle,std::less<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const,_SecHandle>>,0>>::erase(unsigned __int64 const &)
+0x14000ca9c WPP_SF_Sd
+0x14000cb24 WPP_SF_dd
+0x14000cb7c WPP_SF_ii
+0x14000cbd4 WPP_SF_iiii
+0x14000cc50 s_HvsiLsaProxyAcquireCredentialsHandle
+0x14000cff0 s_HvsiLsaProxyDeleteSecurityContext
+0x14000d110 s_HvsiLsaProxyFreeCredentialsHandle
+0x14000d230 s_HvsiLsaProxyInitializeSecurityContext
+0x14000d640 s_HvsiLsaProxyQueryContextAttributesEx
+0x14000d800 WPP_SF_I
+0x14000d850 s_HvsiWinHttpGetProxyForUrl
+0x14000db90 s_HvsiWinHttpReadProxySettings
+0x14000dc50 __GSHandlerCheck
+0x14000dc74 __GSHandlerCheckCommon
+0x14000dcd8 __GSHandlerCheck_EH4
+0x14000dd70 _alloca_probe
+0x14000ddc4 memcmp_0
+0x14000ddd0 memcpy_0
+0x14000dddc memmove_0
+0x14000de10 _guard_dispatch_icall
+0x14000de30 _guard_dispatch_icall_nop
+0x14000de50 _guard_xfg_dispatch_icall_nop
+0x14000de9e `operator new'::`1'::catch$0
+0x14000debf `wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$1
+0x14000ded1 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x14000dee3 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x14000def5 `std::map<unsigned __int64,void *,std::less<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const ,void *> > >::operator[]'::`1'::dtor$2
+0x14000df07 s_HvsiR_CloneHandle$catch$0
+0x14000df70 s_HvsiR_ResolverQuery$catch$0
+0x14000dfd9 `std::map<_SecHandle,_SecHandleRpc,HandleComparator<_SecHandle>,std::allocator<std::pair<_SecHandle const ,_SecHandleRpc> > >::operator[]'::`1'::dtor$2
+0x14000dfeb `std::map<unsigned __int64,_SecHandle,std::less<unsigned __int64>,std::allocator<std::pair<unsigned __int64 const ,_SecHandle> > >::operator[]'::`1'::dtor$2
+0x14000dffd `AddLsaHandleMapping'::`1'::dtor$0
+0x14000e00f `AddLsaHandleMapping'::`1'::catch$1
+0x14000e046 s_HvsiWinHttpGetProxyForUrl$catch$0
+0x14000e0b0 `dynamic atexit destructor for 'g_ThisContainerId''
+0x14000e0e0 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x14000e140 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x14000e170 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x14000e190 `dynamic atexit destructor for 'gIdHandleMap''
+0x14000e1f0 `dynamic atexit destructor for 'gLsaHandleMapLock''
+0x14000e210 `dynamic atexit destructor for 'gLsaHandleToRpcHandleMap''
+0x14000e270 `dynamic atexit destructor for 'gRpcHandleToLsaHandleMap''
+0x14000f010 _guard_dispatch_icall$thunk$10345483385596137414

@@ -1,0 +1,814 @@
+// Binary: cmimageworker.exe
+// Total functions: 811 | Decompiled (non-boilerplate): 300
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &)
+0x1400012c0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001350 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &)
+0x1400015f4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x1400018ec _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &)
+0x1400019f0 _tlgEnableCallback
+0x140001a6c _tlgWriteTransfer_EventWriteTransfer
+0x140001b10 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x140001b30 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x140001bd0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x140001c10 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x140001c50 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x140001cb0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x140001cd0 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x140001d50 wil::details::`dynamic initializer for 'g_processLocalData''
+0x140001d70 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x140001d90 initialize_legacy_wide_specifiers
+0x140001db4 __local_stdio_printf_options
+0x140001dc4 __local_stdio_scanf_options
+0x140001de0 initialize_msvcrt_compatibility
+0x140001e10 pre_c_initialization
+0x140001ec0 post_pgo_initialization
+0x140001ee0 pre_cpp_initialization
+0x140001f00 __scrt_common_main_seh
+0x140002090 wmainCRTStartup
+0x1400020c0 __security_check_cookie
+0x1400020e4 __scrt_acquire_startup_lock
+0x140002124 __scrt_initialize_crt
+0x140002164 __scrt_initialize_onexit_tables
+0x1400021f8 __scrt_is_nonwritable_in_current_image
+0x140002298 __scrt_release_startup_lock
+0x1400022c4 __scrt_uninitialize_crt
+0x1400022f4 _onexit
+0x140002334 atexit
+0x140002354 operator delete(void *,std::nothrow_t const &)
+0x140002360 type_info::`scalar deleting destructor'(uint)
+0x14000238c __security_init_cookie
+0x140002444 _get_startup_argv_mode
+0x140002450 __scrt_initialize_winrt
+0x14000245c _get_startup_file_mode
+0x140002468 __scrt_initialize_type_info(void)
+0x14000247c __scrt_stub_for_acrt_uninitialize
+0x140002490 _guard_check_icall_nop
+0x14000249c __scrt_initialize_default_local_stdio_options
+0x1400024c0 __scrt_get_dyn_tls_init_callback
+0x1400024d0 __scrt_get_dyn_tls_dtor_callback
+0x1400024e0 __crt_debugger_hook
+0x1400024f0 __scrt_fastfail
+0x140002658 __scrt_initialize_mta
+0x140002664 __scrt_is_managed_app
+0x1400026bc __scrt_set_unhandled_exception_filter
+0x1400026d0 __scrt_unhandled_exception_filter
+0x140002734 _RTC_Initialize
+0x140002780 _RTC_Terminate
+0x1400027c8 __raise_securityfailure
+0x140002810 __report_gsfailure
+0x1400028e8 __report_rangecheckfailure
+0x140002904 __report_securityfailure
+0x1400029a8 capture_current_context
+0x140002a2c capture_previous_context
+0x140002ab8 __isa_available_init
+0x140002c6c __scrt_is_ucrt_dll_in_use
+0x140002c80 operator delete(void *)
+0x140002c96 _initterm_0
+0x140002ca2 _initterm_e_0
+0x140002cae _c_exit_0
+0x140002cba _register_thread_local_exe_atexit_callback_0
+0x140002cc6 __CxxFrameHandler4_0
+0x140002cd2 __std_terminate_0
+0x140002cde __p___argc
+0x140002cea __p___wargv
+0x140002cf6 __p__commode
+0x140002d02 _o___std_exception_copy_0
+0x140002d0e _o___std_exception_destroy_0
+0x140002d1a _o___stdio_common_vswprintf_0
+0x140002d26 _aligned_free
+0x140002d32 _o__aligned_malloc_0
+0x140002d3e _o__callnewh_0
+0x140002d4a _o__cexit_0
+0x140002d56 _configthreadlocale
+0x140002d62 _o__configure_wide_argv_0
+0x140002d6e _crt_atexit
+0x140002d7a _o__exit_0
+0x140002d86 _get_initial_wide_environment
+0x140002d92 _initialize_onexit_table
+0x140002d9e _o__initialize_wide_environment_0
+0x140002daa _invalid_parameter_noinfo
+0x140002dc0 _purecall
+0x140002dcc _o__register_onexit_function_0
+0x140002dd8 _seh_filter_exe
+0x140002de4 _set_app_type
+0x140002df0 _o__set_fmode_0
+0x140002dfc _o__set_new_mode_0
+0x140002e08 _wcsicmp
+0x140002e14 _wcsnicmp
+0x140002e20 _o_exit_0
+0x140002e2c free
+0x140002e38 _o_malloc_0
+0x140002e44 _o_terminate_0
+0x140002e50 wcscat_s
+0x140002e5c _o_wcsncpy_s_0
+0x140002e68 __C_specific_handler_0
+0x140002e74 __current_exception_0
+0x140002e80 __current_exception_context_0
+0x140002e8c memset_0
+0x140002e98 _vsnwprintf
+0x140002f00 operator new(unsigned __int64,std::nothrow_t const &)
+0x140002f24 operator new[](unsigned __int64,std::nothrow_t const &)
+0x140002f30 operator new(unsigned __int64)
+0x140002f74 `eh vector destructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x140002fe4 __ArrayUnwind(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x14000304c std::bad_alloc::bad_alloc(void)
+0x140003070 __scrt_throw_std_bad_alloc(void)
+0x140003096 __CxxFrameHandler3_0
+0x1400030a2 _CxxThrowException_0
+0x1400030ae RtlAllocateHeap_0
+0x1400030ba RtlFreeHeap_0
+0x1400030c6 RtlNtStatusToDosError_0
+0x1400030f0 <lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140003150 <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *)
+0x140003180 <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *)
+0x1400031b0 <lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140003230 <lambda_aa194dc0bf891154933407eb98fb868a>::<lambda_invoker_cdecl>(void *)
+0x140003290 <lambda_c8b405dc401e2bd05c4a555d2d433b0d>::<lambda_invoker_cdecl>(void)
+0x1400032f0 <lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140003390 <lambda_fee8cea507d2413a58be13acfb66740a>::<lambda_invoker_cdecl>(void *)
+0x14000339c utl::operator==<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> const &,ushort const *)
+0x1400033f0 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1400033fc wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140003440 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140003478 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x1400034fc wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x1400035c8 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003620 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003680 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1400036e0 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140003974 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140003c34 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140003d50 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x140003dd8 _tlgWriteActivityAutoStop<70368744177664,5>(_tlgProvider_t const *,_GUID const *)
+0x140003e4c wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>(char const *,bool)
+0x140003f10 wil::ResultException::ResultException(wil::FailureInfo const &)
+0x140003f64 wil::ResultException::ResultException(wil::ResultException const &)
+0x140004078 wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x140004138 std::exception::exception(std::exception const &)
+0x140004174 wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>(void)
+0x1400041e8 wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityData<WorkerEtwProvider,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<WorkerEtwProvider,_TlgReflectorTag_Param0IsProviderType>(void)
+0x140004270 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x1400042ec wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x140004370 wistd::function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::~function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>(void)
+0x140004398 wil::details::static_lazy<WorkerEtwProvider>::Completer::~Completer(void)
+0x140004498 wil::details::EnabledStateManager::~EnabledStateManager(void)
+0x1400045e4 wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x1400046cc wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x1400048ac wil::details_abi::RawUsageIndex::~RawUsageIndex(void)
+0x1400048f0 wil::ResultException::~ResultException(void)
+0x140004978 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x1400049e0 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x140004a50 wil::details::ThreadFailureCallbackHolder::~ThreadFailureCallbackHolder(void)
+0x140004ac4 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x140004b84 wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x140004c40 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x140004cb0 wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x140004cf0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x140004d30 wil::ResultException::`scalar deleting destructor'(uint)
+0x140004d70 wil::TraceLoggingProvider::`vector deleting destructor'(uint)
+0x140004de0 WorkerEtwProvider::`scalar deleting destructor'(uint)
+0x140004e50 std::bad_alloc::`vector deleting destructor'(uint)
+0x140004e9c wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x140005290 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x140005698 wil::details_abi::SemaphoreValue::CreateFromPointer(ushort const *,void *)
+0x140005860 wil::details::DebugBreak(void)
+0x140005874 wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x14000598c wil::details::FeatureStateManager::EnsureStateData(void)
+0x140005a6c wil::details::EnsureSubscribedToFeatureConfigurationChanges(void)
+0x140005b40 wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x140005bf0 wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::EnsureWatchingCurrentThread(void)
+0x140005c74 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x140005c9c wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x140005f80 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x140006000 wil::details::ResultStatus::FromResult(long)
+0x140006028 wil::details::FeatureImpl<__WilFeatureTraits_Feature_TestConfVar>::GetCachedFeatureEnabledState(void)
+0x14000619c wil::details::FeatureImpl<__WilFeatureTraits_Feature_UndockedWindowsSandboxParity>::GetCachedFeatureEnabledState(void)
+0x140006290 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x140006404 wil::details::FeatureImpl<__WilFeatureTraits_Feature_UndockedWindowsSandboxParity>::GetCurrentFeatureEnabledState(int *)
+0x140006540 wil::details::GetCurrentModuleName(void)
+0x140006584 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x14000684c wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x1400068b8 wil::details::GetLastErrorFailHr(void)
+0x140006914 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::GetLocal(bool)
+0x1400069d0 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x140006ac8 wil::details_abi::GetThreadLocalDataCache(bool)
+0x140006b94 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x140006d1c wil::details::HrToNtStatus(long)
+0x140006eec wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::IgnoreCurrentThread(void)
+0x140006f70 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::destroy(void)
+0x140006f7c wil::details::IsFeatureConfigured(wil_FeatureState *,uint,bool,wil_FeatureStore,int *)
+0x140007058 wil::details::K32GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x14000719c wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(void)
+0x140007248 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x140007560 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x1400075e0 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x140007700 wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x140007a70 wil::TraceLoggingProvider::NotifyFailure(wil::FailureInfo const &)
+0x140007aac wil::details::NtStatusToHr(long)
+0x140007b10 wil::TraceLoggingProvider::OnErrorReported(bool,wil::FailureInfo const &)
+0x140007b4c wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x140007c70 wil::details::EnabledStateManager::OnStateChange(void)
+0x140007d04 ProcessApplyAdjustmentsCommand(Csl::Path const &,Csl::Path const &,utl::optional<Csl::Path> const &)
+0x140007e50 ProcessCleanupCommand(Csl::Path const &)
+0x140007f30 ProcessDeployCommand(Csl::Path const &,Csl::Path const &,ulong)
+0x140008480 ProcessExpandPblCommand(Csl::Path const &,Csl::Path const &)
+0x140008574 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x140008634 wil::details::EnabledStateManager::ProcessShutdown(void)
+0x1400086e8 WorkerEtwProvider::Provider(void)
+0x140008798 wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x1400088e0 wil::details::EnabledStateManager::QueueBackgroundUsageReporting(uint,wil_details_FeatureReportingCache *)
+0x140008a44 wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x140008b70 wil::details::RecognizeCaughtExceptionFromCallback(ushort *,unsigned __int64)
+0x140008bbc wil::details_abi::UsageIndexes::Record(void)
+0x140008ccc wil::details::EnabledStateManager::RecordCachedUsageUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> const &)
+0x140008ea0 wil::details::RecordException(long)
+0x140008ec0 wil::details::RecordFailFast(long)
+0x140008ed4 wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x140009020 wil::details::RecordLog(long)
+0x140009040 wil::details::RecordReturn(long)
+0x140009060 wil::details::RecordSRUMFeatureUsage(uint,uint,uint)
+0x140009094 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x1400090cc wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x140009104 wil::details_abi::FeatureStateData::RecordUsage(void)
+0x1400091a8 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x140009320 wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x140009714 wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x140009ad8 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x140009c68 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x140009e88 wil::TraceLoggingProvider::ReportTelemetryFailure(wil::FailureInfo const &)
+0x140009fec wil::TraceLoggingProvider::ReportTraceLoggingFailure(wil::FailureInfo const &)
+0x14000a154 wil::details::ReportUsageToService(wil_details_FeatureReportingCache *,uint,int,int,FEATURE_LOGGED_TRAITS const *,int,wil_ReportingKind,unsigned __int64)
+0x14000a2a0 wil::details::ReportUsageToServiceDirect(wil_details_FeatureReportingCache *,uint,int,int,wil_details_ServiceReportingKind,uint,unsigned __int64,uchar)
+0x14000a470 wil::details::ResultFromCaughtExceptionInternal(ushort *,unsigned __int64,bool *)
+0x14000a570 wil::details::Rethrow(void)
+0x14000a584 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x14000a5a4 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x14000a5d0 wil::details::RtlDllShutdownInProgress(void)
+0x14000a650 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x14000a6d0 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x14000a8e4 wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x14000aa18 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x14000af48 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x14000b04c WorkerEtwProvider::ApplyAdjustments::StartActivity(ushort const *,ushort const *)
+0x14000b148 WorkerEtwProvider::Cleanup::StartActivity(ushort const *)
+0x14000b2a0 WorkerEtwProvider::Deploy::StartActivity(ushort const *,ushort const *)
+0x14000b39c WorkerEtwProvider::ExpandPbl::StartActivity(ushort const *,ushort const *)
+0x14000b498 wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x14000b5d0 WorkerEtwProvider::ApplyAdjustments::StopActivity(void)
+0x14000b860 WorkerEtwProvider::Cleanup::StopActivity(void)
+0x14000baf0 WorkerEtwProvider::Deploy::StopActivity(void)
+0x14000bd80 WorkerEtwProvider::ExpandPbl::StopActivity(void)
+0x14000c00c StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x14000c0b4 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x14000c128 wil::details::SubscribeFeatureStateCacheToConfigurationChanges(wil_details_FeatureStateCache *,wil_FeatureChangeTime,uint)
+0x14000c1d0 wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x14000c2e0 wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x14000c404 wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x14000c49c wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x14000c590 wil::ThrowResultException(wil::FailureInfo const &)
+0x14000c5c0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x14000c5ec wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x14000c8d4 wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x14000c948 wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x14000c9f0 WorkerEtwProvider::Deploy::WasAlreadyReportedToTelemetry(long)
+0x14000ca10 wil::details::WilApiImpl_GetFeatureEnabledState(uint,FEATURE_CHANGE_TIME,int *)
+0x14000ca80 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x14000cbc0 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x14000cc00 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x14000cc58 wil::details::WilApi_RecordFeatureUsageReports(__WIL_RTL_FEATURE_USAGE_DATA *,unsigned __int64)
+0x14000ccc0 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x14000cd2c wil::details::WilFailFast(wil::FailureInfo const &)
+0x14000cde0 wil::details::WilInternalTelAssertUM(char const *,void const *)
+0x14000ce98 wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x14000cec4 wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x14000cfd0 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x14000cfd7 nullsub_1
+0x14000cfe0 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x14000cffc wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x14000d018 utl::vector<Csl::Path,utl::allocator<Csl::Path>>::_Uninit(void)
+0x14000d0a0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__move(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x14000d0c4 wil::details::FeatureImpl<__WilFeatureTraits_Feature_UndockedWindowsSandboxParity>::__private_IsEnabled(void)
+0x14000d190 wil::details::shared_buffer::create(unsigned __int64)
+0x14000d28c wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x14000d330 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x14000d420 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x14000d4b8 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x14000d540 wil::ResultException::what(void)
+0x14000d650 std::exception::what(void)
+0x14000d66c wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x14000d860 wil::ActivityBase<WorkerEtwProvider,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::zInternalStart(void)
+0x14000d8ec memcpy_s
+0x14000d988 wil_QueryFeatureState
+0x14000db00 wil_StagingConfig_LogStagedFeatureUsage
+0x14000dba4 wil_details_FeatureReporting_RecordUsageInCache
+0x14000de8c wil_details_NtQueryWnfStateData
+0x14000df34 wil_details_NtUpdateWnfStateData
+0x14000dff0 wmain
+0x14000e904 wil::details::ReportFailure_GetLastErrorHrMsg<1>(void *,uint,char const *,char const *,char const *,void *,char const *,char *)
+0x14000e9e4 wil::details::ReportFailure_HrMsg<1>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x14000ea50 wil::details::ReportFailure_Msg<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x14000eb54 wil::details::ReportFailure_NtStatus<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x14000ebd0 wil::details::ReportFailure_Win32Msg<1>(void *,uint,char const *,char const *,char const *,void *,ulong,char const *,char *)
+0x14000ec50 utl::_RangeDestroyApc<utl::allocator<Csl::FindFirstFileInformation>>(utl::allocator<Csl::FindFirstFileInformation> &,Csl::FindFirstFileInformation *,unsigned __int64)
+0x14000eccc utl::vector<Csl::Path,utl::allocator<Csl::Path>>::emplace_back<Csl::Path,0>(Csl::Path &&)
+0x14000eda0 Csl::FindFirstFileInformation::FindFirstFileInformation(Csl::FindFirstFileInformation &&)
+0x14000eeb4 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::operator=(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &&)
+0x14000ef74 utl::vector<uchar,utl::allocator<uchar>>::operator=(utl::vector<uchar,utl::allocator<uchar>> &&)
+0x14000eff4 Csl::Path::Iterator::operator*(void)
+0x14000f0d4 Csl::Path::Iterator::operator--(void)
+0x14000f17c Csl::Path::Append(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &)
+0x14000f224 Csl::Path::Assign(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &)
+0x14000f258 Csl::CreateDirectoryRecursive(Csl::Path const &,_SECURITY_ATTRIBUTES *)
+0x14000f47c Csl::DeletePath(Csl::Path const &)
+0x14000f538 Csl::EnumerateDirectory(Csl::Path const &,Csl::EnumerateDirectoryOption,utl::vector<Csl::Path,utl::allocator<Csl::Path>> &,ushort const *)
+0x14000f5f0 Csl::EnumerateDirectoryInternal(Csl::FindFirstFileInformation const &,Csl::Path const &,Csl::EnumerateDirectoryOption,ushort const *,utl::vector<Csl::Path,utl::allocator<Csl::Path>> &)
+0x14000fae4 Csl::EnumerateDirectoryInternal(Csl::Path const &,Csl::Path const &,Csl::EnumerateDirectoryOption,utl::vector<Csl::Path,utl::allocator<Csl::Path>> &,ushort const *)
+0x1400103f0 Csl::Path::GetFileName(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &)
+0x140010504 Csl::Path::GetParentPath(Csl::Path &)
+0x140010688 Csl::GetSystemDirectoryPath(Csl::Path &)
+0x14001084c Csl::GetSystemDrivePath(Csl::Path &)
+0x14001098c Csl::Path::PrefixLength(void)
+0x140010a48 Csl::ReadEntireFile(ushort const *,utl::vector<uchar,utl::allocator<uchar>> &)
+0x140010c24 wil::details::in1diag3::Return_GetLastErrorMsg(void *,uint,char const *,char const *,...)
+0x140010c58 wil::details::in1diag3::Return_HrMsg(void *,uint,char const *,long,char const *,...)
+0x140010c90 wil::details::in1diag3::Return_NtStatus(void *,uint,char const *,long)
+0x140010cb8 wil::details::in1diag3::Return_Win32Msg(void *,uint,char const *,ulong,char const *,...)
+0x140010cf0 Csl::Path::TrimTrailingSeparators(void)
+0x140010d4c utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::_GrowAlloc(unsigned __int64)
+0x140010df4 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::_GrowTo(unsigned __int64)
+0x140010eb4 wil::details::in1diag3::_Log_Hr(void *,uint,char const *,long)
+0x140010ee4 utl::vector<uchar,utl::allocator<uchar>>::_SetCapacity(unsigned __int64)
+0x140010f80 utl::vector<Csl::FindFirstFileInformation,utl::allocator<Csl::FindFirstFileInformation>>::_SetCapacity(unsigned __int64)
+0x140011098 utl::vector<Csl::Path,utl::allocator<Csl::Path>>::_SetCapacity(unsigned __int64)
+0x1400111ec utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::append(ushort const *,unsigned __int64)
+0x140011310 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::append(unsigned __int64,ushort)
+0x1400113ec utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::assign(ushort const *,unsigned __int64)
+0x1400114dc utl::vector<uchar,utl::allocator<uchar>>::resize(unsigned __int64)
+0x140011598 wil::details::ReportFailure_NtStatus<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140011618 wil::details::ReportFailure_Win32<1>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x140011684 utl::_RangeTransferAppc<utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>>(utl::integral_constant<bool,0>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>> &,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> *,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> *,unsigned __int64)
+0x14001170c utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>>::emplace_back<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,0>(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &&)
+0x1400117e0 wil::details::CloseProcessInformation(_PROCESS_INFORMATION *)
+0x140011848 Csl::ExecuteCommandLine(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> const &,ulong &,utl::basic_string<char,utl::char_traits<char>,utl::allocator<char>> &,ulong)
+0x140011928 Csl::ExecuteCommandLine(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> const &,ulong &,ulong)
+0x140011984 Csl::ExecuteCommandLine(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> const &,ulong &,utl::vector<uchar,utl::allocator<uchar>> *,ulong)
+0x140011de4 Csl::ExecuteCommandLine_Original(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> const &,ulong &,ulong)
+0x140011f4c wil::details::in1diag3::Log_NtStatus(void *,uint,char const *,long)
+0x140011f78 Csl::LowercaseString(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &)
+0x140012138 wil::details::in1diag3::Return_Win32(void *,uint,char const *,ulong)
+0x140012160 Csl::StringSplit(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &,ushort,utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>> &)
+0x140012334 Csl::StringToULongLongCommon(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &,int,unsigned __int64 &)
+0x14001248c Csl::StringToUlongCommon(utl::basic_string_view<ushort,utl::char_traits<ushort>> const &,int,ulong &)
+0x140012500 Csl::StringToWideString(utl::basic_string_view<char,utl::char_traits<char>> const &,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &)
+0x1400126dc utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>>::_SetCapacity(unsigned __int64)
+0x1400127bc utl::basic_string<char,utl::char_traits<char>,utl::allocator<char>>::assign(char const *,unsigned __int64)
+0x1400128d4 StringCchCopyExW
+0x140012994 WcCreateFile
+0x140012a44 WcGrantFullAccessToAdmin
+0x140012c80 WcRemoveFilesInDirectory
+0x140012d68 WcRemoveFilesInDirectoryInternal
+0x14001310c WciEnsureLongPath
+0x140013228 WcpConstructLongPath
+0x140013324 WcpGetFinalPath
+0x140013484 WcpRemoveFile
+0x140013788 WcpTakeOwnership
+0x140013880 WcpSetPrivilege
+0x140013934 Marshal::FromJson<Container::Manager::Image::ImageAdjustments,>(Marshal::JsonParser &,Container::Manager::Image::ImageAdjustments *,Marshal::UnmarshalFlags)
+0x140013ae0 Marshal::Details::FromJsonGeneric<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,>(Marshal::JsonParser &,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140013b78 Marshal::Details::FromJsonGeneric<Container::Manager::Image::ArchitectureType,>(Marshal::JsonParser &,Container::Manager::Image::ArchitectureType *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140013c2c Marshal::Details::FromJsonGeneric<Container::Manager::Image::CommandType,>(Marshal::JsonParser &,Container::Manager::Image::CommandType *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140013ce0 Marshal::Details::FromJsonGeneric<Container::Manager::Image::FeatureOperation,>(Marshal::JsonParser &,Container::Manager::Image::FeatureOperation *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140013d94 Marshal::Details::FromJsonGeneric<Container::Manager::Image::OperationHint,>(Marshal::JsonParser &,Container::Manager::Image::OperationHint *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140013e48 Marshal::Details::FromJsonGeneric<Container::Manager::Image::PackageType,>(Marshal::JsonParser &,Container::Manager::Image::PackageType *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140013efc Marshal::Details::FromJsonGeneric<Container::Manager::Image::RegistryHive,>(Marshal::JsonParser &,Container::Manager::Image::RegistryHive *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140013fb0 Marshal::Details::FromJsonGeneric<Container::Manager::Image::RegistryOperation,>(Marshal::JsonParser &,Container::Manager::Image::RegistryOperation *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140014064 Marshal::Details::FromJsonGeneric<Container::Manager::Image::RegistryType,>(Marshal::JsonParser &,Container::Manager::Image::RegistryType *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x140014118 Marshal::FromJsonValue<Container::Manager::Image::CommandAdjustment,>(Marshal::JsonParser &,Container::Manager::Image::CommandAdjustment *,Marshal::UnmarshalContext const &)
+0x140014190 Marshal::FromJsonValue<Container::Manager::Image::CommandAdjustment,>(Marshal::JsonParser &,utl::vector<Container::Manager::Image::CommandAdjustment,utl::allocator<Container::Manager::Image::CommandAdjustment>> *,Marshal::UnmarshalContext const &,Marshal::ModifierList<>)
+0x1400145b0 Marshal::FromJsonValue<Container::Manager::Image::FeatureAdjustment,>(Marshal::JsonParser &,Container::Manager::Image::FeatureAdjustment *,Marshal::UnmarshalContext const &)
+0x140014628 Marshal::FromJsonValue<Container::Manager::Image::FeatureAdjustment,>(Marshal::JsonParser &,utl::vector<Container::Manager::Image::FeatureAdjustment,utl::allocator<Container::Manager::Image::FeatureAdjustment>> *,Marshal::UnmarshalContext const &,Marshal::ModifierList<>)
+0x140014a84 Marshal::FromJsonValue<Container::Manager::Image::PackageAdjustment,>(Marshal::JsonParser &,Container::Manager::Image::PackageAdjustment *,Marshal::UnmarshalContext const &)
+0x140014afc Marshal::FromJsonValue<Container::Manager::Image::PackageAdjustment,>(Marshal::JsonParser &,utl::vector<Container::Manager::Image::PackageAdjustment,utl::allocator<Container::Manager::Image::PackageAdjustment>> *,Marshal::UnmarshalContext const &,Marshal::ModifierList<>)
+0x140014f64 Marshal::FromJsonValue<Container::Manager::Image::RegistryAdjustment,>(Marshal::JsonParser &,Container::Manager::Image::RegistryAdjustment *,Marshal::UnmarshalContext const &)
+0x140014fdc Marshal::FromJsonValue<Container::Manager::Image::RegistryAdjustment,>(Marshal::JsonParser &,std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment>> *,Marshal::UnmarshalContext const &,Marshal::ModifierList<>)
+0x1400151f0 Marshal::FromJsonValue<Container::Manager::Image::RegistryAdjustment,>(Marshal::JsonParser &,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>> *,Marshal::UnmarshalContext const &,Marshal::ModifierList<>)
+0x1400153e0 Marshal::Details::FromJsonVoid<Container::Manager::Image::CommandAdjustment,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x1400153f0 Marshal::Details::FromJsonVoid<Container::Manager::Image::FeatureAdjustment,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015400 Marshal::Details::FromJsonVoid<Container::Manager::Image::PackageAdjustment,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015410 Marshal::Details::FromJsonVoid<Container::Manager::Image::RegistryAdjustment,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015420 Marshal::Details::FromJsonVoid<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015430 Marshal::Details::FromJsonVoid<utl::vector<Container::Manager::Image::CommandAdjustment,utl::allocator<Container::Manager::Image::CommandAdjustment>>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015440 Marshal::Details::FromJsonVoid<utl::vector<Container::Manager::Image::FeatureAdjustment,utl::allocator<Container::Manager::Image::FeatureAdjustment>>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015450 Marshal::Details::FromJsonVoid<utl::vector<Container::Manager::Image::PackageAdjustment,utl::allocator<Container::Manager::Image::PackageAdjustment>>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015460 Marshal::Details::FromJsonVoid<utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015470 Marshal::Details::FromJsonVoid<Container::Manager::Image::ArchitectureType,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015480 Marshal::Details::FromJsonVoid<Container::Manager::Image::CommandType,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x140015490 Marshal::Details::FromJsonVoid<Container::Manager::Image::FeatureOperation,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x1400154a0 Marshal::Details::FromJsonVoid<Container::Manager::Image::OperationHint,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x1400154b0 Marshal::Details::FromJsonVoid<Container::Manager::Image::PackageType,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x1400154c0 Marshal::Details::FromJsonVoid<Container::Manager::Image::RegistryHive,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x1400154d0 Marshal::Details::FromJsonVoid<Container::Manager::Image::RegistryOperation,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x1400154e0 Marshal::Details::FromJsonVoid<Container::Manager::Image::RegistryType,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x1400154f0 Marshal::Details::IsDefaultVoid<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>(void const *,unsigned __int64)
+0x140015510 Marshal::Details::IsDefaultVoid<utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>(void const *,unsigned __int64)
+0x140015540 Marshal::Details::IsDefaultVoid<Container::Manager::Image::RegistryType>(void const *,unsigned __int64)
+0x140015550 Csl::MarshalFromJson<Container::Manager::Image::ImageAdjustments>(ushort const *,Container::Manager::Image::ImageAdjustments &)
+0x140015694 Csl::MarshalToJson<Container::Manager::Image::RegistryAdjustment>(Container::Manager::Image::RegistryAdjustment const &,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &)
+0x140015790 wil::details::ReportFailure_Base<0,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1400157bc wil::details::ReportFailure_CaughtException<1>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x14001590c wil::details::ReportFailure_Hr<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140015968 wil::details::ReportFailure_NoReturn<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140015c30 Marshal::Details::SetDefaultVoid<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>(void *,unsigned __int64)
+0x140015c90 Marshal::Details::SetDefaultVoid<utl::vector<Container::Manager::Image::CommandAdjustment,utl::allocator<Container::Manager::Image::CommandAdjustment>>>(void *,unsigned __int64)
+0x140015d20 Marshal::Details::SetDefaultVoid<utl::vector<Container::Manager::Image::PackageAdjustment,utl::allocator<Container::Manager::Image::PackageAdjustment>>>(void *,unsigned __int64)
+0x140015d80 Marshal::Details::SetDefaultVoid<utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>(void *,unsigned __int64)
+0x140015e10 Marshal::Details::SetDefaultVoid<Container::Manager::Image::FeatureOperation>(void *,unsigned __int64)
+0x140015e1c Marshal::ToJsonValue<Container::Manager::Image::RegistryAdjustment,>(Marshal::JsonWriter &,Container::Manager::Image::RegistryAdjustment const &,Marshal::MarshalContext const &)
+0x140015eb0 Marshal::Details::ToJsonVoid<Container::Manager::Image::CommandAdjustment,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140015f40 Marshal::Details::ToJsonVoid<Container::Manager::Image::FeatureAdjustment,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140015fd0 Marshal::Details::ToJsonVoid<Container::Manager::Image::PackageAdjustment,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016060 Marshal::Details::ToJsonVoid<Container::Manager::Image::RegistryAdjustment,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016070 Marshal::Details::ToJsonVoid<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x1400160f0 Marshal::Details::ToJsonVoid<utl::vector<Container::Manager::Image::CommandAdjustment,utl::allocator<Container::Manager::Image::CommandAdjustment>>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016140 Marshal::Details::ToJsonVoid<utl::vector<Container::Manager::Image::FeatureAdjustment,utl::allocator<Container::Manager::Image::FeatureAdjustment>>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016190 Marshal::Details::ToJsonVoid<utl::vector<Container::Manager::Image::PackageAdjustment,utl::allocator<Container::Manager::Image::PackageAdjustment>>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x1400161e0 Marshal::Details::ToJsonVoid<utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016230 Marshal::Details::ToJsonVoid<Container::Manager::Image::ArchitectureType,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x1400162d0 Marshal::Details::ToJsonVoid<Container::Manager::Image::CommandType,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016370 Marshal::Details::ToJsonVoid<Container::Manager::Image::FeatureOperation,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016410 Marshal::Details::ToJsonVoid<Container::Manager::Image::OperationHint,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x1400164b0 Marshal::Details::ToJsonVoid<Container::Manager::Image::PackageType,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016550 Marshal::Details::ToJsonVoid<Container::Manager::Image::RegistryHive,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x1400165f0 Marshal::Details::ToJsonVoid<Container::Manager::Image::RegistryOperation,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016690 Marshal::Details::ToJsonVoid<Container::Manager::Image::RegistryType,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x140016724 Marshal::Details::WriteJson<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(Marshal::JsonWriter &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x140016764 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Allocate_for_capacity<0>(std::allocator<ushort> &,unsigned __int64 &)
+0x1400167e4 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Construct<1,ushort const *>(ushort const * const,unsigned __int64)
+0x1400168b0 std::_Destroy_range<std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> *,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> * const,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>> &)
+0x1400168e8 std::_Destroy_range<std::allocator<Container::Manager::Image::CommandAdjustment>>(Container::Manager::Image::CommandAdjustment *,Container::Manager::Image::CommandAdjustment * const,std::allocator<Container::Manager::Image::CommandAdjustment> &)
+0x140016938 std::_Destroy_range<std::allocator<Container::Manager::Image::PackageAdjustment>>(Container::Manager::Image::PackageAdjustment *,Container::Manager::Image::PackageAdjustment * const,std::allocator<Container::Manager::Image::PackageAdjustment> &)
+0x140016980 std::_Destroy_range<std::allocator<Container::Manager::Image::RegistryAdjustment>>(Container::Manager::Image::RegistryAdjustment *,Container::Manager::Image::RegistryAdjustment * const,std::allocator<Container::Manager::Image::RegistryAdjustment> &)
+0x1400169fc std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment>>::_Emplace_reallocate<>(Container::Manager::Image::CommandAdjustment * const)
+0x140016bc4 std::vector<Container::Manager::Image::FeatureAdjustment,std::allocator<Container::Manager::Image::FeatureAdjustment>>::_Emplace_reallocate<>(Container::Manager::Image::FeatureAdjustment * const)
+0x140016d90 std::vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment>>::_Emplace_reallocate<>(Container::Manager::Image::PackageAdjustment * const)
+0x140016f5c std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment>>::_Emplace_reallocate<>(Container::Manager::Image::RegistryAdjustment * const)
+0x1400171cc std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Emplace_reallocate<std::basic_string_view<ushort,std::char_traits<ushort>> &,Marshal::UnmarshalError &>(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> * const,std::basic_string_view<ushort,std::char_traits<ushort>> &,Marshal::UnmarshalError &)
+0x140017524 std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment>>::_Emplace_reallocate<Container::Manager::Image::CommandAdjustment>(Container::Manager::Image::CommandAdjustment * const,Container::Manager::Image::CommandAdjustment &&)
+0x140017734 std::vector<Container::Manager::Image::FeatureAdjustment,std::allocator<Container::Manager::Image::FeatureAdjustment>>::_Emplace_reallocate<Container::Manager::Image::FeatureAdjustment>(Container::Manager::Image::FeatureAdjustment * const,Container::Manager::Image::FeatureAdjustment &&)
+0x140017950 std::vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment>>::_Emplace_reallocate<Container::Manager::Image::PackageAdjustment>(Container::Manager::Image::PackageAdjustment * const,Container::Manager::Image::PackageAdjustment &&)
+0x140017b74 std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment>>::_Emplace_reallocate<Container::Manager::Image::RegistryAdjustment>(Container::Manager::Image::RegistryAdjustment * const,Container::Manager::Image::RegistryAdjustment &&)
+0x140017d84 utl::_RangeDestroyApc<utl::allocator<Container::Manager::Image::CommandAdjustment>>(utl::allocator<Container::Manager::Image::CommandAdjustment> &,Container::Manager::Image::CommandAdjustment *,unsigned __int64)
+0x140017ddc utl::_RangeDestroyApc<utl::allocator<Container::Manager::Image::RegistryAdjustment>>(utl::allocator<Container::Manager::Image::RegistryAdjustment> &,Container::Manager::Image::RegistryAdjustment *,unsigned __int64)
+0x140017e60 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_for<<lambda_05cef1f6fdf474c9f3ed207deba0f73b>,ushort const *>(unsigned __int64,<lambda_05cef1f6fdf474c9f3ed207deba0f73b>,ushort const *)
+0x140017f5c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_3fdb14453883e86a37ebade6a7a0ebb0>,ushort>(unsigned __int64,<lambda_3fdb14453883e86a37ebade6a7a0ebb0>,ushort)
+0x140018094 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_7030d12a21dba11210293044e97fe9c7>,ushort const *,unsigned __int64>(unsigned __int64,<lambda_7030d12a21dba11210293044e97fe9c7>,ushort const *,unsigned __int64)
+0x1400181f0 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort>(unsigned __int64,<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort)
+0x140018338 std::vector<uint,std::allocator<uint>>::_Resize_reallocate<uint>(unsigned __int64,uint const &)
+0x1400184e0 std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x140018664 std::vector<Container::Manager::Image::FeatureAdjustment,std::allocator<Container::Manager::Image::FeatureAdjustment>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x1400187e8 std::vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x140018970 std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x140018acc std::_Uninitialized_move<Container::Manager::Image::CommandAdjustment *,std::allocator<Container::Manager::Image::CommandAdjustment>>(Container::Manager::Image::CommandAdjustment * const,Container::Manager::Image::CommandAdjustment * const,Container::Manager::Image::CommandAdjustment *,std::allocator<Container::Manager::Image::CommandAdjustment> &)
+0x140018b74 std::_Uninitialized_move<Container::Manager::Image::FeatureAdjustment *,std::allocator<Container::Manager::Image::FeatureAdjustment>>(Container::Manager::Image::FeatureAdjustment * const,Container::Manager::Image::FeatureAdjustment * const,Container::Manager::Image::FeatureAdjustment *,std::allocator<Container::Manager::Image::FeatureAdjustment> &)
+0x140018c10 std::_Uninitialized_move<Container::Manager::Image::PackageAdjustment *,std::allocator<Container::Manager::Image::PackageAdjustment>>(Container::Manager::Image::PackageAdjustment * const,Container::Manager::Image::PackageAdjustment * const,Container::Manager::Image::PackageAdjustment *,std::allocator<Container::Manager::Image::PackageAdjustment> &)
+0x140018cb8 std::_Uninitialized_value_construct_n<std::allocator<Container::Manager::Image::RegistryAdjustment>>(Container::Manager::Image::RegistryAdjustment *,unsigned __int64,std::allocator<Container::Manager::Image::RegistryAdjustment> &)
+0x140018da0 utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>>::emplace_back<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> const &,0>(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> const &)
+0x140018e64 utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>::emplace_back<Container::Manager::Image::RegistryAdjustment,0>(Container::Manager::Image::RegistryAdjustment &&)
+0x140018efc std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> const &)
+0x140018fe4 std::vector<bool,std::allocator<bool>>::vector<bool,std::allocator<bool>>(unsigned __int64,std::allocator<bool> const &)
+0x140019130 Container::Manager::Image::RegistryAdjustment::RegistryAdjustment(Container::Manager::Image::RegistryAdjustment &&)
+0x140019270 std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x1400192b4 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x1400192f8 std::bad_array_new_length::bad_array_new_length(void)
+0x140019320 std::_Tidy_guard<std::vector<uint,std::allocator<uint>>>::~_Tidy_guard<std::vector<uint,std::allocator<uint>>>(void)
+0x140019390 std::_Tidy_guard<std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>::~_Tidy_guard<std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>(void)
+0x1400193b0 utl::_Tree<Container::Manager::Image::RegistryHive,utl::pair<Container::Manager::Image::RegistryHive const,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>,utl::less<Container::Manager::Image::RegistryHive>,utl::allocator<utl::pair<Container::Manager::Image::RegistryHive const,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>>,0>::~_Tree<Container::Manager::Image::RegistryHive,utl::pair<Container::Manager::Image::RegistryHive const,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>,utl::less<Container::Manager::Image::RegistryHive>,utl::allocator<utl::pair<Container::Manager::Image::RegistryHive const,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>>,0>(void)
+0x140019498 std::_Uninitialized_backout_al<std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::~_Uninitialized_backout_al<std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(void)
+0x1400194d0 std::vector<bool,std::allocator<bool>>::~vector<bool,std::allocator<bool>>(void)
+0x1400194dc std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x140019550 std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>::~pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>(void)
+0x14001955c std::pair<bool,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>::~pair<bool,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>(void)
+0x14001956c std::vector<uint,std::allocator<uint>>::~vector<uint,std::allocator<uint>>(void)
+0x1400195d8 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::~vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(void)
+0x1400195e4 std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment>>::~vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment>>(void)
+0x1400196a8 std::vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment>>::~vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment>>(void)
+0x14001977c std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment>>::~vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment>>(void)
+0x140019804 Container::Manager::Image::ImageAdjustments::~ImageAdjustments(void)
+0x1400198bc Marshal::JsonParser::~JsonParser(void)
+0x1400198e4 std::bad_array_new_length::~bad_array_new_length(void)
+0x140019900 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::operator+=(ushort const * const)
+0x1400199a0 Marshal::Details::UnmarshalFieldContext::AppendKeySuffix(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x140019a58 Container::Manager::Image::ApplyAdjustments(Csl::Path const &,Csl::Path const &,utl::optional<Csl::Path> const &,bool)
+0x140019ea4 Container::Manager::Image::ApplyAdjustments(Csl::Path const &,Container::Manager::Image::ImageAdjustments,utl::optional<Csl::Path> const &,bool)
+0x14001a920 Container::Manager::Image::`anonymous namespace'::ApplyCommandAdjustment
+0x14001ad90 Container::Manager::Image::`anonymous namespace'::ApplyPackageAdjustment
+0x14001b020 Marshal::Details::ArrayToJson(Marshal::JsonWriter &,void const *,unsigned __int64,Marshal::MarshalContext const &,Marshal::Details::BaseTypeData const *,Marshal::Details::JsonTypeData const *,unsigned __int64)
+0x14001b160 Marshal::JsonParser::BeginAggregate(char,char,Marshal::JsonParser::ParseError)
+0x14001b284 Container::Manager::Image::`anonymous namespace'::CreateContainerUserProfile
+0x14001b440 Container::Manager::Image::`anonymous namespace'::CreateKeyRecursive
+0x14001b6a8 CreateNestedDirectory(ushort const *,_SECURITY_ATTRIBUTES *)
+0x14001b904 Container::Manager::Image::`anonymous namespace'::CreateUserProfileFromDefaultUserProfile
+0x14001be88 Container::Manager::Image::`anonymous namespace'::DeployBootFilesToImage
+0x14001c690 Marshal::Details::EnumIndexFromString(std::basic_string_view<ushort,std::char_traits<ushort>>,Marshal::UnmarshalContext const &,Marshal::EnumData const &)
+0x14001c7f4 Marshal::Details::FailFast(void)
+0x14001c7fb nullsub_2
+0x14001c804 Marshal::Details::FindField(Marshal::ClassData const &,std::basic_string_view<ushort,std::char_traits<ushort>>,Marshal::UnmarshalContext const &)
+0x14001ca24 Container::Manager::Image::`anonymous namespace'::GetHivePath
+0x14001cc60 Marshal::UnmarshalContext::GetKey(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x14001ccd8 Container::Manager::Image::`anonymous namespace'::InitializeUserHive
+0x14001d1a0 Marshal::JsonParser::NextElement(char,Marshal::JsonParser::ParseError)
+0x14001d24c Marshal::Details::ObjectFromJson(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::JsonTypeData const *>)
+0x14001d670 Marshal::Details::ObjectToJson(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &,Marshal::Details::ArrayView<Marshal::FieldData>,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::JsonTypeData const *>)
+0x14001d90c Csl::OfflineHive::Open(Csl::Path const &)
+0x14001d9a4 Marshal::JsonParser::ParseNull(void)
+0x14001da74 Marshal::JsonParser::ParseNumber(void)
+0x14001de94 Marshal::JsonParser::ParseObjectKey(void)
+0x14001df94 Marshal::JsonParser::ParseString(void)
+0x14001e344 Marshal::JsonParser::PeekValueType(void)
+0x14001e3d4 Container::Manager::Image::`anonymous namespace'::ProcessHive2
+0x14001e5e4 Container::Manager::Image::`anonymous namespace'::ProcessHive
+0x14001eb64 Container::Manager::Image::`anonymous namespace'::ProcessRegistryAdjustment
+0x14001ef2c Container::Manager::Image::`anonymous namespace'::RebuildCatDb
+0x14001f1d0 Container::Manager::Image::`anonymous namespace'::RegisterUserHiveInImage
+0x14001f794 Marshal::UnmarshalContext::ReportError(Marshal::UnmarshalError)
+0x14001f8ac wil::details::in1diag3::Return_CaughtException(void *,uint,char const *)
+0x14001f8cc Container::Manager::Image::`anonymous namespace'::SetKeyValueInOfflineHive
+0x14001fddc Marshal::JsonParser::SkipValue(void)
+0x140020204 Marshal::Details::StringCompareCaseInsensitive(std::basic_string_view<ushort,std::char_traits<ushort>>,std::basic_string_view<ushort,std::char_traits<ushort>>)
+0x1400202ac Marshal::Details::StringEqual(std::basic_string_view<ushort,std::char_traits<ushort>>,std::basic_string_view<ushort,std::char_traits<ushort>>,Marshal::UnmarshalContext const &)
+0x140020374 Marshal::JsonWriter::WriteValue(std::basic_string_view<ushort,std::char_traits<ushort>>)
+0x1400205f8 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Buy_nonzero(unsigned __int64)
+0x140020698 std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment>>::_Change_array(Container::Manager::Image::CommandAdjustment * const,unsigned __int64,unsigned __int64)
+0x140020780 std::vector<Container::Manager::Image::FeatureAdjustment,std::allocator<Container::Manager::Image::FeatureAdjustment>>::_Change_array(Container::Manager::Image::FeatureAdjustment * const,unsigned __int64,unsigned __int64)
+0x140020878 std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment>>::_Change_array(Container::Manager::Image::RegistryAdjustment * const,unsigned __int64,unsigned __int64)
+0x140020934 utl::_Tree<Container::Manager::Image::RegistryHive,utl::pair<Container::Manager::Image::RegistryHive const,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>,utl::less<Container::Manager::Image::RegistryHive>,utl::allocator<utl::pair<Container::Manager::Image::RegistryHive const,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>>,0>::_InsertAt(utl::pair<utl::_TreeNode<utl::pair<Container::Manager::Image::RegistryHive const,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>> *,bool> const &,utl::_TreeNode<utl::pair<Container::Manager::Image::RegistryHive const,utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>>> *)
+0x140020aa4 std::vector<bool,std::allocator<bool>>::_Insert_n(std::_Vb_const_iterator<std::_Wrap_alloc<std::allocator<uint>>>,unsigned __int64,bool const &)
+0x140020dac utl::vector<Container::Manager::Image::CommandAdjustment,utl::allocator<Container::Manager::Image::CommandAdjustment>>::_SetCapacity(unsigned __int64)
+0x140020f18 utl::vector<Container::Manager::Image::FeatureAdjustment,utl::allocator<Container::Manager::Image::FeatureAdjustment>>::_SetCapacity(unsigned __int64)
+0x14002108c utl::vector<Container::Manager::Image::PackageAdjustment,utl::allocator<Container::Manager::Image::PackageAdjustment>>::_SetCapacity(unsigned __int64)
+0x140021208 utl::vector<Container::Manager::Image::RegistryAdjustment,utl::allocator<Container::Manager::Image::RegistryAdjustment>>::_SetCapacity(unsigned __int64)
+0x140021324 wil::details::in1diag3::_Throw_Hr(void *,uint,char const *,long)
+0x140021344 __scrt_throw_std_bad_array_new_length(void)
+0x14002136c std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Tidy(void)
+0x14002141c utl::vector<Container::Manager::Image::FeatureAdjustment,utl::allocator<Container::Manager::Image::FeatureAdjustment>>::_Uninit(void)
+0x1400214b4 std::vector<bool,std::allocator<bool>>::_Xlen(void)
+0x1400214d4 std::_Xlen_string(void)
+0x1400214f4 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Xlength(void)
+0x140021514 std::allocator<uint>::deallocate(uint * const,unsigned __int64)
+0x140021564 std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>::deallocate(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> * const,unsigned __int64)
+0x1400215b4 std::allocator<Container::Manager::Image::RegistryAdjustment>::deallocate(Container::Manager::Image::RegistryAdjustment * const,unsigned __int64)
+0x140021600 std::vector<bool,std::allocator<bool>>::end(void)
+0x140021680 utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>>::erase(utl::_ArrayConstIt<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>)
+0x140021718 std::vector<bool,std::allocator<bool>>::erase(std::_Vb_const_iterator<std::_Wrap_alloc<std::allocator<uint>>>)
+0x14002199c std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment>>::resize(unsigned __int64)
+0x140021a8c std::vector<Container::Manager::Image::FeatureAdjustment,std::allocator<Container::Manager::Image::FeatureAdjustment>>::resize(unsigned __int64)
+0x140021b78 std::vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment>>::resize(unsigned __int64)
+0x140021c68 Csl::DismHelper::~DismHelper(void)
+0x140021cd4 Csl::DismHelper::IsFeatureInstalled(ushort const *,bool &)
+0x140021d70 wil::details::ReportFailure_Win32<2>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x140021de4 utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>>::_InsertManyFillFn<<lambda_ed58fc3d430a473cb6fe469fa0fa9d34>>(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> *,unsigned __int64,<lambda_ed58fc3d430a473cb6fe469fa0fa9d34>)
+0x140022100 Csl::OfflineHive::~OfflineHive(void)
+0x14002214c <lambda_ed58fc3d430a473cb6fe469fa0fa9d34>::operator()(utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>> &,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> *,unsigned __int64)
+0x140022218 Csl::OfflineHive::CreateKey(ushort const * const,bool &)
+0x1400222b0 Csl::OfflineHive::DeleteKey(ushort const *)
+0x140022364 Csl::OfflineHive::DeleteKeyRecursive(ushort const *)
+0x14002243c Csl::OfflineHive::DeleteValue(ushort const * const,ushort const * const)
+0x1400224f4 Csl::OfflineHive::EnumerateSubkeys(ushort const *,utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>> &,bool)
+0x140022b9c Csl::OfflineHive::GetMultiStringValue(ushort const *,ushort const *,utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>> &)
+0x140022dd8 Csl::OfflineHive::GetWideStringValueCommon(ushort const * const,ushort const * const,ulong,wistd::unique_ptr<ushort [0],wistd::default_delete<ushort [0]>> &,ulong &)
+0x140022f60 Csl::OfflineHive::KeyExists(ushort const *,bool &)
+0x140022fec Csl::OfflineHive::Open(void *,bool)
+0x1400230bc Csl::OfflineHive::Save(Csl::Path const &)
+0x140023188 Csl::OfflineHive::SetKeySecurity(ushort const *,ulong,void *)
+0x140023280 Csl::OfflineHive::SetMultiStringValue(ushort const *,ushort const *,utl::vector<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>,utl::allocator<utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>>> const &)
+0x140023564 Csl::OfflineHive::SetValue(ushort const *,ushort const *,uchar const *,ulong,ulong)
+0x140023668 utl::vector<ushort,utl::allocator<ushort>>::_GrowMinimum(unsigned __int64)
+0x140023764 wil::details::in1diag3::_Log_Win32(void *,uint,char const *,ulong)
+0x14002378c Csl::AcquiredPrivileges::~AcquiredPrivileges(void)
+0x1400237c0 ORCloseHive
+0x1400237f8 ORCloseHiveInternal
+0x1400238c0 ORCreateHive
+0x1400238d0 ORCreateHiveEx
+0x14002396c ORCreateNewHiveInternal
+0x140023ca0 ORFlushHive
+0x140023e00 OROpenHive
+0x140023e20 OROpenHiveByHandle
+0x140023e30 OROpenHiveFromMemoryInternal
+0x140023ec0 OROpenHiveInternal
+0x1400240d0 ORSaveHive
+0x1400240f0 ORSaveHiveEx
+0x1400241ec ORSaveHiveInternal
+0x140024290 ORSaveHiveToHandle
+0x140024304 ORValidateSaveHiveParameters
+0x1400243f4 ORAllocNode
+0x140024490 ORCloseKey
+0x140024520 ORCreateKey
+0x140024bb0 ORDeleteKey
+0x140024d88 ORDereferenceTreeNode
+0x140024de0 OREnumKey
+0x140024ed8 ORFreeNode
+0x140024fa0 ORGetVirtualFlags
+0x140025040 OROpenKey
+0x140025168 ORParseSubKey
+0x140025334 ORPopulateEnumKeyParams
+0x1400253e0 ORQueryInfoKey
+0x140025610 ORQueryInfoKeyEx
+0x14002582c ORRemoveSubKey
+0x140025920 ORRenameKey
+0x140025958 ORRenameKeyEx
+0x140025c00 ORSetVirtualFlags
+0x140025cc0 ORGetKeySecurity
+0x140025da0 ORSetKeySecurity
+0x140025f50 OrpAssignKeySecurityToTreeNode
+0x140026010 ORDeleteValue
+0x140026140 OREnumValue
+0x14002623c OREnumerateValue_GetNode
+0x14002633c ORFindValue
+0x14002640c ORFreeDataAttachedToValue
+0x1400264b0 ORGetValue
+0x14002669c ORGetValueData
+0x140026798 ORPopulateEnumValueParams
+0x140026860 ORQueryInfoKeyValueEx
+0x140026950 ORSetValue
+0x140026970 ORSetValueInternal
+0x140026dbc ORUpdateValue
+0x140027004 ORAddBin
+0x140027118 ORAllocateCell
+0x14002734c ORCompareCompressedString
+0x140027444 ORCompareStrings
+0x1400275c4 ORCompareUnicodeString
+0x1400276c0 ORCompressCopyName
+0x140027778 ORConvertAbsoluteToOffset
+0x1400277bc ORConvertOffsetToAbsolute
+0x1400277f0 ORCopyOutStringLikeAdvapi
+0x1400278b4 ORCreateHiveHandle
+0x140027a78 ORFreeOrNop
+0x140027abc ORInitUnicodeStringEx
+0x140027b00 ORIsKeyNodeValid
+0x140027b64 ORMakeSDRelative
+0x140027c4c ORStart
+0x140027cf4 ORValidateBinHeader
+0x140027d4c ConstructLogPaths
+0x140027fac HiveNonTlsAllocate
+0x140027fc0 HiveNonTlsFree
+0x140027fe0 HiveRecoverReadRoutine
+0x140028010 HiveTlsAllocate
+0x1400280a0 HiveTlsFree
+0x1400280f0 HvpAdjustHiveFreeDisplay
+0x1400280fc ORClearBits
+0x140028198 ORInitializeBitMap
+0x1400281a8 ORSetBits
+0x140028250 ValidateHive
+0x1400284f0 ValidateHiveAndRecoverFromLog
+0x140028960 ORFreeBinMap
+0x140028a04 ORSerializeHive
+0x140029628 ORStoreNameHintIndex
+0x1400296c0 ORWriteToTempFile
+0x1400297ec ORCloseFile
+0x14002982c ORCreateFile
+0x140029888 ORCreateSecurityDescriptorsList
+0x140029a2c ORFreeSecurityCellList
+0x140029aa8 ORGetRelativeSecurityDescriptor
+0x140029fbc ORProcessSecurityDescriptor
+0x14002a0f8 ORWriteSecurityCells
+0x14002a254 ORCreateTree
+0x14002aa8c ORFreeTree
+0x14002abd4 ORGetFirstSubkeyForTreeNode
+0x14002ac0c ORGetNextSiblingSubkey
+0x14002ac60 ORInsertTreeNodeIntoSubkeyList
+0x14002ad58 CmpClaimGlobalQuota
+0x14002ad64 HvpLogEntryCheckDataChecksum
+0x14002adb8 HvpLogEntryCheckHeaderChecksum
+0x14002ae18 HvpHeaderCheckSum
+0x14002ae48 CmCheckRegistry
+0x14002b090 CmpCheckKey
+0x14002be74 CmpCheckLeaf
+0x14002c07c CmpCheckLexicographicalOrder
+0x14002c1e0 CmpCheckRegistry2
+0x14002c580 CmpCheckValueList
+0x14002cf70 ORComputeHashKey
+0x14002cff0 ORCreateFastIndex
+0x14002d0b8 ORCreateRootIndex
+0x14002d2d8 RtlRbInsertNodeEx
+0x14002d740 RtlRbRemoveNode
+0x14002e0f8 SetFailureLocation
+0x14002e194 CmSiRWLockAcquireExclusive
+0x14002e1a8 CmSiRWLockInitialize
+0x14002e1bc CmSiRWLockReleaseExclusive
+0x14002e1d0 CmpDoFindSubKeyByNumber
+0x14002e2a4 CmpFindCellInIndex
+0x14002e2f4 CmpFindSubKeyByNumber
+0x14002e394 CmpRemoveCellFromIndex
+0x14002e434 CmpRemoveSubKeyCellNoCellRef
+0x14002e5d8 CmpCompareCompressedName
+0x14002e6b4 CmpCompareTwoCompressedNames
+0x14002e78c CmpCompareUnicodeString
+0x14002e870 CmpRemoveSecurityCellList
+0x14002e92c HvAddToLayoutStats
+0x14002e93c HvCheckBin
+0x14002ec00 HvCheckHive
+0x14002edbc HvMoveLayoutStats
+0x14002edd8 CmpFindSecurityCellCacheIndex
+0x14002ee84 CmpSearchSecurityCellCache
+0x14002ee9c SymCryptMarvin32
+0x14002f03c SymCryptDetectCpuFeaturesByCpuid
+0x14002f16c __GSHandlerCheck
+0x14002f190 __GSHandlerCheckCommon
+0x14002f1f4 __GSHandlerCheck_EH4
+0x14002f290 _alloca_probe
+0x14002f2e4 memcmp_0
+0x14002f2f0 memcpy_0
+0x14002f2fc memmove_0
+0x14002f330 _guard_dispatch_icall
+0x14002f350 _guard_dispatch_icall_nop
+0x14002f370 _guard_xfg_dispatch_icall_nop
+0x14002f3be `operator new'::`1'::catch$0
+0x14002f476 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x14002f4db `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x14002f4ff `wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$1
+0x14002f511 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x14002f523 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x14002f535 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x14002f59e `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x14002f611 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x14002f669 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x14002f6d2 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x14002f745 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x14002f7b8 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6
+0x14002f7dc `Marshal::FromJson<Container::Manager::Image::ImageAdjustments>'::`1'::dtor$0
+0x14002f7ee `Marshal::FromJson<Container::Manager::Image::ImageAdjustments>'::`1'::dtor$2
+0x14002f81e `Marshal::FromJson<Container::Manager::Image::ImageAdjustments>'::`1'::dtor$4
+0x14002f852 `Marshal::FromJson<Container::Manager::Image::ImageAdjustments>'::`1'::dtor$5
+0x14002f864 `Marshal::FromJson<Container::Manager::Image::ImageAdjustments>'::`1'::dtor$15
+0x14002f876 `Marshal::FromJson<Container::Manager::Image::ImageAdjustments>'::`1'::dtor$16
+0x14002f888 `Marshal::FromJson<Container::Manager::Image::ImageAdjustments>'::`1'::catch$18
+0x14002f9f1 `Marshal::Details::FromJsonGeneric<utl::basic_string<unsigned short,utl::char_traits<unsigned short>,utl::allocator<unsigned short> > >'::`1'::catch$0
+0x14002fa22 `Marshal::Details::FromJsonGeneric<enum Container::Manager::Image::RegistryType>'::`1'::catch$0
+0x14002fa53 `Marshal::FromJsonValue<Container::Manager::Image::CommandAdjustment>'::`1'::dtor$0
+0x14002fa65 `Marshal::FromJsonValue<Container::Manager::Image::PackageAdjustment>'::`1'::dtor$0
+0x14002fa77 `Marshal::FromJsonValue<Container::Manager::Image::RegistryAdjustment>'::`1'::dtor$0
+0x14002fa89 `Csl::MarshalFromJson<Container::Manager::Image::ImageAdjustments>'::`1'::dtor$0
+0x14002fa9b `Csl::MarshalFromJson<Container::Manager::Image::ImageAdjustments>'::`1'::dtor$1
+0x14002faad `Csl::MarshalFromJson<Container::Manager::Image::ImageAdjustments>'::`1'::catch$11
+0x14002fae5 `Csl::MarshalToJson<Container::Manager::Image::RegistryAdjustment>'::`1'::dtor$1
+0x14002fb12 `Csl::MarshalToJson<Container::Manager::Image::RegistryAdjustment>'::`1'::catch$5
+0x14002fb47 `Marshal::Details::ToJsonVoid<enum Container::Manager::Image::RegistryType>'::`1'::dtor$0
+0x14002fb59 `std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment> >::_Emplace_reallocate<>'::`1'::catch$1
+0x14002fb93 `std::vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment> >::_Emplace_reallocate<>'::`1'::catch$1
+0x14002fbcd `std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment> >::_Emplace_reallocate<>'::`1'::catch$1
+0x14002fc0d `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::_Emplace_reallocate<std::basic_string_view<unsigned short,std::char_traits<unsigned short> > &,enum Marshal::UnmarshalError &>'::`1'::catch$19
+0x14002fc4a `std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment> >::_Emplace_reallocate<Container::Manager::Image::CommandAdjustment>'::`1'::catch$1
+0x14002fc84 `std::vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment> >::_Emplace_reallocate<Container::Manager::Image::PackageAdjustment>'::`1'::catch$1
+0x14002fcc1 `std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment> >::_Emplace_reallocate<Container::Manager::Image::RegistryAdjustment>'::`1'::catch$0
+0x14002fcfe `std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$0
+0x14002fd28 `std::vector<Container::Manager::Image::CommandAdjustment,std::allocator<Container::Manager::Image::CommandAdjustment> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2
+0x14002fd5f `std::vector<Container::Manager::Image::PackageAdjustment,std::allocator<Container::Manager::Image::PackageAdjustment> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$2
+0x14002fd96 `std::vector<Container::Manager::Image::RegistryAdjustment,std::allocator<Container::Manager::Image::RegistryAdjustment> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x14002fdcd `std::vector<bool,std::allocator<bool> >::vector<bool,std::allocator<bool> >'::`1'::dtor$0
+0x14002fddf `Marshal::Details::ObjectFromJson'::`1'::dtor$0
+0x14002fdf1 `Marshal::JsonParser::ParseNumber'::`1'::catch$0
+0x14002fe1c `Marshal::UnmarshalContext::ReportError'::`1'::dtor$0
+0x14002fe2e `Marshal::JsonParser::SkipValue'::`1'::dtor$0
+0x14002fe40 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x14002fe90 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x14002fef0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x14002ff20 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x140030008 HvHiveInitialize
+0x14003009c HvHiveStartMemoryBacked
+0x14003020c HvIsInPlaceBaseBlockValid
+0x14003026c HvAnalyzeLogFiles
+0x140030794 HvApplyLogFilesToHiveImage
+0x140030834 HvpApplyIncrementalLogFile
+0x1400308f4 HvpApplyLegacyLogFile
+0x140030aec HvpApplyLogEntryToHiveImage
+0x140030b7c HvpDetermineIncrementalLogFileMaximums
+0x140030c44 HvpGenerateLogMetadata
+0x140030d48 HvpIncrementalLogFileEnumeratorAdvance
+0x140030f58 HvpIsMetadataArrayCoherent
+0x140030ff8 HvFreeCell
+0x14003118c HvGetCellSize
+0x14003119c HvIsCellAllocated
+0x1400312cc HvpEnlistFreeCell
+0x1400313c8 HvpGetCellContextInitialize
+0x1400313e0 HvpGetCellFlat
+0x140031400 HvpGetCellPaged
+0x1400314a0 HvpReleaseCellPaged
+0x1400314ac HvpAllocateMap
+0x14003153c HvpBuildMapForMemoryBackedHive
+0x1400319dc HvpFreeMap
+0x140031a44 HvpMapEntryGetFreeBin
+0x140031a5c CmpAddSecurityCellToCache
+0x140031c50 CmpCheckAndFixSecurityCellsRefcount
+0x140031d0c CmpDestroySecurityCache
+0x140031dbc CmpIncrementCachedSecurityRefcount
+0x140031e20 CmpRemoveFromSecurityCache
+0x140031ed4 CmpGenerateFastLeafHintForCompressedString
+0x140031f0c CmpGenerateFastLeafHintForUnicodeString
+0x140031f60 CmpHashUnicodeComponent
+0x140031fe8 CmpValidateHiveSecurityDescriptors
+0x1400324b0 RtlFindLowerBoundInSortedArray
+0x140033008 HvpGetCellMap
+0x140033068 HvpGetBinContextInitialize
+0x140033078 HvpMapEntryGetBinAddress
+0x140034010 _guard_dispatch_icall$thunk$10345483385596137414

@@ -1,0 +1,210 @@
+// Binary: VmComputeAgent.exe
+// Group:  ComputeService/Diagnostics/TraceProvider_ContainerExit.c
+// Functions: 3
+
+// ==================== 0x1400d33ec: ComputeService::Diagnostics::TraceProvider::ContainerExit::StartActivity<ushort const *,uint>(ushort const * &&,uint &&) ====================
+void __fastcall ComputeService::Diagnostics::TraceProvider::ContainerExit::StartActivity<unsigned short const *,unsigned int>(
+        ComputeService::Diagnostics::TraceProvider::ContainerExit *this,
+        const unsigned __int16 **a2,
+        unsigned int *a3)
+{
+  __int64 v6; // rsi
+  int v7; // eax
+  const unsigned __int16 *v8; // rdi
+  __int64 v9; // rax
+  int v10; // r9d
+  int v11; // r8d
+  __int64 v12; // rax
+  int v13; // eax
+  int v14; // [rsp+38h] [rbp-39h] BYREF
+  DWORD CurrentThreadId; // [rsp+3Ch] [rbp-35h] BYREF
+  __int64 v16; // [rsp+40h] [rbp-31h] BYREF
+  struct _EVENT_DATA_DESCRIPTOR v17; // [rsp+48h] [rbp-29h] BYREF
+  __int64 *v18; // [rsp+68h] [rbp-9h]
+  __int64 v19; // [rsp+70h] [rbp-1h]
+  DWORD *p_CurrentThreadId; // [rsp+78h] [rbp+7h]
+  __int64 v21; // [rsp+80h] [rbp+Fh]
+  const unsigned __int16 *v22; // [rsp+88h] [rbp+17h]
+  int v23; // [rsp+90h] [rbp+1Fh]
+  int v24; // [rsp+94h] [rbp+23h]
+  int *v25; // [rsp+98h] [rbp+27h]
+  __int64 v26; // [rsp+A0h] [rbp+2Fh]
+
+  wil::ActivityBase<ComputeService::Diagnostics::TraceProvider,0,8,4,0,_TlgReflectorTag_Param0IsProviderType>::zInternalStart(this);
+  v6 = *((_QWORD *)ComputeService::Diagnostics::TraceProvider::Instance() + 1);
+  if ( *(_DWORD *)v6 > 4u && (*(_BYTE *)(v6 + 16) & 8) != 0 && (*(_QWORD *)(v6 + 24) & 8LL) == *(_QWORD *)(v6 + 24) )
+  {
+    v7 = *a3;
+    v8 = *a2;
+    v14 = v7;
+    CurrentThreadId = GetCurrentThreadId();
+    v9 = *((_QWORD *)this + 34);
+    v16 = 0;
+    if ( *(_BYTE *)(v9 + 4) == 0
+      || (v10 = v9 + 24, *(_DWORD *)(v9 + 24) == 0)
+      && *(_DWORD *)(v9 + 28) == 0
+      && *(_DWORD *)(v9 + 32) == 0
+      && *(_DWORD *)(v9 + 36) == 0 )
+    {
+      v10 = 0;
+    }
+    v26 = 4;
+    v11 = v9 + 8;
+    v25 = &v14;
+    if ( v8 != nullptr )
+    {
+      v12 = -1;
+      do
+        ++v12;
+      while ( v8[v12] != 0 );
+      v13 = 2 * v12 + 2;
+    }
+    else
+    {
+      v8 = &word_1401277FC;
+      v13 = 2;
+    }
+    v23 = v13;
+    v22 = v8;
+    p_CurrentThreadId = &CurrentThreadId;
+    v24 = 0;
+    v18 = &v16;
+    v21 = 4;
+    v19 = 8;
+    tlgWriteTransfer_EventWriteTransfer(v6, (int)&dword_14014E570, v11, v10, 6u, &v17);
+  }
+  if ( *((_DWORD *)this + 78) == 0 )
+    wil::details::ThreadFailureCallbackHolder::StartWatching((ComputeService::Diagnostics::TraceProvider::ContainerExit *)((char *)this + 288));
+}
+
+// ==================== 0x1400d4498: ComputeService::Diagnostics::TraceProvider::ContainerExit::~ContainerExit(void) ====================
+void __fastcall ComputeService::Diagnostics::TraceProvider::ContainerExit::~ContainerExit(
+        ComputeService::Diagnostics::TraceProvider::ContainerExit *this)
+{
+  *(_QWORD *)this = &ComputeService::Diagnostics::TraceProvider::ContainerExit::`vftable';
+  wil::ActivityBase<ComputeService::Diagnostics::TraceProvider,0,8,4,0,_TlgReflectorTag_Param0IsProviderType>::Destroy(this);
+  wil::ActivityBase<ComputeService::Diagnostics::TraceProvider,0,8,4,0,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<ComputeService::Diagnostics::TraceProvider,0,8,4,0,_TlgReflectorTag_Param0IsProviderType>(this);
+}
+
+// ==================== 0x1400d6a10: ComputeService::Diagnostics::TraceProvider::ContainerExit::StopActivity(void) ====================
+void __fastcall ComputeService::Diagnostics::TraceProvider::ContainerExit::StopActivity(
+        ComputeService::Diagnostics::TraceProvider::ContainerExit *this)
+{
+  char *v2; // rdi
+  int *v3; // rax
+  int v4; // ecx
+  int *v5; // rsi
+  __int64 v6; // rcx
+  const _GUID *v7; // r9
+  __int64 v8; // rdi
+  __int64 v9; // rdx
+  int v10; // [rsp+C8h] [rbp-80h] BYREF
+  int v11; // [rsp+CCh] [rbp-7Ch] BYREF
+  int v12; // [rsp+D0h] [rbp-78h] BYREF
+  int v13; // [rsp+D4h] [rbp-74h] BYREF
+  int v14; // [rsp+D8h] [rbp-70h] BYREF
+  int v15; // [rsp+DCh] [rbp-6Ch] BYREF
+  int v16; // [rsp+E0h] [rbp-68h] BYREF
+  __int64 v17; // [rsp+E8h] [rbp-60h] BYREF
+  __int64 v18; // [rsp+F0h] [rbp-58h] BYREF
+  __int64 v19; // [rsp+F8h] [rbp-50h] BYREF
+  __int64 v20; // [rsp+100h] [rbp-48h] BYREF
+  __int64 v21; // [rsp+108h] [rbp-40h] BYREF
+  __int64 v22; // [rsp+110h] [rbp-38h] BYREF
+  __int64 v23; // [rsp+118h] [rbp-30h] BYREF
+  __int64 v24; // [rsp+120h] [rbp-28h] BYREF
+  __int64 v25; // [rsp+128h] [rbp-20h] BYREF
+  __int64 v26; // [rsp+130h] [rbp-18h] BYREF
+  __int64 v27; // [rsp+138h] [rbp-10h] BYREF
+  PSRWLOCK SRWLock; // [rsp+140h] [rbp-8h] BYREF
+
+  v2 = (char *)this + 272;
+  v3 = *((int **)this + 34);
+  v4 = v3[18];
+  if ( v4 >= 0 || v4 != v3[22] || (v5 = v3 + 20, v3 == (int *)-80LL) )
+  {
+    SRWLock = nullptr;
+    wil::ActivityBase<ComputeService::Diagnostics::TraceProvider,0,16384,4,0,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(
+      this,
+      &SRWLock);
+    **(_DWORD **)v2 = 2;
+    if ( SRWLock != nullptr )
+      ReleaseSRWLockExclusive(SRWLock);
+    v8 = *((_QWORD *)ComputeService::Diagnostics::TraceProvider::Instance() + 1);
+    if ( *(_DWORD *)v8 > 4u && (*(_BYTE *)(v8 + 16) & 8) != 0 && (*(_QWORD *)(v8 + 24) & 8LL) == *(_QWORD *)(v8 + 24) )
+    {
+      LODWORD(SRWLock) = GetCurrentThreadId();
+      v9 = *((_QWORD *)this + 34);
+      v10 = *(_DWORD *)(v9 + 72);
+      v17 = 0;
+      _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&long _tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(
+        (const struct _tlgProvider_t *)v8,
+        &unk_14014E522,
+        (const _GUID *)(v9 + 8),
+        nullptr,
+        (const struct _tlgWrapperByVal<8> *)&v17,
+        (const struct _tlgWrapperByVal<4> *)&v10,
+        (const struct _tlgWrapperByVal<4> *)&SRWLock);
+    }
+  }
+  else
+  {
+    SRWLock = nullptr;
+    wil::ActivityBase<ComputeService::Diagnostics::TraceProvider,0,16384,4,0,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(
+      this,
+      &SRWLock);
+    **(_DWORD **)v2 = 2;
+    if ( SRWLock != nullptr )
+      ReleaseSRWLockExclusive(SRWLock);
+    v6 = *((_QWORD *)ComputeService::Diagnostics::TraceProvider::Instance() + 1);
+    if ( *(_DWORD *)v6 > 4u && (*(_BYTE *)(v6 + 16) & 8) != 0 && (*(_QWORD *)(v6 + 24) & 8LL) == *(_QWORD *)(v6 + 24) )
+    {
+      v18 = *((_QWORD *)v5 + 6);
+      v11 = v5[17];
+      v12 = v5[4];
+      v19 = *((_QWORD *)v5 + 15);
+      v20 = *((_QWORD *)v5 + 14);
+      v13 = v5[26];
+      v21 = *((_QWORD *)v5 + 12);
+      v22 = *((_QWORD *)v5 + 11);
+      v14 = v5[20];
+      v23 = *((_QWORD *)v5 + 9);
+      v15 = v5[8];
+      v24 = *((_QWORD *)v5 + 3);
+      v16 = *v5;
+      v25 = *((_QWORD *)v5 + 16);
+      v10 = v5[16];
+      v26 = *((_QWORD *)v5 + 7);
+      LODWORD(SRWLock) = v5[2];
+      v27 = 0x1000000;
+      v17 = 0;
+      _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),&long _tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,unsigned int,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<unsigned short>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<unsigned short>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<unsigned short>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(
+        (const struct _tlgProvider_t *)v6,
+        &unk_14014E5D2,
+        (const _GUID *)(*(_QWORD *)v2 + 8LL),
+        v7,
+        (const struct _tlgWrapperByVal<8> *)&v17,
+        (const struct _tlgWrapperByVal<8> *)&v27,
+        (const struct _tlgWrapperByVal<4> *)&SRWLock,
+        (const struct _tlgWrapSz<char> *)&v26,
+        (const struct _tlgWrapperByVal<4> *)&v10,
+        (const struct _tlgWrapSz<char> *)&v25,
+        (const struct _tlgWrapperByVal<4> *)&v16,
+        (const struct _tlgWrapSz<unsigned short> *)&v24,
+        (const struct _tlgWrapperByVal<4> *)&v15,
+        (const struct _tlgWrapSz<char> *)&v23,
+        (const struct _tlgWrapperByVal<4> *)&v14,
+        (const struct _tlgWrapSz<char> *)&v22,
+        (const struct _tlgWrapSz<unsigned short> *)&v21,
+        (const struct _tlgWrapperByVal<4> *)&v13,
+        (const struct _tlgWrapSz<char> *)&v20,
+        (const struct _tlgWrapSz<unsigned short> *)&v19,
+        (const struct _tlgWrapperByVal<4> *)&v12,
+        (const struct _tlgWrapperByVal<4> *)&v11,
+        (const struct _tlgWrapSz<char> *)&v18);
+    }
+  }
+  if ( *((_DWORD *)this + 78) != 0 )
+    wil::details::ThreadFailureCallbackHolder::StopWatching((ComputeService::Diagnostics::TraceProvider::ContainerExit *)((char *)this + 288));
+}
+

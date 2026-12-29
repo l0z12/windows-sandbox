@@ -1,0 +1,678 @@
+// Binary: vmickrnl.dll (sub_=0/675)
+// Total: 675 | Decompiled: 208
+
+0x180001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByRef<16>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<4> const &)
+0x180001094 _tlgWriteTransfer_EventWriteTransfer
+0x180001154 TraceLoggingRegisterEx_EventRegister_EventSetInformation
+0x180001220 _tlgEnableCallback
+0x18000129c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &)
+0x180001554 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x180001860 `dynamic initializer for '_VML_ETW_TRACE::tls_TraceContext''
+0x1800018c0 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x180001960 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x1800019a0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x1800019e0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x180001a20 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x180001a90 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180001ab0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x180001ad0 `dynamic initializer for 'Vml::VmSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>,Vml::VmComClassObject<VmKernelIntVDev> >::gm_SingletonLock''
+0x180001b00 `dynamic initializer for 'g_Module''
+0x180001b20 `dynamic initializer for 'g_VmKernelIntVmlEtwTrace''
+0x180001c10 initialize_legacy_wide_specifiers
+0x180001c34 __local_stdio_printf_options
+0x180001c44 __local_stdio_scanf_options
+0x180001c60 initialize_msvcrt_compatibility
+0x180001c90 dllmain_crt_dispatch
+0x180001ce8 dllmain_crt_process_attach
+0x180001e00 dllmain_crt_process_detach
+0x180001e88 dllmain_dispatch
+0x180001fc0 _DllMainCRTStartup
+0x180002010 __dyn_tls_init
+0x180002090 __security_check_cookie
+0x1800020b4 __scrt_acquire_startup_lock
+0x1800020f4 __scrt_dllmain_after_initialize_c
+0x180002130 __scrt_dllmain_before_initialize_c
+0x18000214c __scrt_dllmain_crt_thread_attach
+0x18000217c __scrt_dllmain_crt_thread_detach
+0x180002198 __scrt_dllmain_exception_filter
+0x180002200 __scrt_dllmain_uninitialize_c
+0x180002238 __scrt_dllmain_uninitialize_critical
+0x180002254 __scrt_initialize_crt
+0x180002294 __scrt_initialize_onexit_tables
+0x180002328 __scrt_is_nonwritable_in_current_image
+0x1800023c8 __scrt_release_startup_lock
+0x1800023f4 __scrt_uninitialize_crt
+0x180002424 _onexit
+0x180002464 atexit
+0x180002484 operator delete(void *,unsigned __int64)
+0x180002490 type_info::`scalar deleting destructor'(uint)
+0x1800024bc operator new(unsigned __int64)
+0x180002500 `eh vector destructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x180002570 __ArrayUnwind(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x1800025d8 operator new[](unsigned __int64,std::nothrow_t const &)
+0x1800025e4 `eh vector constructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *),void (*)(void *))
+0x180002658 operator delete(void *,unsigned __int64,std::align_val_t)
+0x180002668 operator new(unsigned __int64,std::align_val_t)
+0x1800026bc operator new(unsigned __int64,std::nothrow_t const &)
+0x1800026e0 __security_init_cookie
+0x180002798 __scrt_initialize_type_info(void)
+0x1800027ac __scrt_uninitialize_type_info(void)
+0x1800027c0 __scrt_initialize_default_local_stdio_options
+0x1800027e4 __scrt_get_dyn_tls_init_callback
+0x1800027f4 __crt_debugger_hook
+0x180002804 __scrt_fastfail
+0x18000296c _RTC_Initialize
+0x1800029b0 _RTC_Terminate
+0x1800029f8 __raise_securityfailure
+0x180002a40 __report_gsfailure
+0x180002b18 capture_previous_context
+0x180002ba4 __isa_available_init
+0x180002d58 _get_startup_argv_mode
+0x180002d64 __scrt_is_ucrt_dll_in_use
+0x180002d78 operator delete(void *)
+0x180002d84 __scrt_throw_std_bad_alloc(void)
+0x180002dac operator delete(void *,std::align_val_t)
+0x180002dc0 _guard_check_icall_nop
+0x180002dcc __castguard_check_failure_fastfail
+0x180002df6 _initterm_0
+0x180002e02 _initterm_e_0
+0x180002e0e __CxxFrameHandler4_0
+0x180002e1a __C_specific_handler_0
+0x180002e26 __std_terminate_0
+0x180002e32 _o___std_exception_copy_0
+0x180002e3e _o___std_exception_destroy_0
+0x180002e4a __std_type_info_destroy_list
+0x180002e56 __stdio_common_vsnwprintf_s
+0x180002e62 _o___stdio_common_vswprintf_0
+0x180002e6e __stdio_common_vswprintf_s
+0x180002e7a _aligned_free
+0x180002e86 _o__aligned_malloc_0
+0x180002e92 _o__callnewh_0
+0x180002e9e _o__cexit_0
+0x180002eaa _o__configure_narrow_argv_0
+0x180002eb6 _crt_atexit
+0x180002ec2 _execute_onexit_table
+0x180002ece _initialize_narrow_environment
+0x180002eda _initialize_onexit_table
+0x180002ee6 _invalid_parameter_noinfo
+0x180002f00 _purecall
+0x180002f0c _o__register_onexit_function_0
+0x180002f18 _o__seh_filter_dll_0
+0x180002f24 _o_ceilf_0
+0x180002f30 free
+0x180002f3c _o_malloc_0
+0x180002f48 _o_terminate_0
+0x180002f54 __CxxFrameHandler3_0
+0x180002f60 __current_exception_0
+0x180002f6c __current_exception_context_0
+0x180002f78 memset_0
+0x180002f84 _CxxThrowException_0
+0x180002f90 _vsnwprintf_s
+0x180003000 _vsnwprintf
+0x180003068 vswprintf_s
+0x1800030cc __scrt_stub_for_acrt_uninitialize_critical
+0x1800030d8 __scrt_stub_for_is_c_termination_complete
+0x1800030f0 <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *)
+0x180003120 <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *)
+0x180003150 <lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x1800031d0 <lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x180003264 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003270 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800032b8 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800032f0 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x180003374 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x18000343c wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180003494 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800034f8 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000355c wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800037f0 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003ab0 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003bcc wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x180003c54 swprintf_s<10>(ushort (&)[10],ushort const *,...)
+0x180003ca0 wil::verify_hresult<long>(long)
+0x180003cac wil::ResultException::ResultException(wil::FailureInfo const &)
+0x180003d00 wil::ResultException::ResultException(wil::ResultException const &)
+0x180003e14 wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x180003ed4 std::exception::exception(std::exception const &)
+0x180003f10 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x180003f8c wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x180004010 wistd::function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::~function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>(void)
+0x180004038 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x18000405c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockShared(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockShared(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x180004080 ??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x1800040b8 wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x180004134 wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x180004314 wil::details_abi::RawUsageIndex::~RawUsageIndex(void)
+0x180004358 wil::ResultException::~ResultException(void)
+0x1800043e0 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x180004448 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x1800044b8 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x18000456c wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x180004620 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x180004690 wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x1800046d0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x180004710 wil::ResultException::`scalar deleting destructor'(uint)
+0x180004750 std::length_error::`scalar deleting destructor'(uint)
+0x18000479c wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x180004b9c wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x180004fb0 wil::details_abi::SemaphoreValue::CreateFromPointer(ushort const *,void *)
+0x180005180 wil::details::DebugBreak(void)
+0x180005194 wil::details::FeatureStateManager::EnsureStateData(void)
+0x180005274 wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x180005340 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x180005364 wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x1800055f0 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x180005670 wil::details::ResultStatus::FromResult(long)
+0x1800056a0 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x180005820 wil::details::GetCurrentModuleName(void)
+0x180005864 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x180005b2c wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x180005b98 wil::details::GetLastErrorFailHr(void)
+0x180005bf4 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x180005cec wil::details_abi::GetThreadLocalDataCache(bool)
+0x180005db8 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x180005f54 wil::details::HrToNtStatus(long)
+0x180006124 wil::details::K32GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x180006268 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x180006580 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x18000661c wil::details_abi::RawUsageIndex::LowerBound(uchar *,unsigned __int64,void *,unsigned __int64)
+0x180006720 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x18000685c wil::details::NtStatusToHr(long)
+0x1800068b8 wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x1800069cc wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x180006a8c wil::details_abi::FeatureStateData::ProcessShutdown(void)
+0x180006b34 wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x180006c80 wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x180006dc8 wil::details::RecognizeCaughtExceptionFromCallback(ushort *,unsigned __int64)
+0x180006e14 wil::details_abi::UsageIndexes::Record(void)
+0x180006f24 wil::details::RecordException(long)
+0x180006f50 wil::details::RecordFailFast(long)
+0x180006f64 wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x1800070a0 wil::details::RecordLog(long)
+0x1800070c0 wil::details::RecordReturn(long)
+0x1800070e0 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x180007134 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x18000718c wil::details_abi::FeatureStateData::RecordUsage(void)
+0x180007250 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x1800073cc wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x1800077e4 wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x180007b9c wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x180007d38 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x180007ef0 wil::details::ResultFromCaughtExceptionInternal(ushort *,unsigned __int64,bool *)
+0x180007ff0 wil::details::Rethrow(void)
+0x180008004 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x180008024 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x180008050 wil::details::RtlDllShutdownInProgress(void)
+0x1800080d0 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x180008150 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x180008364 wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x180008498 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x1800089c8 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x180008abc StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x180008b64 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x180008bf4 wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x180008cec wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x180008e00 wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x180008e98 wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x180008f7c wil::ThrowResultException(wil::FailureInfo const &)
+0x180008fa0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x180008fcc wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x1800092a4 wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x180009318 wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x1800093a4 VmlDebugSetDefaultTraceFilter(void)
+0x1800096b0 VmlpTraceWilFailure(wil::FailureInfo const &)
+0x180009750 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x1800098a0 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x1800098e0 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x180009940 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x1800099ac wil::details::WilFailFast(wil::FailureInfo const &)
+0x180009a5c wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x180009a88 wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x180009b94 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x180009b9b nullsub_1
+0x180009ba4 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x180009bc0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__move(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x180009be4 wil::details::shared_buffer::create(unsigned __int64)
+0x180009ce0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::destroy(void)
+0x180009cec wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x180009d90 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x180009e80 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x180009f18 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x180009fa0 wil::ResultException::what(void)
+0x18000a0b0 std::exception::what(void)
+0x18000a0cc wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x18000a2c0 VmlDebugTrace
+0x18000a394 VmlDebugTraceWithError
+0x18000a58c VmlIsDebugTraceEnabled
+0x18000a604 VmlpDebugTraceCaptureStackTrace
+0x18000a65c memcpy_s
+0x18000a6f8 wil_details_NtQueryWnfStateData
+0x18000a7a0 wil_details_NtUpdateWnfStateData
+0x18000a85c wil::details::ReportFailure_Base<0,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18000a894 wil::details::ReportFailure_CaughtException<1>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x18000a9dc wil::details::ReportFailure_CaughtException<2>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x18000ab38 wil::details::ReportFailure_GetLastError<0>(void *,uint,char const *,char const *,char const *,void *)
+0x18000abb8 wil::details::ReportFailure_NoReturn<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18000ae98 wil::details::ReportFailure_NtStatus<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000af04 std::vector<ulong,std::allocator<ulong>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x18000b078 std::_Hash<std::_Umap_traits<ulong,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>,std::_Uhash_compare<ulong,std::hash<ulong>,std::equal_to<ulong>>,std::allocator<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>>,0>>::_Try_emplace<ulong const &,>(ulong const &)
+0x18000b274 VDevCrossVmEvent::VDevCrossVmEvent(VDevVmbusChannel *,void *,_GUID,_TP_POOL *)
+0x18000b338 std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x18000b37c std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x18000b3c0 std::bad_array_new_length::bad_array_new_length(void)
+0x18000b3f0 Microsoft::WRL::ComPtr<IUnknown>::~ComPtr<IUnknown>(void)
+0x18000b41c std::_Alloc_construct_ptr<std::allocator<std::_List_node<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_List_node<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>,void *>>>(void)
+0x18000b440 std::_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>>>>>>::~_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>>>>>>(void)
+0x18000b4ac std::_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>,void *>>>::~_List_node_emplace_op2<std::allocator<std::_List_node<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>,void *>>>(void)
+0x18000b508 std::list<std::pair<ulong const,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>>,std::allocator<std::pair<ulong const,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>>>>::~list<std::pair<ulong const,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>>,std::allocator<std::pair<ulong const,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>>>>(void)
+0x18000b594 wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>(void)
+0x18000b5c0 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WAIT *,void (*)(_TP_WAIT *),&wil::details::DestroyThreadPoolWait<0>::Destroy(_TP_WAIT *),wistd::integral_constant<unsigned __int64,0>,_TP_WAIT *,_TP_WAIT *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WAIT *,void (*)(_TP_WAIT *),&wil::details::DestroyThreadPoolWait<0>::Destroy(_TP_WAIT *),wistd::integral_constant<unsigned __int64,0>,_TP_WAIT *,_TP_WAIT *,0,std::nullptr_t>>>(void)
+0x18000b614 std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>::~unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>(void)
+0x18000b644 std::vector<ulong,std::allocator<ulong>>::~vector<ulong,std::allocator<ulong>>(void)
+0x18000b6b0 CrossVmMutexEntry::~CrossVmMutexEntry(void)
+0x18000b748 VDevCrossVmEvent::~VDevCrossVmEvent(void)
+0x18000b778 std::bad_function_call::~bad_function_call(void)
+0x18000b794 VDevCrossVmMutex::Cleanup(void)
+0x18000b958 VDevCrossVmEvent::DispatchReceivedPacket(void *,gsl::span<gsl::byte,-1>)
+0x18000ba68 wil::details::ResultStatus::FromStatus(long)
+0x18000baa0 VDevCrossVmEvent::Initialize(ulong)
+0x18000bbb4 wil::details::in1diag3::Log_CaughtException(void *,uint,char const *)
+0x18000bbd4 VDevCrossVmEvent::ProcessMessageCreateEventInternal(gsl::span<gsl::byte,-1>,ulong *,long *)
+0x18000bff4 VDevCrossVmEvent::ProcessMessageDeleteEventInternal(gsl::span<gsl::byte,-1>)
+0x18000c284 VDevCrossVmEvent::ProcessMessageUpdateEvent(void *,gsl::span<gsl::byte,-1>)
+0x18000c4ac wil::details::in1diag3::Return_CaughtException(void *,uint,char const *)
+0x18000c4d0 SynchEventWaitCallback(_TP_CALLBACK_INSTANCE *,void *,_TP_WAIT *,long)
+0x18000c5a4 std::_Hash_vec<std::allocator<std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>>>>>>::_Assign_grow(unsigned __int64,std::_List_unchecked_iterator<std::_List_val<std::_List_simple_types<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>>>>)
+0x18000c6e4 std::_Hash<std::_Umap_traits<ulong,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>,std::_Uhash_compare<ulong,std::hash<ulong>,std::equal_to<ulong>>,std::allocator<std::pair<ulong const,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>>>,0>>::_Rehash_for_1(void)
+0x18000c920 wil::details::in1diag3::Throw_GetLastError(void *,uint,char const *)
+0x18000c93c wil::details::in1diag3::_Throw_NtStatus(void *,uint,char const *,long)
+0x18000c95c __scrt_throw_std_bad_array_new_length(void)
+0x18000c984 std::_Hash<std::_Umap_traits<ulong,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>,std::_Uhash_compare<ulong,std::hash<ulong>,std::equal_to<ulong>>,std::allocator<std::pair<ulong const,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>>>,0>>::_Unchecked_erase(std::_List_node<std::pair<ulong const,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>>,void *> *,std::_List_node<std::pair<ulong const,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry>>>,void *> * const)
+0x18000cb64 std::vector<ulong,std::allocator<ulong>>::_Xlength(void)
+0x18000cb7c std::_Hash<std::_Umap_traits<ulong,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>,std::_Uhash_compare<ulong,std::hash<ulong>,std::equal_to<ulong>>,std::allocator<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>>,0>>::clear(void)
+0x18000cc60 std::allocator<ulong>::deallocate(ulong * const,unsigned __int64)
+0x18000ccb0 std::_Hash<std::_Umap_traits<ulong,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>,std::_Uhash_compare<ulong,std::hash<ulong>,std::equal_to<ulong>>,std::allocator<std::pair<ulong const,std::unique_ptr<CrossVmEventEntry,std::default_delete<CrossVmEventEntry>>>>,0>>::erase(ulong const &)
+0x18000cdb8 wil::details::unique_storage<wil::details::resource_policy<_TP_WAIT *,void (*)(_TP_WAIT *),&wil::details::DestroyThreadPoolWait<0>::Destroy(_TP_WAIT *),wistd::integral_constant<unsigned __int64,0>,_TP_WAIT *,_TP_WAIT *,0,std::nullptr_t>>::reset(_TP_WAIT *)
+0x18000ce4c gsl::details::terminate(void)
+0x18000ce64 VDevCrossVmMutex::DispatchReceivedPacket(void *,gsl::span<gsl::byte,-1>)
+0x18000cf94 VDevCrossVmMutex::Initialize(ulong)
+0x18000d0b0 MutexSynchEventWaitCallback(_TP_CALLBACK_INSTANCE *,void *,_TP_WAIT *,long)
+0x18000d184 VDevCrossVmMutex::ProcessMessageAcquireMutex(void *,gsl::span<gsl::byte,-1>)
+0x18000d3ac VDevCrossVmMutex::ProcessMessageCreateMutexInternal(gsl::span<gsl::byte,-1>,ulong *,long *)
+0x18000d7cc VDevCrossVmMutex::ProcessMessageDeleteMutexInternal(gsl::span<gsl::byte,-1>)
+0x18000da5c VDevCrossVmMutex::ProcessMessageReleaseMutex(void *,gsl::span<gsl::byte,-1>)
+0x18000dc84 VDevCrossVmWnf::~VDevCrossVmWnf(void)
+0x18000dd1c VDevCrossVmWnf::DispatchReceivedPacket(void *,gsl::span<gsl::byte,-1>)
+0x18000de44 VDevCrossVmWnf::Initialize(void)
+0x18000e06c VDevCrossVmWnf::ProcessMessagePullFromParentInternal(gsl::span<gsl::byte,-1>,void *,ulong &)
+0x18000e1e0 VDevCrossVmWnf::ProcessMessagePushToParentInternal(gsl::span<gsl::byte,-1>,long &)
+0x18000e300 VDevCrossVmWnf::WnfEventWaitCallback(_TP_CALLBACK_INSTANCE *,void *,_TP_WAIT *,long)
+0x18000e3ac wil::details::ReportFailure_Hr<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000e410 wil::details::ReportFailure_NtStatus<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000e4b0 VMBus::InterruptHandler::WaitCallback<<lambda_00677d3eac670c1c00a5e986af5e54d9> >
+0x18000e4c0 VDevVmbusChannel::VDevVmbusChannel(void *,IVDevVmbusChannelCallbacks *,_GUID,_TP_POOL *)
+0x18000e768 std::_Func_class<void,>::~_Func_class<void,>(void)
+0x18000e7a0 std::shared_ptr<<lambda_00677d3eac670c1c00a5e986af5e54d9> >::~shared_ptr<<lambda_00677d3eac670c1c00a5e986af5e54d9> >
+0x18000e7f4 std::shared_ptr<void>::~shared_ptr<void>(void)
+0x18000e848 std::unique_ptr<uchar [0],std::default_delete<uchar [0]>>::~unique_ptr<uchar [0],std::default_delete<uchar [0]>>(void)
+0x18000e868 VMBus::InterruptHandler::~InterruptHandler(void)
+0x18000e908 VDevVmbusChannel::~VDevVmbusChannel(void)
+0x18000e934 <lambda_3b89b9ed2073aeb234f0c43106215d31>::operator()
+0x18000ea80 <lambda_d3c05d6ad5455864af1e64aaebef9250>::operator()
+0x18000eb80 std::_Ref_count_obj2<<lambda_00677d3eac670c1c00a5e986af5e54d9> >::`scalar deleting destructor'
+0x18000ebb4 VDevVmbusChannel::Cleanup(void)
+0x18000ec20 VDevVmbusChannel::Initialize(void)
+0x18000ece4 VDevVmbusChannel::InterruptArrived(void)
+0x18000ef60 VDevVmbusChannel::SendCompletionPacket(void *,void *,uint)
+0x18000f0e4 VDevVmbusChannel::SendPacket(void *,uint)
+0x18000f25c wil::details::in1diag3::Throw_Hr(void *,uint,char const *,long)
+0x18000f280 std::_Func_impl_no_alloc<<lambda_3b89b9ed2073aeb234f0c43106215d31>,void,bool>::_Move
+0x18000f2a0 std::_Func_impl_no_alloc<<lambda_d3c05d6ad5455864af1e64aaebef9250>,void>::_Move
+0x18000f2c0 std::_Func_impl_no_alloc<<lambda_d3c05d6ad5455864af1e64aaebef9250>,void>::_Delete_this
+0x18000f2e0 std::_Ref_count_obj2<<lambda_00677d3eac670c1c00a5e986af5e54d9> >::_Delete_this
+0x18000f310 std::_Func_impl_no_alloc<<lambda_3b89b9ed2073aeb234f0c43106215d31>,void,bool>::_Do_call
+0x18000f330 std::_Func_impl_no_alloc<<lambda_d3c05d6ad5455864af1e64aaebef9250>,void>::_Do_call
+0x18000f340 std::_Func_impl_no_alloc<<lambda_d3c05d6ad5455864af1e64aaebef9250>,void>::_Get
+0x18000f350 Vml::VmModule<VmKernelIntVDevModule>::GetTelemetryProviderHandle(void)
+0x18000f35c wil::details::in1diag3::_Log_NtStatus(void *,uint,char const *,long)
+0x18000f390 std::_Func_impl_no_alloc<<lambda_3b89b9ed2073aeb234f0c43106215d31>,void,bool>::_Target_type
+0x18000f3a0 std::_Func_impl_no_alloc<<lambda_d3c05d6ad5455864af1e64aaebef9250>,void>::_Target_type
+0x18000f3b0 ??$VmCreateDataDescriptors@PEBGAEBU_GUID@@PEBG$$Z$0A@$00$01@@YAXPEAU_EVENT_DATA_DESCRIPTOR@@PEAIU?$Sequence@$0A@$00$01@Vml@@$$QEAPEBGAEBU_GUID@@3@Z
+0x18000f4f4 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Allocate_for_capacity<0>(std::allocator<ushort> &,unsigned __int64 &)
+0x18000f574 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Construct<1,ushort const *>(ushort const * const,unsigned __int64)
+0x18000f640 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort>(unsigned __int64,<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort)
+0x18000f780 Microsoft::WRL::ComPtr<IUnknown>::ComPtr<IUnknown>(void)
+0x18000f790 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x18000f858 VmKernelIntVDev::VmKernelIntVDev(void)
+0x18000fa28 Vml::VmSharableObject::VmSharableObject(void)
+0x18000facc ServiceDependencies<IVmbusServices>::Mixin<VirtualDeviceBaseLegacy>::~Mixin<VirtualDeviceBaseLegacy>(void)
+0x18000fb38 Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::~VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>(void)
+0x18000fb98 Vml::VmComPtr<IVmErrInfo>::~VmComPtr<IVmErrInfo>(void)
+0x18000fbbc std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x18000fc2c wil::details::lambda_call<<lambda_afb0dc5332ba434b86f4d7741615e943> >::~lambda_call<<lambda_afb0dc5332ba434b86f4d7741615e943> >
+0x18000fc54 AutoCloseRepository::~AutoCloseRepository(void)
+0x18000fc7c VirtualDeviceBase::~VirtualDeviceBase(void)
+0x18000fcac Vml::VmBstr::~VmBstr(void)
+0x18000fcd0 Vml::VmCriticalSection::~VmCriticalSection(void)
+0x18000fce4 VmKernelIntVDev::~VmKernelIntVDev(void)
+0x18000fe80 Vml::VmSharableObject::~VmSharableObject(void)
+0x18000ff8c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::operator=(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &&)
+0x180010030 [thunk]:VmKernelIntVDev::`vector deleting destructor'`adjustor{320}' (uint)
+0x180010050 [thunk]:VmKernelIntVDev::`vector deleting destructor'`adjustor{24}' (uint)
+0x180010060 VmKernelIntVDev::`scalar deleting destructor'(uint)
+0x1800100b0 VmKernelIntVDev::AddRef(void)
+0x1800100e8 Vml::VmSharableObject::AddWeakUserInternal(type_info const &)
+0x180010224 Vml::VmSharableObject::DecrementContainedObjectCount(void)
+0x180010318 Vml::VmSharableObject::DecrementUserCount(void)
+0x180010430 Vml::VmSharableObject::DecrementWeakUserCount(void)
+0x180010590 VirtualDeviceBaseLegacy::EnableOptimizations(VDEVStateFlags)
+0x180010600 VirtualDeviceBaseLegacy::FinishDisableOptimizations(VDEVStateFlags)
+0x180010670 VirtualDeviceBaseLegacy::FinishReservingResources(int)
+0x1800106e0 VirtualDeviceBaseLegacy::FreeReservedResources(void)
+0x180010750 ServiceDependencies<IVmbusServices>::Mixin<VirtualDeviceBaseLegacy>::GetDependencies(IVirtualDeviceRepository *,uint *,_GUID * *,uint *)
+0x1800107f4 CommonUtilities::GuidToString(_GUID const &,bool)
+0x180010d00 Vml::GuidToString(_GUID const &,bool)
+0x180010ddc Vml::VmSharableObject::IncrementWeakUserCount(void)
+0x180010f08 ServiceDependencies<IVmbusServices>::Mixin<VirtualDeviceBaseLegacy>::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x1800110d0 VirtualDeviceBase::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x18001132c VirtualDeviceBaseLegacy::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x180011390 VmKernelIntVDev::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x1800113d0 Vml::VmComClassObject<VmKernelIntVDev>::InnerAddRef(void)
+0x180011400 VmKernelIntVDev::InnerQueryInterface(_GUID const &,void * *)
+0x180011480 VmKernelIntVDev::InnerRelease(void)
+0x1800114c0 wil::details::in1diag3::Log_Hr(void *,uint,char const *,long)
+0x180011500 VmKernelIntVDev::MapGpadls(void)
+0x1800116d0 Vml::VmSharableObject::NotifyUnprepared(void)
+0x180011780 Vml::VmComObject::OnAddRefBounce(void)
+0x1800117c0 VmKernelIntVDev::OnChannelClosed(void)
+0x1800118b0 VmKernelIntVDev::OnChannelOpened(void)
+0x1800118f0 Vml::VmSharableObject::OnFirstContainedObjectAdded(void)
+0x1800119a4 Vml::VmSharableObject::OnLastUserRemoved(void)
+0x180011ab0 VmKernelIntVDev::OnPacketReceived(void *,gsl::span<gsl::byte,-1>)
+0x180011bb0 Vml::VmComObject::OnReleaseUnderflow(void)
+0x180011bf0 VmKernelIntVDev::Pause(VDEVStateFlags)
+0x180011d70 VmKernelIntVDev::PostReset(VDEVStateFlags)
+0x180011e80 VmKernelIntVDev::PowerOff(VDEVStateFlags)
+0x1800120a0 VmKernelIntVDev::PowerOnCold(VDEVStateFlags)
+0x18001213c VmKernelIntVDev::PowerOnCommon(IVirtualDeviceRepository *,int)
+0x1800127e0 VmKernelIntVDev::PowerOnRestore(IVirtualDeviceRepository *,VDEVStateFlags)
+0x18001287c VmKernelIntVDev::ProcessMessageSharedPageGpadl(void *,gsl::span<gsl::byte,-1>)
+0x180012978 VmKernelIntVDev::ProcessMessageSharedPageGpadlInternal(gsl::span<gsl::byte,-1>)
+0x180012a10 VmKernelIntVDev::QueryInterface(_GUID const &,void * *)
+0x180012a38 QueueSynchronousIoctl(void *,ulong,void *,ulong,void *,ulong,ulong *)
+0x180012b70 Vml::VmSharableObject::QuiesceSelf(void)
+0x180012be0 VmKernelIntVDev::Release(void)
+0x180012c30 VmKernelIntVDev::Reset(VDEVStateFlags)
+0x180012e40 VmKernelIntVDev::Resume(VDEVStateFlags)
+0x1800130a0 VmKernelIntVDev::Save(IVirtualDeviceRepository *,VDEVStateFlags)
+0x180013270 VirtualDeviceBaseLegacy::SaveReservedResources(IVirtualDeviceRepository *)
+0x1800132c0 VirtualDeviceBaseLegacy::StartDisableOptimizations(VDEVStateFlags)
+0x180013330 VirtualDeviceBaseLegacy::StartReservingResources(IVirtualDeviceRepository *,VDEVStateFlags)
+0x180013398 ServiceDependencies<IVmbusServices>::Mixin<VirtualDeviceBaseLegacy>::Teardown(void)
+0x180013410 VmKernelIntVDev::Teardown(void)
+0x18001344c VirtualDeviceBaseLegacy::VerifyVdevVersion(IVirtualDeviceRepository *,uint,_EVENT_DESCRIPTOR const &)
+0x180013574 VmEventReportCommon(_EVENT_DESCRIPTOR const *,uint,_GUID const &,ushort const *,ulong,_EVENT_DATA_DESCRIPTOR const *,uint const *)
+0x18001367c Vml::VmComObject::_AddRef(Vml::VmSharableObject *)
+0x180013718 std::_Xlen_string(void)
+0x180013730 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::resize(unsigned __int64,ushort)
+0x1800137ac _tlgDefineProvider_annotation__TlgVmKernelIntVDevTraceProviderProv
+0x1800137c0 <lambda_f90d4020ca5a3ee22356c2a70c24b4bd>::<lambda_invoker_cdecl>(void)
+0x180013838 wil::details::ReportFailure_Win32<0>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x1800138a8 std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,Vml::VmpModuleInfo>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>(std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>> &,std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *> *)
+0x18001390c std::map<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>>::insert<std::pair<void *,Vml::VmpModuleInfo>,0>(std::pair<void *,Vml::VmpModuleInfo> &&)
+0x180013a40 Vml::VmRegistryKey::VmRegistryKey(HKEY__ *,ushort const *,ulong)
+0x180013abc Vml::VmComClassObject<VmKernelIntVDev>::~VmComClassObject<VmKernelIntVDev>(void)
+0x180013b54 std::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>::~_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>(void)
+0x180013b78 std::_Tree<std::_Tmap_traits<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>,0>>::~_Tree<std::_Tmap_traits<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>,0>>(void)
+0x180013be8 std::pair<void *,Vml::VmpModuleInfo>::~pair<void *,Vml::VmpModuleInfo>(void)
+0x180013bf8 Vml::VmRegistryKey::~VmRegistryKey(void)
+0x180013c28 Vml::VmpModuleInfo::~VmpModuleInfo(void)
+0x180013c34 wil::details::init_once_completer::~init_once_completer(void)
+0x180013c50 [thunk]:Vml::VmComClassObject<VmKernelIntVDev>::`vector deleting destructor'`vtordisp{4294967292,32}' (uint)
+0x180013c70 Vml::VmComClassObject<VmKernelIntVDev>::`vector deleting destructor'(uint)
+0x180013cc0 wil::TraceLoggingProvider::`vector deleting destructor'(uint)
+0x180013d30 VmKernelIntVDevModule::`scalar deleting destructor'(uint)
+0x180013d70 VmWorkerTrace::`scalar deleting destructor'(uint)
+0x180013de0 Vml::VmComClassObject<VmKernelIntVDev>::AddRef(void)
+0x180013e04 Vml::VmSharableObject::AddUserInternal(type_info const &)
+0x180013f8c Vml::VmDllModule<VmKernelIntVDevModule>::AttachToProcess(HINSTANCE__ *)
+0x180014154 Vml::Details::CacheModulePath(void)
+0x180014280 Vml::VmRegistryKey::Create(HKEY__ *,ushort const *,ulong,ulong,_SECURITY_ATTRIBUTES *)
+0x180014320 Vml::VmComClassObject<VmKernelIntVDev>::CreateInstance(IUnknown *,_GUID const &,void * *)
+0x1800144b0 Vml::VmComSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>>::CreateUnknown(void)
+0x1800145ac Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule>>::DllGetClassObject(_GUID const &,_GUID const &,void * *)
+0x1800146b8 Vml::VmDllModule<VmKernelIntVDevModule>::DllMain(HINSTANCE__ *,ulong,void *)
+0x18001471c Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule>>::DllRegisterServer(void)
+0x1800148b8 Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule>>::DllUnregisterServer(void)
+0x180014900 VmWorkerTrace::FallbackTelemetryCallback(bool,wil::FailureInfo const &)
+0x18001493c Vml::VmModule<VmKernelIntVDevModule>::Finalize(void)
+0x180014a30 Vml::GetCurrentModuleName(void)
+0x180014a4c Vml::VmpModuleInfo::GetModuleInfoFromPc(void *)
+0x180014d48 Vml::VmSharableObject::IncrementUserCount(void)
+0x180014ecc Vml::VmpModuleInfo::Initalize(void)
+0x180014f60 Vml::VmComClassObject<VmKernelIntVDev>::InnerQueryInterface(_GUID const &,void * *)
+0x180014fdc VmWorkerTrace::Instance(void)
+0x1800150f0 Vml::VmComClassObject<VmKernelIntVDev>::LockServer(int)
+0x180015160 Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule>>::LockServerForClassObject(int)
+0x180015180 wil::TraceLoggingProvider::NotifyFailure(wil::FailureInfo const &)
+0x1800151c0 wil::TraceLoggingProvider::OnErrorReported(bool,wil::FailureInfo const &)
+0x1800151fc Vml::VmSharableObject::OnFirstUserAdded(void)
+0x180015284 Vml::VmSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>,Vml::VmComClassObject<VmKernelIntVDev>>::OpenSharedInternal(void)
+0x1800153d0 Vml::VmComClassObject<VmKernelIntVDev>::QueryInterface(_GUID const &,void * *)
+0x1800153e0 [thunk]:Vml::VmComSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>>::QuiesceSelf`vtordisp{4294967292,8}' (void)
+0x1800153f8 Vml::VmComSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>>::QuiesceSelf(void)
+0x180015470 Vml::RaiseExceptionAndTerminate(uint,uint,unsigned __int64 *)
+0x180015510 Vml::VmComClassObject<VmKernelIntVDev>::Release(void)
+0x180015550 wil::TraceLoggingProvider::ReportTelemetryFailure(wil::FailureInfo const &)
+0x1800156b0 wil::TraceLoggingProvider::ReportTraceLoggingFailure(wil::FailureInfo const &)
+0x180015818 wil::ResultFromCaughtException(void)
+0x180015880 wil::details::in1diag3::Throw_Win32(void *,uint,char const *,ulong)
+0x1800158a0 [thunk]:Vml::VmComSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>>::UnprepareSelf`vtordisp{4294967292,8}' (void)
+0x1800158b8 Vml::VmComSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>>::UnprepareSelf(void)
+0x1800158c4 Vml::VmSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>,Vml::VmComClassObject<VmKernelIntVDev>>::UnprepareSelf(void)
+0x180015920 VmlEtwTraceFilterCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x1800159b0 VmlIsEtwTraceEnabled(ushort)
+0x180015a94 VmlpEtwInitializeModuleDescriptors(void * *,ulong,VmlEventDataForStackTrace *)
+0x180015c00 VmlpEtwUnifiedTraceOutput(ushort,ushort const *)
+0x180015fbc Vml::VmSharableObject::WaitUntilAllocatedObjectCountIsZero(void)
+0x1800161c8 wil::details::in1diag3::_FailFast_Hr(void *,uint,char const *,long)
+0x1800161f4 std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,Vml::VmpModuleInfo>>>::_Insert_node(std::_Tree_id<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *> *>,std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *> * const)
+0x180016430 Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_RegisterClass(void)
+0x1800168a4 wil::details::in1diag3::_Throw_Win32(void *,uint,char const *,ulong)
+0x1800168cc std::_Throw_tree_length_error(void)
+0x1800168f0 Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_UnregisterClass(void)
+0x180016cf0 DllCanUnloadNow
+0x180016d20 DllGetClassObject
+0x180016d34 DllMain
+0x180016d50 DllRegisterServer
+0x180016d60 DllUnregisterServer
+0x180016d6c RtlpImageNtHeader
+0x180016dc8 std::bad_alloc::bad_alloc(void)
+0x180016df0 std::bad_function_call::bad_function_call(std::bad_function_call const &)
+0x180016e34 std::bad_function_call::bad_function_call(void)
+0x180016e50 std::length_error::length_error(std::length_error const &)
+0x180016e94 std::length_error::length_error(char const *)
+0x180016ef0 std::logic_error::logic_error(std::logic_error const &)
+0x180016f34 std::out_of_range::out_of_range(std::out_of_range const &)
+0x180016f78 std::out_of_range::out_of_range(char const *)
+0x180016fdc std::_Xbad_function_call(void)
+0x180017004 std::_Xlength_error(char const *)
+0x180017030 std::_Xout_of_range(char const *)
+0x180017060 std::bad_function_call::what(void)
+0x180017070 PkCompleteInsertion
+0x1800170d0 PkCompleteRemoval
+0x180017194 PkGetReceiveBuffer
+0x180017250 PkGetSendBufferEx
+0x1800173a0 PkWritePacketFooter
+0x18001743c wil::details::ReportFailure_Msg<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x1800174ac wil::details::ReportFailure_NtStatusMsg<0>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x18001752c wil::details::ReportFailure_Win32<2>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x1800175a8 VMBus::Channel::Channel(void *,std::basic_string_view<ushort,std::char_traits<ushort>>,_VMBUS_CHANNEL_OFFER const &)
+0x1800179a8 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_IO *,void (*)(_TP_IO *),&wil::details::DestroyThreadPoolIo<1>::Destroy(_TP_IO *),wistd::integral_constant<unsigned __int64,0>,_TP_IO *,_TP_IO *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_IO *,void (*)(_TP_IO *),&wil::details::DestroyThreadPoolIo<1>::Destroy(_TP_IO *),wistd::integral_constant<unsigned __int64,0>,_TP_IO *,_TP_IO *,0,std::nullptr_t>>>(void)
+0x1800179e4 VMBus::Channel::~Channel(void)
+0x180017b08 VMBus::Channel::CloseComplete(void)
+0x180017bd0 VMBus::Channel::IoCallback(_TP_CALLBACK_INSTANCE *,void *,void *,ulong,unsigned __int64,_TP_IO *)
+0x180017be8 VMBus::Channel::IoComplete(_OVERLAPPED *,ulong)
+0x180017f68 wil::details::in1diag3::Log_Win32(void *,uint,char const *,ulong)
+0x180017f94 VMBus::Channel::MapGpadl(uint,uint,uint)
+0x180018068 VMBus::Channel::Open(std::function<void (bool)>,std::function<void (void)>)
+0x1800184a4 VMBus::Channel::OpenComplete(long)
+0x180018530 wil::details::PrintLoggingMessage(ushort *,unsigned __int64,char const *,char *)
+0x1800185d4 VMBus::Channel::SendInterrupt(void)
+0x180018658 VMBus::Channel::StartWaitForAction(void)
+0x18001871c wil::details::in1diag3::Throw_IfNtStatusFailedMsg(void *,uint,char const *,long,char const *,...)
+0x180018780 wil::details::in1diag3::_Throw_NtStatusMsg(void *,uint,char const *,void *,long,char const *,char *)
+0x1800187bc wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_IO *,void (*)(_TP_IO *),&wil::details::DestroyThreadPoolIo<1>::Destroy(_TP_IO *),wistd::integral_constant<unsigned __int64,0>,_TP_IO *,_TP_IO *,0,std::nullptr_t>>>::get(void)
+0x1800187c8 VMBus::InitializeRingBuffer(_PACKET_LIB_CONTEXT *,VMBus::RingBuffer const &)
+0x180018974 VMBus::ParseRingBufferGpadl(gsl::span<gsl::byte,-1>,uint)
+0x180018a50 __GSHandlerCheck
+0x180018a74 __GSHandlerCheckCommon
+0x180018ad8 __GSHandlerCheck_EH4
+0x180018b60 __GSHandlerCheck_SEH
+0x180018c00 _alloca_probe
+0x180018c54 memcmp_0
+0x180018c60 memcpy_0
+0x180018c6c memmove_0
+0x180018ca0 _guard_dispatch_icall
+0x180018cc0 _guard_dispatch_icall_nop
+0x180018ce0 _guard_xfg_dispatch_icall_nop
+0x180018e5f `operator new'::`1'::catch$0
+0x180018e80 `wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0
+0x180018e92 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x180018ef7 `Vml::VmpModuleInfo::Initalize'::`1'::catch$2
+0x180018f1b `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x180018f2d `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x180018f3f `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x180018fa8 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x18001901b `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x180019073 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x1800190dc `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x18001914f `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x1800191c2 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6
+0x18001920c `std::vector<unsigned long,std::allocator<unsigned long> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x180019236 `std::_Hash<std::_Umap_traits<unsigned long,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry> >,std::_Uhash_compare<unsigned long,std::hash<unsigned long>,std::equal_to<unsigned long> >,std::allocator<std::pair<unsigned long const ,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry> > > >,0> >::_Try_emplace<unsigned long const &>'::`1'::dtor$0
+0x180019248 `std::_Hash<std::_Umap_traits<unsigned long,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry> >,std::_Uhash_compare<unsigned long,std::hash<unsigned long>,std::equal_to<unsigned long> >,std::allocator<std::pair<unsigned long const ,std::unique_ptr<CrossVmMutexEntry,std::default_delete<CrossVmMutexEntry> > > >,0> >::_Try_emplace<unsigned long const &>'::`1'::dtor$1
+0x18001925a `VDevCrossVmMutex::VDevCrossVmMutex'::`1'::dtor$0
+0x180019270 `VDevCrossVmMutex::VDevCrossVmMutex'::`1'::dtor$3
+0x180019286 `VDevCrossVmMutex::VDevCrossVmMutex'::`1'::dtor$4
+0x18001929c `VDevCrossVmMutex::Cleanup'::`1'::dtor$0
+0x1800192ae `VDevCrossVmMutex::Cleanup'::`1'::dtor$7
+0x1800192c4 `VDevCrossVmMutex::Cleanup'::`1'::dtor$8
+0x1800192da `VDevCrossVmMutex::Initialize'::`1'::dtor$0
+0x1800192ec `VDevCrossVmEvent::Initialize'::`1'::catch$5
+0x180019328 `VDevCrossVmMutex::ProcessMessageCreateMutexInternal'::`1'::dtor$0
+0x18001933a `VDevCrossVmMutex::ProcessMessageCreateMutexInternal'::`1'::dtor$1
+0x18001934c `VDevCrossVmMutex::ProcessMessageCreateMutexInternal'::`1'::dtor$2
+0x18001935e `VDevCrossVmMutex::ProcessMessageCreateMutexInternal'::`1'::dtor$3
+0x180019370 `VDevCrossVmEvent::ProcessMessageCreateEventInternal'::`1'::catch$29
+0x1800193b2 `VDevCrossVmMutex::ProcessMessageDeleteMutexInternal'::`1'::dtor$0
+0x1800193c4 `VDevCrossVmMutex::ProcessMessageDeleteMutexInternal'::`1'::dtor$1
+0x1800193d6 `VDevCrossVmEvent::ProcessMessageDeleteEventInternal'::`1'::catch$11
+0x180019413 `VDevCrossVmWnf::ProcessMessagePullFromParentInternal'::`1'::dtor$0
+0x180019425 `VDevCrossVmEvent::ProcessMessageUpdateEvent'::`1'::catch$8
+0x18001945f `VDevCrossVmWnf::WnfEventWaitCallback'::`1'::dtor$0
+0x180019471 `VDevCrossVmMutex::Initialize'::`1'::catch$5
+0x1800194ad `VDevCrossVmMutex::ProcessMessageAcquireMutex'::`1'::catch$8
+0x1800194e7 `VDevCrossVmMutex::ProcessMessageCreateMutexInternal'::`1'::catch$29
+0x180019529 `VDevCrossVmMutex::ProcessMessageDeleteMutexInternal'::`1'::catch$11
+0x180019566 `VDevCrossVmMutex::ProcessMessageReleaseMutex'::`1'::catch$8
+0x1800195a0 `VDevCrossVmWnf::Initialize'::`1'::dtor$0
+0x1800195b2 `VDevCrossVmWnf::Initialize'::`1'::catch$7
+0x1800195f1 `VDevCrossVmWnf::ProcessMessagePullFromParentInternal'::`1'::catch$6
+0x18001962b `VDevCrossVmWnf::ProcessMessagePushToParentInternal'::`1'::catch$7
+0x180019665 `VDevVmbusChannel::VDevVmbusChannel'::`1'::dtor$0
+0x18001967e `VDevVmbusChannel::VDevVmbusChannel'::`1'::dtor$3
+0x180019690 `VDevVmbusChannel::VDevVmbusChannel'::`1'::dtor$8
+0x1800196a2 `VDevVmbusChannel::VDevVmbusChannel'::`1'::dtor$9
+0x1800196b8 `VDevVmbusChannel::VDevVmbusChannel'::`1'::dtor$10
+0x1800196ce `VDevVmbusChannel::SendPacket'::`1'::dtor$0
+0x1800196e0 `<lambda_3b89b9ed2073aeb234f0c43106215d31>::operator()'::`1'::catch$5
+0x180019721 `<lambda_d3c05d6ad5455864af1e64aaebef9250>::operator()'::`1'::dtor$0
+0x180019733 `VDevVmbusChannel::Initialize'::`1'::dtor$0
+0x180019745 `VDevVmbusChannel::InterruptArrived'::`1'::dtor$0
+0x180019757 `VDevVmbusChannel::InterruptArrived'::`1'::dtor$1
+0x180019769 `VDevVmbusChannel::SendCompletionPacket'::`1'::dtor$0
+0x18001977b `VDevVmbusChannel::SendCompletionPacket'::`1'::catch$5
+0x1800197ba `VDevVmbusChannel::SendPacket'::`1'::catch$5
+0x1800197f9 `VmKernelIntVDev::VmKernelIntVDev'::`1'::dtor$0
+0x18001982d `VmKernelIntVDev::VmKernelIntVDev'::`1'::dtor$1
+0x18001983f `VmKernelIntVDev::VmKernelIntVDev'::`1'::dtor$13
+0x180019851 `VmKernelIntVDev::VmKernelIntVDev'::`1'::dtor$14
+0x18001986a `Vml::VmSharableObject::DecrementUserCount'::`1'::catch$0
+0x1800198a4 `CommonUtilities::GuidToString'::`1'::dtor$0
+0x1800198b6 `Vml::GuidToString'::`1'::dtor$0
+0x1800198e3 `VirtualDeviceBase::Initialize'::`1'::dtor$0
+0x1800198f5 `VirtualDeviceBase::Initialize'::`1'::catch$3
+0x180019934 `VirtualDeviceBaseLegacy::Initialize'::`1'::catch$0
+0x180019970 `VmKernelIntVDev::Initialize'::`1'::catch$0
+0x1800199ac `VmKernelIntVDev::MapGpadls'::`1'::catch$0
+0x1800199eb `VmKernelIntVDev::Pause'::`1'::catch$15
+0x180019a27 `VmKernelIntVDev::PostReset'::`1'::catch$0
+0x180019a63 `VmKernelIntVDev::PowerOnCold'::`1'::catch$0
+0x180019a9f `VmKernelIntVDev::PowerOnCommon'::`1'::dtor$0
+0x180019ab1 `VmKernelIntVDev::PowerOnCommon'::`1'::dtor$1
+0x180019ac3 `VmKernelIntVDev::PowerOnCommon'::`1'::dtor$2
+0x180019ad5 `VmKernelIntVDev::PowerOnCommon'::`1'::dtor$16
+0x180019aff `VmKernelIntVDev::PowerOnCommon'::`1'::dtor$20
+0x180019b23 `VmKernelIntVDev::PowerOnCommon'::`1'::catch$27
+0x180019b62 `VmKernelIntVDev::PowerOnRestore'::`1'::catch$0
+0x180019b9e `VmKernelIntVDev::ProcessMessageSharedPageGpadlInternal'::`1'::catch$0
+0x180019bda `VmKernelIntVDev::Resume'::`1'::dtor$6
+0x180019bec `VmKernelIntVDev::Resume'::`1'::catch$17
+0x180019c2b `VmKernelIntVDev::Save'::`1'::dtor$0
+0x180019c3d `VmKernelIntVDev::Save'::`1'::catch$2
+0x180019c79 `VmKernelIntVDev::Teardown'::`1'::catch$0
+0x180019cb5 `VmEventReportCommon'::`1'::dtor$0
+0x180019cc7 `std::map<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo> > >::insert<std::pair<void *,Vml::VmpModuleInfo>,0>'::`1'::dtor$1
+0x180019cd9 `Vml::VmDllModule<VmKernelIntVDevModule>::AttachToProcess'::`1'::catch$0
+0x180019d01 `Vml::Details::CacheModulePath'::`1'::dtor$0
+0x180019d13 `Vml::VmComClassObject<VmKernelIntVDev>::CreateInstance'::`1'::dtor$0
+0x180019d37 `Vml::VmComClassObject<VmKernelIntVDev>::CreateInstance'::`1'::catch$1
+0x180019d73 `Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule> >::DllGetClassObject'::`1'::dtor$0
+0x180019d85 `Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule> >::DllGetClassObject'::`1'::catch$1
+0x180019dc1 `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_UnregisterClass'::`1'::dtor$2
+0x180019dd3 `Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule> >::DllRegisterServer'::`1'::dtor$1
+0x180019de5 `Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule> >::DllRegisterServer'::`1'::catch$2
+0x180019e21 `Vml::VmComDllModule<VmKernelIntVDevModule,Vml::VmDllModule<VmKernelIntVDevModule> >::DllUnregisterServer'::`1'::catch$0
+0x180019e5d `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$0
+0x180019e6f `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$1
+0x180019e81 `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$2
+0x180019e93 `Vml::VmpModuleInfo::Initalize'::`1'::dtor$0
+0x180019eb7 `Vml::VmComClassObject<VmKernelIntVDev>::LockServer'::`1'::catch$0
+0x180019ef3 `Vml::VmSharableObject::OnFirstUserAdded'::`1'::catch$0
+0x180019f2e `Vml::VmSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>,Vml::VmComClassObject<VmKernelIntVDev> >::OpenSharedInternal'::`1'::catch$0
+0x180019fa8 `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_UnregisterClass'::`1'::dtor$4
+0x180019fba `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_RegisterClass'::`1'::dtor$1
+0x180019fcc `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_RegisterClass'::`1'::dtor$3
+0x180019fde `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_RegisterClass'::`1'::dtor$4
+0x180019ff0 `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_UnregisterClass'::`1'::dtor$1
+0x18001a002 `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_RegisterClass'::`1'::dtor$6
+0x18001a014 `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_UnregisterClass'::`1'::dtor$0
+0x18001a026 `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_UnregisterClass'::`1'::dtor$3
+0x18001a038 `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_RegisterClass'::`1'::catch$9
+0x18001a078 `Vml::VmComObjectBase<VmKernelIntVDev,Vml::VmComMultiInstanceObject<VmKernelIntVDev>,0>::_UnregisterClass'::`1'::catch$5
+0x18001a0b2 `VMBus::Channel::Channel'::`1'::dtor$0
+0x18001a0c4 `VMBus::Channel::Channel'::`1'::dtor$1
+0x18001a0da `VMBus::Channel::Channel'::`1'::dtor$2
+0x18001a0f3 `VMBus::Channel::Channel'::`1'::dtor$3
+0x18001a10c `VMBus::Channel::Channel'::`1'::dtor$4
+0x18001a125 `VMBus::Channel::Channel'::`1'::dtor$5
+0x18001a13e `VMBus::Channel::Channel'::`1'::dtor$11
+0x18001a150 `VMBus::Channel::CloseComplete'::`1'::catch$0
+0x18001a18a `VMBus::Channel::IoComplete'::`1'::dtor$0
+0x18001a19c `VMBus::Channel::IoComplete'::`1'::dtor$1
+0x18001a1ae `VMBus::Channel::IoComplete'::`1'::catch$6
+0x18001a1ee `VMBus::Channel::IoComplete'::`1'::catch$7
+0x18001a22b `VMBus::Channel::IoComplete'::`1'::catch$8
+0x18001a268 `VMBus::Channel::IoComplete'::`1'::catch$9
+0x18001a308 `VMBus::Channel::Open'::`1'::dtor$0
+0x18001a31a `VMBus::Channel::Open'::`1'::dtor$1
+0x18001a32c `VMBus::Channel::Open'::`1'::dtor$3
+0x18001a33e `VMBus::Channel::Open'::`1'::dtor$7
+0x18001a350 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x18001a3b0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x18001a3e0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x18001a400 `dynamic atexit destructor for 'Vml::VmSingletonObject<Vml::VmComClassObject<VmKernelIntVDev>,Vml::VmComClassObject<VmKernelIntVDev> >::gm_SingletonLock''
+0x18001a420 `dynamic atexit destructor for 'g_Module''
+0x18001a440 `dynamic atexit destructor for 'g_VmKernelIntVmlEtwTrace''
+0x18001b010 _guard_dispatch_icall$thunk$10345483385596137414

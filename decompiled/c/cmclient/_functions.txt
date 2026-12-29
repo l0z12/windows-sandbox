@@ -1,0 +1,529 @@
+// Binary: cmclient.dll
+// Total functions: 526 | Decompiled (non-boilerplate): 307
+
+0x180001010 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180001050 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x1800010c0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x1800010e0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x180001100 `dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''
+0x180001120 `dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''
+0x180001160 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x180001200 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x180001240 initialize_legacy_wide_specifiers
+0x180001264 __local_stdio_printf_options
+0x180001274 __local_stdio_scanf_options
+0x180001290 initialize_msvcrt_compatibility
+0x1800012c0 dllmain_crt_dispatch
+0x180001318 dllmain_crt_process_attach
+0x180001430 dllmain_crt_process_detach
+0x1800014b8 dllmain_dispatch
+0x1800015f0 _DllMainCRTStartup
+0x180001640 __security_check_cookie
+0x180001664 operator new(unsigned __int64,std::nothrow_t const &)
+0x180001688 __scrt_acquire_startup_lock
+0x1800016c8 __scrt_dllmain_after_initialize_c
+0x180001704 __scrt_dllmain_before_initialize_c
+0x180001720 __scrt_dllmain_crt_thread_attach
+0x180001750 __scrt_dllmain_crt_thread_detach
+0x18000176c __scrt_dllmain_exception_filter
+0x1800017d4 __scrt_dllmain_uninitialize_c
+0x18000180c __scrt_dllmain_uninitialize_critical
+0x180001828 __scrt_initialize_crt
+0x180001868 __scrt_initialize_onexit_tables
+0x1800018fc __scrt_is_nonwritable_in_current_image
+0x18000199c __scrt_release_startup_lock
+0x1800019c8 __scrt_uninitialize_crt
+0x1800019f8 _onexit
+0x180001a38 atexit
+0x180001a58 operator delete(void *,std::nothrow_t const &)
+0x180001a64 __security_init_cookie
+0x180001b1c __scrt_initialize_type_info(void)
+0x180001b30 __scrt_uninitialize_type_info(void)
+0x180001b44 __scrt_initialize_default_local_stdio_options
+0x180001b68 __scrt_get_dyn_tls_init_callback
+0x180001b78 __crt_debugger_hook
+0x180001b88 __scrt_fastfail
+0x180001cf0 _RTC_Initialize
+0x180001d34 _RTC_Terminate
+0x180001d78 __raise_securityfailure
+0x180001dc0 __report_gsfailure
+0x180001e98 capture_previous_context
+0x180001f24 operator new(unsigned __int64)
+0x180001f68 __isa_available_init
+0x18000211c _get_startup_argv_mode
+0x180002128 __scrt_is_ucrt_dll_in_use
+0x18000213c operator delete(void *)
+0x180002150 _guard_check_icall_nop
+0x18000215c std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x1800021a0 std::bad_alloc::bad_alloc(void)
+0x1800021c4 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x180002208 std::bad_array_new_length::bad_array_new_length(void)
+0x18000222c std::exception::exception(std::exception const &)
+0x180002264 std::bad_array_new_length::~bad_array_new_length(void)
+0x180002280 std::bad_alloc::`vector deleting destructor'(uint)
+0x1800022c4 __scrt_throw_std_bad_alloc(void)
+0x1800022ec __scrt_throw_std_bad_array_new_length(void)
+0x180002320 std::exception::what(void)
+0x180002350 type_info::`scalar deleting destructor'(uint)
+0x18000237c _initterm_0
+0x180002388 _initterm_e_0
+0x180002394 __CxxFrameHandler4_0
+0x1800023a0 __C_specific_handler_0
+0x1800023ac __std_terminate_0
+0x1800023b8 _o___std_exception_copy_0
+0x1800023c4 _o___std_exception_destroy_0
+0x1800023d0 __std_type_info_destroy_list
+0x1800023dc _o___stdio_common_vswprintf_0
+0x1800023e8 _o__callnewh_0
+0x1800023f4 _o__cexit_0
+0x180002400 _o__configure_narrow_argv_0
+0x18000240c _crt_atexit
+0x180002418 _execute_onexit_table
+0x180002424 _initialize_narrow_environment
+0x180002430 _initialize_onexit_table
+0x18000243c _invalid_parameter_noinfo
+0x180002450 _purecall
+0x18000245c _o__register_onexit_function_0
+0x180002468 _o__seh_filter_dll_0
+0x180002474 free
+0x180002480 _o_malloc_0
+0x18000248c __CxxFrameHandler3_0
+0x180002498 memset_0
+0x1800024a4 _CxxThrowException_0
+0x1800024b0 _vsnwprintf
+0x180002518 __scrt_stub_for_acrt_uninitialize_critical
+0x180002524 __scrt_stub_for_is_c_termination_complete
+0x180002530 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *),void * &>(long (*)(void *),void * &)
+0x180002598 Container::Manager::Rpc::InvokeStubFunction<long (*)(_GUID *,_CMS_CLIENT_ID,_CMS_CONTAINER_PROPERTIES *,void *,uchar *,ulong,ulong,_WNF_STATE_NAME *,void * *),_GUID * &,_CMS_CLIENT_ID &,_CMS_CONTAINER_PROPERTIES * &,void *,uchar *,ulong &,ulong &,_WNF_STATE_NAME *,void * *>(long (*)(_GUID *,_CMS_CLIENT_ID,_CMS_CONTAINER_PROPERTIES *,void *,uchar *,ulong,ulong,_WNF_STATE_NAME *,void * *),_GUID * &,_CMS_CLIENT_ID &,_CMS_CONTAINER_PROPERTIES * &,void * &&,uchar * &&,ulong &,ulong &,_WNF_STATE_NAME * &&,void * * &&)
+0x180002678 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,int *),void *,int * &>(long (*)(void *,int *),void * &&,int * &)
+0x1800026e8 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,void *,ushort const *),void *,void *,ushort const * &>(long (*)(void *,void *,ushort const *),void * &&,void * &&,ushort const * &)
+0x180002760 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,void *,_CMS_CLIENT_ID,ulong,_WNF_STATE_NAME *,_CMS_CONTAINER_TYPE *,_GUID *,void * *),void *,void * &,_CMS_CLIENT_ID &,ulong &,_WNF_STATE_NAME *,_CMS_CONTAINER_TYPE *,_GUID *,void * *>(long (*)(void *,void *,_CMS_CLIENT_ID,ulong,_WNF_STATE_NAME *,_CMS_CONTAINER_TYPE *,_GUID *,void * *),void * &&,void * &,_CMS_CLIENT_ID &,ulong &,_WNF_STATE_NAME * &&,_CMS_CONTAINER_TYPE * &&,_GUID * &&,void * * &&)
+0x18000282c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,ulong,uchar * *,ulong *),void *,ulong &,uchar * *,ulong *>(long (*)(void *,ulong,uchar * *,ulong *),void * &&,ulong &,uchar * * &&,ulong * &&)
+0x1800028a8 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,ulong,_WNF_STATE_NAME *,void * *),void *,ulong &,_WNF_STATE_NAME *,void * *>(long (*)(void *,ulong,_WNF_STATE_NAME *,void * *),void * &&,ulong &,_WNF_STATE_NAME * &&,void * * &&)
+0x180002924 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CONTAINER_MEMORY_INFO *),void *,_CMS_CONTAINER_MEMORY_INFO * &>(long (*)(void *,_CMS_CONTAINER_MEMORY_INFO *),void * &&,_CMS_CONTAINER_MEMORY_INFO * &)
+0x180002990 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_GPU_CONFIGURATION *),void *,_CMS_GPU_CONFIGURATION * &>(long (*)(void *,_CMS_GPU_CONFIGURATION *),void * &&,_CMS_GPU_CONFIGURATION * &)
+0x1800029fc Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_MAPPED_FILE_PROPERTIES *,ushort const *),void *,_CMS_MAPPED_FILE_PROPERTIES * &,ushort const * &>(long (*)(void *,_CMS_MAPPED_FILE_PROPERTIES *,ushort const *),void * &&,_CMS_MAPPED_FILE_PROPERTIES * &,ushort const * &)
+0x180002a6c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_MAPPED_FOLDER_PROPERTIES *),void *,_CMS_MAPPED_FOLDER_PROPERTIES * &>(long (*)(void *,_CMS_MAPPED_FOLDER_PROPERTIES *),void * &&,_CMS_MAPPED_FOLDER_PROPERTIES * &)
+0x180002ad8 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_PROCESS_PROPERTIES *,_CMS_PROCESS_CREATION_FLAGS,_WNF_STATE_NAME *,void * *,void * *,void * *,ulong *,void * *),void *,_CMS_PROCESS_PROPERTIES * &,_CMS_PROCESS_CREATION_FLAGS &,_WNF_STATE_NAME *,void * *,void * *,void * *,ulong *,void * *>(long (*)(void *,_CMS_PROCESS_PROPERTIES *,_CMS_PROCESS_CREATION_FLAGS,_WNF_STATE_NAME *,void * *,void * *,void * *,ulong *,void * *),void * &&,_CMS_PROCESS_PROPERTIES * &,_CMS_PROCESS_CREATION_FLAGS &,_WNF_STATE_NAME * &&,void * * &&,void * * &&,void * * &&,ulong * &&,void * * &&)
+0x180002bb8 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID *),void *,_GUID * &>(long (*)(void *,_GUID *),void * &&,_GUID * &)
+0x180002c24 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID *,void * *),void *,_GUID *,void * *>(long (*)(void *,_GUID *,void * *),void * &&,_GUID * &&,void * * &&)
+0x180002c94 ??$InvokeStubFunction@P6AJPEAXPEAU_GUID@@PEAU__MIDL_CmRpc_0004@@@ZPEAXAEAPEAU1@PEAV?$unique_struct@U__MIDL_CmRpc_0004@@$$A6AXPEAU1@@_E$1?CleanupRpcNetworkInfo@@YAX0@Z$$T$0A@@wil@@@Rpc@Manager@Container@@YAJP6AJPEAXPEAU_GUID@@PEAU__MIDL_CmRpc_0004@@@Z$$QEAPEAXAEAPEAU3@$$QEAPEAV?$unique_struct@U__MIDL_CmRpc_0004@@$$A6AXPEAU1@@_E$1?CleanupRpcNetworkInfo@@YAX0@Z$$T$0A@@wil@@@Z
+0x180002d04 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID *,ushort const *,ushort const *),void *,_GUID * &,ushort const * &,ushort const * &>(long (*)(void *,_GUID *,ushort const *,ushort const *),void * &&,_GUID * &,ushort const * &,ushort const * &)
+0x180002d80 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID *,_CMS_CLIENT_ID,ulong,_WNF_STATE_NAME *,_CMS_CONTAINER_TYPE *,void * *),void *,_GUID * &,_CMS_CLIENT_ID &,ulong &,_WNF_STATE_NAME *,_CMS_CONTAINER_TYPE *,void * *>(long (*)(void *,_GUID *,_CMS_CLIENT_ID,ulong,_WNF_STATE_NAME *,_CMS_CONTAINER_TYPE *,void * *),void * &&,_GUID * &,_CMS_CLIENT_ID &,ulong &,_WNF_STATE_NAME * &&,_CMS_CONTAINER_TYPE * &&,void * * &&)
+0x180002e3c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID *,_CMS_CLIENT_ID,void * *),void *,_GUID * &,_CMS_CLIENT_ID &,void * *>(long (*)(void *,_GUID *,_CMS_CLIENT_ID,void * *),void * &&,_GUID * &,_CMS_CLIENT_ID &,void * * &&)
+0x180002ec8 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID *,_CMS_CLIENT_ID,void * *,ushort * *),void *,_GUID * &,_CMS_CLIENT_ID &,void * *,ushort * *>(long (*)(void *,_GUID *,_CMS_CLIENT_ID,void * *,ushort * *),void * &&,_GUID * &,_CMS_CLIENT_ID &,void * * &&,ushort * * &&)
+0x180002f50 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID *,_CMS_CLIENT_ID,_CMS_CONTAINER_PROPERTIES *,uchar *,ulong,ulong,_WNF_STATE_NAME *,void * *),void *,_GUID * &,_CMS_CLIENT_ID &,_CMS_CONTAINER_PROPERTIES * &,uchar *,ulong &,ulong &,_WNF_STATE_NAME *,void * *>(long (*)(void *,_GUID *,_CMS_CLIENT_ID,_CMS_CONTAINER_PROPERTIES *,uchar *,ulong,ulong,_WNF_STATE_NAME *,void * *),void * &&,_GUID * &,_CMS_CLIENT_ID &,_CMS_CONTAINER_PROPERTIES * &,uchar * &&,ulong &,ulong &,_WNF_STATE_NAME * &&,void * * &&)
+0x180003030 ??$InvokeStubFunction@P6AJPEAXPEAU__MIDL_CmRpc_0002@@@ZPEAXPEAV?$unique_struct@U__MIDL_CmRpc_0002@@$$A6AXPEAU1@@_E$1?CleanupRpcContainerStorageInfo@@YAX0@Z$$T$0A@@wil@@@Rpc@Manager@Container@@YAJP6AJPEAXPEAU__MIDL_CmRpc_0002@@@Z$$QEAPEAX$$QEAPEAV?$unique_struct@U__MIDL_CmRpc_0002@@$$A6AXPEAU1@@_E$1?CleanupRpcContainerStorageInfo@@YAX0@Z$$T$0A@@wil@@@Z
+0x18000309c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CONTAINER_TELEMETRY_ID *),void *,_CMS_CONTAINER_TELEMETRY_ID * &>(long (*)(void *,_CMS_CONTAINER_TELEMETRY_ID *),void * &&,_CMS_CONTAINER_TELEMETRY_ID * &)
+0x180003108 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_ACTIVITY_ID),void *,_CMS_ACTIVITY_ID &>(long (*)(void *,_CMS_ACTIVITY_ID),void * &&,_CMS_ACTIVITY_ID &)
+0x180003174 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_ACTIVITY_ID,_WNF_STATE_NAME *,void * *),void *,_CMS_ACTIVITY_ID &,_WNF_STATE_NAME *,void * *>(long (*)(void *,_CMS_ACTIVITY_ID,_WNF_STATE_NAME *,void * *),void * &&,_CMS_ACTIVITY_ID &,_WNF_STATE_NAME * &&,void * * &&)
+0x1800031f0 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CLIENT_ID,_CMS_STORAGE_PROPERTIES *,_GUID *,void * *),void *,_CMS_CLIENT_ID &,_CMS_STORAGE_PROPERTIES * &,_GUID *,void * *>(long (*)(void *,_CMS_CLIENT_ID,_CMS_STORAGE_PROPERTIES *,_GUID *,void * *),void * &&,_CMS_CLIENT_ID &,_CMS_STORAGE_PROPERTIES * &,_GUID * &&,void * * &&)
+0x180003278 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CLIENT_REQUESTED_TERMINATE_REASON,_CMS_TERMINATE_FLAGS),void *,_CMS_CLIENT_REQUESTED_TERMINATE_REASON &,_CMS_TERMINATE_FLAGS &>(long (*)(void *,_CMS_CLIENT_REQUESTED_TERMINATE_REASON,_CMS_TERMINATE_FLAGS),void * &&,_CMS_CLIENT_REQUESTED_TERMINATE_REASON &,_CMS_TERMINATE_FLAGS &)
+0x1800032e8 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,unsigned __int64),void *,unsigned __int64 &>(long (*)(void *,unsigned __int64),void * &&,unsigned __int64 &)
+0x180003354 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003360 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800033a4 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800033d0 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x18000344c wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x180003510 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180003564 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800035cc wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180003628 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800038a4 wil::details::ReportFailure_NtStatus<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180003930 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003bd8 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003ee0 wil::details::ReportFailure_Win32<1>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x180003f48 Csl::InProcNotificationSubscriber<_CMS_CONTAINER_NOTIFICATION,2>::~InProcNotificationSubscriber<_CMS_CONTAINER_NOTIFICATION,2>(void)
+0x180003fc4 Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::~InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>(void)
+0x180004040 Csl::OutOfProcNotificationSubscriber<_CMS_ACTIVITY_NOTIFICATION,2>::~OutOfProcNotificationSubscriber<_CMS_ACTIVITY_NOTIFICATION,2>(void)
+0x180004100 Csl::OutOfProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::~OutOfProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>(void)
+0x1800041c0 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x18000423c wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x1800042c0 utl::shared_ptr<Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::NotificationDeliveryThreadState>::~shared_ptr<Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::NotificationDeliveryThreadState>(void)
+0x1800042e0 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x180004304 wistd::unique_ptr<Container::Manager::Client::OutOfProcClientContainerHandle,wistd::default_delete<Container::Manager::Client::OutOfProcClientContainerHandle>>::~unique_ptr<Container::Manager::Client::OutOfProcClientContainerHandle,wistd::default_delete<Container::Manager::Client::OutOfProcClientContainerHandle>>(void)
+0x180004378 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x1800043f0 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x1800044b0 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::operator=(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> &&)
+0x180004538 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WORK *,void (*)(_TP_WORK *),&wil::details::DestroyThreadPoolWork<2>::Destroy(_TP_WORK *),wistd::integral_constant<unsigned __int64,0>,_TP_WORK *,_TP_WORK *,0,std::nullptr_t>>>::operator=(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WORK *,void (*)(_TP_WORK *),&wil::details::DestroyThreadPoolWork<2>::Destroy(_TP_WORK *),wistd::integral_constant<unsigned __int64,0>,_TP_WORK *,_TP_WORK *,0,std::nullptr_t>>> &&)
+0x1800045c0 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x1800049e8 CleanupRpcContainerStorageInfo(__MIDL_CmRpc_0002 *)
+0x180004a20 CleanupRpcNetworkInfo(__MIDL_CmRpc_0004 *)
+0x180004a40 Container::Manager::Common::CoalesceActivityNotificationQueue(_CMS_ACTIVITY_NOTIFICATION const &,Csl::BlockingBoundedQueue<_CMS_ACTIVITY_NOTIFICATION,2> &,void *)
+0x180004b08 Container::Manager::Client::ConvertToContainerStorageInfo(__MIDL_CmRpc_0002,_CMS_STORAGE_INFO *,ulong *)
+0x180004cb0 wil::details_abi::SemaphoreValue::CreateFromPointer(ushort const *,void *)
+0x180004e80 wil::details::DebugBreak(void)
+0x180004e94 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x180004ec0 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x180004f40 wil::details::ResultStatus::FromResult(long)
+0x180004f70 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x1800050f0 wil::details::GetCurrentModuleName(void)
+0x180005134 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x1800053fc wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x180005468 wil::details::GetLastErrorFailHr(void)
+0x1800054c4 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x180005608 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x180005700 wil::details_abi::GetThreadLocalDataCache(bool)
+0x1800057cc wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x180005954 wil::details::HrToNtStatus(long)
+0x180005b24 Csl::OutOfProcNotificationSubscriber<_CMS_ACTIVITY_NOTIFICATION,2>::Initialize(_WNF_STATE_NAME const &,void (*)(_CMS_ACTIVITY_NOTIFICATION *,void *),void *)
+0x180005d5c Csl::OutOfProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::Initialize(_WNF_STATE_NAME const &,void (*)(_CMS_PROCESS_NOTIFICATION *,void *),void *)
+0x180005f9c wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x180006020 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x180006140 Csl::InProcNotificationSubscriber<_CMS_ACTIVITY_NOTIFICATION,2>::NotificationDeliveryThread(_TP_CALLBACK_INSTANCE *,void *,_TP_WORK *)
+0x180006360 Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::NotificationDeliveryThread(_TP_CALLBACK_INSTANCE *,void *,_TP_WORK *)
+0x180006574 wil::details::NtStatusToHr(long)
+0x1800065d0 Csl::InProcNotificationSubscriber<_CMS_ACTIVITY_NOTIFICATION,2>::OnNotification(_CMS_ACTIVITY_NOTIFICATION const &)
+0x180006764 Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::OnNotification(_CMS_PROCESS_NOTIFICATION const &)
+0x1800068f0 Container::Manager::Client::Process::OnNotificationReceived(_CMS_PROCESS_NOTIFICATION *,void *)
+0x180006940 Csl::OutOfProcNotificationSubscriber<_CMS_CONTAINER_NOTIFICATION,2>::OnWnfStateChange(_WNF_STATE_NAME,ulong,_WNF_TYPE_ID *,void *,void const *,ulong)
+0x180006990 Csl::OutOfProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::OnWnfStateChange(_WNF_STATE_NAME,ulong,_WNF_TYPE_ID *,void *,void const *,ulong)
+0x1800069d4 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x180006aa0 wil::details::RecordFailFast(long)
+0x180006ab4 wil::details::RecordLog(long)
+0x180006ad4 wil::details::RecordReturn(long)
+0x180006af4 Container::Manager::Client::Process::RegisterForNotifications(_WNF_STATE_NAME const &)
+0x180006c90 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x180006e44 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x180006e64 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x180006e8c wil::details::in1diag3::Return_NtStatus(void *,uint,char const *,long)
+0x180006eb4 wil::details::in1diag3::Return_Win32(void *,uint,char const *,ulong)
+0x180006ee0 wil::details::RtlDllShutdownInProgress(void)
+0x180006f60 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x180006fe0 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x180007238 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x18000733c StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x1800073e4 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x180007458 wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x180007770 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x1800077dc wil::details::WilFailFast(wil::FailureInfo const &)
+0x18000788c wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x1800078c0 utl::_RefCountVtable<utl::_RefCountStored<Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::NotificationDeliveryThreadState,utl::allocator<int>,0>,0>::_CallDeleter(void)
+0x1800078cc utl::_RefCountBase::_DecStrong(void)
+0x180007950 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x180007957 nullsub_1
+0x180007960 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x180007980 utl::_RefCountVtable<utl::_RefCountStored<Csl::InProcNotificationSubscriber<_CMS_CONTAINER_NOTIFICATION,2>::NotificationDeliveryThreadState,utl::allocator<int>,0>,0>::_FreeRefCount(void)
+0x180007994 wil::details::in1diag3::_Log_Hr(void *,uint,char const *,long)
+0x1800079c4 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x180007a4c gsl::details::terminate(void)
+0x180007a70 CmsAddHostNetworkToContainer
+0x180007ae0 CmsCloseActivity
+0x180007ba0 CmsCloseContainer
+0x180007c80 CmsCloseLayer
+0x180007d10 CmsCloseProcess
+0x180007dc0 CmsCloseStorage
+0x180007e50 CmsCreateActivity
+0x180007fe0 CmsCreateContainer
+0x1800083d0 CmsCreateProcessInContainer
+0x180008720 CmsCreateStorage
+0x180008900 CmsDeleteStorage
+0x180008960 CmsGetContainerFriendlyName
+0x180008a80 CmsGetContainerId
+0x180008aa0 CmsGetContainerSecurityInformation
+0x180008b80 CmsGetContainerTelemetryId
+0x180008be0 CmsGetContainerType
+0x180008bf0 CmsGetNetworkId
+0x180008c50 CmsGetProcessExitCode
+0x180008c60 CmsGetProcessId
+0x180008c70 CmsGetStorageId
+0x180008c90 CmsHasContainerStarted
+0x180008cf0 CmsInitiateShutdownContainer
+0x180008d50 CmsIsContainerMemoryHostingProcessTrimEligible
+0x180008db0 CmsMapFileToContainer
+0x180008e10 CmsMapFolderToContainer
+0x180008e50 CmsMapFolderToContainerEx
+0x180008eb0 CmsMapNamedPipeToContainer
+0x180008f20 CmsMapStorageToContainer
+0x180008f90 CmsMapVirtualDiskToContainer
+0x180009000 CmsOpenContainer
+0x180009070 CmsOpenContainerByMemoryHostingProcess
+0x1800090e0 CmsOpenContainerStorage
+0x1800091f0 CmsOpenLayer
+0x180009450 CmsOpenProcessInContainer
+0x180009640 CmsOpenStorage
+0x1800097f0 CmsQueryContainerMemoryInfo
+0x180009850 CmsQueryInformationNetwork
+0x180009980 CmsQueryInformationStorage
+0x180009ae0 CmsRegisterForContainerNotifications
+0x180009cf0 CmsRemoveHostNetworkFromContainer
+0x180009d50 CmsResizeStorage
+0x180009db0 CmsSetupViewOfMappedStorage
+0x180009e10 CmsStartActivityAsync
+0x18000a010 CmsTerminateContainer
+0x18000a070 CmsTerminateProcess
+0x18000a0d0 CmsUnmapFileFromContainer
+0x18000a130 CmsUnmapFolderFromContainer
+0x18000a190 CmsUnmapNamedPipeFromContainer
+0x18000a1f0 CmsUnmapStorageFromContainer
+0x18000a250 CmsUnmapVirtualDiskFromContainer
+0x18000a2b0 CmsUpdateContainerGpuConfiguration
+0x18000a304 OpenContainer
+0x18000a5c8 memcpy_s
+0x18000a670 Microsoft::WRL::Details::CreateClassFactory<Microsoft::WRL::SimpleClassFactory<CmDebuggerApi,0>>(uint *,Microsoft::WRL::Details::CreatorMap const *,_GUID const &,IUnknown * *)
+0x18000a770 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,ICmDebuggerApi>::`scalar deleting destructor'(uint)
+0x18000a7a0 Microsoft::WRL::SimpleClassFactory<CmDebuggerApi,0>::`vector deleting destructor'(uint)
+0x18000a7d0 ActivityNotificationCallback
+0x18000a820 Microsoft::WRL::ClassFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::AddRef(void)
+0x18000a880 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ICmDebuggerApi>::AddRef(void)
+0x18000a8b0 CmDebuggerApi::CloseActivity(void *)
+0x18000a8d0 CmDebuggerApi::CloseContainer(void * *)
+0x18000a8e0 Microsoft::WRL::SimpleClassFactory<CmDebuggerApi,0>::CreateInstance(IUnknown *,_GUID const &,void * *)
+0x18000aa20 CmDebuggerApi::EnumerateContainers(_GUID *,ulong,ulong *)
+0x18000aa40 CmDebuggerApi::GetContainerFriendlyName(void *,ushort *,ulong,ulong *)
+0x18000aa60 Microsoft::WRL::ClassFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::LockServer(int)
+0x18000aab0 CmDebuggerApi::MapFolderToContainer(void *,ushort const *,ushort const *,int)
+0x18000aaf0 CmDebuggerApi::OpenContainer(_GUID *,void * *)
+0x18000ab10 Microsoft::WRL::ClassFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::QueryInterface(_GUID const &,void * *)
+0x18000ab90 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ICmDebuggerApi>::QueryInterface(_GUID const &,void * *)
+0x18000ac10 Microsoft::WRL::ClassFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::Release(void)
+0x18000acb0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,ICmDebuggerApi>::Release(void)
+0x18000ad20 CmDebuggerApi::RunProcessInContainer(void *,ushort const *,ushort const *,int,ulong,void * *,void * *,ulong *)
+0x18000af80 CmDebuggerApi::StartActivity(void *,ulong,void * *)
+0x18000b2c0 CmDebuggerApi::StartProcessInContainer(void *,ushort const *,ushort const *,int)
+0x18000b370 CmDebuggerApi::UnmapFolderFromContainer(void *,ushort const *)
+0x18000b384 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,void *),void *,void * &>(long (*)(void *,void *),void * &&,void * &)
+0x18000b3f0 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_ACTIVITY_INFO * *,ulong *),void *,_CMS_ACTIVITY_INFO * *,ulong *>(long (*)(void *,_CMS_ACTIVITY_INFO * *,ulong *),void * &&,_CMS_ACTIVITY_INFO * * &&,ulong * &&)
+0x18000b460 CmsDiagCollectContainerMemoryState
+0x18000b4c0 CmsDiagEnumerateContainers
+0x18000b680 CmsDiagGetContainerActivityInfos
+0x18000b790 <lambda_5f1dd388c03885d19ee806198d2ac5ef>::<lambda_invoker_cdecl>(_RTL_RUN_ONCE *,void *,void * *)
+0x18000b7c0 wil::details::ReportFailure_GetLastError<2>(void *,uint,char const *,char const *,char const *,void *)
+0x18000b890 Microsoft::WRL::Details::DefaultModule<1>::`scalar deleting destructor'(uint)
+0x18000b8f0 Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1>>::DecrementObjectCount(void)
+0x18000b908 Microsoft::WRL::Details::GetCacheEntry(Microsoft::WRL::Details::ModuleBase *,uint *,_GUID const &,Microsoft::WRL::Details::CreatorMap const *,IUnknown * *)
+0x18000bad0 Microsoft::WRL::Details::ModuleBase::GetFirstEntryPointer(void)
+0x18000bae0 Microsoft::WRL::Details::ModuleBase::GetLastEntryPointer(void)
+0x18000baf0 Microsoft::WRL::Details::ModuleBase::GetLock(void)
+0x18000bb00 Microsoft::WRL::Details::ModuleBase::GetMidEntryPointer(void)
+0x18000bb10 Microsoft::WRL::Details::ModuleBase::GetObjectCount(void)
+0x18000bb20 Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1>>::IncrementObjectCount(void)
+0x18000bb40 Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1>>::UnregisterCOMObject(ushort const *,ulong *,uint)
+0x18000bb68 Microsoft::WRL::Details::TerminateMap(Microsoft::WRL::Details::ModuleBase *,ushort const *,bool)
+0x18000bcac wil::details::in1diag3::_Log_GetLastError(void *,uint,char const *)
+0x18000bcd0 DllCanUnloadNow
+0x18000bd20 DllGetClassObject
+0x18000be10 DllMain
+0x18000be44 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,int),void *,int &>(long (*)(void *,int),void * &&,int &)
+0x18000beb0 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,ulong,ulong,ulong),void *,ulong &,ulong &,ulong &>(long (*)(void *,ulong,ulong,ulong),void * &&,ulong &,ulong &,ulong &)
+0x18000bf2c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,ulong,void * *),void *,ulong &,void * * &>(long (*)(void *,ulong,void * *),void * &&,ulong &,void * * &)
+0x18000bf9c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_PAUSE_POLICY *),void *,_CMS_PAUSE_POLICY * &>(long (*)(void *,_CMS_PAUSE_POLICY *),void * &&,_CMS_PAUSE_POLICY * &)
+0x18000c008 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CONTAINER_DEBUG_FLAGS *),void *,_CMS_CONTAINER_DEBUG_FLAGS * &>(long (*)(void *,_CMS_CONTAINER_DEBUG_FLAGS *),void * &&,_CMS_CONTAINER_DEBUG_FLAGS * &)
+0x18000c074 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CONTAINER_STATE *),void *,_CMS_CONTAINER_STATE * &>(long (*)(void *,_CMS_CONTAINER_STATE *),void * &&,_CMS_CONTAINER_STATE * &)
+0x18000c0e0 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_GLOBAL_DEBUG_FLAGS *),void *,_CMS_GLOBAL_DEBUG_FLAGS * &>(long (*)(void *,_CMS_GLOBAL_DEBUG_FLAGS *),void * &&,_CMS_GLOBAL_DEBUG_FLAGS * &)
+0x18000c14c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_MANUAL_HOST_STATE_FLAGS *),void *,_CMS_MANUAL_HOST_STATE_FLAGS * &>(long (*)(void *,_CMS_MANUAL_HOST_STATE_FLAGS *),void * &&,_CMS_MANUAL_HOST_STATE_FLAGS * &)
+0x18000c1b8 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID,int),void *,_GUID &,int &>(long (*)(void *,_GUID,int),void * &&,_GUID &,int &)
+0x18000c230 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID,ushort * *,ulong *),void *,_GUID &,ushort * *,ulong *>(long (*)(void *,_GUID,ushort * *,ulong *),void * &&,_GUID &,ushort * * &&,ulong * &&)
+0x18000c2b4 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_GUID,ushort const *),void *,_GUID &,ushort const * &>(long (*)(void *,_GUID,ushort const *),void * &&,_GUID &,ushort const * &)
+0x18000c32c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CONTAINER_DEBUG_FLAGS),void *,_CMS_CONTAINER_DEBUG_FLAGS &>(long (*)(void *,_CMS_CONTAINER_DEBUG_FLAGS),void * &&,_CMS_CONTAINER_DEBUG_FLAGS &)
+0x18000c398 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CONTAINER_MANUAL_STATE_FLAGS),void *,_CMS_CONTAINER_MANUAL_STATE_FLAGS &>(long (*)(void *,_CMS_CONTAINER_MANUAL_STATE_FLAGS),void * &&,_CMS_CONTAINER_MANUAL_STATE_FLAGS &)
+0x18000c404 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_GLOBAL_DEBUG_FLAGS),void *,_CMS_GLOBAL_DEBUG_FLAGS &>(long (*)(void *,_CMS_GLOBAL_DEBUG_FLAGS),void * &&,_CMS_GLOBAL_DEBUG_FLAGS &)
+0x18000c470 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_MANUAL_HOST_STATE_FLAGS),void *,_CMS_MANUAL_HOST_STATE_FLAGS &>(long (*)(void *,_CMS_MANUAL_HOST_STATE_FLAGS),void * &&,_CMS_MANUAL_HOST_STATE_FLAGS &)
+0x18000c4dc wil::details::in1diag3::_FailFast_Hr(void *,uint,char const *,long)
+0x18000c510 CmsInternalContainerSimulateUnresponsive
+0x18000c570 CmsInternalCopyContainerTrace
+0x18000c5d0 CmsInternalCopyLayerTrace
+0x18000c6d0 CmsInternalCrashContainer
+0x18000c730 CmsInternalEnableOrDisableDevelopmentMode
+0x18000c830 CmsInternalGetContainerDebugFlags
+0x18000c890 CmsInternalGetContainerResponsiveness
+0x18000c8f0 CmsInternalGetContainerState
+0x18000c950 CmsInternalGetDebugLayerPath
+0x18000cb10 CmsInternalGetGlobalDebugFlags
+0x18000cc00 CmsInternalGetManualHostStateFlags
+0x18000ccf0 CmsInternalGetSiloObjectRootPath
+0x18000ce00 CmsInternalIsManualHotPatchModeEnabled
+0x18000cf00 CmsInternalOpenContainerMemoryHostingProcess
+0x18000cf60 CmsInternalPerformLargificationContainer
+0x18000cfc0 CmsInternalQueryInformationStorage
+0x18000d190 CmsInternalSetContainerDebugFlags
+0x18000d1f0 CmsInternalSetContainerDebugPausePolicy
+0x18000d250 CmsInternalSetContainerManualStateFlags
+0x18000d2c0 CmsInternalSetCustomHeartbeatSettings
+0x18000d400 CmsInternalSetDebugConfiguration
+0x18000d4b0 CmsInternalSetGlobalDebugFlags
+0x18000d5a0 CmsInternalSetManualHostStateFlags
+0x18000d690 CmsDeletePersistedStorage
+0x18000d6a0 Container::Manager::Rpc::InvokeStubFunction<long (*)(void * *),void * * &>(long (*)(void * *),void * * &)
+0x18000d704 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,void * *),void *,void * * &>(long (*)(void *,void * *),void * &&,void * * &)
+0x18000d770 Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CLIENT_ID,_CMS_LAYER_PROPERTIES *,_GUID *,ushort * *,void * *),void *,_CMS_CLIENT_ID &,_CMS_LAYER_PROPERTIES * &,_GUID *,ushort * *,void * *>(long (*)(void *,_CMS_CLIENT_ID,_CMS_LAYER_PROPERTIES *,_GUID *,ushort * *,void * *),void * &&,_CMS_CLIENT_ID &,_CMS_LAYER_PROPERTIES * &,_GUID * &&,ushort * * &&,void * * &&)
+0x18000d80c Container::Manager::Rpc::InvokeStubFunction<long (*)(void *,_CMS_CLIENT_ID,_GUID *,_GUID *,void * *),void * &,_CMS_CLIENT_ID &,_GUID * &,_GUID *,void * *>(long (*)(void *,_CMS_CLIENT_ID,_GUID *,_GUID *,void * *),void * &,_CMS_CLIENT_ID &,_GUID * &,_GUID * &&,void * * &&)
+0x18000d8a0 CmsServicingActivateTransaction
+0x18000d8f0 CmsServicingAdjustLayer
+0x18000d950 CmsServicingAdjustMappedStorage
+0x18000d9c0 CmsServicingCloseLayer
+0x18000da50 CmsServicingCloseTransaction
+0x18000dab0 CmsServicingCommitTransaction
+0x18000db00 CmsServicingCreateLayer
+0x18000dd70 CmsServicingCreateStorageTransacted
+0x18000de90 CmsServicingDeleteLayer
+0x18000def0 CmsServicingEnumerateStorages
+0x18000e0b0 CmsServicingGetLayerId
+0x18000e0d0 CmsServicingGetLayerPath
+0x18000e0e0 CmsServicingOpenTransaction
+0x18000e200 CmsServicingPersistLayer
+0x18000e260 CmsServicingSetupViewOfLayer
+0x18000e2c0 CmsServicingWaitForPlatformReady
+0x18000e314 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>::operator=(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>> &&)
+0x18000e39c Csl::DuplicateSecurityDescriptor(void *,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>> &)
+0x18000e4a0 <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *)
+0x18000e4d0 <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *)
+0x18000e500 <lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x18000e580 <lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x18000e614 wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x18000e6d4 wistd::function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::~function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>(void)
+0x18000e6fc wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x18000e7e4 wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x18000e9c4 wil::details_abi::RawUsageIndex::~RawUsageIndex(void)
+0x18000ea08 wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x18000eac0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x18000eb30 wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x18000eb70 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x18000eba4 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x18000efe0 wil::details::FeatureStateManager::EnsureStateData(void)
+0x18000f0c0 wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x18000f170 wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x18000f44c wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x18000f570 wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x18000f6b8 wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x18000f7e4 wil::details_abi::UsageIndexes::Record(void)
+0x18000f8f4 wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x18000fa40 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x18000fa78 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x18000fab0 wil::details_abi::FeatureStateData::RecordUsage(void)
+0x18000fb54 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x18000fccc wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x1800100c0 wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x180010484 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x1800106c4 wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x1800107f8 wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x180010908 wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x180010a2c wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x180010ac4 wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x180010bb8 wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x180010c2c wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x180010cd0 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x180010e10 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x180010e50 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x180010ea8 wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x180010fc0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__move(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x180010fe4 wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x180011088 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x180011178 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x180011210 wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x180011404 wil_details_NtQueryWnfStateData
+0x1800114ac wil_details_NtUpdateWnfStateData
+0x180011568 Container::Manager::Rpc::ConnectToServer(void *,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (*)(void *),&wil::details::WpRpcBindingFree(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>> &)
+0x1800116d0 MIDL_user_allocate
+0x180011710 MIDL_user_free
+0x180011750 CmsRpcClt_ActivateTransaction
+0x180011774 CmsRpcClt_AddHostNetworkToContainer
+0x1800117b0 CmsRpcClt_AdjustLayer
+0x1800117f0 CmsRpcClt_AdjustMappedStorage
+0x180011830 CmsRpcClt_CloseActivity
+0x180011860 CmsRpcClt_CloseContainer
+0x180011890 CmsRpcClt_CloseLayer
+0x1800118c0 CmsRpcClt_CloseProcess
+0x1800118f0 CmsRpcClt_CloseStorage
+0x180011914 CmsRpcClt_CloseTransaction
+0x180011938 CmsRpcClt_CollectContainerMemoryState
+0x180011970 CmsRpcClt_CommitTransaction
+0x180011994 CmsRpcClt_ContainerSimulateUnresponsive
+0x1800119d0 CmsRpcClt_CopyContainerTrace
+0x180011a04 CmsRpcClt_CopyLayerTrace
+0x180011a50 CmsRpcClt_CrashContainer
+0x180011a74 CmsRpcClt_CreateActivity
+0x180011ab0 CmsRpcClt_CreateContainer
+0x180011b24 CmsRpcClt_CreateContainerWithContainerStorage
+0x180011b9c CmsRpcClt_CreateLayer
+0x180011bf0 CmsRpcClt_CreateProcessInContainer
+0x180011c68 CmsRpcClt_CreateStorage
+0x180011cb0 CmsRpcClt_CreateStorageTransacted
+0x180011d00 CmsRpcClt_DeleteLayer
+0x180011d30 CmsRpcClt_DeleteStorage
+0x180011d60 CmsRpcClt_EnableContainerNotifications
+0x180011d84 CmsRpcClt_GetContainerActivityInfos
+0x180011dbc CmsRpcClt_GetContainerDebugFlags
+0x180011df0 CmsRpcClt_GetContainerFriendlyName
+0x180011e30 CmsRpcClt_GetContainerResponsiveness
+0x180011e64 CmsRpcClt_GetContainerSecurityInformation
+0x180011ea0 CmsRpcClt_GetContainerState
+0x180011ed4 CmsRpcClt_GetContainerTelemetryId
+0x180011f10 CmsRpcClt_GetSiloObjectRootPath
+0x180011f50 CmsRpcClt_HasContainerStarted
+0x180011f84 CmsRpcClt_InitiateShutdownContainer
+0x180011fc0 CmsRpcClt_IsContainerMemoryHostingProcessTrimEligible
+0x180011ff4 CmsRpcClt_MapFileToContainer
+0x18001202c CmsRpcClt_MapFolderToContainer
+0x180012060 CmsRpcClt_MapNamedPipeToContainer
+0x1800120a0 CmsRpcClt_MapStorageToContainer
+0x1800120e0 CmsRpcClt_MapVirtualDiskToContainer
+0x180012118 CmsRpcClt_OpenContainer
+0x180012178 CmsRpcClt_OpenContainerByMemoryHostingProcess
+0x1800121e4 CmsRpcClt_OpenContainerMemoryHostingProcess
+0x18001221c CmsRpcClt_OpenContainerStorage
+0x180012254 CmsRpcClt_OpenLayer
+0x18001229c CmsRpcClt_OpenProcessInContainer
+0x1800122e0 CmsRpcClt_OpenStorage
+0x180012320 CmsRpcClt_OpenTransaction
+0x180012360 CmsRpcClt_PerformLargificationContainer
+0x180012390 CmsRpcClt_PersistLayer
+0x1800123b4 CmsRpcClt_QueryContainerMemoryInfo
+0x1800123e8 CmsRpcClt_QueryInformationContainerStorage
+0x18001241c CmsRpcClt_QueryInformationNetwork
+0x180012454 CmsRpcClt_RemoveHostNetworkFromContainer
+0x180012488 CmsRpcClt_ResizeContainerStorage
+0x1800124bc CmsRpcClt_SetContainerDebugFlags
+0x1800124f0 CmsRpcClt_SetContainerDebugPausePolicy
+0x180012524 CmsRpcClt_SetContainerManualStateFlags
+0x180012560 CmsRpcClt_SetDebugConfigurationForLayer
+0x1800125a0 CmsRpcClt_SetDebugConfigurationForStorage
+0x1800125d4 CmsRpcClt_SetupViewOfLayer
+0x180012610 CmsRpcClt_SetupViewOfMappedStorage
+0x180012650 CmsRpcClt_StartActivityAsync
+0x180012674 CmsRpcClt_TerminateContainer
+0x1800126b0 CmsRpcClt_TerminateProcess
+0x1800126f0 CmsRpcClt_UnmapFileFromContainer
+0x180012730 CmsRpcClt_UnmapFolderFromContainer
+0x180012770 CmsRpcClt_UnmapNamedPipeFromContainer
+0x1800127b0 CmsRpcClt_UnmapStorageFromContainer
+0x1800127f0 CmsRpcClt_UnmapVirtualDiskFromContainer
+0x180012824 CmsRpcClt_UpdateContainerGpuConfiguration
+0x180012860 CmsRpcClt_WaitForPlatformReady
+0x180012884 CmsRpcClt_EnableOrDisableDevelopmentMode
+0x1800128d0 CmsRpcClt_EnumerateContainerStoragesForServicing
+0x180012910 CmsRpcClt_EnumerateContainers
+0x180012948 CmsRpcClt_GetDebugLayerPath
+0x180012994 CmsRpcClt_GetGlobalDebugFlags
+0x1800129c8 CmsRpcClt_GetManualHostStateFlags
+0x180012a00 CmsRpcClt_IsManualHotPatchModeEnabled
+0x180012a34 CmsRpcClt_SetCustomHeartbeatSettings
+0x180012a70 CmsRpcClt_SetGlobalDebugFlags
+0x180012aa4 CmsRpcClt_SetManualHostStateFlags
+0x180012ad8 __GSHandlerCheck
+0x180012afc __GSHandlerCheckCommon
+0x180012b60 __GSHandlerCheck_EH4
+0x180012bf0 _alloca_probe
+0x180012c44 __C_specific_handler_noexcept_0
+0x180012c50 memcmp_0
+0x180012c5c memcpy_0
+0x180012c68 memmove_0
+0x180012c90 _guard_dispatch_icall
+0x180012cb0 _guard_dispatch_icall_nop
+0x180012cd0 _guard_xfg_dispatch_icall_nop
+0x180012d68 `operator new'::`1'::catch$0
+0x180012da7 `Container::Manager::Rpc::InvokeStubFunction<long (__cdecl*)(void *,void * *),void *,void * * &>'::`1'::filt$0
+0x180012dcf `Container::Manager::Rpc::InvokeStubFunction<long (__cdecl*)(void *,_GUID *,enum _CMS_CLIENT_ID,_CMS_CONTAINER_PROPERTIES *,unsigned char *,unsigned long,unsigned long,_WNF_STATE_NAME *,void * *),void *,_GUID * &,enum _CMS_CLIENT_ID &,_CMS_CONTAINER_PROPERTIES * &,unsigned char *,unsigned long &,unsigned long &,_WNF_STATE_NAME *,void * *>'::`1'::filt$0
+0x180012df7 `Container::Manager::Rpc::InvokeStubFunction<long (__cdecl*)(void *,_GUID *,enum _CMS_CLIENT_ID,unsigned long,_WNF_STATE_NAME *,enum _CMS_CONTAINER_TYPE *,void * *),void *,_GUID * &,enum _CMS_CLIENT_ID &,unsigned long &,_WNF_STATE_NAME *,enum _CMS_CONTAINER_TYPE *,void * *>'::`1'::filt$0
+0x180012e1f `Container::Manager::Rpc::InvokeStubFunction<long (__cdecl*)(void *,enum _CMS_CLIENT_ID,_GUID *,_GUID *,void * *),void * &,enum _CMS_CLIENT_ID &,_GUID * &,_GUID *,void * *>'::`1'::filt$0
+0x180012e47 `Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::NotificationDeliveryThread'::`1'::dtor$0
+0x180012e59 `Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::NotificationDeliveryThread'::`1'::dtor$1
+0x180012e6b `Csl::InProcNotificationSubscriber<_CMS_PROCESS_NOTIFICATION,1>::NotificationDeliveryThread'::`1'::catch$21
+0x180012e94 `wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$1
+0x180012ea6 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x180012eb8 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x180012ed0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x180012f00 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x180012f20 `dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''
+0x180012f60 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x180013010 _guard_dispatch_icall$thunk$10345483385596137414

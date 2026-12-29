@@ -1,0 +1,328 @@
+// Binary: rdvvmtransport.dll
+// Total functions: 325 | Decompiled (non-boilerplate): 165
+
+0x180001010 `dynamic initializer for 'std::_Error_objects<int>::_Generic_object''
+0x180001030 `dynamic initializer for 'std::_Error_objects<int>::_Iostream_object''
+0x180001050 `dynamic initializer for 'std::_Error_objects<int>::_System_object''
+0x180001064 operator new(unsigned __int64)
+0x18000109c std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x1800010c4 std::bad_alloc::bad_alloc(void)
+0x18000110c std::logic_error::logic_error(std::logic_error const &)
+0x180001134 std::length_error::length_error(char const *)
+0x18000116c std::bad_alloc::~bad_alloc(void)
+0x180001184 std::out_of_range::~out_of_range(void)
+0x180001190 std::bad_alloc::`vector deleting destructor'(uint)
+0x1800011d0 std::length_error::`scalar deleting destructor'(uint)
+0x180001208 std::_Xbad_alloc(void)
+0x180001230 std::_Xlength_error(char const *)
+0x18000125c std::_Xout_of_range(char const *)
+0x180001288 std::_Syserror_map(int)
+0x1800012b8 std::_Winerror_map(int)
+0x1800012f0 pre_c_init
+0x18000132c _CRT_INIT
+0x180001570 _DllMainCRTStartup
+0x1800015b4 __DllMainCRTStartup
+0x1800017c7 operator delete(void *)
+0x1800017d3 __CxxFrameHandler4_0
+0x1800017e8 _onexit_0
+0x180001880 atexit
+0x1800018a0 _purecall_0
+0x1800018ac __std_terminate
+0x1800018bd _callnewh_0
+0x1800018c9 exception::exception(char const * const &)
+0x1800018d5 exception::exception(char const * const &,int)
+0x1800018e1 exception::exception(exception const &)
+0x1800018ed exception::~exception(void)
+0x180001900 exception::what(void)
+0x18000190c _CxxThrowException_0
+0x180001918 __CxxFrameHandler3_0
+0x180001926 memcpy_0
+0x180001932 memmove_0
+0x180001940 type_info::`scalar deleting destructor'(uint)
+0x180001976 _XcptFilter_0
+0x180001982 _amsg_exit_0
+0x180001990 _FindPESection
+0x1800019e0 _IsNonwritableInCurrentImage
+0x180001a40 _ValidateImageBase
+0x180001a74 __security_init_cookie
+0x180001b53 _initterm_0
+0x180001b5f __C_specific_handler_0
+0x180001b6c __raise_securityfailure
+0x180001bb0 __report_gsfailure
+0x180001d54 _lock_0
+0x180001d60 _unlock_0
+0x180001d6c __dllonexit_0
+0x180001d88 operator new[](unsigned __int64)
+0x180001d8d __tailMerge_rpcrt4_dll
+0x180001e0c __imp_load_UuidToStringW
+0x180001e1e __imp_load_RpcStringFreeW
+0x180001e30 __imp_load_UuidCompare
+0x180001e42 __imp_load_RpcBindingFree
+0x180001e54 __imp_load_RpcStringBindingComposeW
+0x180001e66 __imp_load_RpcBindingFromStringBindingW
+0x180001e78 __imp_load_RpcEpResolveBinding
+0x180001e8a __imp_load_RpcAsyncInitializeHandle
+0x180001e9c __imp_load_RpcAsyncCompleteCall
+0x180001eae __imp_load_RpcAsyncCancelCall
+0x180001eba __tailMerge_api_ms_win_security_sddl_l1_1_0_dll
+0x180001f39 __imp_load_ConvertStringSecurityDescriptorToSecurityDescriptorW
+0x180001f4b __imp_load_Ndr64AsyncClientCall
+0x180001f57 __tailMerge_winsta_dll
+0x180001fd6 __imp_load_WinStationGetRedirectAuthInfo
+0x180001fe8 ATL::CComBSTR::~CComBSTR(void)
+0x180002000 std::_Iostream_error_category::`scalar deleting destructor'(uint)
+0x180002034 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Copy(unsigned __int64,unsigned __int64)
+0x180002134 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Tidy(bool,unsigned __int64)
+0x18000219c std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Xlen(void)
+0x1800021b4 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Xran(void)
+0x1800021cc std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &,unsigned __int64,unsigned __int64)
+0x1800022d8 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign(char const *,unsigned __int64)
+0x1800023e0 std::_System_error_category::default_error_condition(int)
+0x180002430 std::error_category::default_error_condition(int)
+0x180002450 std::error_category::equivalent(std::error_code const &,int)
+0x180002470 std::error_category::equivalent(int,std::error_condition const &)
+0x1800024b0 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::erase(unsigned __int64,unsigned __int64)
+0x180002550 std::_Generic_error_category::message(int)
+0x1800025c0 std::_Iostream_error_category::message(int)
+0x180002650 std::_System_error_category::message(int)
+0x1800026c0 std::_Generic_error_category::name(void)
+0x1800026d0 std::_Iostream_error_category::name(void)
+0x1800026e0 std::_System_error_category::name(void)
+0x1800026f0 ATL::CComPtr<CRdvVmbusTransport>::~CComPtr<CRdvVmbusTransport>(void)
+0x180002718 StringCchCopyW(ushort *,unsigned __int64,ushort const *)
+0x18000278c DllMain
+0x180002920 MIDL_user_allocate
+0x180002940 MIDL_user_free
+0x180002960 RdvTransport_CreateInstance
+0x180002c30 RdvTransport_GetInstance
+0x180002c90 RdvTransport_TerminateInstance
+0x180002d54 WPP_SF_
+0x180002d80 WPP_SF_d
+0x180002dd0 WppControlCallback
+0x180002e68 std::_Tree_buy<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>::_Buynode<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>(std::pair<ushort * const,tagRDVVMT_VM_DETAILS *> &&)
+0x180002e98 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::_Insert_at<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::_Nil>(bool,std::_Tree_node<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,void *> *,std::pair<ushort * const,tagRDVVMT_VM_DETAILS *> &&,std::_Nil)
+0x180003134 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::_Insert_nohint<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::_Nil>(bool,std::pair<ushort * const,tagRDVVMT_VM_DETAILS *> &&,std::_Nil)
+0x180003290 CRdvVmbusTransport::CRdvVmbusTransport(tagRDV_VMENDPOINT_ROLE)
+0x180003368 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::~_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>(void)
+0x1800033f0 CAutoLocker::~CAutoLocker(void)
+0x180003408 CRdvVmbusTransport::~CRdvVmbusTransport(void)
+0x180003554 CTSObjBase::~CTSObjBase(void)
+0x18000356c CTSUnknownImpl::~CTSUnknownImpl(void)
+0x180003580 [thunk]:CRdvVmbusTransport::`vector deleting destructor'`adjustor{8}' (uint)
+0x180003590 [thunk]:CRdvVmbusTransport::`vector deleting destructor'`adjustor{32}' (uint)
+0x1800035a0 CRdvVmbusTransport::`scalar deleting destructor'(uint)
+0x1800035e0 CTSObjBase::`vector deleting destructor'(uint)
+0x180003620 CTSUnknownImpl::`scalar deleting destructor'(uint)
+0x180003660 RdvVmbusFuncs::AddRef(void)
+0x180003680 CRdvVmbusTransport::CloseVmEndPoint(IRdvVmEndPoint *)
+0x180003690 CRdvVmbusTransport::CreateInstance(tagRDV_VMENDPOINT_ROLE,CRdvVmbusTransport * *)
+0x1800037d0 CRdvVmbusTransport::CreateVmEndPoint(tagRDV_VMENDPOINT_PROPERTIES *,IRdvVmEndPointSink *,IRdvVmEndPoint * *)
+0x180003b68 CRdvVmbusTransport::GetEntryFromTable(_GUID *,_GUID *)
+0x180003c54 CRdvVmbusTransport::GetEntryFromVmTable(_GUID *)
+0x180003d84 CRdvVmbusTransport::GetInstance(IRdvVmbusTransport * *)
+0x180003e70 CRdvVmbusTransport::Initialize(void)
+0x180004090 CTSObjBase::Initialize(void)
+0x1800040a0 CRdvVmbusTransport::InternalCloseVmEndPoint(IRdvVmEndPoint *,int)
+0x18000432c CRdvVmbusTransport::InternalCreateVmEndPoint(tagRDV_VMENDPOINT_PROPERTIES *,IRdvVmEndPointSink *,IRdvVmEndPoint * *)
+0x180004800 CTSUnknownImpl::NonDelegatingAddRef(void)
+0x180004820 CRdvVmbusTransport::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x1800048a0 CTSUnknownImpl::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x1800048f0 CTSUnknownImpl::NonDelegatingRelease(void)
+0x180004940 CRdvVmbusTransport::CVmDetailMap::OnClear(tagRDVVMT_VM_DETAILS *)
+0x180004970 CRdvVmChannelEndPoint::QueryInterface(_GUID const &,void * *)
+0x180004990 CRdvVmChannelEndPoint::CRdvEndPointSink::QueryInterface(_GUID const &,void * *)
+0x1800049b0 CRdvVmChannelEndPoint::Release(void)
+0x1800049d0 CRdvVmChannelIo::Release(void)
+0x1800049f0 CRdvVmbusTransport::ReportStateChange(_GUID,tagRdvVmState,void *)
+0x180004dc0 CRdvVmbusTransport::Terminate(void)
+0x180004fd0 CTSObjBase::Terminate(long)
+0x180004fe0 VmRdvCore_GetInstance_Export(IRdvVmbusTransport * *)
+0x180005038 std::_Tree_alloc<0,std::_Tree_base_types<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>>::_Buyheadnode(void)
+0x180005078 std::_Tree_buy<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>::_Buynode0(void)
+0x1800050c4 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::_Erase(std::_Tree_node<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,void *> *)
+0x180005120 std::_Tree_buy<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>::_Freenode0(std::_Tree_node<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>,void *> *)
+0x180005138 std::_Tree<std::_Tmap_traits<ushort *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>,0>>::erase(std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<ushort * const,tagRDVVMT_VM_DETAILS *>>>>)
+0x1800055f0 CRdvVmbusTransport::get_Role(void)
+0x1800055fc WPP_SF_S
+0x180005664 WPP_SF_SLL
+0x1800056f4 WPP_SF_SS
+0x1800057a8 WPP_SF_SSL
+0x18000586c WPP_SF_SSLd
+0x180005940 WPP_SF_SSd
+0x180005a10 ATL::CComVariant::~CComVariant(void)
+0x180005a30 [thunk]:RdvVmbusFuncs::`vector deleting destructor'`adjustor{8}' (uint)
+0x180005a40 [thunk]:RdvVmbusFuncs::`vector deleting destructor'`adjustor{32}' (uint)
+0x180005a50 RdvVmbusFuncs::`scalar deleting destructor'(uint)
+0x180005aa0 RdvVmbusFuncs::GetInstance(RdvVmbusFuncs * *)
+0x180005ae0 RdvVmbusFuncs::GetVmNameFromGuid(tagRDV_VMENDPOINT_ROLE,_GUID *,ushort *,ulong)
+0x180006120 RdvVmbusFuncs::Initialize(void)
+0x180006190 RdvVmbusFuncs::LoadVmbusPipeFns(void)
+0x180006410 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x18000648c RdvVmbusFuncs::Terminate(void)
+0x1800064e0 CRdvVmChannelEndPoint::CRdvEndPointSink::~CRdvEndPointSink(void)
+0x180006550 CRdvVmChannelEndPoint::~CRdvVmChannelEndPoint(void)
+0x180006670 [thunk]:CRdvVmChannelEndPoint::CRdvEndPointSink::`vector deleting destructor'`adjustor{8}' (uint)
+0x180006680 [thunk]:CRdvVmChannelEndPoint::CRdvEndPointSink::`vector deleting destructor'`adjustor{32}' (uint)
+0x180006690 [thunk]:CRdvVmChannelEndPoint::`vector deleting destructor'`adjustor{8}' (uint)
+0x1800066a0 [thunk]:CRdvVmChannelEndPoint::`vector deleting destructor'`adjustor{48}' (uint)
+0x1800066b0 [thunk]:CRdvVmChannelEndPoint::`vector deleting destructor'`adjustor{72}' (uint)
+0x1800066c0 CRdvVmChannelEndPoint::CRdvEndPointSink::`scalar deleting destructor'(uint)
+0x180006700 CRdvVmChannelEndPoint::`vector deleting destructor'(uint)
+0x180006740 CThread::`scalar deleting destructor'(uint)
+0x180006780 CRdvVmChannelEndPoint::AddRef(void)
+0x1800067a0 CRdvVmPipeBase::ClosePipe(void)
+0x1800067d0 CRdvVmChannelEndPoint::CreateInstance(tagRDV_VMENDPOINT_PROPERTIES *,tagRDV_VMENDPOINT_ROLE,RdvVmEventMonitor *,IRdvVmEndPointSink *,CRdvVmChannelEndPoint * *)
+0x180006a2c CRdvVmChannelEndPoint::CreatePipes(void)
+0x180006cfc CRdvVmChannelEndPoint::DoWeExit(long)
+0x180006dc4 CRdvVmChannelEndPoint::Initialize(tagRDV_VMENDPOINT_PROPERTIES *,tagRDV_VMENDPOINT_ROLE,RdvVmEventMonitor *)
+0x180007130 CRdvVmChannelEndPoint::NamedPipeReadSetup(void)
+0x180007250 CRdvVmChannelEndPoint::CRdvEndPointSink::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x1800072d0 CRdvVmChannelEndPoint::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x180007350 CRdvVmChannelEndPoint::CRdvEndPointSink::OnDataReceived(ulong,void const *)
+0x1800074e0 CRdvVmChannelEndPoint::CRdvEndPointSink::OnEpStateChange(tagRdvVmEndpointState,long)
+0x1800075f0 CRdvVmChannelEndPoint::Read(ulong)
+0x1800076f0 CRdvVmChannelEndPoint::RegisterSink(IRdvVmEndPointSink *)
+0x180007950 CThread::ResumeThread(void)
+0x1800079b4 CRdvVmChannelEndPoint::SendCancel(void)
+0x1800079f0 CThread::StartThread(ulong)
+0x180007b40 CThread::StopThread(long *,ulong)
+0x180007cd0 CThread::SuspendThread(void)
+0x180007d60 CRdvVmChannelEndPoint::Terminate(int)
+0x180007fcc CRdvVmChannelEndPoint::TerminatePipes(void)
+0x1800080e0 CRdvVmChannelEndPoint::ThreadProc(void)
+0x1800085f0 CRdvVmChannelEndPoint::Trace(ushort const *,...)
+0x1800086a0 CRdvVmPipeBase::Trace(ushort *,ulong)
+0x1800086b0 CRdvVmChannelEndPoint::VmbusPipeReadSetup(void)
+0x1800087d0 CRdvVmChannelEndPoint::WaitForOnline(uint)
+0x180008840 CRdvVmChannelEndPoint::WaitForReadThreadsToExit(void)
+0x180008af0 CRdvVmChannelEndPoint::Write(IUnknown *,void const *,ulong)
+0x180008b80 CRdvVmChannelEndPoint::get_State(void)
+0x180008bb0 CRdvVmChannelEndPoint::staticAsyncNamedPipeReadThreadProc(void *)
+0x180008c00 CRdvVmChannelEndPoint::staticAsyncVmbusPipeReadThreadProc(void *)
+0x180008c50 CThread::staticThreadProc(void *)
+0x180008c80 WPP_SF_SSS
+0x180008d84 WPP_SF_SSSSd
+0x180008ee8 WPP_SF_SSSd
+0x180008ffc WPP_SF_Sd
+0x18000907c RdvVmEventMonitor::~RdvVmEventMonitor(void)
+0x1800090e0 [thunk]:RdvVmEventMonitor::`vector deleting destructor'`adjustor{8}' (uint)
+0x1800090f0 [thunk]:RdvVmEventMonitor::`vector deleting destructor'`adjustor{32}' (uint)
+0x180009100 RdvVmEventMonitor::`scalar deleting destructor'(uint)
+0x180009140 RdvVmEventMonitor::CreateInstance(uint,void * *,RdvVmEventMonitor * *)
+0x1800092b0 RdvVmEventMonitor::Initialize(uint,void * *)
+0x180009388 RdvVmEventMonitor::InternalWaitForMultipleObjects(uint,void * *,uint,uint &)
+0x180009600 RdvVmEventMonitor::MsgWaitForMultipleObjects(HWND__ *,void *)
+0x180009898 RdvVmEventMonitor::Terminate(void)
+0x180009910 RdvVmEventMonitor::WaitForSingleObject(void *,uint)
+0x180009984 RdvVmEventMonitor::WaitForTimeout(uint)
+0x180009a48 CRdvVmNamedPipe::~CRdvVmNamedPipe(void)
+0x180009ac0 [thunk]:CRdvVmNamedPipe::`vector deleting destructor'`adjustor{8}' (uint)
+0x180009ad0 [thunk]:CRdvVmNamedPipe::`vector deleting destructor'`adjustor{32}' (uint)
+0x180009ae0 CRdvVmNamedPipe::`vector deleting destructor'(uint)
+0x180009b20 CRdvVmNamedPipe::AsyncCreateVmEndPoint(void *,ushort const *,_GUID *,ulong)
+0x180009fe4 CRdvVmNamedPipe::ConnectToPipe(void)
+0x18000a5f4 CRdvVmNamedPipe::CreateNamedPipeClient(void)
+0x18000a6d4 CRdvVmNamedPipe::CreateNamedPipeServer(void)
+0x18000aae0 CRdvVmNamedPipe::CreatePipe(void)
+0x18000ac20 CRdvVmNamedPipe::DisconnectPipe(void)
+0x18000acf4 CRdvVmNamedPipe::GetVmWPProcessId(ushort const *,ulong *)
+0x18000b248 CRdvVmNamedPipe::MakeVdevRpcCall(void)
+0x18000b604 CRdvVmNamedPipe::OpenVdevServer(ushort const *,void * *)
+0x18000b7c0 CRdvVmNamedPipe::Setup(void)
+0x18000bb9c CRdvVmbusChannel::~CRdvVmbusChannel(void)
+0x18000bbf0 [thunk]:CRdvVmbusChannel::`vector deleting destructor'`adjustor{8}' (uint)
+0x18000bc00 [thunk]:CRdvVmbusChannel::`vector deleting destructor'`adjustor{32}' (uint)
+0x18000bc10 CRdvVmbusChannel::`scalar deleting destructor'(uint)
+0x18000bc50 CRdvVmbusChannel::AsyncGuestWaitChannel(ushort const *,_GUID const *,_GUID const *,uint,_VMBUS_PIPE_CHANNEL_INFO *)
+0x18000c0e8 CRdvVmbusChannel::CreateGuestChannel(void)
+0x18000c360 CRdvVmbusChannel::CreatePipe(void)
+0x18000c454 CRdvVmbusChannel::CreateVdevChannel(void)
+0x18000c790 CRdvVmbusChannel::DeviceNotificationMsgProc(HWND__ *,uint,unsigned __int64,__int64)
+0x18000cab0 CRdvVmbusChannel::DisconnectPipe(void)
+0x18000cb10 CRdvVmbusChannel::InternalOnOfferNotification(void *,uchar *,_VMBUS_PIPE_CHANNEL_INFO *,_GUID const *)
+0x18000cb98 CRdvVmbusChannel::OfferChannel(void)
+0x18000cdb8 CRdvVmbusChannel::OnOfferNotificationForClient(_VMBUS_PIPE_CHANNEL_INFO *,_GUID const *)
+0x18000cf10 CRdvVmbusChannel::Setup(void)
+0x18000cf20 CRdvVmbusChannel::Trace(ushort *,ulong)
+0x18000d0c4 CRdvVmPipeBase::~CRdvVmPipeBase(void)
+0x18000d170 [thunk]:CRdvVmPipeBase::`vector deleting destructor'`adjustor{8}' (uint)
+0x18000d180 [thunk]:CRdvVmPipeBase::`vector deleting destructor'`adjustor{32}' (uint)
+0x18000d190 CRdvVmPipeBase::`vector deleting destructor'(uint)
+0x18000d1d0 CRdvVmPipeBase::Initialize(RdvVmEventMonitor *,IRdvVmEndPointSink *,ushort const *)
+0x18000d4a8 CRdvVmPipeBase::Read(void)
+0x18000d7b0 CRdvVmPipeBase::SetState(tagRdvVmEndpointState,tagRdvVmEndpointState *)
+0x18000d880 CRdvVmPipeBase::Terminate(void)
+0x18000d9b4 CRdvVmPipeBase::Write(void const *,ulong)
+0x18000da3c CRdvVmChannelIo::~CRdvVmChannelIo(void)
+0x18000dab4 CRdvVmOverlapped::~CRdvVmOverlapped(void)
+0x18000daf0 [thunk]:CRdvVmChannelIo::`vector deleting destructor'`adjustor{8}' (uint)
+0x18000db00 [thunk]:CRdvVmChannelIo::`vector deleting destructor'`adjustor{32}' (uint)
+0x18000db10 CRdvVmChannelIo::`scalar deleting destructor'(uint)
+0x18000db50 CRdvVmChannelIo::Close(void *)
+0x18000dcc0 CRdvVmChannelIo::CreateInstance(RdvVmEventMonitor *,CRdvVmChannelIo * *)
+0x18000de50 CRdvVmChannelIo::FlagSetting(tagRDVVM_FLAG_SETTING,uchar)
+0x18000df40 CRdvVmChannelIo::IoCancel(void *)
+0x18000e0c0 CRdvVmChannelIo::IoStart(ulong)
+0x18000e22c CRdvVmOverlapped::OverlappedCancel(void *)
+0x18000e340 CRdvVmChannelIo::Read(void *,ulong,void *,uint,ulong &,uint)
+0x18000e628 CRdvVmOverlapped::Renew(void)
+0x18000e6d4 CRdvVmChannelIo::Terminate(void)
+0x18000e760 CRdvVmChannelIo::Write(void *,ulong,void const *,uint,ulong &,uint)
+0x18000ea60 CRedirAuthMan::AddRef(void)
+0x18000ea74 CRedirAuthMan::CreateInstance(_GUID *,CRedirAuthMan * *)
+0x18000ebc0 CRedirAuthMan::Initialize(_GUID *)
+0x18000eda0 CRedirAuthMan::OnDataReceived(ulong,void const *)
+0x18000ee70 CRedirAuthMan::OnEpStateChange(tagRdvVmEndpointState,long)
+0x18000ee80 CRedirAuthMan::QueryInterface(_GUID const &,void * *)
+0x18000eef0 CRedirAuthMan::Release(void)
+0x18000ef40 CRedirAuthMan::SendRedirectedAuthInfo(ulong)
+0x18000f280 CRedirAuthMan::Terminate(void)
+0x18000f360 __delayLoadHelper2
+0x18000f3a4 __GSHandlerCheck
+0x18000f3c8 __GSHandlerCheckCommon
+0x18000f42c __GSHandlerCheck_EH4
+0x18000f4b4 __GSHandlerCheck_SEH
+0x18000f546 memset_0
+0x18000f570 __security_check_cookie
+0x18000f5b0 _guard_dispatch_icall
+0x18000f5e0 _guard_dispatch_icall_nop
+0x18000f610 _guard_xfg_dispatch_icall_nop
+0x18000f630 _alloca_probe
+0x18000f9c6 `std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0
+0x18000f9f1 `std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1
+0x18000fa3e `std::_Tree_buy<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *> > >::_Buynode0'::`1'::catch$0
+0x18000fa64 `std::_Tree<std::_Tmap_traits<unsigned short *,tagRDVVMT_VM_DETAILS *,CStringToObjMap<tagRDVVMT_VM_DETAILS>::string_compare,std::allocator<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *> >,0> >::_Insert_nohint<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *>,std::_Nil>'::`1'::catch$0
+0x18000fa81 `CRdvVmbusTransport::CRdvVmbusTransport'::`1'::dtor$0
+0x18000fa97 `CRdvVmbusTransport::CRdvVmbusTransport'::`1'::dtor$1
+0x18000faad `CRdvVmbusChannel::OnOfferNotificationForClient'::`1'::dtor$0
+0x18000fabf `CRdvVmbusTransport::CreateInstance'::`1'::dtor$1
+0x18000fad8 `CRdvVmbusTransport::CreateVmEndPoint'::`1'::dtor$0
+0x18000faea `CRdvVmbusTransport::InternalCloseVmEndPoint'::`1'::dtor$0
+0x18000fafc `CRdvVmChannelIo::CreateInstance'::`1'::dtor$0
+0x18000fb0e `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$1
+0x18000fb20 `CRdvVmChannelEndPoint::RegisterSink'::`1'::dtor$2
+0x18000fb39 `CRdvVmChannelEndPoint::RegisterSink'::`1'::dtor$6
+0x18000fb4f `CRdvVmChannelEndPoint::RegisterSink'::`1'::dtor$7
+0x18000fb65 `CRdvVmbusTransport::InternalCreateVmEndPoint'::`1'::dtor$0
+0x18000fb77 `CRdvVmbusTransport::ReportStateChange'::`1'::dtor$0
+0x18000fb89 `CRdvVmbusTransport::Terminate'::`1'::dtor$1
+0x18000fb9b `std::_Tree_alloc<0,std::_Tree_base_types<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *>,std::allocator<std::pair<unsigned short * const,tagRDVVMT_VM_DETAILS *> > > >::_Buyheadnode'::`1'::catch$0
+0x18000fbc1 `CRdvVmbusChannel::CreateVdevChannel'::`1'::dtor$1
+0x18000fbd3 `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$3
+0x18000fbe5 `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$0
+0x18000fbf7 `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$2
+0x18000fc09 `RdvVmbusFuncs::GetVmNameFromGuid'::`1'::dtor$4
+0x18000fc1b `RdvVmbusFuncs::GetVmNameFromGuid'::`1'::dtor$6
+0x18000fc2d `RdvVmbusFuncs::GetVmNameFromGuid'::`1'::dtor$7
+0x18000fc3f `CRdvVmChannelEndPoint::CreateInstance'::`1'::dtor$0
+0x18000fc51 `CRdvVmNamedPipe::CreateNamedPipeServer'::`1'::dtor$0
+0x18000fc63 `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$4
+0x18000fc75 `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$6
+0x18000fc87 `CRdvVmNamedPipe::GetVmWPProcessId'::`1'::dtor$7
+0x18000fc99 `CRdvVmChannelIo::Write'::`1'::dtor$0
+0x18000fcab `CRdvVmbusChannel::DeviceNotificationMsgProc'::`1'::dtor$0
+0x18000fcbd `CRedirAuthMan::Terminate'::`1'::dtor$0
+0x18000fcd0 `dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''
+0x18000fcf0 `dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''
+0x18000fd10 `dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''
+0x180010010 _guard_dispatch_icall$thunk$10345483385596137414

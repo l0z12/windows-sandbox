@@ -1,0 +1,1743 @@
+// Binary: gpupvdev.dll
+// Total functions: 1740 | Decompiled (non-boilerplate): 527
+
+0x180001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &)
+0x1800012c0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x1800015d4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapSz<ushort>,_tlgWrapSz<ushort>,_tlgWrapperByVal<2>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<1> const &)
+0x1800019d8 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<1> const &)
+0x180001d04 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<1>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByVal<1> const &)
+0x180002044 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x1800020d4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x1800023cc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>,_tlgWrapperByRef<16>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<8> const &)
+0x1800024b4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &)
+0x1800025d0 TraceLoggingRegisterEx_EventRegister_EventSetInformation
+0x180002690 _tlgEnableCallback
+0x18000270c _tlgWriteTransfer_EventWriteTransfer
+0x1800027cc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &)
+0x180002890 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &,_tlgWrapSz<ushort> const &)
+0x18000299c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<1> const &)
+0x180002a70 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<2>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<2> const &)
+0x180002e0c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<8> const &)
+0x1800031a4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x1800032ac _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x180003390 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<2>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<2>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<2> const &)
+0x180003740 `dynamic initializer for '_VML_ETW_TRACE::tls_TraceContext''
+0x1800037a0 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x1800037c0 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x180003860 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x1800038a0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x1800038e0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x180003940 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x180003960 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x1800039e0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180003a00 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x180003a20 `dynamic initializer for 'GpupTraceProvider::g_VirtualMachineName''
+0x180003a40 `dynamic initializer for 'Vml::VmSingletonObject<Vml::VmComClassObject<GpupVdev>,Vml::VmComClassObject<GpupVdev> >::gm_SingletonLock''
+0x180003a70 `dynamic initializer for 'g_GpupVdevEtwTrace''
+0x180003b60 `dynamic initializer for 'g_Module''
+0x180003b80 Concurrency::details::`anonymous namespace'::`dynamic initializer for '_Task_cv''
+0x180003ba0 Concurrency::details::`anonymous namespace'::`dynamic initializer for '_Task_cv_mutex''
+0x180003bc0 `dynamic initializer for 'initlocks''
+0x180003bf0 Concurrency::details::`anonymous namespace'::`dynamic atexit destructor for '_Task_scheduler_main_block_instance''
+0x180003c10 ??__E?$_Immortalize_impl@V?$_ExceptionPtr_static@Vbad_alloc@std@@@?A0x327206fc@@@?A0x327206fc@@YAXXZ
+0x180003c50 ??__E?$_Immortalize_impl@V?$_ExceptionPtr_static@Vbad_exception@std@@@?A0x327206fc@@@?A0x327206fc@@YAXXZ
+0x180003c90 std::`dynamic initializer for 'initlocks''
+0x180003cc0 initialize_legacy_wide_specifiers
+0x180003ce4 __local_stdio_printf_options
+0x180003cf4 __local_stdio_scanf_options
+0x180003d10 initialize_msvcrt_compatibility
+0x180003d40 dllmain_crt_dispatch
+0x180003d98 dllmain_crt_process_attach
+0x180003eb0 dllmain_crt_process_detach
+0x180003f38 dllmain_dispatch
+0x180004070 _DllMainCRTStartup
+0x1800040c0 __dyn_tls_init
+0x180004140 __security_check_cookie
+0x180004164 __scrt_acquire_startup_lock
+0x1800041a4 __scrt_dllmain_after_initialize_c
+0x1800041e0 __scrt_dllmain_before_initialize_c
+0x1800041fc __scrt_dllmain_crt_thread_attach
+0x18000422c __scrt_dllmain_crt_thread_detach
+0x180004248 __scrt_dllmain_exception_filter
+0x1800042b0 __scrt_dllmain_uninitialize_c
+0x1800042e8 __scrt_dllmain_uninitialize_critical
+0x180004304 __scrt_initialize_crt
+0x180004344 __scrt_initialize_onexit_tables
+0x1800043d8 __scrt_is_nonwritable_in_current_image
+0x180004478 __scrt_release_startup_lock
+0x1800044a4 __scrt_uninitialize_crt
+0x1800044d4 _onexit
+0x180004514 atexit
+0x180004534 operator delete(void *,unsigned __int64)
+0x180004540 type_info::`scalar deleting destructor'(uint)
+0x18000456c `eh vector constructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *),void (*)(void *))
+0x1800045e0 `eh vector destructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x180004650 __ArrayUnwind(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x1800046b8 operator new(unsigned __int64)
+0x180004700 __scrt_initialize_thread_safe_statics
+0x1800047e0 __scrt_uninitialize_thread_safe_statics
+0x180004810 _Init_thread_footer
+0x180004878 _Init_thread_header
+0x1800048e0 _Init_thread_notify
+0x180004928 _Init_thread_wait_v2
+0x18000498c operator new[](unsigned __int64)
+0x180004998 operator new(unsigned __int64,std::nothrow_t const &)
+0x1800049bc __security_init_cookie
+0x180004a74 __scrt_initialize_type_info(void)
+0x180004a88 __scrt_uninitialize_type_info(void)
+0x180004a9c __scrt_initialize_default_local_stdio_options
+0x180004ac0 __scrt_get_dyn_tls_init_callback
+0x180004ad0 __crt_debugger_hook
+0x180004ae0 __scrt_fastfail
+0x180004c48 _RTC_Initialize
+0x180004c8c _RTC_Terminate
+0x180004cd8 __raise_securityfailure
+0x180004d20 __report_gsfailure
+0x180004df8 capture_previous_context
+0x180004e84 __isa_available_init
+0x180005038 _get_startup_argv_mode
+0x180005044 __scrt_is_ucrt_dll_in_use
+0x180005058 __scrt_throw_std_bad_alloc(void)
+0x180005080 _guard_check_icall_nop
+0x180005096 _initterm_0
+0x1800050a2 _initterm_e_0
+0x1800050ae __CxxFrameHandler4_0
+0x1800050ba __C_specific_handler_0
+0x1800050c6 __std_terminate_0
+0x1800050d2 _o___std_exception_copy_0
+0x1800050de _o___std_exception_destroy_0
+0x1800050ea __std_type_info_destroy_list
+0x1800050f6 __stdio_common_vsnwprintf_s
+0x180005102 _o___stdio_common_vswprintf_0
+0x18000510e __stdio_common_vswprintf_s
+0x18000511a _o__callnewh_0
+0x180005126 _o__cexit_0
+0x180005132 _o__configure_narrow_argv_0
+0x18000513e _crt_atexit
+0x18000514a _execute_onexit_table
+0x180005156 _initialize_narrow_environment
+0x180005162 _initialize_onexit_table
+0x18000516e _invalid_parameter_noinfo
+0x180005180 _purecall
+0x18000518c _o__register_onexit_function_0
+0x180005198 _o__seh_filter_dll_0
+0x1800051a4 abort
+0x1800051b0 _o_calloc_0
+0x1800051bc free
+0x1800051c8 _o_malloc_0
+0x1800051d4 _o_terminate_0
+0x1800051e0 __current_exception_0
+0x1800051ec __CxxFrameHandler3_0
+0x1800051f8 __current_exception_context_0
+0x180005204 memset_0
+0x180005210 _CxxThrowException_0
+0x18000521c _vsnwprintf_s
+0x18000528c _vsnwprintf
+0x1800052f4 vswprintf_s
+0x180005358 _vscwprintf
+0x1800053a8 __scrt_stub_for_acrt_uninitialize_critical
+0x1800053b4 __scrt_stub_for_is_c_termination_complete
+0x1800053c0 <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *)
+0x1800053f0 <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *)
+0x180005420 <lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x1800054a0 <lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x180005540 <lambda_fee8cea507d2413a58be13acfb66740a>::<lambda_invoker_cdecl>(void *)
+0x18000554c wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180005558 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800055a0 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800055d8 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x18000565c wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x180005724 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000577c wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800057e0 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180005844 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180005ad8 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180005d98 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180005eb4 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x180005f3c swprintf_s<10>(ushort (&)[10],ushort const *,...)
+0x180005f88 wil::verify_hresult<long>(long)
+0x180005f94 wil::ResultException::ResultException(wil::FailureInfo const &)
+0x180005fe8 wil::ResultException::ResultException(wil::ResultException const &)
+0x1800060fc wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x1800061bc std::exception::exception(std::exception const &)
+0x1800061f8 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x180006274 wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x1800062f8 wistd::function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::~function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>(void)
+0x180006320 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x180006344 ??1?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAA@XZ
+0x18000637c wil::details::EnabledStateManager::~EnabledStateManager(void)
+0x1800064c8 wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x180006544 wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x180006724 wil::details_abi::RawUsageIndex::~RawUsageIndex(void)
+0x180006768 wil::ResultException::~ResultException(void)
+0x1800067f0 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x180006858 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x1800068c8 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x18000697c wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x180006a2c operator new(unsigned __int64,void *)
+0x180006a40 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x180006ab0 wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x180006af0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x180006b30 wil::ResultException::`scalar deleting destructor'(uint)
+0x180006b70 std::length_error::`scalar deleting destructor'(uint)
+0x180006bbc wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x180006fbc wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x1800073d0 wil::details_abi::SemaphoreValue::CreateFromPointer(ushort const *,void *)
+0x1800075a0 wil::details::DebugBreak(void)
+0x1800075b4 wil::details::FeatureStateManager::EnsureStateData(void)
+0x180007694 wil::details::EnsureSubscribedToFeatureConfigurationChanges(void)
+0x180007768 wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x180007834 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x180007858 wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x180007af0 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x180007b70 wil::details::ResultStatus::FromResult(long)
+0x180007ba0 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x180007d20 wil::details::GetCurrentModuleName(void)
+0x180007d64 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x18000802c wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x180008098 wil::details::GetLastErrorFailHr(void)
+0x1800080f4 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::GetLocal(bool)
+0x1800081b0 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x1800082a8 wil::details_abi::GetThreadLocalDataCache(bool)
+0x180008374 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x180008510 wil::details::HrToNtStatus(long)
+0x1800086e0 wil::details::IsFeatureConfigured(wil_FeatureState *,uint,bool,wil_FeatureStore,int *)
+0x1800087bc wil::details::K32GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x180008900 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x180008c18 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x180008cb4 wil::details_abi::RawUsageIndex::LowerBound(uchar *,unsigned __int64,void *,unsigned __int64)
+0x180008dc0 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x180008efc wil::details::NtStatusToHr(long)
+0x180008f58 wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x18000906c wil::details::EnabledStateManager::OnStateChange(void)
+0x180009100 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x1800091c0 wil::details::EnabledStateManager::ProcessShutdown(void)
+0x180009290 wil::details_abi::FeatureStateData::ProcessShutdown(void)
+0x180009338 wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x180009484 wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x1800095cc wil::details::RecognizeCaughtExceptionFromCallback(ushort *,unsigned __int64)
+0x180009618 wil::details_abi::UsageIndexes::Record(void)
+0x180009728 wil::details::EnabledStateManager::RecordCachedUsageUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> const &)
+0x1800098fc wil::details::RecordException(long)
+0x180009920 wil::details::RecordFailFast(long)
+0x180009934 wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x180009a70 wil::details::RecordLog(long)
+0x180009a90 wil::details::RecordReturn(long)
+0x180009ab0 wil::details::RecordSRUMFeatureUsage(uint,uint,uint)
+0x180009ae4 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x180009b38 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x180009b90 wil::details_abi::FeatureStateData::RecordUsage(void)
+0x180009c54 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x180009dd0 wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x18000a1e8 wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x18000a5a0 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x18000a73c wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x18000a8f0 wil::details::ResultFromCaughtExceptionInternal(ushort *,unsigned __int64,bool *)
+0x18000a9f0 wil::details::Rethrow(void)
+0x18000aa04 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x18000aa24 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x18000aa50 wil::details::RtlDllShutdownInProgress(void)
+0x18000aad0 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x18000ab50 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x18000ad64 wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x18000ae98 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x18000b3c8 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x18000b4bc StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x18000b564 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x18000b5f4 wil::details::SubscribeFeatureStateCacheToConfigurationChanges(wil_details_FeatureStateCache *,wil_FeatureChangeTime,uint)
+0x18000b69c wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x18000b794 wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x18000b8a8 wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x18000b940 wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x18000ba24 wil::ThrowResultException(wil::FailureInfo const &)
+0x18000ba50 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x18000ba7c wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x18000bd54 wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x18000bdc8 wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x18000be54 VmlDebugSetDefaultTraceFilter(void)
+0x18000c160 VmlpTraceWilFailure(wil::FailureInfo const &)
+0x18000c200 wil::details::WilApiImpl_GetFeatureEnabledState(uint,FEATURE_CHANGE_TIME,int *)
+0x18000c270 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x18000c3c0 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x18000c400 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x18000c458 wil::details::WilApi_RecordFeatureUsageReports(__WIL_RTL_FEATURE_USAGE_DATA *,unsigned __int64)
+0x18000c4c0 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x18000c52c wil::details::WilFailFast(wil::FailureInfo const &)
+0x18000c5e0 wil::details::WilInternalTelAssertUM(char const *,void const *)
+0x18000c6b0 wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x18000c6dc wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x18000c7e8 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x18000c7ef nullsub_1
+0x18000c7f8 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x18000c820 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__move(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x18000c844 wil::details::shared_buffer::create(unsigned __int64)
+0x18000c940 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::destroy(void)
+0x18000c94c wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x18000c9f0 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x18000cae0 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x18000cb78 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x18000cc00 wil::ResultException::what(void)
+0x18000cd10 std::exception::what(void)
+0x18000cd2c wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x18000cf20 VmlDebugTrace
+0x18000cff4 VmlDebugTraceWithError
+0x18000d1ec VmlIsDebugTraceEnabled
+0x18000d264 VmlpDebugTraceCaptureStackTrace
+0x18000d2bc memcpy_s
+0x18000d358 wil_QueryFeatureState
+0x18000d4d0 wil_StagingConfig_LogStagedFeatureUsage
+0x18000d574 wil_details_NtQueryWnfStateData
+0x18000d61c wil_details_NtUpdateWnfStateData
+0x18000d6e0 <lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x18000d740 <lambda_6bd0b0e3f64e994eccd0e7f6e50a2af6>::<lambda_invoker_cdecl>(void)
+0x18000d7e0 <lambda_aa194dc0bf891154933407eb98fb868a>::<lambda_invoker_cdecl>(void *)
+0x18000d840 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >,long>::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >,long><std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> > const &,0>
+0x18000d86c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(ushort *,ushort *,std::allocator<ushort> const &)
+0x18000d954 Concurrency::task<void>::task<void><<lambda_4e74f1e14f4b121e9385f2ad0bfe5279> >
+0x18000dcd0 std::_Task_async_state<long>::_Task_async_state<long><std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> > >
+0x18000dec4 ??$?0W4EventOptions@wil@@$$V@?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@QEAA@$$QEAW4EventOptions@1@@Z
+0x18000df44 std::pair<bool,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>::pair<bool,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>(bool const &,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>> const &)
+0x18000e028 std::shared_ptr<Concurrency::details::_ExceptionHolder>::operator-><Concurrency::details::_ExceptionHolder,0>(void)
+0x18000e034 Marshal::Details::FormatString<32>(ushort (&)[32],ushort const *,...)
+0x18000e098 Marshal::Details::FormatString<39>(ushort (&)[39],ushort const *,...)
+0x18000e0fc Marshal::FromConfigurationXml<Config::Devices::Gpup::GpuPartition,>(ISequentialStream *,bool,Config::Devices::Gpup::GpuPartition *,Marshal::UnmarshalFlags)
+0x18000e3b4 Marshal::FromJson<Resource::Gpup::Allocation,>(Marshal::JsonParser &,Resource::Gpup::Allocation *,Marshal::UnmarshalFlags)
+0x18000e504 Marshal::FromJson<Resource::Gpup::Allocation,>(ushort const *,Resource::Gpup::Allocation *,Marshal::UnmarshalFlags)
+0x18000e5cc Marshal::Details::FromJsonGeneric<ushort,>(Marshal::JsonParser &,ushort *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e61c Marshal::Details::FromJsonGeneric<uint,>(Marshal::JsonParser &,uint *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e668 Marshal::Details::FromJsonGeneric<_GUID,>(Marshal::JsonParser &,_GUID *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e710 Marshal::Details::FromJsonGeneric<_GUID,Marshal::IncludeBraces>(Marshal::JsonParser &,_GUID *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>,Marshal::IncludeBraces)
+0x18000e7cc Marshal::Details::FromJsonGeneric<_LUID,>(Marshal::JsonParser &,_LUID *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e800 Marshal::Details::FromJsonGeneric<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::JsonParser &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e874 Marshal::Details::FromJsonGeneric<Resource::Gpup::AllocationFlags,Marshal::AsUncheckedInteger>(Marshal::JsonParser &,Resource::Gpup::AllocationFlags *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>,Marshal::AsUncheckedInteger)
+0x18000e89c Marshal::Details::FromJsonGeneric<unsigned __int64,>(Marshal::JsonParser &,unsigned __int64 *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e8c4 Marshal::Details::FromJsonGeneric<bool,>(Marshal::JsonParser &,bool *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000e920 Marshal::FromJsonValue<Resource::Gpup::Allocation,>(Marshal::JsonParser &,Resource::Gpup::Allocation *,Marshal::UnmarshalContext const &)
+0x18000e9a0 Marshal::Details::FromJsonVoid<ushort,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000e9b0 Marshal::Details::FromJsonVoid<uint,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000e9c0 Marshal::Details::FromJsonVoid<vmstd::optional<unsigned __int64>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000ea40 Marshal::Details::FromJsonVoid<Resource::Gpup::Allocation,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000ea50 Marshal::Details::FromJsonVoid<Resource::Gpup::GpuPartitionDetails,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000ead0 Marshal::Details::FromJsonVoid<_GUID,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000eae0 Marshal::Details::FromJsonVoid<_GUID,Marshal::IncludeBraces>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000eb00 Marshal::Details::FromJsonVoid<_LUID,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000eb10 Marshal::Details::FromJsonVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000eb20 Marshal::Details::FromJsonVoid<Resource::Gpup::AllocationFlags,Marshal::AsUncheckedInteger>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000eb40 Marshal::Details::FromJsonVoid<unsigned __int64,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000eb50 Marshal::Details::FromJsonVoid<bool,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18000eb5c Marshal::FromRepositoryXml<IVirtualDeviceRepository * &,Config::Devices::Gpup::GpuPartition,>(IVirtualDeviceRepository * &,Config::Devices::Gpup::GpuPartition *,Marshal::UnmarshalFlags)
+0x18000ecc0 Marshal::Details::HexToUInt<ushort>(ushort const *,ushort *)
+0x18000ed80 Marshal::Details::IsDefaultVoid<ushort>(void const *,unsigned __int64)
+0x18000ed90 Marshal::Details::IsDefaultVoid<uint>(void const *,unsigned __int64)
+0x18000eda0 Marshal::Details::IsDefaultVoid<vmstd::optional<unsigned __int64>>(void const *,unsigned __int64)
+0x18000edd0 Marshal::Details::IsDefaultVoid<Resource::Gpup::Allocation>(void const *,unsigned __int64)
+0x18000edf0 Marshal::Details::IsDefaultVoid<_GUID>(void const *,unsigned __int64)
+0x18000ee40 Marshal::Details::IsDefaultVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(void const *,unsigned __int64)
+0x18000eeb0 Marshal::Details::IsDefaultVoid<unsigned __int64>(void const *,unsigned __int64)
+0x18000eec0 Marshal::Details::IsDefaultVoid<bool>(void const *,unsigned __int64)
+0x18000eed4 wil::MakeOrThrow<Marshal::Details::ByteArrayReader,gsl::span<gsl::byte const,-1>>(gsl::span<gsl::byte const,-1> &&)
+0x18000efa0 wil::MakeOrThrow<Marshal::Details::UTF16StringWriter,>(void)
+0x18000f078 RepositoryUtilities::ReadCompressedData<IVirtualDeviceRepository>(IVirtualDeviceRepository *,ushort const *,uchar *,unsigned __int64,unsigned __int64 *)
+0x18000f38c Marshal::Details::ReadXmlGeneric<ushort,>(Marshal::XmlReader &,ushort *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000f454 Marshal::Details::ReadXmlGeneric<uint,>(Marshal::XmlReader &,uint *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000f51c Marshal::Details::ReadXmlGeneric<_GUID,>(Marshal::XmlReader &,_GUID *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000f5e4 Marshal::Details::ReadXmlGeneric<_GUID,Marshal::IncludeBraces>(Marshal::XmlReader &,_GUID *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>,Marshal::IncludeBraces)
+0x18000f6c0 Marshal::Details::ReadXmlGeneric<_LUID,>(Marshal::XmlReader &,_LUID *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000f77c Marshal::Details::ReadXmlGeneric<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::XmlReader &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000f7ec Marshal::Details::ReadXmlGeneric<Resource::Gpup::AllocationFlags,Marshal::AsUncheckedInteger>(Marshal::XmlReader &,Resource::Gpup::AllocationFlags *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>,Marshal::AsUncheckedInteger)
+0x18000f89c Marshal::Details::ReadXmlGeneric<unsigned __int64,>(Marshal::XmlReader &,unsigned __int64 *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000f950 Marshal::Details::ReadXmlGeneric<bool,>(Marshal::XmlReader &,bool *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18000fa90 Marshal::Details::ReadXmlVoid<ushort,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000faa0 Marshal::Details::ReadXmlVoid<uint,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fab0 Marshal::Details::ReadXmlVoid<vmstd::optional<unsigned __int64>,Marshal::ModifierList<>>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fad0 Marshal::Details::ReadXmlVoid<Resource::Gpup::Allocation,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fb50 Marshal::Details::ReadXmlVoid<Resource::Gpup::GpuPartitionDetails,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fbd0 Marshal::Details::ReadXmlVoid<_GUID,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fbe0 Marshal::Details::ReadXmlVoid<_GUID,Marshal::IncludeBraces>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fc00 Marshal::Details::ReadXmlVoid<_LUID,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fc10 Marshal::Details::ReadXmlVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fc20 Marshal::Details::ReadXmlVoid<Resource::Gpup::AllocationFlags,Marshal::AsUncheckedInteger>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fc40 Marshal::Details::ReadXmlVoid<unsigned __int64,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fc50 Marshal::Details::ReadXmlVoid<bool,>(Marshal::XmlReader &,void *,Marshal::UnmarshalContext const &)
+0x18000fc5c wil::details::ReportFailure_Base<0,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18000fc94 wil::details::ReportFailure_CaughtException<1>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x18000fddc wil::details::ReportFailure_CaughtException<2>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x18000ff38 wil::details::ReportFailure_GetLastError<0>(void *,uint,char const *,char const *,char const *,void *)
+0x18000ffb8 wil::details::ReportFailure_Hr<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18001001c wil::details::ReportFailure_HrMsg<0>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x180010094 wil::details::ReportFailure_Msg<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x180010104 wil::details::ReportFailure_NoReturn<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800103e4 wil::details::ReportFailure_NtStatus<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18001044c wil::details::ReportFailure_Win32<0>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x1800104c0 Marshal::Details::SetDefaultVoid<ushort>(void *,unsigned __int64)
+0x1800104d0 Marshal::Details::SetDefaultVoid<Resource::Gpup::AllocationFlags>(void *,unsigned __int64)
+0x1800104e0 Marshal::Details::SetDefaultVoid<vmstd::optional<unsigned __int64>>(void *,unsigned __int64)
+0x180010510 Marshal::Details::SetDefaultVoid<Resource::Gpup::Allocation>(void *,unsigned __int64)
+0x180010590 Marshal::Details::SetDefaultVoid<Resource::Gpup::GpuPartitionDetails>(void *,unsigned __int64)
+0x180010610 Marshal::Details::SetDefaultVoid<_GUID>(void *,unsigned __int64)
+0x180010640 Marshal::Details::SetDefaultVoid<_LUID>(void *,unsigned __int64)
+0x180010660 Marshal::Details::SetDefaultVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(void *,unsigned __int64)
+0x1800106a0 Marshal::Details::SetDefaultVoid<unsigned __int64>(void *,unsigned __int64)
+0x1800106b0 Marshal::Details::SetDefaultVoid<bool>(void *,unsigned __int64)
+0x1800106c0 VmPerf::StartRelatedActivity<GpupTraceProvider::GpupCreateUMED,_GUID const &,_GUID &,unsigned short const *>
+0x180010764 VmPerf::StartRelatedActivity<GpupTraceProvider::GpupUMEDCall,_GUID const &,unsigned short const (&)[11]>
+0x1800107f4 Marshal::ToJsonValue<Resource::Gpup::Allocation,>(Marshal::JsonWriter &,Resource::Gpup::Allocation const &,Marshal::MarshalContext const &)
+0x180010880 Marshal::Details::ToJsonVoid<ushort,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x1800108b0 Marshal::Details::ToJsonVoid<uint,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x1800108e0 Marshal::Details::ToJsonVoid<vmstd::optional<unsigned __int64>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010930 Marshal::Details::ToJsonVoid<Resource::Gpup::Allocation,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010940 Marshal::Details::ToJsonVoid<Resource::Gpup::GpuPartitionDetails,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x1800109d0 Marshal::Details::ToJsonVoid<_GUID,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010a40 Marshal::Details::ToJsonVoid<_GUID,Marshal::IncludeBraces>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010ab0 Marshal::Details::ToJsonVoid<_LUID,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010af0 Marshal::Details::ToJsonVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010b40 Marshal::Details::ToJsonVoid<Resource::Gpup::AllocationFlags,Marshal::AsUncheckedInteger>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010b70 Marshal::Details::ToJsonVoid<unsigned __int64,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010ba0 Marshal::Details::ToJsonVoid<bool,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x180010bd4 VmEventWriteAndReport<ushort const *>(_EVENT_DESCRIPTOR const *,uint,_GUID const &,ushort const *,ushort const * &&)
+0x180010c78 VmEventWriteAndReport<ushort const *,ushort const *,ushort const *>(_EVENT_DESCRIPTOR const *,uint,_GUID const &,ushort const *,ushort const * &&,ushort const * &&,ushort const * &&)
+0x180010d6c RepositoryUtilities::WriteCompressedData<IVirtualDeviceRepository>(IVirtualDeviceRepository *,RepositoryUtilities::WriteOptions,ushort const *,uchar const *,unsigned __int64)
+0x180010f58 Marshal::Details::WriteJson<__int64>(Marshal::JsonWriter &,__int64 const &)
+0x180010fac Marshal::Details::WriteJson<unsigned __int64>(Marshal::JsonWriter &,unsigned __int64 const &)
+0x180011000 Marshal::WriteXml<unsigned __int64,>(Marshal::XmlWriter &,ushort const *,bool,unsigned __int64 const &,Marshal::MarshalContext const &)
+0x1800110c0 Marshal::Details::WriteXmlVoid<ushort,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011190 Marshal::Details::WriteXmlVoid<uint,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011250 Marshal::Details::WriteXmlVoid<vmstd::optional<unsigned __int64>,Marshal::ModifierList<>>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011280 Marshal::Details::WriteXmlVoid<Resource::Gpup::Allocation,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x1800113d0 Marshal::Details::WriteXmlVoid<Resource::Gpup::GpuPartitionDetails,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011520 Marshal::Details::WriteXmlVoid<_GUID,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x1800115b0 Marshal::Details::WriteXmlVoid<_GUID,Marshal::IncludeBraces>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011640 Marshal::Details::WriteXmlVoid<_LUID,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011730 Marshal::Details::WriteXmlVoid<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011770 Marshal::Details::WriteXmlVoid<Resource::Gpup::AllocationFlags,Marshal::AsUncheckedInteger>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011850 Marshal::Details::WriteXmlVoid<unsigned __int64,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011860 Marshal::Details::WriteXmlVoid<bool,>(Marshal::XmlWriter &,ushort const *,bool,void const *,Marshal::MarshalContext const &)
+0x180011920 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Allocate_for_capacity<0>(std::allocator<ushort> &,unsigned __int64 &)
+0x1800119a0 std::vector<void *,std::allocator<void *>>::_Assign_counted_range<void * *>(void * *,unsigned __int64)
+0x180011adc std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Construct<1,ushort const *>(ushort const * const,unsigned __int64)
+0x180011b9c std::_Destroy_range<std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> *,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> * const,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>> &)
+0x180011bd4 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Emplace_reallocate<std::basic_string_view<ushort,std::char_traits<ushort>> &,Marshal::UnmarshalError &>(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> * const,std::basic_string_view<ushort,std::char_traits<ushort>> &,Marshal::UnmarshalError &)
+0x180011f30 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_3fdb14453883e86a37ebade6a7a0ebb0>,ushort>(unsigned __int64,<lambda_3fdb14453883e86a37ebade6a7a0ebb0>,ushort)
+0x180012064 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_7030d12a21dba11210293044e97fe9c7>,ushort const *,unsigned __int64>(unsigned __int64,<lambda_7030d12a21dba11210293044e97fe9c7>,ushort const *,unsigned __int64)
+0x1800121b4 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort>(unsigned __int64,<lambda_b70241e9b5ebaad244db3e52d52cab17>,unsigned __int64,ushort)
+0x1800122f0 std::vector<uint,std::allocator<uint>>::_Resize_reallocate<uint>(unsigned __int64,uint const &)
+0x180012498 std::vector<uchar,std::allocator<uchar>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x1800125f8 std::_UIntegral_to_buff<ushort,unsigned __int64>(ushort *,unsigned __int64)
+0x180012640 _tlgWriteActivityAutoStop<0,4>(_tlgProvider_t const *,_GUID const *)
+0x180012698 Concurrency::details::atomic_exchange<long>(std::atomic<long> &,long)
+0x1800126a4 Concurrency::create_task<<lambda_4e74f1e14f4b121e9385f2ad0bfe5279> >
+0x18001276c std::move<std::tuple<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> > &>
+0x180012778 swprintf_s<18>(ushort (&)[18],ushort const *,...)
+0x1800127c4 wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>(char const *,bool)
+0x180012890 Microsoft::WRL::ComPtr<IUnknown>::ComPtr<IUnknown>(void)
+0x1800128a0 ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Mixin<VirtualDeviceBaseLegacy>(ushort const *)
+0x180012b50 std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >
+0x180012b80 Concurrency::details::_Task_impl<uchar>::_Task_impl<uchar>(Concurrency::details::_CancellationTokenState *,Concurrency::scheduler_ptr)
+0x180012d88 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<char,std::char_traits<char>,std::allocator<char>>(char const * const)
+0x180012eb8 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180012f80 std::tuple<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >::tuple<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >
+0x180012fa4 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(std::initializer_list<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>> const &)
+0x18001306c std::vector<bool,std::allocator<bool>>::vector<bool,std::allocator<bool>>(unsigned __int64,std::allocator<bool> const &)
+0x1800131a4 GpupVdev::GpupVdev(void)
+0x1800134e8 Marshal::JsonParser::JsonParser(std::basic_string_view<ushort,std::char_traits<ushort>>)
+0x180013584 Vml::VmSharableObject::VmSharableObject(void)
+0x180013628 std::_System_error::_System_error(std::_System_error const &)
+0x180013680 Concurrency::details::_TaskCreationCallstack::_TaskCreationCallstack(Concurrency::details::_TaskCreationCallstack const &)
+0x18001372c std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x180013770 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x1800137b4 std::bad_array_new_length::bad_array_new_length(void)
+0x1800137dc std::exception_ptr::exception_ptr(std::exception_ptr const &)
+0x18001380c std::future_error::future_error(std::future_error const &)
+0x180013864 std::future_error::future_error(std::future_errc)
+0x1800138ac Concurrency::invalid_operation::invalid_operation(Concurrency::invalid_operation const &)
+0x1800138f0 Concurrency::invalid_operation::invalid_operation(char const *)
+0x180013970 std::logic_error::logic_error(std::logic_error const &)
+0x1800139b4 std::logic_error::logic_error(char const *)
+0x180013a30 gsl::narrowing_error::narrowing_error(gsl::narrowing_error const &)
+0x180013a74 gsl::narrowing_error::narrowing_error(void)
+0x180013a90 std::runtime_error::runtime_error(std::runtime_error const &)
+0x180013ad4 std::runtime_error::runtime_error(char const *)
+0x180013b50 std::system_error::system_error(std::system_error const &)
+0x180013bb0 std::_Func_class<void,>::~_Func_class<void,>(void)
+0x180013be8 std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >::~_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >
+0x180013c10 std::weak_ptr<Concurrency::details::_Task_impl_base>::~weak_ptr<Concurrency::details::_Task_impl_base>(void)
+0x180013c44 <lambda_f25c37099038263181b5186a3fa41b37>::~<lambda_f25c37099038263181b5186a3fa41b37>(void)
+0x180013c98 wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>(void)
+0x180013d0c wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::ActivityData<GpupTraceProvider,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<GpupTraceProvider,_TlgReflectorTag_Param0IsProviderType>(void)
+0x180013da0 Microsoft::WRL::ComPtr<Marshal::Details::ByteArrayReader>::~ComPtr<Marshal::Details::ByteArrayReader>(void)
+0x180013dcc ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::~Mixin<VirtualDeviceBaseLegacy>(void)
+0x180013e40 wil::details::ScopeExitFnGuard<<lambda_2c30eec4792cfb38aa0749274fb79dec> >::~ScopeExitFnGuard<<lambda_2c30eec4792cfb38aa0749274fb79dec> >
+0x180013e4c Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::~VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>(void)
+0x180013eac Vml::VmComPtr<IVirtualDeviceMigrationTransfer>::~VmComPtr<IVirtualDeviceMigrationTransfer>(void)
+0x180013ed0 std::_Associated_state<long>::~_Associated_state<long>(void)
+0x180013fc0 Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::~_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>
+0x180014034 std::_Packaged_state<long (void)>::~_Packaged_state<long (void)>(void)
+0x180014080 std::_Promise<long>::~_Promise<long>(void)
+0x1800140d8 std::_Task_async_state<long>::~_Task_async_state<long>(void)
+0x18001418c Concurrency::details::_Task_impl<uchar>::~_Task_impl<uchar>(void)
+0x180014218 std::_Tidy_guard<std::vector<uint,std::allocator<uint>>>::~_Tidy_guard<std::vector<uint,std::allocator<uint>>>(void)
+0x180014288 std::_Tidy_guard<std::vector<void *,std::allocator<void *>>>::~_Tidy_guard<std::vector<void *,std::allocator<void *>>>(void)
+0x1800142f8 std::_Tidy_guard<std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>::~_Tidy_guard<std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>(void)
+0x180014318 std::_Uninitialized_backout_al<std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::~_Uninitialized_backout_al<std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(void)
+0x180014350 std::vector<bool,std::allocator<bool>>::~vector<bool,std::allocator<bool>>(void)
+0x18001435c std::basic_string<char,std::char_traits<char>,std::allocator<char>>::~basic_string<char,std::char_traits<char>,std::allocator<char>>(void)
+0x1800143c8 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x180014438 wil::com_ptr_t<IUnknown,wil::err_exception_policy>::~com_ptr_t<IUnknown,wil::err_exception_policy>(void)
+0x180014460 wil::details::lambda_call<<lambda_f21b66f9e3fa4ab6b7decb5a9dd434f0> >::~lambda_call<<lambda_f21b66f9e3fa4ab6b7decb5a9dd434f0> >
+0x180014488 wil::details::lambda_call<<lambda_9007052c9b193608c31c2d1ce9fa0bc3> >::~lambda_call<<lambda_9007052c9b193608c31c2d1ce9fa0bc3> >
+0x1800144b0 wil::details::lambda_call<<lambda_98bf08a996132001d4b39b3bed16ff53> >::~lambda_call<<lambda_98bf08a996132001d4b39b3bed16ff53> >
+0x1800144d8 std::lock_guard<std::mutex>::~lock_guard<std::mutex>(void)
+0x180014508 std::optional<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>::~optional<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(void)
+0x180014530 std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>::~pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>(void)
+0x18001453c std::pair<bool,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>::~pair<bool,std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>>(void)
+0x18001454c ??1?$shared_any_t@V?$event_t@V?$shared_storage@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@QEAA@XZ
+0x1800145a0 wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&CloseHandle(void *)>>>(void)
+0x1800145cc wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&DevObjDestroyDeviceInfoList(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&DevObjDestroyDeviceInfoList(void *)>>>(void)
+0x1800145f8 std::unique_lock<std::mutex>::~unique_lock<std::mutex>(void)
+0x18001462c std::unique_ptr<uchar [0],std::default_delete<uchar [0]>>::~unique_ptr<uchar [0],std::default_delete<uchar [0]>>(void)
+0x18001464c std::unique_ptr<Vpci::Client::IMsixEmulator,std::default_delete<Vpci::Client::IMsixEmulator>>::~unique_ptr<Vpci::Client::IMsixEmulator,std::default_delete<Vpci::Client::IMsixEmulator>>(void)
+0x180014674 std::unique_ptr<Concurrency::details::_DefaultPPLTaskScheduler::_PPLTaskChore,std::default_delete<Concurrency::details::_DefaultPPLTaskScheduler::_PPLTaskChore>>::~unique_ptr<Concurrency::details::_DefaultPPLTaskScheduler::_PPLTaskChore,std::default_delete<Concurrency::details::_DefaultPPLTaskScheduler::_PPLTaskChore>>(void)
+0x1800146b4 std::vector<uint,std::allocator<uint>>::~vector<uint,std::allocator<uint>>(void)
+0x180014720 std::vector<void *,std::allocator<void *>>::~vector<void *,std::allocator<void *>>(void)
+0x18001478c std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::~vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>(void)
+0x180014798 AutoCloseRepository::~AutoCloseRepository(void)
+0x1800147c0 Config::Devices::Gpup::GpuPartition::~GpuPartition(void)
+0x1800147f8 GpupTraceProvider::GpupCreateUMED::~GpupCreateUMED(void)
+0x180014824 GpupTraceProvider::GpupFreeReservedResources::~GpupFreeReservedResources(void)
+0x180014850 GpupTraceProvider::GpupInitialize::~GpupInitialize(void)
+0x18001487c GpupTraceProvider::GpupIoctlSync::~GpupIoctlSync(void)
+0x1800148a8 GpupTraceProvider::GpupOnHandleTransferPhuFailure::~GpupOnHandleTransferPhuFailure(void)
+0x1800148d4 GpupTraceProvider::GpupPause::~GpupPause(void)
+0x180014900 GpupTraceProvider::GpupPerformHandleTransfer::~GpupPerformHandleTransfer(void)
+0x18001492c GpupTraceProvider::GpupPostReset::~GpupPostReset(void)
+0x180014958 GpupTraceProvider::GpupPowerOff::~GpupPowerOff(void)
+0x180014984 GpupTraceProvider::GpupPowerOnCold::~GpupPowerOnCold(void)
+0x1800149b0 GpupTraceProvider::GpupPowerOnRestore::~GpupPowerOnRestore(void)
+0x1800149dc GpupTraceProvider::GpupReserveResources::~GpupReserveResources(void)
+0x180014a08 GpupTraceProvider::GpupReset::~GpupReset(void)
+0x180014a34 GpupTraceProvider::GpupResume::~GpupResume(void)
+0x180014a60 GpupTraceProvider::GpupSave::~GpupSave(void)
+0x180014a8c GpupTraceProvider::GpupUMEDCall::~GpupUMEDCall(void)
+0x180014ab8 GpupVdev::~GpupVdev(void)
+0x180014ccc GpupTraceProvider::GpupVmmsCall::~GpupVmmsCall(void)
+0x180014cf8 Marshal::JsonParser::~JsonParser(void)
+0x180014d20 wil::details::ThreadFailureCallbackHolder::~ThreadFailureCallbackHolder(void)
+0x180014d94 VirtualDeviceBase::~VirtualDeviceBase(void)
+0x180014dc4 Vml::VmAutoLock::~VmAutoLock(void)
+0x180014df4 Vml::VmBstr::~VmBstr(void)
+0x180014e18 Vml::VmCriticalSection::~VmCriticalSection(void)
+0x180014e2c Vml::VmRegistryKey::~VmRegistryKey(void)
+0x180014e5c Vml::VmSafeArray::~VmSafeArray(void)
+0x180014ea8 Vml::VmSafeArrayAccessor::~VmSafeArrayAccessor(void)
+0x180014ecc Vml::VmSharableObject::~VmSharableObject(void)
+0x180014fd8 Vml::VmVariant::~VmVariant(void)
+0x180014fec std::pair<void *,Vml::VmpModuleInfo>::~pair<void *,Vml::VmpModuleInfo>(void)
+0x180014ffc Concurrency::details::_ExceptionHolder::~_ExceptionHolder(void)
+0x18001506c `std::_Global_new<std::_Func_impl_no_alloc<<lambda_052e919cc0e5399df76dff3972c0cac1>,uchar,>,<lambda_052e919cc0e5399df76dff3972c0cac1> const &>(<lambda_052e919cc0e5399df76dff3972c0cac1> const &)'::`2'::_Guard_type::~_Guard_type(void)
+0x180015090 Concurrency::details::_TaskProcThunk::_Holder::~_Holder(void)
+0x1800150d8 Concurrency::details::_TaskCreationCallstack::~_TaskCreationCallstack(void)
+0x1800150e8 Concurrency::details::_Task_impl_base::~_Task_impl_base(void)
+0x1800151c8 std::bad_function_call::~bad_function_call(void)
+0x1800151e4 Concurrency::cancellation_token::~cancellation_token(void)
+0x180015220 wil::details::init_once_completer::~init_once_completer(void)
+0x18001523c Concurrency::task_options::~task_options(void)
+0x1800152dc std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::operator=(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &&)
+0x18001537c std::future<long>::operator=(std::future<long> &&)
+0x1800153fc std::atomic<long>::operator long(void)
+0x180015408 <lambda_2fa3e3d11fb97352afa77a4a13bfb543>::operator()(void)
+0x180015588 wil::details::ScopeExitFnGuard<<lambda_2c30eec4792cfb38aa0749274fb79dec> >::operator()
+0x1800155c0 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::operator+=(ushort const * const)
+0x180015660 [thunk]:GpupVdev::`vector deleting destructor'`adjustor{24}' (uint)
+0x180015670 [thunk]:GpupVdev::`vector deleting destructor'`adjustor{800}' (uint)
+0x180015690 [thunk]:GpupVdev::`vector deleting destructor'`adjustor{848}' (uint)
+0x1800156b0 [thunk]:GpupVdev::`vector deleting destructor'`adjustor{1368}' (uint)
+0x1800156d0 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<6>,ISequentialStream>::`scalar deleting destructor'(uint)
+0x180015700 std::_Associated_state<long>::`vector deleting destructor'(uint)
+0x180015740 Concurrency::details::_CancellationTokenCallback<<lambda_be3e5d9dce35d2c8dbfa8485373731d5>>::`scalar deleting destructor'(uint)
+0x1800157b0 Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>::`scalar deleting destructor'
+0x180015800 Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::`scalar deleting destructor'
+0x180015840 std::_Packaged_state<long (void)>::`vector deleting destructor'(uint)
+0x1800158b0 std::_Ref_count_obj2<Concurrency::details::_Task_impl<uchar>>::`vector deleting destructor'(uint)
+0x1800158f0 std::_Ref_count_obj2<Concurrency::details::_ExceptionHolder>::`scalar deleting destructor'(uint)
+0x180015930 std::_Task_async_state<long>::`vector deleting destructor'(uint)
+0x180015970 Concurrency::details::_Task_impl<uchar>::`vector deleting destructor'(uint)
+0x1800159b0 Marshal::Details::ByteArrayReader::`scalar deleting destructor'(uint)
+0x1800159e0 VmWorkerTrace::`scalar deleting destructor'(uint)
+0x180015a50 GpupVdev::`vector deleting destructor'(uint)
+0x180015aa0 wil::TraceLoggingProvider::`vector deleting destructor'(uint)
+0x180015b10 Marshal::Details::UTF16StringWriter::`vector deleting destructor'(uint)
+0x180015b60 Vml::VmAutoLock::`scalar deleting destructor'(uint)
+0x180015bc0 std::_Generic_error_category::`vector deleting destructor'(uint)
+0x180015be8 Concurrency::details::_DefaultPPLTaskScheduler::_PPLTaskChore::`scalar deleting destructor'(uint)
+0x180015c30 Concurrency::details::_RefCounter::`vector deleting destructor'(uint)
+0x180015c70 std::_System_error::`scalar deleting destructor'(uint)
+0x180015cc0 Concurrency::details::_TaskProcHandle::`vector deleting destructor'(uint)
+0x180015d00 Concurrency::details::_Task_impl_base::`scalar deleting destructor'(uint)
+0x180015d40 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::AddRef(void)
+0x180015d70 GpupVdevLmTransferBase<GpupVdevLmTransferSource>::AddRef(void)
+0x180015db0 [thunk]:GpupVdev::AddRef`adjustor{728}' (void)
+0x180015dd0 [thunk]:GpupVdev::AddRef`adjustor{736}' (void)
+0x180015df0 [thunk]:GpupVdev::AddRef`adjustor{744}' (void)
+0x180015e10 [thunk]:GpupVdev::AddRef`adjustor{752}' (void)
+0x180015e30 [thunk]:GpupVdev::AddRef`adjustor{760}' (void)
+0x180015e50 [thunk]:GpupVdev::AddRef`adjustor{824}' (void)
+0x180015e70 [thunk]:GpupVdev::AddRef`adjustor{832}' (void)
+0x180015e84 Vml::VmSharableObject::AddWeakUserInternal(type_info const &)
+0x180015fc0 GpupVdev::AllocateGpupDeviceFromPool(Config::Devices::Gpup::GpuPartition const &,IVmResourcePool * *,bool)
+0x180016984 GpupVdev::AllocateResources(Config::Devices::Gpup::GpuPartition const &,bool)
+0x180016c50 Marshal::Details::UnmarshalFieldContext::AppendKeySuffix(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x180016d08 GpupVdev::AssignDevice(bool)
+0x180016e18 Marshal::JsonParser::BeginAggregate(char,char,Marshal::JsonParser::ParseError)
+0x180016f3c Marshal::XmlReader::CaptureNodeName(bool)
+0x180016ff0 GpupVdev::CreateRamApertureFromByteRange(unsigned __int64,unsigned __int64,int,void * *,IUnknown * *)
+0x18001704c GpupVdev::CreateUMED(_GUID const &)
+0x1800173e0 Vml::VmSharableObject::DecrementContainedObjectCount(void)
+0x1800174d4 Vml::VmSharableObject::DecrementUserCount(void)
+0x1800175ec Vml::VmSharableObject::DecrementWeakUserCount(void)
+0x180017750 GpupVdev::DeliverInterrupt(unsigned __int64,uint)
+0x18001776c wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x1800178b0 VirtualDeviceBaseLegacy::EnableOptimizations(VDEVStateFlags)
+0x180017918 Marshal::Details::FailFast(void)
+0x18001791f nullsub_2
+0x180017928 wil::details::in1diag3::FailFast_Hr(void *,uint,char const *,long)
+0x180017948 Marshal::Details::FindField(Marshal::ClassData const &,std::basic_string_view<ushort,std::char_traits<ushort>>,Marshal::UnmarshalContext const &)
+0x180017b70 VirtualDeviceBaseLegacy::FinishDisableOptimizations(VDEVStateFlags)
+0x180017be0 GpupVdev::FinishReservingResources(int)
+0x180017c94 Vml::FormatString(ushort const *,...)
+0x180017d08 Vml::FormatString(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &,ushort const *,...)
+0x180017d4c Vml::FormatStringV(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &,ushort const *,char *)
+0x180017de4 GpupVdev::FreeGpupDeviceFromPool(void)
+0x180018280 GpupVdev::FreeReservedResources(void)
+0x180018470 GpupVdev::FreeUMED(void)
+0x1800184c8 wil::details::ResultStatus::FromStatus(long)
+0x180018500 wil::details::FeatureImpl<__WilFeatureTraits_Feature_GpupLiveMigration>::GetCachedFeatureEnabledState(void)
+0x180018690 ServiceDependencies<IVmbusServices,IVmBios,IVpciServices,IVmGuestMemoryAccess,IVmHandleBrokerServices>::Mixin<ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>>::GetDependencies(IVirtualDeviceRepository *,uint *,_GUID * *,uint *)
+0x180018770 GpupVdev::GetDeviceLuid(_LUID *)
+0x1800187b4 Marshal::UnmarshalContext::GetKey(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x18001880c GpupVdev::GetUMEDPath(void)
+0x180018a70 GpupVdev::GetVfLuid(void)
+0x180018a88 VirtualDeviceBase::GetVmIdString(void)
+0x180018aa0 VirtualDeviceBase::GetVmName(void)
+0x180018ab8 Marshal::Details::GetXmlString(Marshal::XmlReader &)
+0x180018ca8 CommonUtilities::GuidToString(_GUID const &,bool)
+0x1800191b4 Vml::GuidToString(_GUID const &,bool)
+0x180019260 Marshal::Details::HexToArray(ushort const *,uchar *,unsigned __int64)
+0x18001930c wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::IgnoreCurrentThread(void)
+0x180019388 Vml::VmSharableObject::IncrementWeakUserCount(void)
+0x1800194b4 ServiceDependencies<IVmbusServices,IVmBios,IVpciServices,IVmGuestMemoryAccess,IVmHandleBrokerServices>::Mixin<ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>>::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x18001967c ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x180019820 GpupVdev::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x180019bc0 VirtualDeviceBase::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x180019d9c VirtualDeviceBaseLegacy::Initialize(IVirtualDeviceRepository *,unsigned __int64,IUnknown *)
+0x180019e00 GpupVdev::InnerAddRef(void)
+0x180019e30 GpupVdev::InnerQueryInterface(_GUID const &,void * *)
+0x180019ff0 Vml::VmComClassObject<GpupVdev>::InnerRelease(void)
+0x18001a030 GpupTraceProvider::Instance(void)
+0x18001a140 wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(void)
+0x18001a1ec VirtualDeviceBaseLegacy::LogDeviceError(_EVENT_DESCRIPTOR const &)
+0x18001a2f8 wil::details::in1diag3::Log_CaughtException(void *,uint,char const *)
+0x18001a318 wil::details::in1diag3::Log_Hr(void *,uint,char const *,long)
+0x18001a34c Marshal::JsonParser::NextElement(char,Marshal::JsonParser::ParseError)
+0x18001a400 GpupVdev::NotifyBarsUpdated(unsigned __int64 * const)
+0x18001a6d0 Vml::VmModuleBase::GetDelegateThreadState(void)
+0x18001a6e0 wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x18001a8f0 wil::TraceLoggingProvider::NotifyFailure(wil::FailureInfo const &)
+0x18001a92c Vml::VmSharableObject::NotifyUnprepared(void)
+0x18001a9e0 GpupVdev::NotifyVpPausedForMmioUpdate(void)
+0x18001aa00 GpupVdev::NotifyVpResumedForMmioUpdate(void)
+0x18001aa18 Marshal::Details::ObjectFromJson(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::JsonTypeData const *>)
+0x18001ae54 Marshal::Details::ObjectToJson(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &,Marshal::Details::ArrayView<Marshal::FieldData>,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::JsonTypeData const *>)
+0x18001b090 Vml::VmComObject::OnAddRefBounce(void)
+0x18001b0d0 wil::TraceLoggingProvider::OnErrorReported(bool,wil::FailureInfo const &)
+0x18001b10c Vml::VmSharableObject::OnFirstContainedObjectAdded(void)
+0x18001b1c0 GpupVdev::OnHandleTransferPhuFailure(__MIDL_ITransferableHandles_0001)
+0x18001b38c Vml::VmSharableObject::OnLastUserRemoved(void)
+0x18001b4a0 Vml::VmComObject::OnReleaseUnderflow(void)
+0x18001b4e0 Marshal::JsonParser::ParseBoolean(void)
+0x18001b6a8 Marshal::Details::ParseJsonSimple(Marshal::JsonParser &,Marshal::Details::Tag<__int64>)
+0x18001b748 Marshal::Details::ParseJsonSimple(Marshal::JsonParser &,Marshal::Details::Tag<unsigned __int64>)
+0x18001b7dc Marshal::JsonParser::ParseNull(void)
+0x18001b8ac Marshal::JsonParser::ParseNumber(void)
+0x18001bca8 Marshal::JsonParser::ParseObjectKey(void)
+0x18001bd64 Marshal::Details::ParseSizeCheckedGuid(ushort const *,_GUID *)
+0x18001be9c Marshal::JsonParser::ParseString(void)
+0x18001c250 GpupVdev::Pause(VDEVStateFlags)
+0x18001c554 Marshal::JsonParser::PeekValueType(void)
+0x18001c5f0 GpupVdev::PerformHandleTransfer(__MIDL_ITransferableHandles_0001)
+0x18001c730 GpupVdev::PostReset(VDEVStateFlags)
+0x18001c9c0 GpupVdev::PowerOff(VDEVStateFlags)
+0x18001cc60 GpupVdev::PowerOnCold(VDEVStateFlags)
+0x18001cdd0 GpupVdev::PowerOnRestore(IVirtualDeviceRepository *,VDEVStateFlags)
+0x18001d520 GpupVdev::PowerOnShared(VDEVStateFlags,_GUID const &)
+0x18001d6b0 wil::details::PrintLoggingMessage(ushort *,unsigned __int64,char const *,char *)
+0x18001d754 Vml::VmSafeArray::PutElement(long,void const *)
+0x18001d82c PciUtilities::PrivateUtilities::QueryGpupDeviceCapabilityProperty(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,_DEVPROPKEY const *)
+0x18001d9a0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::QueryInterface(_GUID const &,void * *)
+0x18001da20 GpupVdev::QueryInterface(_GUID const &,void * *)
+0x18001da50 [thunk]:GpupVdev::QueryInterface`adjustor{728}' (_GUID const &,void * *)
+0x18001da70 [thunk]:GpupVdev::QueryInterface`adjustor{736}' (_GUID const &,void * *)
+0x18001da90 [thunk]:GpupVdev::QueryInterface`adjustor{744}' (_GUID const &,void * *)
+0x18001dab0 [thunk]:GpupVdev::QueryInterface`adjustor{752}' (_GUID const &,void * *)
+0x18001dad0 [thunk]:GpupVdev::QueryInterface`adjustor{760}' (_GUID const &,void * *)
+0x18001daf0 [thunk]:GpupVdev::QueryInterface`adjustor{824}' (_GUID const &,void * *)
+0x18001db10 [thunk]:GpupVdev::QueryInterface`adjustor{832}' (_GUID const &,void * *)
+0x18001db24 Vml::VmRegistryKey::QueryValue(ushort const *,ulong,void *,ulong &)
+0x18001dc24 wil::details::EnabledStateManager::QueueBackgroundUsageReporting(uint,wil_details_FeatureReportingCache *)
+0x18001dda0 Vml::VmSharableObject::QuiesceSelf(void)
+0x18001de10 Marshal::Details::ByteArrayReader::Read(void *,ulong,ulong *)
+0x18001df10 Marshal::Details::UTF16StringWriter::Read(void *,ulong,ulong *)
+0x18001df50 GpupVdev::ReadConfigSpace(uint,uint,uchar *)
+0x18001e090 GpupVdev::ReadMmioSpace(uint,unsigned __int64,uint,uchar *)
+0x18001e1d0 Marshal::Details::ReadObjectXml(Marshal::XmlReader &,int,void *,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::XmlTypeData const *>)
+0x18001e640 GpupVdev::ReadRamBytes(unsigned __int64,unsigned __int64,uchar * const)
+0x18001e660 Marshal::Details::ReadXmlElement(Marshal::XmlReader &,void *,std::vector<bool,std::allocator<bool>> &,Marshal::UnmarshalContext const &,Marshal::ClassData const &,Marshal::Details::ArrayView<Marshal::Details::XmlTypeData const *>)
+0x18001e8e0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<6>,0,0,0,ISequentialStream>::Release(void)
+0x18001e950 GpupVdev::Release(void)
+0x18001e9a0 [thunk]:GpupVdev::Release`adjustor{728}' (void)
+0x18001e9c0 [thunk]:GpupVdev::Release`adjustor{736}' (void)
+0x18001e9e0 [thunk]:GpupVdev::Release`adjustor{744}' (void)
+0x18001ea00 [thunk]:GpupVdev::Release`adjustor{752}' (void)
+0x18001ea20 [thunk]:GpupVdev::Release`adjustor{760}' (void)
+0x18001ea40 [thunk]:GpupVdev::Release`adjustor{824}' (void)
+0x18001ea60 [thunk]:GpupVdev::Release`adjustor{832}' (void)
+0x18001ea74 Marshal::UnmarshalContext::ReportError(Marshal::UnmarshalError)
+0x18001eb8c wil::TraceLoggingProvider::ReportTelemetryFailure(wil::FailureInfo const &)
+0x18001ecec wil::TraceLoggingProvider::ReportTraceLoggingFailure(wil::FailureInfo const &)
+0x18001ee54 wil::details::FeatureImpl<__WilFeatureTraits_Feature_GpupLiveMigration>::ReportUsage(bool,wil::ReportingKind,unsigned __int64)
+0x18001ef4c wil::details::ReportUsageToServiceDirect(wil_details_FeatureReportingCache *,uint,int,int,wil_details_ServiceReportingKind,uint,unsigned __int64,uchar)
+0x18001f120 GpupVdev::ReserveResources(wil::com_ptr_t<IVirtualDeviceRepository,wil::err_exception_policy>,VDEVStateFlags)
+0x18001fa60 GpupVdev::Reset(VDEVStateFlags)
+0x18001fca0 wil::ResultFromCaughtException(void)
+0x18001fd20 GpupVdev::Resume(VDEVStateFlags)
+0x1800200c8 wil::details::in1diag3::Return_CaughtException(void *,uint,char const *)
+0x1800200f0 GpupVdev::Save(IVirtualDeviceRepository *,VDEVStateFlags)
+0x180020a60 GpupVdev::SaveReservedResources(IVirtualDeviceRepository *)
+0x180020be0 GpupVdev::SendIoctlSync(ulong,gsl::span<gsl::byte const,-1>,gsl::span<gsl::byte,-1>,ulong *)
+0x180020e9c wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::SetRelatedActivityId(_GUID const &)
+0x180020f14 _VML_ETW_TRACE::SetVirtualMachineId(_GUID const &)
+0x180020f4c Marshal::Details::SkipElement(Marshal::XmlReader &)
+0x180021010 Marshal::JsonParser::SkipValue(void)
+0x1800212b4 GpupTraceProvider::GpupCreateUMED::StartActivity(_GUID const &,_GUID,ushort const *)
+0x18002147c GpupTraceProvider::GpupFreeReservedResources::StartActivity(_GUID const &,ushort const *,bool)
+0x180021640 GpupTraceProvider::GpupInitialize::StartActivity(_GUID const &,bool,ushort const *)
+0x180021808 GpupTraceProvider::GpupIoctlSync::StartActivity(_GUID const &,ulong)
+0x180021b34 GpupTraceProvider::GpupOnHandleTransferPhuFailure::StartActivity(_GUID const &,__MIDL_ITransferableHandles_0001)
+0x180021c58 GpupTraceProvider::GpupPause::StartActivity(_GUID const &,VDEVStateFlags)
+0x180021d7c GpupTraceProvider::GpupPerformHandleTransfer::StartActivity(_GUID const &,__MIDL_ITransferableHandles_0001)
+0x180021ea0 GpupTraceProvider::GpupPostReset::StartActivity(_GUID const &,VDEVStateFlags)
+0x180021fc4 GpupTraceProvider::GpupPowerOff::StartActivity(_GUID const &,VDEVStateFlags)
+0x1800220e8 GpupTraceProvider::GpupPowerOnCold::StartActivity(_GUID const &,VDEVStateFlags)
+0x18002220c GpupTraceProvider::GpupPowerOnRestore::StartActivity(_GUID const &,VDEVStateFlags)
+0x180022330 GpupTraceProvider::GpupReserveResources::StartActivity(_GUID const &,VDEVStateFlags,bool,bool,bool)
+0x180022518 GpupTraceProvider::GpupReset::StartActivity(_GUID const &,VDEVStateFlags)
+0x18002263c GpupTraceProvider::GpupResume::StartActivity(_GUID const &,VDEVStateFlags)
+0x180022760 GpupTraceProvider::GpupSave::StartActivity(_GUID const &,VDEVStateFlags)
+0x180022884 GpupTraceProvider::GpupUMEDCall::StartActivity(_GUID const &,ushort const *)
+0x1800229a8 GpupTraceProvider::GpupVmmsCall::StartActivity(_GUID const &,ushort const *)
+0x180022ad0 VirtualDeviceBaseLegacy::StartDisableOptimizations(VDEVStateFlags)
+0x180022b40 GpupVdev::StartReservingResources(IVirtualDeviceRepository *,VDEVStateFlags)
+0x180022d90 wil::details::ThreadFailureCallbackHolder::StartWatching(void)
+0x180022e2c wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x180022f6c GpupTraceProvider::GpupCreateUMED::Stop(bool)
+0x180023298 GpupTraceProvider::GpupPause::Stop(bool,bool)
+0x1800235e8 GpupTraceProvider::GpupReserveResources::Stop(ushort const *,ushort const *,ushort const *,ushort,bool)
+0x180023a3c GpupTraceProvider::GpupResume::Stop(bool,bool)
+0x180023d90 GpupTraceProvider::GpupCreateUMED::StopActivity(void)
+0x180024050 GpupTraceProvider::GpupFreeReservedResources::StopActivity(void)
+0x180024310 GpupTraceProvider::GpupInitialize::StopActivity(void)
+0x1800245d0 GpupTraceProvider::GpupIoctlSync::StopActivity(void)
+0x180024890 GpupTraceProvider::GpupOnHandleTransferPhuFailure::StopActivity(void)
+0x180024b50 GpupTraceProvider::GpupPause::StopActivity(void)
+0x180024e10 GpupTraceProvider::GpupPerformHandleTransfer::StopActivity(void)
+0x1800250d0 GpupTraceProvider::GpupPostReset::StopActivity(void)
+0x180025390 GpupTraceProvider::GpupPowerOff::StopActivity(void)
+0x180025650 GpupTraceProvider::GpupPowerOnCold::StopActivity(void)
+0x180025910 GpupTraceProvider::GpupPowerOnRestore::StopActivity(void)
+0x180025bd0 GpupTraceProvider::GpupReserveResources::StopActivity(void)
+0x180025e90 GpupTraceProvider::GpupReset::StopActivity(void)
+0x180026150 GpupTraceProvider::GpupResume::StopActivity(void)
+0x180026410 GpupTraceProvider::GpupSave::StopActivity(void)
+0x1800266d0 GpupTraceProvider::GpupUMEDCall::StopActivity(void)
+0x180026990 GpupTraceProvider::GpupVmmsCall::StopActivity(void)
+0x180026c50 Marshal::Details::StringCompareCaseInsensitive(std::basic_string_view<ushort,std::char_traits<ushort>>,std::basic_string_view<ushort,std::char_traits<ushort>>)
+0x180026cf8 Marshal::Details::StringEqual(std::basic_string_view<ushort,std::char_traits<ushort>>,std::basic_string_view<ushort,std::char_traits<ushort>>,Marshal::UnmarshalContext const &)
+0x180026dc0 ServiceDependencies<IVmbusServices,IVmBios,IVpciServices,IVmGuestMemoryAccess,IVmHandleBrokerServices>::Mixin<ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>>::Teardown(void)
+0x180026e40 GpupVdev::Teardown(void)
+0x180026ee8 wil::details::in1diag3::Throw_GetLastError(void *,uint,char const *)
+0x180026f04 wil::details::in1diag3::Throw_Hr(void *,uint,char const *,long)
+0x180026f24 wil::details::in1diag3::Throw_HrIfMsg(void *,uint,char const *,long,bool,char const *,...)
+0x180026f8c wil::details::in1diag3::Throw_NtStatus(void *,uint,char const *,long)
+0x180026fac wil::details::in1diag3::Throw_Win32(void *,uint,char const *,ulong)
+0x180026fcc Marshal::ToSimpleValueGuid(_GUID const &,bool)
+0x1800270e8 Vml::VmGuid::ToStringInternal(_GUID const &,ushort *)
+0x18002716c GpupVdev::UnassignDevice(bool)
+0x1800271fc VmCreateDataDescriptor(_EVENT_DATA_DESCRIPTOR *,uint &,ushort const *)
+0x18002728c VmEventReportCommon(_EVENT_DESCRIPTOR const *,uint,_GUID const &,ushort const *,ulong,_EVENT_DATA_DESCRIPTOR const *,uint const *)
+0x1800273a0 GpupTraceProvider::GpupPowerOnCold::WasAlreadyReportedToTelemetry(long)
+0x1800273c0 Marshal::Details::ByteArrayReader::Write(void const *,ulong,ulong *)
+0x1800273e0 Marshal::Details::UTF16StringWriter::Write(void const *,ulong,ulong *)
+0x1800274a0 GpupVdev::WriteConfigSpace(uint,uint,uchar const *)
+0x1800275a0 GpupVdev::WriteMmioSpace(uint,unsigned __int64,uint,uchar const *)
+0x1800276e0 Marshal::Details::WriteObjectXml(Marshal::XmlWriter &,void const *,Marshal::MarshalContext const &,Marshal::Details::ArrayView<Marshal::FieldData>,Marshal::Details::ArrayView<Marshal::Details::BaseTypeData const *>,Marshal::Details::ArrayView<Marshal::Details::XmlTypeData const *>)
+0x1800278d0 GpupVdev::WriteRamBytes(unsigned __int64,unsigned __int64,uchar const * const)
+0x1800278f0 Marshal::Details::WriteTextNode(Marshal::XmlWriter &,ushort const *,bool,ushort const *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180027a94 Marshal::JsonWriter::WriteValue(std::basic_string_view<ushort,std::char_traits<ushort>>)
+0x180027d08 Vml::VmComObject::_AddRef(Vml::VmSharableObject *)
+0x180027db0 Concurrency::details::_TaskProcThunk::_Bridge(void *)
+0x180027e14 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Buy_nonzero(unsigned __int64)
+0x180027eb4 std::vector<void *,std::allocator<void *>>::_Buy_raw(unsigned __int64)
+0x180027f48 Concurrency::details::_ContextCallback::_CallInContext(std::function<void (void)>)
+0x18002808c std::_Packaged_state<long (void)>::_Call_immediate(void)
+0x1800281b0 Concurrency::details::_DefaultPPLTaskScheduler::_PPLTaskChore::_Callback(void *)
+0x180028220 Concurrency::details::_Task_impl<uchar>::_CancelAndRunContinuations(bool,bool,bool,std::shared_ptr<Concurrency::details::_ExceptionHolder> const &)
+0x180028428 Concurrency::details::_Task_impl_base::_CancelWithException(std::exception_ptr const &)
+0x180028568 Concurrency::details::_TaskCollectionBaseImpl::_Complete(void)
+0x180028600 std::_Func_impl_no_alloc<<lambda_052e919cc0e5399df76dff3972c0cac1>,uchar,>::_Copy(void *)
+0x180028680 std::_Func_impl_no_alloc<<lambda_2fa3e3d11fb97352afa77a4a13bfb543>,void,>::_Move(void *)
+0x1800286a0 std::_Func_impl_no_alloc<<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,void>::_Move
+0x1800286c0 std::_Func_impl_no_alloc<<lambda_763529b0c7473cbc215a52d189ac9b18>,void,>::_Move(void *)
+0x1800286e0 std::_Func_impl_no_alloc<<lambda_f25c37099038263181b5186a3fa41b37>,void,>::_Copy(void *)
+0x180028730 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >,long>::_Copy
+0x180028750 std::_Func_impl_no_alloc<<lambda_052e919cc0e5399df76dff3972c0cac1>,uchar,>::_Delete_this(bool)
+0x1800287c0 std::_Func_impl_no_alloc<<lambda_2fa3e3d11fb97352afa77a4a13bfb543>,void,>::_Delete_this(bool)
+0x1800287e0 std::_Func_impl_no_alloc<<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,void>::_Delete_this
+0x180028800 std::_Func_impl_no_alloc<<lambda_f25c37099038263181b5186a3fa41b37>,void,>::_Delete_this(bool)
+0x180028880 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >,long>::_Delete_this
+0x1800288d0 std::_Ref_count_obj2<Concurrency::details::_Task_impl<uchar>>::_Delete_this(void)
+0x1800288f8 Concurrency::details::_CancellationTokenState::_DeregisterCallback(Concurrency::details::_CancellationTokenRegistration *)
+0x180028aa0 std::_Ref_count_obj2<Concurrency::details::_Task_impl<uchar>>::_Destroy(void)
+0x180028ac0 std::_Ref_count_obj2<Concurrency::details::_ExceptionHolder>::_Destroy(void)
+0x180028ad0 Concurrency::details::_RefCounter::_Destroy(void)
+0x180028b00 std::_Func_impl_no_alloc<<lambda_052e919cc0e5399df76dff3972c0cac1>,uchar,>::_Do_call(void)
+0x180028b30 std::_Func_impl_no_alloc<<lambda_2fa3e3d11fb97352afa77a4a13bfb543>,void,>::_Do_call(void)
+0x180028b40 std::_Func_impl_no_alloc<<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,void>::_Do_call
+0x180028b50 std::_Func_impl_no_alloc<<lambda_763529b0c7473cbc215a52d189ac9b18>,void,>::_Do_call(void)
+0x180028b60 std::_Func_impl_no_alloc<<lambda_f25c37099038263181b5186a3fa41b37>,void,>::_Do_call(void)
+0x180028b80 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >,long>::_Do_call
+0x180028bd0 std::_Associated_state<int>::_Do_notify(std::unique_lock<std::mutex> *,bool)
+0x180028c10 Concurrency::details::_CancellationTokenCallback<<lambda_be3e5d9dce35d2c8dbfa8485373731d5>>::_Exec(void)
+0x180028d00 std::_Func_impl_no_alloc<<lambda_052e919cc0e5399df76dff3972c0cac1>,uchar,>::_Get(void)
+0x180028d10 std::_Associated_state<long>::_Get_value(bool)
+0x180028e80 std::_Task_async_state<long>::_Get_value(bool)
+0x180028ec4 Concurrency::details::_Task_impl_base::_HasUserException(void)
+0x180028ee0 std::_Associated_state<long>::_Has_deferred_function(void)
+0x180028eec Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>::_Init
+0x1800290f8 std::vector<bool,std::allocator<bool>>::_Insert_n(std::_Vb_const_iterator<std::_Wrap_alloc<std::allocator<uint>>>,unsigned __int64,bool const &)
+0x180029410 wil::details::in1diag3::_Log_Hr(void *,uint,char const *,long)
+0x180029440 std::_Func_impl_no_alloc<<lambda_f25c37099038263181b5186a3fa41b37>,void,>::_Move(void *)
+0x180029480 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >,long>::_Move
+0x1800294b0 Concurrency::details::_DefaultTaskHelper::_NoCallOnDefaultTask_ErrorImpl(void)
+0x1800294d8 std::condition_variable::_Register(std::unique_lock<std::mutex> &,int *)
+0x1800295c8 Concurrency::details::_Task_impl_base::_RegisterCancellation(std::weak_ptr<Concurrency::details::_Task_impl_base>)
+0x1800298b0 Concurrency::details::_ExceptionHolder::_RethrowUserException(void)
+0x1800298f0 Concurrency::details::_TaskProcHandle::_RunChoreBridge(void *)
+0x180029930 Concurrency::details::_Task_impl_base::_RunTaskContinuations(void)
+0x180029ad4 Concurrency::details::_ScheduleFuncWithAutoInline(std::function<void (void)> const &,Concurrency::details::_TaskInliningMode)
+0x180029c04 Concurrency::details::_Task_impl_base::_ScheduleTask(Concurrency::details::_TaskProcHandle *,Concurrency::details::_TaskInliningMode)
+0x180029c94 std::_Associated_state<long>::_Set_exception(std::exception_ptr,bool)
+0x180029dc8 std::_Associated_state<long>::_Set_exception_raw(std::exception_ptr,std::unique_lock<std::mutex> *,bool)
+0x180029ee0 std::_Func_impl_no_alloc<<lambda_052e919cc0e5399df76dff3972c0cac1>,uchar,>::_Target_type(void)
+0x180029ef0 std::_Func_impl_no_alloc<<lambda_2fa3e3d11fb97352afa77a4a13bfb543>,void,>::_Target_type(void)
+0x180029f00 std::_Func_impl_no_alloc<<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,void>::_Target_type
+0x180029f10 std::_Func_impl_no_alloc<<lambda_763529b0c7473cbc215a52d189ac9b18>,void,>::_Target_type(void)
+0x180029f20 std::_Func_impl_no_alloc<<lambda_f25c37099038263181b5186a3fa41b37>,void,>::_Target_type(void)
+0x180029f30 std::_Func_impl_no_alloc<std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> >,long>::_Target_type
+0x180029f40 wil::details::in1diag3::_Throw_HrMsg(void *,uint,char const *,void *,long,char const *,char *)
+0x180029f7c wil::details::in1diag3::_Throw_NullAlloc(void *,uint,char const *)
+0x180029fac __scrt_throw_std_bad_array_new_length(void)
+0x180029fd4 std::_Throw_future_error2(std::future_errc)
+0x180029ffc std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Tidy(void)
+0x18002a0b0 std::_Associated_state<long>::_Wait(void)
+0x18002a1b0 std::_Task_async_state<long>::_Wait(void)
+0x18002a1d8 Concurrency::details::_TaskCollectionBaseImpl::_Wait(void)
+0x18002a25c Concurrency::details::_Task_impl_base::_Wait(void)
+0x18002a2d0 std::vector<bool,std::allocator<bool>>::_Xlen(void)
+0x18002a2e8 std::_Xlen_string(void)
+0x18002a300 std::vector<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>>::_Xlength(void)
+0x18002a318 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::assign(ushort const * const,unsigned __int64)
+0x18002a434 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::c_str(void)
+0x18002a44c std::current_exception(void)
+0x18002a4e4 std::allocator<uchar>::deallocate(uchar * const,unsigned __int64)
+0x18002a530 std::allocator<uint>::deallocate(uint * const,unsigned __int64)
+0x18002a580 std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError>>::deallocate(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,Marshal::UnmarshalError> * const,unsigned __int64)
+0x18002a5d0 std::error_category::default_error_condition(int)
+0x18002a5e4 std::vector<bool,std::allocator<bool>>::end(void)
+0x18002a670 std::error_category::equivalent(std::error_code const &,int)
+0x18002a6a0 std::error_category::equivalent(int,std::error_condition const &)
+0x18002a6e8 std::vector<bool,std::allocator<bool>>::erase(std::_Vb_const_iterator<std::_Wrap_alloc<std::allocator<uint>>>)
+0x18002a964 std::generic_category(void)
+0x18002a974 std::future<long>::get(void)
+0x18002aa30 Concurrency::get_ambient_scheduler(void)
+0x18002ab20 Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::invoke
+0x18002ac00 std::_Future_error_category2::message(int)
+0x18002ac90 std::_Generic_error_category::message(int)
+0x18002ace0 std::_Future_error_category2::name(void)
+0x18002acf0 std::_Generic_error_category::name(void)
+0x18002ad00 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::resize(unsigned __int64,ushort)
+0x18002ad7c std::rethrow_exception(std::exception_ptr)
+0x18002ada0 Concurrency::details::_DefaultPPLTaskScheduler::schedule(void (*)(void *),void *)
+0x18002ae9c gsl::details::terminate(void)
+0x18002aeb4 std::_State_manager<long>::valid(void)
+0x18002aee0 std::future_error::what(void)
+0x18002af30 gsl::narrowing_error::what(void)
+0x18002af40 wil::ActivityBase<GpupTraceProvider,0,0,4,0,_TlgReflectorTag_Param0IsProviderType>::zInternalStart(void)
+0x18002afd4 wil_details_FeatureReporting_RecordUsageInCache
+0x18002b2c0 <lambda_f90d4020ca5a3ee22356c2a70c24b4bd>::<lambda_invoker_cdecl>(void)
+0x18002b338 std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,Vml::VmpModuleInfo>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>(std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>> &,std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *> *)
+0x18002b39c std::map<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>>::insert<std::pair<void *,Vml::VmpModuleInfo>,0>(std::pair<void *,Vml::VmpModuleInfo> &&)
+0x18002b4d0 Vml::VmRegistryKey::VmRegistryKey(HKEY__ *,ushort const *,ulong)
+0x18002b54c Vml::VmComClassObject<GpupVdev>::~VmComClassObject<GpupVdev>(void)
+0x18002b5e4 std::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>::~_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *>>>(void)
+0x18002b608 std::_Tree<std::_Tmap_traits<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>,0>>::~_Tree<std::_Tmap_traits<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo>>,0>>(void)
+0x18002b680 [thunk]:Vml::VmComClassObject<GpupVdev>::`vector deleting destructor'`vtordisp{4294967292,32}' (uint)
+0x18002b6a0 Vml::VmComClassObject<GpupVdev>::`scalar deleting destructor'(uint)
+0x18002b6f0 GpupVdevModule::`vector deleting destructor'(uint)
+0x18002b730 Vml::VmComClassObject<GpupVdev>::AddRef(void)
+0x18002b754 Vml::VmSharableObject::AddUserInternal(type_info const &)
+0x18002b8dc Vml::VmDllModule<GpupVdevModule>::AttachToProcess(HINSTANCE__ *)
+0x18002bab0 Vml::Details::CacheModulePath(void)
+0x18002bbdc Vml::VmRegistryKey::Create(HKEY__ *,ushort const *,ulong,ulong,_SECURITY_ATTRIBUTES *)
+0x18002bc80 Vml::VmComClassObject<GpupVdev>::CreateInstance(IUnknown *,_GUID const &,void * *)
+0x18002be10 Vml::VmComSingletonObject<Vml::VmComClassObject<GpupVdev>>::CreateUnknown(void)
+0x18002bf0c Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule>>::DllGetClassObject(_GUID const &,_GUID const &,void * *)
+0x18002c018 Vml::VmDllModule<GpupVdevModule>::DllMain(HINSTANCE__ *,ulong,void *)
+0x18002c07c Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule>>::DllRegisterServer(void)
+0x18002c0a0 Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule>>::DllUnregisterServer(void)
+0x18002c0e0 VmWorkerTrace::FallbackTelemetryCallback(bool,wil::FailureInfo const &)
+0x18002c11c Vml::VmModule<GpupVdevModule>::Finalize(void)
+0x18002c210 Vml::GetCurrentModuleName(void)
+0x18002c22c Vml::VmpModuleInfo::GetModuleInfoFromPc(void *)
+0x18002c528 Vml::VmSharableObject::IncrementUserCount(void)
+0x18002c6ac Vml::VmpModuleInfo::Initalize(void)
+0x18002c740 Vml::VmComClassObject<GpupVdev>::InnerQueryInterface(_GUID const &,void * *)
+0x18002c7bc VmWorkerTrace::Instance(void)
+0x18002c8d0 Vml::VmComClassObject<GpupVdev>::LockServer(int)
+0x18002c940 Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule>>::LockServerForClassObject(int)
+0x18002c958 Vml::VmSharableObject::OnFirstUserAdded(void)
+0x18002c9e0 Vml::VmSingletonObject<Vml::VmComClassObject<GpupVdev>,Vml::VmComClassObject<GpupVdev>>::OpenSharedInternal(void)
+0x18002cb30 Vml::VmComClassObject<GpupVdev>::QueryInterface(_GUID const &,void * *)
+0x18002cb40 [thunk]:Vml::VmComSingletonObject<Vml::VmComClassObject<GpupVdev>>::QuiesceSelf`vtordisp{4294967292,8}' (void)
+0x18002cb58 Vml::VmComSingletonObject<Vml::VmComClassObject<GpupVdev>>::QuiesceSelf(void)
+0x18002cbd0 Vml::RaiseExceptionAndTerminate(uint,uint,unsigned __int64 *)
+0x18002cc68 Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule>>::RegisterServer(void)
+0x18002ce10 Vml::VmComClassObject<GpupVdev>::Release(void)
+0x18002ce50 [thunk]:Vml::VmComSingletonObject<Vml::VmComClassObject<GpupVdev>>::UnprepareSelf`vtordisp{4294967292,8}' (void)
+0x18002ce68 Vml::VmComSingletonObject<Vml::VmComClassObject<GpupVdev>>::UnprepareSelf(void)
+0x18002ce74 Vml::VmSingletonObject<Vml::VmComClassObject<GpupVdev>,Vml::VmComClassObject<GpupVdev>>::UnprepareSelf(void)
+0x18002ced0 VmlEtwTraceFilterCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x18002cf60 VmlIsEtwTraceEnabled(ushort)
+0x18002d044 VmlpEtwInitializeModuleDescriptors(void * *,ulong,VmlEventDataForStackTrace *)
+0x18002d1b0 VmlpEtwUnifiedTraceOutput(ushort,ushort const *)
+0x18002d56c Vml::VmSharableObject::WaitUntilAllocatedObjectCountIsZero(void)
+0x18002d778 std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,Vml::VmpModuleInfo>>>::_Insert_node(std::_Tree_id<std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *> *>,std::_Tree_node<std::pair<void * const,Vml::VmpModuleInfo>,void *> * const)
+0x18002d9b0 Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_RegisterClass(void)
+0x18002de54 std::_Throw_tree_length_error(void)
+0x18002de70 Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_UnregisterClass(void)
+0x18002e2b0 DllCanUnloadNow
+0x18002e2e0 DllGetClassObject
+0x18002e2f4 DllMain
+0x18002e310 DllRegisterServer
+0x18002e320 DllUnregisterServer
+0x18002e32c RtlpImageNtHeader
+0x18002e388 Gpup::ReadConfig<MSIX_TABLE_POINTER>(Vml::VmComPtr<IGPUPMitigationDevice> const &,_LUID *,uint)
+0x18002e408 Gpup::ReadConfig<_PCI_CAPABILITIES_HEADER>(Vml::VmComPtr<IGPUPMitigationDevice> const &,_LUID *,uint)
+0x18002e48c Gpup::ParseMsixConfigurationFromEmulator(Vml::VmComPtr<IGPUPMitigationDevice> const &,_LUID *)
+0x18002e634 Marshal::FromJson<Config::Devices::Gpup::GpuSavedMsixState,>(Marshal::JsonParser &,Config::Devices::Gpup::GpuSavedMsixState *,Marshal::UnmarshalFlags)
+0x18002e7ec Marshal::FromJson<Config::Devices::Gpup::GpuSavedMsixState,>(ushort const *,Config::Devices::Gpup::GpuSavedMsixState *,Marshal::UnmarshalFlags)
+0x18002e8b4 Marshal::Details::FromJsonGeneric<uchar,>(Marshal::JsonParser &,uchar *,Marshal::UnmarshalContext const &,std::integral_constant<bool,1>)
+0x18002e904 Marshal::Details::FromJsonVoid<uchar,>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18002e910 Marshal::Details::FromJsonVoid<std::array<uchar,12>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18002ea00 Marshal::Details::FromJsonVoid<std::vector<uchar,std::allocator<uchar>>,Marshal::ModifierList<>>(Marshal::JsonParser &,void *,Marshal::UnmarshalContext const &)
+0x18002eb40 Marshal::Details::IsDefaultVoid<std::array<uchar,12>>(void const *,unsigned __int64)
+0x18002eb70 Marshal::Details::IsDefaultVoid<std::vector<uchar,std::allocator<uchar>>>(void const *,unsigned __int64)
+0x18002eba0 Marshal::Details::SetDefaultVoid<std::array<uchar,12>>(void *,unsigned __int64)
+0x18002ebd0 Marshal::Details::SetDefaultVoid<std::vector<uchar,std::allocator<uchar>>>(void *,unsigned __int64)
+0x18002ec4c Marshal::ToJson<Config::Devices::Gpup::GpuSavedMsixState &,>(Config::Devices::Gpup::GpuSavedMsixState &,Marshal::MarshalFlags)
+0x18002ed3c Marshal::Details::ToJsonVoid<uchar,>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18002ed60 Marshal::Details::ToJsonVoid<std::array<uchar,12>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18002ed80 Marshal::Details::ToJsonVoid<std::vector<uchar,std::allocator<uchar>>,Marshal::ModifierList<>>(Marshal::JsonWriter &,void const *,Marshal::MarshalContext const &)
+0x18002eda4 std::vector<uchar,std::allocator<uchar>>::_Emplace_reallocate<>(uchar * const)
+0x18002ef30 std::_Tidy_guard<std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>>>::~_Tidy_guard<std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>>>(void)
+0x18002efa0 std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>>::~vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>>(void)
+0x18002f00c Config::Devices::Gpup::GpuSavedMsixState::~GpuSavedMsixState(void)
+0x18002f074 GpupVdevMsix::~GpupVdevMsix(void)
+0x18002f0b0 GpupVdevMsix::`vector deleting destructor'(uint)
+0x18002f0ec Marshal::Details::ArrayToJson(Marshal::JsonWriter &,void const *,unsigned __int64,Marshal::MarshalContext const &,Marshal::Details::BaseTypeData const *,Marshal::Details::JsonTypeData const *,unsigned __int64)
+0x18002f1f4 GpupVdevMsix::FreeReservedResources(void)
+0x18002f268 GpupVdevMsix::Initialize(void)
+0x18002f290 GpupVdevMsix::NotifyGlobalMsixEnablementChanged(bool)
+0x18002f2a0 GpupVdevMsix::NotifyInterruptEntryChanged(uint,PCI_MSIX_TABLE_ENTRY const &)
+0x18002f3a8 GpupVdevMsix::Pause(void)
+0x18002f3c8 GpupVdevMsix::ReserveResources(bool)
+0x18002f428 GpupVdevMsix::RestoreState(IVirtualDeviceRepository *)
+0x18002fac0 GpupVdevMsix::Resume(Vpci::Client::MsixConfiguration const *)
+0x18002fd30 GpupVdevMsix::SaveState(IVirtualDeviceRepository *)
+0x1800300e8 GpupVdevMsix::Teardown(void)
+0x180030108 std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>>::_Xrange(void)
+0x180030120 std::allocator<PCI_MSIX_TABLE_ENTRY>::deallocate(PCI_MSIX_TABLE_ENTRY * const,unsigned __int64)
+0x180030170 ??$?0W4EventOptions@wil@@@?$shared_any_t@V?$event_t@V?$shared_storage@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@QEAA@$$QEAW4EventOptions@1@@Z
+0x180030270 wil::details::ReportFailure_CaughtException<3>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x1800302d0 wil::details::ReportFailure_CaughtExceptionCommon<3>(void *,uint,char const *,char const *,char const *,void *,ushort *,unsigned __int64,wil::SupportedExceptions)
+0x180030300 wil::details::ReportFailure_CaughtExceptionCommonNoReturnBase<3>(void *,uint,char const *,char const *,char const *,void *,ushort *,unsigned __int64,wil::SupportedExceptions)
+0x1800303d4 std::optional<GpupVdevLm::MigrationSessionInfo>::emplace<_GPUP_MIGRATION_TYPE,_GUID const &,Gpup::LmConfig::MigrationSettings &>(_GPUP_MIGRATION_TYPE &&,_GUID const &,Gpup::LmConfig::MigrationSettings &)
+0x180030500 std::make_exception_ptr<std::future_error>(std::future_error)
+0x180030580 std::make_shared<GpupVdevLmTransferCompletionTracker,>(void)
+0x180030640 std::bad_optional_access::bad_optional_access(std::bad_optional_access const &)
+0x180030684 std::bad_optional_access::bad_optional_access(void)
+0x1800306a0 std::_Associated_state<int>::~_Associated_state<int>(void)
+0x180030790 std::promise<void>::~promise<void>(void)
+0x180030978 std::unique_ptr<MigrationTransferContext,std::default_delete<MigrationTransferContext>>::~unique_ptr<MigrationTransferContext,std::default_delete<MigrationTransferContext>>(void)
+0x1800309a8 std::vector<gsl::byte,std::allocator<gsl::byte>>::~vector<gsl::byte,std::allocator<gsl::byte>>(void)
+0x180030a10 GpupTraceProvider::GpupCreateSourceTransferObjects::~GpupCreateSourceTransferObjects(void)
+0x180030a3c GpupTraceProvider::GpupCreateTargetTransferObjects::~GpupCreateTargetTransferObjects(void)
+0x180030a68 GpupTraceProvider::GpupFinishPreparingForMigrationBlackoutAtSource::~GpupFinishPreparingForMigrationBlackoutAtSource(void)
+0x180030a94 GpupTraceProvider::GpupMigrationInitialize::~GpupMigrationInitialize(void)
+0x180030ac0 GpupTraceProvider::GpupMigrationSetup::~GpupMigrationSetup(void)
+0x180030aec GpupTraceProvider::GpupQueryMigrationStatusAtSource::~GpupQueryMigrationStatusAtSource(void)
+0x180030b18 GpupTraceProvider::GpupStartPreparingForMigrationBlackoutAtSource::~GpupStartPreparingForMigrationBlackoutAtSource(void)
+0x180030b44 GpupVdevLm::~GpupVdevLm(void)
+0x180030bb4 GpupVdevLm::MigrationSessionInfo::~MigrationSessionInfo(void)
+0x180030c80 std::thread::~thread(void)
+0x180030cb0 std::_Associated_state<int>::`vector deleting destructor'(uint)
+0x180030cf0 ??_G?$_Ref_count_obj2@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@@std@@UEAAPEAXI@Z
+0x180030d30 std::_Ref_count_obj2<GpupVdevLmTransferCompletionTracker>::`scalar deleting destructor'(uint)
+0x180030d70 GpupVdevLm::`scalar deleting destructor'(uint)
+0x180030db0 GpupVdevLm::CleanupMigrationAtSource(long)
+0x180030f90 GpupVdevLm::CleanupMigrationAtTarget(long)
+0x180031170 GpupVdevLm::CreateSourceTransferObjects(tagSAFEARRAY * *,tagSAFEARRAY * *)
+0x1800315d0 GpupVdevLm::CreateTargetTransferObjects(uint,tagSAFEARRAY * *,tagSAFEARRAY *)
+0x180031914 wil::details::in1diag3::FailFast_CaughtException(void *,uint,char const *)
+0x180031930 GpupVdevLm::FinishPreparingForMigrationBlackoutAtSource(void)
+0x180031ad0 GpupVdevLm::FreeReservedResources(void)
+0x180031bec Vml::VmSafeArrayAccessor::GetElementCount(void)
+0x180031cc4 GpupVdevLm::Initialize(_GUID const &)
+0x180031d30 GpupVdevLm::InitializeMigrationAtSource(__MIDL___MIDL_itf_pluginvdev_0000_0017_0001,__MIDL___MIDL_itf_pluginvdev_0000_0017_0002,_GUID const &,__MIDL___MIDL_itf_pluginvdev_0000_0017_0002 *,ushort const *)
+0x180031ff0 GpupVdevLm::InitializeMigrationAtTarget(__MIDL___MIDL_itf_pluginvdev_0000_0017_0001,__MIDL___MIDL_itf_pluginvdev_0000_0017_0002,_GUID const &,__MIDL___MIDL_itf_pluginvdev_0000_0017_0002 *)
+0x180032180 GpupVdevLm::NotifyMigrationBrownoutTransferProgressAtSource(uchar)
+0x1800322a0 GpupVdevLm::OnMigrationRecoveryCompletionAtSource(void)
+0x180032400 GpupVdevLm::OnMigrationResumeCompletionAtTarget(void)
+0x180032480 GpupVdevLm::OnVdevPausedAtMigrationSource(void)
+0x180032558 GpupVdevLm::PowerOff(VDEVStateFlags)
+0x1800326d0 GpupVdevLm::PrepareForMigrationBrownoutTransferAtSource(void)
+0x1800327f0 GpupVdevLm::QueryMigrationStatusAtSource(int *)
+0x1800329e8 GpupVdevLm::ReserveResources(VDEVStateFlags const &,IGPUPMigration *,IVirtualDeviceRepository *)
+0x1800332a0 GpupVdevLm::RestoreState(VDEVStateFlags const &,IVirtualDeviceRepository &)
+0x180033728 GpupVdevLm::ResumeOnMigrationFailureAtSource(void)
+0x1800337d4 GpupVdevLm::SaveReservedResources(IVirtualDeviceRepository &)
+0x180033e3c GpupVdevLm::SaveState(VDEVStateFlags const &,IVirtualDeviceRepository &)
+0x1800341a0 GpupVdevLm::SetupMigrationAtSource(__MIDL___MIDL_itf_pluginvdev_0000_0017_0003,__MIDL___MIDL_itf_pluginvdev_0000_0017_0004,__MIDL___MIDL_itf_pluginvdev_0000_0017_0004 *)
+0x1800343f0 GpupVdevLm::SetupMigrationAtTarget(__MIDL___MIDL_itf_pluginvdev_0000_0017_0003,__MIDL___MIDL_itf_pluginvdev_0000_0017_0004,__MIDL___MIDL_itf_pluginvdev_0000_0017_0004 *)
+0x180034584 GpupTraceProvider::GpupCreateSourceTransferObjects::StartActivity(_GUID const &,uint)
+0x180034708 GpupTraceProvider::GpupCreateTargetTransferObjects::StartActivity(_GUID const &)
+0x180034804 GpupTraceProvider::GpupFinishPreparingForMigrationBlackoutAtSource::StartActivity(_GUID const &,bool)
+0x180034920 GpupTraceProvider::GpupMigrationCleanup::StartActivity(_GUID const &,ushort const *,long)
+0x180034adc GpupTraceProvider::GpupMigrationInitialize::StartActivity(_GUID const &,ushort const *)
+0x180034c04 GpupTraceProvider::GpupMigrationRecoveryCompletionAtSource::StartActivity(_GUID const &)
+0x180034d00 GpupTraceProvider::GpupMigrationSetup::StartActivity(_GUID const &,ushort const *)
+0x180034e28 GpupTraceProvider::GpupNotifyMigrationBrownoutTransferProgressAtSource::StartActivity(_GUID const &)
+0x180034f24 GpupTraceProvider::GpupPrepareForMigrationBrownoutTransferAtSource::StartActivity(_GUID const &)
+0x180035020 GpupTraceProvider::GpupQueryMigrationStatusAtSource::StartActivity(_GUID const &,bool)
+0x18003513c GpupTraceProvider::GpupStartPreparingForMigrationBlackoutAtSource::StartActivity(_GUID const &,bool)
+0x180035260 GpupVdevLm::StartPreparingForMigrationBlackoutAtSource(void)
+0x180035430 GpupTraceProvider::GpupCreateSourceTransferObjects::StopActivity(void)
+0x1800356f0 GpupTraceProvider::GpupCreateTargetTransferObjects::StopActivity(void)
+0x1800359b0 GpupTraceProvider::GpupFinishPreparingForMigrationBlackoutAtSource::StopActivity(void)
+0x180035c70 GpupTraceProvider::GpupMigrationCleanup::StopActivity(void)
+0x180035f30 GpupTraceProvider::GpupMigrationInitialize::StopActivity(void)
+0x1800361f0 GpupTraceProvider::GpupMigrationRecoveryCompletionAtSource::StopActivity(void)
+0x1800364b0 GpupTraceProvider::GpupMigrationSetup::StopActivity(void)
+0x180036770 GpupTraceProvider::GpupNotifyMigrationBrownoutTransferProgressAtSource::StopActivity(void)
+0x180036a30 GpupTraceProvider::GpupPrepareForMigrationBrownoutTransferAtSource::StopActivity(void)
+0x180036cf0 GpupTraceProvider::GpupQueryMigrationStatusAtSource::StopActivity(void)
+0x180036fb0 GpupTraceProvider::GpupStartPreparingForMigrationBlackoutAtSource::StopActivity(void)
+0x180037270 ?_Destroy@?$_Ref_count_obj2@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@@std@@EEAAXXZ
+0x1800372b0 std::_Ref_count_obj2<GpupVdevLmTransferCompletionTracker>::_Destroy(void)
+0x1800372c0 std::_Associated_state<int>::_Set_exception(std::exception_ptr,bool)
+0x1800374c4 std::_Associated_state<int>::_Set_value(int &&,bool)
+0x1800375b8 std::_Throw_bad_optional_access(void)
+0x1800375f0 ?is_signaled@?$event_t@V?$shared_storage@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@QEBA_NXZ
+0x18003766c std::thread::joinable(void)
+0x18003767c std::vector<gsl::byte,std::allocator<gsl::byte>>::resize(unsigned __int64)
+0x180037700 std::bad_optional_access::what(void)
+0x180037710 GpupTraceProvider::LogTransferCompletionTrackerTransferState<ushort const *,ushort const *>(ushort const * &&,ushort const * &&)
+0x180037808 wil::details::ReportFailure_HrMsg<3>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x18003787c wil::details::ReportFailure_Msg<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x1800378ec GpupVdevLmTransferCompletionTracker::~GpupVdevLmTransferCompletionTracker(void)
+0x180037b1c GpupVdevLmTransferCompletionTracker::AreTransfersFinalized(void)
+0x180037b6c GpupVdevLmTransferCompletionTracker::CompleteFinalBrownoutTransferAtSource(void)
+0x180037bb4 GpupVdevLmTransferCompletionTracker::CompleteTransferAtSource(IMigrationTransferService const *)
+0x180037cd4 wil::details::in1diag3::FailFast_IfMsg(void *,uint,char const *,bool,char const *,...)
+0x180037d28 wil::details::in1diag3::FailFast_UnexpectedMsg(void *,uint,char const *,char const *,...)
+0x180037d54 GpupVdevLmTransferCompletionTracker::FailTransfer(long,FailTransferFlags)
+0x1800380a0 GpupVdevLmTransferCompletionTracker::FinalizeTransfersAtTarget(void)
+0x1800380c0 GpupVdevLmTransferCompletionTracker::FinalizeTransfersInternal(_GPUP_MIGRATION_TYPE)
+0x1800382c0 GpupVdevLmTransferCompletionTracker::Initialize(IMigrationTransferService *,std::thread,std::future<long>)
+0x1800384a0 GpupVdevLmTransferCompletionTracker::LockAndValidateState(GpupVdevLmTransferCompletionTracker::TransferState)
+0x180038828 GpupVdevLmTransferCompletionTracker::OnTransferCompletedAtTarget(IMigrationTransferService const *)
+0x1800388e0 GpupVdevLmTransferCompletionTracker::SetTransferStateUnsafe(GpupVdevLmTransferCompletionTracker::TransferState)
+0x18003896c wil::details::in1diag3::Throw_HrMsg(void *,uint,char const *,long,char const *,...)
+0x1800389a0 GpupVdevLmTransferCompletionTracker::TransferStateToString(GpupVdevLmTransferCompletionTracker::TransferState)
+0x180038a48 GpupVdevLmTransferCompletionTracker::WaitForCompletionAndFinalizeTransfersAtSource(void)
+0x180038ab4 GpupVdevLmTransferCompletionTracker::WaitForFinalBrownoutTransferCompletionAtSource(void)
+0x180038b10 GpupVdevLmTransferCompletionTracker::WaitForObjectOrFailure(void *,std::optional<ulong>)
+0x180038c14 wil::details::in1diag3::_FailFast_UnexpectedMsg(void *,uint,char const *,void *,char const *,char *)
+0x180038c44 std::thread::join(void)
+0x180038cd4 std::thread::thread(std::packaged_task<long (void)> &&)
+0x180038d80 std::thread::_Invoke<std::tuple<std::packaged_task<long (void)>>,0>(void *)
+0x180038dec std::_Associated_state<int>::_Wait_for<__int64,std::ratio<1,1>>(std::chrono::duration<__int64,std::ratio<1,1>> const &)
+0x180038f2c std::condition_variable::wait_for<__int64,std::ratio<1,1>,std::_Associated_state<int>::_Test_ready>(std::unique_lock<std::mutex> &,std::chrono::duration<__int64,std::ratio<1,1>> const &,std::_Associated_state<int>::_Test_ready)
+0x180039158 ??0GpupVdevLmTransferSource@@QEAA@U_GUID@@V?$shared_ptr@VGpupVdevLmTransferCompletionTracker@@@std@@V?$shared_future@X@3@V?$shared_any_t@V?$event_t@V?$shared_storage@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@AEAVIDeviceHandle@Gpup@@AEAVMigrationBufferManager@@@Z
+0x180039418 <lambda_4c6e08299cccef2524cdc39a7b459700>::~<lambda_4c6e08299cccef2524cdc39a7b459700>(void)
+0x180039458 GpupVdevLmTransferBase<GpupVdevLmTransferSource>::~GpupVdevLmTransferBase<GpupVdevLmTransferSource>(void)
+0x1800394fc Vml::VmComPtr<GpupVdevLmTransferSource>::~VmComPtr<GpupVdevLmTransferSource>(void)
+0x180039524 wil::details::lambda_call<<lambda_15e22ed8cb618002756ef91c450eb0ed>>::~lambda_call<<lambda_15e22ed8cb618002756ef91c450eb0ed>>(void)
+0x180039540 wil::details::lambda_call<<lambda_0082e0d6665e18a6fe02fed8e6b4418c>>::~lambda_call<<lambda_0082e0d6665e18a6fe02fed8e6b4418c>>(void)
+0x180039578 wil::details::lambda_call<<lambda_7fa4354845fc99c382162b94f71ebc39>>::~lambda_call<<lambda_7fa4354845fc99c382162b94f71ebc39>>(void)
+0x18003960c wil::details::lambda_call<<lambda_a5295cb6b81a82c9639ab440fad74936> >::~lambda_call<<lambda_a5295cb6b81a82c9639ab440fad74936> >
+0x1800396a8 std::packaged_task<long (void)>::~packaged_task<long (void)>(void)
+0x180039714 std::unique_ptr<std::tuple<std::packaged_task<long (void)>>,std::default_delete<std::tuple<std::packaged_task<long (void)>>>>::~unique_ptr<std::tuple<std::packaged_task<long (void)>>,std::default_delete<std::tuple<std::packaged_task<long (void)>>>>(void)
+0x180039744 GpupTraceProvider::GpupCompleteSourceInitialization::~GpupCompleteSourceInitialization(void)
+0x180039770 GpupTraceProvider::GpupCreateGpupDirtyDataTransferObjectsSource::~GpupCreateGpupDirtyDataTransferObjectsSource(void)
+0x18003979c GpupTraceProvider::GpupOnMessageSendCompletionAtSource::~GpupOnMessageSendCompletionAtSource(void)
+0x1800397c8 GpupTraceProvider::GpupStartSourceInitialization::~GpupStartSourceInitialization(void)
+0x1800397f4 GpupVdevLmTransferSource::~GpupVdevLmTransferSource(void)
+0x180039950 [thunk]:GpupVdevLmTransferBase<GpupVdevLmTransferTarget>::`vector deleting destructor'`adjustor{48}' (uint)
+0x180039960 [thunk]:GpupVdevLmTransferSource::`vector deleting destructor'`adjustor{168}' (uint)
+0x180039980 GpupVdevLmTransferBase<GpupVdevLmTransferTarget>::`vector deleting destructor'(uint)
+0x1800399d0 GpupVdevLmTransferSource::`scalar deleting destructor'(uint)
+0x180039a20 GpupVdevLmTransferBase<GpupVdevLmTransferSource>::BeginTransferPassAtSource(void)
+0x180039a50 GpupVdevLmTransferSource::BeginTransferPassAtSource(void)
+0x180039bd0 GpupVdevLmTransferBase<GpupVdevLmTransferTarget>::CompleteSourceInitialization(IMigrationTransferService *,tagSAFEARRAY *,uint,uint,__MIDL___MIDL_itf_pluginvdev_0000_0019_0001,unsigned __int64 *)
+0x180039c00 GpupVdevLmTransferSource::CompleteSourceInitialization(IMigrationTransferService *,tagSAFEARRAY *,uint,uint,__MIDL___MIDL_itf_pluginvdev_0000_0019_0001,unsigned __int64 *)
+0x18003a22c ?CreateGpupDirtyDataTransferObjectsSource@@YA?AVVmSafeArray@Vml@@U_GUID@@V?$shared_ptr@VGpupVdevLmTransferCompletionTracker@@@std@@V?$shared_future@X@5@V?$shared_any_t@V?$event_t@V?$shared_storage@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@AEAVIDeviceHandle@Gpup@@AEAVMigrationBufferManager@@@Z
+0x18003a570 GpupVdevLmTransferSource::DecrementBusyBuffersAtTransport(void)
+0x18003a5e4 GpupVdevLmTransferSource::FillAndSendDirtyDataMessages(IMigrationTransferService *)
+0x18003a84c GpupVdevLmTransferSource::GetMigrationTransferSize(void)
+0x18003a970 GpupVdevLmTransferBase<GpupVdevLmTransferTarget>::InitializeTarget(IMigrationTransferService *,tagSAFEARRAY *,uint,uint,__MIDL___MIDL_itf_pluginvdev_0000_0019_0001,tagSAFEARRAY * *,uint *,uint *,__MIDL___MIDL_itf_pluginvdev_0000_0019_0001 *)
+0x18003a9a0 GpupVdevLmTransferBase<GpupVdevLmTransferTarget>::InnerQueryInterface(_GUID const &,void * *)
+0x18003aa1c Vml::VmSafeArray::InsertAt(long,void const *)
+0x18003aca0 GpupVdevLmTransferBase<GpupVdevLmTransferTarget>::OnMessageReceivedAtTarget(uchar *,uint,__MIDL___MIDL_itf_pluginvdev_0000_0018_0004,long,void *)
+0x18003acd0 GpupVdevLmTransferBase<GpupVdevLmTransferSource>::OnMessageSendCompletionAtSource(uchar *,uint,__MIDL___MIDL_itf_pluginvdev_0000_0018_0004,long,void *)
+0x18003ad00 GpupVdevLmTransferSource::OnMessageSendCompletionAtSource(uchar *,uint,__MIDL___MIDL_itf_pluginvdev_0000_0018_0004,long,void *)
+0x18003af50 GpupVdevLmTransferBase<GpupVdevLmTransferSource>::OnMigrationTransferCompletedAtTarget(void)
+0x18003af80 GpupVdevLmTransferBase<GpupVdevLmTransferSource>::OnTransferError(__MIDL___MIDL_itf_pluginvdev_0000_0018_0003,long)
+0x18003afa8 Vml::VmSafeArray::PushBack(void const *)
+0x18003b040 GpupVdevLmTransferBase<GpupVdevLmTransferSource>::QueryInterface(_GUID const &,void * *)
+0x18003b068 GpupVdevLmTransferSource::RunTransferWorker(Vml::VmComPtr<IMigrationTransferService>,std::tuple<unsigned __int64,std::chrono::duration<__int64,std::ratio<1,1000000000>>>)
+0x18003b928 GpupVdevLmTransferSource::SendBufferToTargetOrdered(IMigrationTransferService *,_GPUP_MIGRATION_BUFFER * *)
+0x18003ba0c GpupTraceProvider::GpupBeginTransferPassAtSource::StartActivity(_GUID const &)
+0x18003bb08 GpupTraceProvider::GpupCompleteSourceInitialization::StartActivity(_GUID const &,uint,uint)
+0x18003bc38 GpupTraceProvider::GpupCreateGpupDirtyDataTransferObjectsSource::StartActivity(_GUID const &)
+0x18003bd34 GpupTraceProvider::GpupOnMessageSendCompletionAtSource::StartActivity(_GUID const &,unsigned __int64,uint,__MIDL___MIDL_itf_pluginvdev_0000_0018_0004,long)
+0x18003be84 GpupTraceProvider::GpupOnMessageThrottleMigrationTransferAtSource::StartActivity(_GUID const &,uchar)
+0x18003bfa0 GpupTraceProvider::GpupStartSourceInitialization::StartActivity(_GUID const &)
+0x18003c0a0 GpupVdevLmTransferBase<GpupVdevLmTransferTarget>::StartSourceInitialization(tagSAFEARRAY * *,uint *,uint *,__MIDL___MIDL_itf_pluginvdev_0000_0019_0001 *)
+0x18003c0d0 GpupVdevLmTransferSource::StartSourceInitialization(tagSAFEARRAY * *,uint *,uint *,__MIDL___MIDL_itf_pluginvdev_0000_0019_0001 *)
+0x18003c3bc GpupTraceProvider::GpupCompleteSourceInitialization::Stop(GPUP_MIGRATION_STRUCTURE_TYPE,GPUP_TRANSFER_PROTOCOL_VERSION,unsigned __int64)
+0x18003c780 GpupTraceProvider::GpupStartSourceInitialization::Stop(uint,uint,GPUP_MIGRATION_STRUCTURE_TYPE)
+0x18003cb40 GpupTraceProvider::GpupBeginTransferPassAtSource::StopActivity(void)
+0x18003ce00 GpupTraceProvider::GpupCompleteSourceInitialization::StopActivity(void)
+0x18003d0c0 GpupTraceProvider::GpupCreateGpupDirtyDataTransferObjectsSource::StopActivity(void)
+0x18003d380 GpupTraceProvider::GpupOnMessageSendCompletionAtSource::StopActivity(void)
+0x18003d640 GpupTraceProvider::GpupOnMessageThrottleMigrationTransferAtSource::StopActivity(void)
+0x18003d900 GpupTraceProvider::GpupStartSourceInitialization::StopActivity(void)
+0x18003dbc0 GpupVdevLmTransferBase<GpupVdevLmTransferSource>::ThrottleMigrationTransferAtSource(uchar)
+0x18003dbf0 GpupVdevLmTransferSource::ThrottleMigrationTransferAtSource(uchar)
+0x18003dcd0 std::_Associated_state<long>::_Abandon(void)
+0x18003de50 std::_Func_impl_no_alloc<<lambda_a8b659a3edaf845e59fd978cbe1dca26>,long,>::_Copy(void *)
+0x18003ded0 std::_Func_impl_no_alloc<<lambda_a8b659a3edaf845e59fd978cbe1dca26>,long,>::_Delete_this(bool)
+0x18003df30 std::_Func_impl_no_alloc<<lambda_a8b659a3edaf845e59fd978cbe1dca26>,long,>::_Do_call(void)
+0x18003dfa0 std::_Func_impl_no_alloc<<lambda_a8b659a3edaf845e59fd978cbe1dca26>,long,>::_Move(void *)
+0x18003dfe0 std::_Func_impl_no_alloc<<lambda_a8b659a3edaf845e59fd978cbe1dca26>,long,>::_Target_type(void)
+0x18003dff0 std::chrono::steady_clock::now(void)
+0x18003e108 GpupVdevLmTransferTarget::GpupVdevLmTransferTarget(_GUID,std::shared_ptr<GpupVdevLmTransferCompletionTracker>,Gpup::IDeviceHandle &,MigrationBufferManager &)
+0x18003e320 std::deque<_GPUP_MIGRATION_BUFFER *,std::allocator<_GPUP_MIGRATION_BUFFER *>>::~deque<_GPUP_MIGRATION_BUFFER *,std::allocator<_GPUP_MIGRATION_BUFFER *>>(void)
+0x18003e3e0 wil::details::lambda_call<<lambda_a64217d8141c37c7fa6d6aabffe7167d> >::~lambda_call<<lambda_a64217d8141c37c7fa6d6aabffe7167d> >
+0x18003e47c wil::details::lambda_call<<lambda_ea56c23a3e1998b32bb6d3b97ce2fe97>>::~lambda_call<<lambda_ea56c23a3e1998b32bb6d3b97ce2fe97>>(void)
+0x18003e4ac GpupTraceProvider::GpupCreateGpupDirtyDataTransferObjectsTarget::~GpupCreateGpupDirtyDataTransferObjectsTarget(void)
+0x18003e4d8 GpupTraceProvider::GpupInitializeTarget::~GpupInitializeTarget(void)
+0x18003e504 GpupTraceProvider::GpupOnMessageReceivedAtTarget::~GpupOnMessageReceivedAtTarget(void)
+0x18003e530 GpupTraceProvider::GpupOnMigrationTransferCompletedAtTarget::~GpupOnMigrationTransferCompletedAtTarget(void)
+0x18003e55c GpupVdevLmTransferTarget::~GpupVdevLmTransferTarget(void)
+0x18003e600 [thunk]:GpupVdevLmTransferTarget::`vector deleting destructor'`adjustor{176}' (uint)
+0x18003e620 GpupVdevLmTransferTarget::`vector deleting destructor'(uint)
+0x18003e668 CreateGpupDirtyDataTransferObjectsTarget(_GUID,std::shared_ptr<GpupVdevLmTransferCompletionTracker>,Gpup::IDeviceHandle &,MigrationBufferManager &)
+0x18003e8e0 GpupVdevLmTransferTarget::InitializeTarget(IMigrationTransferService *,tagSAFEARRAY *,uint,uint,__MIDL___MIDL_itf_pluginvdev_0000_0019_0001,tagSAFEARRAY * *,uint *,uint *,__MIDL___MIDL_itf_pluginvdev_0000_0019_0001 *)
+0x18003f178 GpupVdevLmTransferTarget::OfferBufferToTransport(IMigrationTransferService *,_GPUP_MIGRATION_BUFFER * *)
+0x18003f280 GpupVdevLmTransferTarget::OnMessageReceivedAtTarget(uchar *,uint,__MIDL___MIDL_itf_pluginvdev_0000_0018_0004,long,void *)
+0x18003f6a0 GpupVdevLmTransferTarget::OnMigrationTransferCompletedAtTarget(void)
+0x18003f7f4 GpupVdevLmTransferTarget::RunTransferWorker(Vml::VmComPtr<IMigrationTransferService>)
+0x18003fc70 GpupTraceProvider::GpupCreateGpupDirtyDataTransferObjectsTarget::StartActivity(_GUID const &)
+0x18003fd6c GpupTraceProvider::GpupInitializeTarget::StartActivity(_GUID const &,uint,uint)
+0x18003fe9c GpupTraceProvider::GpupOnMessageReceivedAtTarget::StartActivity(_GUID const &,unsigned __int64,uint,__MIDL___MIDL_itf_pluginvdev_0000_0018_0004,long)
+0x18003ffec GpupTraceProvider::GpupOnMigrationTransferCompletedAtTarget::StartActivity(_GUID const &)
+0x1800400e8 GpupTraceProvider::GpupInitializeTarget::Stop(GPUP_MIGRATION_STRUCTURE_TYPE,uint,uint,GPUP_TRANSFER_PROTOCOL_VERSION)
+0x1800404c0 GpupTraceProvider::GpupCreateGpupDirtyDataTransferObjectsTarget::StopActivity(void)
+0x180040780 GpupTraceProvider::GpupInitializeTarget::StopActivity(void)
+0x180040a40 GpupTraceProvider::GpupOnMessageReceivedAtTarget::StopActivity(void)
+0x180040d00 GpupTraceProvider::GpupOnMigrationTransferCompletedAtTarget::StopActivity(void)
+0x180040fc0 std::_Func_impl_no_alloc<<lambda_4c6e08299cccef2524cdc39a7b459700>,long,>::_Copy(void *)
+0x180041030 std::_Func_impl_no_alloc<<lambda_4c6e08299cccef2524cdc39a7b459700>,long,>::_Delete_this(bool)
+0x180041090 std::_Func_impl_no_alloc<<lambda_4c6e08299cccef2524cdc39a7b459700>,long,>::_Do_call(void)
+0x1800410dc std::deque<_GPUP_MIGRATION_BUFFER *,std::allocator<_GPUP_MIGRATION_BUFFER *>>::_Growmap(unsigned __int64)
+0x1800412b0 std::_Func_impl_no_alloc<<lambda_4c6e08299cccef2524cdc39a7b459700>,long,>::_Move(void *)
+0x1800412e0 std::_Func_impl_no_alloc<<lambda_4c6e08299cccef2524cdc39a7b459700>,long,>::_Target_type(void)
+0x1800412f0 std::deque<_GPUP_MIGRATION_BUFFER *,std::allocator<_GPUP_MIGRATION_BUFFER *>>::_Xlen(void)
+0x180041308 MigrationBufferManager::MigrationBufferManager(gsl::span<_GPUP_MIGRATION_BUFFER,-1>,uint)
+0x18004153c std::_Alloc_construct_ptr<std::allocator<std::_List_node<_GPUP_MIGRATION_BUFFER,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_List_node<_GPUP_MIGRATION_BUFFER,void *>>>(void)
+0x180041560 std::_List_node_insert_op2<std::allocator<std::_List_node<_GPUP_MIGRATION_BUFFER,void *>>>::~_List_node_insert_op2<std::allocator<std::_List_node<_GPUP_MIGRATION_BUFFER,void *>>>(void)
+0x1800415a8 std::list<_GPUP_MIGRATION_BUFFER,std::allocator<_GPUP_MIGRATION_BUFFER>>::~list<_GPUP_MIGRATION_BUFFER,std::allocator<_GPUP_MIGRATION_BUFFER>>(void)
+0x1800415fc MigrationBufferManager::ReleaseBufferByCpuAddress(void *)
+0x180041730 MigrationBufferManager::TryAcquireNextFreeBuffer(void)
+0x18004180c wil::details::lambda_call<<lambda_038230d8bf023ae1aeade54187b3806a> >::~lambda_call<<lambda_038230d8bf023ae1aeade54187b3806a> >
+0x180041830 MigrationBufferManager::~MigrationBufferManager(void)
+0x1800418ec MigrationTransferContext::~MigrationTransferContext(void)
+0x180041928 Details::EndKernelMigration(Gpup::IDeviceHandle &)
+0x1800419e8 Details::PrepareKernelMigration(Gpup::IDeviceHandle &,_GPUP_MIGRATION_TYPE)
+0x180041c98 Gpup::LmConfig::MigrationSettings::MigrationSettings(void)
+0x180041cfc wil::reg::try_get_value_dword(HKEY__ *,ushort const *,ushort const *)
+0x180041dc8 std::bad_alloc::bad_alloc(void)
+0x180041df0 std::bad_function_call::bad_function_call(std::bad_function_call const &)
+0x180041e34 std::bad_function_call::bad_function_call(void)
+0x180041e50 std::invalid_argument::invalid_argument(std::invalid_argument const &)
+0x180041e94 std::invalid_argument::invalid_argument(char const *)
+0x180041ec4 std::length_error::length_error(std::length_error const &)
+0x180041f08 std::length_error::length_error(char const *)
+0x180041f30 std::out_of_range::out_of_range(std::out_of_range const &)
+0x180041f74 std::out_of_range::out_of_range(char const *)
+0x180041f9c std::_Xbad_function_call(void)
+0x180041fc4 std::_Xinvalid_argument(char const *)
+0x180041fec std::_Xlength_error(char const *)
+0x180042018 std::_Xout_of_range(char const *)
+0x180042050 std::bad_function_call::what(void)
+0x180042060 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(char const * const,unsigned __int64)'::`2'::<lambda_1>,char const *,unsigned __int64>(unsigned __int64,`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(char const * const,unsigned __int64)'::`2'::<lambda_1>,char const *,unsigned __int64)
+0x1800421e4 std::_System_error::_System_error(std::error_code,std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &)
+0x1800424bc std::system_error::system_error(int,std::error_category const &,char const *)
+0x18004255c std::_Throw_Cpp_error(int)
+0x1800425a4 mtx_do_lock
+0x180042634 _Cnd_wait
+0x18004268c _Cnd_do_broadcast_at_thread_exit
+0x180042788 Concurrency::details::`anonymous namespace'::_Task_scheduler_main_block::~_Task_scheduler_main_block
+0x180042818 Concurrency::details::`anonymous namespace'::_Get_STL_host_status
+0x180042870 Concurrency::details::`anonymous namespace'::_Task_scheduler_callback
+0x1800429e0 Concurrency::details::_PPLTaskContextCallbackBridge
+0x180042a14 std::bad_exception::bad_exception(std::bad_exception const &)
+0x180042a58 std::bad_exception::bad_exception(void)
+0x180042a80 std::shared_ptr<_EXCEPTION_RECORD const>::operator=(std::shared_ptr<_EXCEPTION_RECORD const> &&)
+0x180042b00 `anonymous namespace'::_ExceptionPtr_static<std::bad_exception>::`scalar deleting destructor'
+0x180042b50 `anonymous namespace'::_ExceptionPtr_normal::`scalar deleting destructor'
+0x180042b78 `anonymous namespace'::_Assign_cpp_exception_ptr_from_record
+0x180042d2c `anonymous namespace'::_Assign_seh_exception_ptr_from_record
+0x180042e74 _CallMemberFunction0(void * const,void * const)
+0x180042e84 _CallMemberFunction1(void * const,void * const,void * const)
+0x180042e98 _CallMemberFunction2(void * const,void * const,void * const,int)
+0x180042eb4 `anonymous namespace'::_CopyExceptionObject
+0x180042f60 operator delete(void *)
+0x180042f70 `anonymous namespace'::_ExceptionPtr_normal::_Destroy
+0x180043000 `anonymous namespace'::_PopulateCppExceptionRecord
+0x1800430a4 __ExceptionPtrRethrow(void const *)
+0x180043234 __std_init_once_link_alternate_names_and_abort
+0x180043244 _Timespec64_get_sys
+0x1800432b4 _Xtime_diff_to_millis2
+0x180043384 std::_Init_locks::_Init_locks(void)
+0x1800433e0 std::_Init_locks::~_Init_locks(void)
+0x18004342c VmCompressPack
+0x180043690 VmCompressUnpack
+0x180043944 `anonymous namespace'::UnpackVmHandleWrapper<wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (__cdecl*)(void *),&CloseHandle> > > >
+0x180043994 VmHandleBrokerUtils::GetHandle(IVmHandleBrokerServices *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180043a28 VmHandleBrokerUtils::PutHandle(IVmHandleBrokerServices *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,__MIDL___MIDL_itf_ivmhandlebrokeritfs_0000_0000_0001,void *)
+0x180043aa0 Vpci::Client::MsixEmulator::`scalar deleting destructor'(uint)
+0x180043ae0 Vpci::Client::Factory::CreateMsixEmulator(Vpci::Client::MsixConfiguration const &,Vpci::Client::IMsixEmulatorCallbacks &)
+0x180043bb8 std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>>::_Resize_reallocate<std::_Value_init_tag>(unsigned __int64,std::_Value_init_tag const &)
+0x180043d34 msl::utilities::SafeIntException::SafeIntException(msl::utilities::SafeIntError)
+0x180043d48 std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>>::operator=(std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>> const &)
+0x180043e10 Vpci::Client::MsixEmulator::GetVirtualMsixCapability(void)
+0x180043e20 Vpci::Client::MsixEmulator::GetVirtualMsixTableContents(std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>> &)
+0x180043e50 Vpci::Client::MsixEmulator::HandleConfigSpaceRead(uint,gsl::span<gsl::byte,-1>)
+0x180043f20 Vpci::Client::MsixEmulator::HandleConfigSpaceWrite(uint,gsl::span<gsl::byte const,-1>)
+0x180044070 Vpci::Client::MsixEmulator::HandleMmioSpaceRead(uint,unsigned __int64,gsl::span<gsl::byte,-1>)
+0x180044190 Vpci::Client::MsixEmulator::HandleMmioSpaceWrite(uint,unsigned __int64,gsl::span<gsl::byte const,-1>)
+0x180044328 msl::utilities::SafeIntErrorPolicy_SafeIntException::SafeIntOnOverflow(void)
+0x180044350 Vpci::Client::MsixEmulator::SetVirtualMsixTableContents(std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>> const &)
+0x1800443d0 Vpci::Client::MsixEmulator::ValidateConfigSpaceAccess(uint,gsl::span<gsl::byte const,-1>)
+0x180044508 Vpci::Client::MsixEmulator::ValidateMmioSpaceAccess(uint,unsigned __int64,gsl::span<gsl::byte const,-1>)
+0x18004464c std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY>>::_Clear_and_reserve_geometric(unsigned __int64)
+0x18004475c __GSHandlerCheck
+0x180044780 __GSHandlerCheckCommon
+0x1800447e4 __GSHandlerCheck_EH4
+0x18004486c __GSHandlerCheck_SEH
+0x180044910 _alloca_probe
+0x180044964 __RTDynamicCast_0
+0x180044970 memcmp_0
+0x18004497c memcpy_0
+0x180044988 memmove_0
+0x1800449b0 _guard_dispatch_icall
+0x1800449d0 _guard_dispatch_icall_nop
+0x1800449f0 _guard_xfg_dispatch_icall_nop
+0x180044b6f `operator new'::`1'::catch$0
+0x180044b90 `wil::details_abi::FeatureStateData::RecordUsage'::`1'::dtor$0
+0x180044ba2 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x180044c07 `Vml::VmpModuleInfo::Initalize'::`1'::catch$2
+0x180044c2b `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x180044c3d `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x180044c4f `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x180044cb8 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x180044d2b `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x180044d83 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x180044dec `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x180044e5f `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x180044ed2 `_VML_ETW_TRACE::SetVirtualMachineId'::`1'::catch$0
+0x180044f1c `Concurrency::task<void>::task<void><<lambda_4e74f1e14f4b121e9385f2ad0bfe5279> >'::`1'::dtor$0
+0x180044f2e `Concurrency::task<void>::task<void><<lambda_4e74f1e14f4b121e9385f2ad0bfe5279> >'::`1'::dtor$2
+0x180044f40 `Concurrency::task<void>::task<void><<lambda_4e74f1e14f4b121e9385f2ad0bfe5279> >'::`1'::dtor$3
+0x180044f70 `Concurrency::task<void>::task<void><<lambda_4e74f1e14f4b121e9385f2ad0bfe5279> >'::`1'::dtor$4
+0x180044f9d `CreateGpupDirtyDataTransferObjectsTarget'::`1'::dtor$0
+0x180044faf `wil::shared_any_t<wil::event_t<wil::details::shared_storage<wil::unique_any_t<wil::event_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_exception_policy> > >,wil::err_exception_policy> >::shared_any_t<wil::event_t<wil::details::shared_storage<wil::unique_any_t<wil::event_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_exception_policy> > >,wil::err_exception_policy> ><enum wil::EventOptions>'::`1'::dtor$1
+0x180044fc1 `std::_Task_async_state<long>::_Task_async_state<long><std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> > >'::`1'::dtor$0
+0x180044fd3 `std::_Task_async_state<long>::_Task_async_state<long><std::_Fake_no_copy_callable_adapter<<lambda_9ee2ba7d0486bd9e71bc58f15d76e170> > >'::`1'::dtor$1
+0x180044fec `wil::unique_any_t<wil::event_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_exception_policy> >::unique_any_t<wil::event_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_exception_policy> ><enum wil::EventOptions>'::`1'::dtor$1
+0x180044ffe `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >'::`1'::dtor$0
+0x180045010 `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >'::`1'::dtor$1
+0x180045022 `Marshal::FromConfigurationXml<Config::Devices::Gpup::GpuPartition>'::`1'::dtor$2
+0x180045034 `Marshal::FromConfigurationXml<Config::Devices::Gpup::GpuPartition>'::`1'::dtor$3
+0x180045061 `Marshal::FromConfigurationXml<Config::Devices::Gpup::GpuPartition>'::`1'::dtor$8
+0x180045073 `Marshal::FromConfigurationXml<Config::Devices::Gpup::GpuPartition>'::`1'::dtor$9
+0x180045085 `Marshal::FromJson<Resource::Gpup::Allocation>'::`1'::dtor$0
+0x180045097 `Marshal::FromJson<Resource::Gpup::Allocation>'::`1'::dtor$2
+0x1800450c4 `Marshal::FromJson<Resource::Gpup::Allocation>'::`1'::dtor$4
+0x1800450f5 `Marshal::FromJson<Resource::Gpup::Allocation>'::`1'::dtor$5
+0x180045107 `Marshal::FromJson<Resource::Gpup::Allocation>'::`1'::catch$11
+0x1800451cc `Marshal::FromJson<Config::Devices::Gpup::GpuSavedMsixState>'::`1'::dtor$0
+0x1800451de `Marshal::Details::FromJsonGeneric<unsigned char>'::`1'::catch$0
+0x18004520f `Marshal::Details::FromJsonGeneric<bool>'::`1'::catch$0
+0x180045240 `Marshal::Details::ReadXmlGeneric<unsigned __int64>'::`1'::catch$1
+0x180045271 `Marshal::FromRepositoryXml<IVirtualDeviceRepository * &,Config::Devices::Gpup::GpuPartition>'::`1'::dtor$0
+0x180045283 `Marshal::FromRepositoryXml<IVirtualDeviceRepository * &,Config::Devices::Gpup::GpuPartition>'::`1'::dtor$9
+0x180045295 `Marshal::FromRepositoryXml<IVirtualDeviceRepository * &,Config::Devices::Gpup::GpuPartition>'::`1'::dtor$10
+0x1800452c2 `wil::MakeOrThrow<Marshal::Details::UTF16StringWriter>'::`1'::dtor$0
+0x1800452ef `RepositoryUtilities::ReadCompressedData<IVirtualDeviceRepository>'::`1'::dtor$0
+0x180045301 `RepositoryUtilities::ReadCompressedData<IVirtualDeviceRepository>'::`1'::dtor$1
+0x180045313 `RepositoryUtilities::ReadCompressedData<IVirtualDeviceRepository>'::`1'::dtor$6
+0x180045325 `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$2
+0x180045337 `GpupVdev::GetUMEDPath'::`1'::dtor$3
+0x180045349 `GpupVdev::PerformHandleTransfer'::`1'::dtor$1
+0x18004535b `Marshal::Details::ReadXmlGeneric<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$5
+0x18004538f `CommonUtilities::GuidToString'::`1'::dtor$0
+0x1800453a1 `Marshal::Details::ReadXmlGeneric<bool>'::`1'::catch$1
+0x1800453d5 `VmPerf::StartRelatedActivity<GpupTraceProvider::GpupCreateUMED,_GUID const &,_GUID &,unsigned short const *>'::`1'::dtor$0
+0x180045402 `VmPerf::StartRelatedActivity<GpupTraceProvider::GpupUMEDCall,_GUID const &,unsigned short const (&)[11]>'::`1'::dtor$0
+0x18004542f `RepositoryUtilities::WriteCompressedData<IVirtualDeviceRepository>'::`1'::dtor$0
+0x180045441 `RepositoryUtilities::WriteCompressedData<IVirtualDeviceRepository>'::`1'::dtor$1
+0x180045453 `RepositoryUtilities::WriteCompressedData<IVirtualDeviceRepository>'::`1'::dtor$2
+0x180045465 `Marshal::UnmarshalContext::ReportError'::`1'::dtor$0
+0x180045477 `std::vector<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError>,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,enum Marshal::UnmarshalError> > >::_Emplace_reallocate<std::basic_string_view<unsigned short,std::char_traits<unsigned short> > &,enum Marshal::UnmarshalError &>'::`1'::catch$19
+0x1800454ae `std::vector<unsigned int,std::allocator<unsigned int> >::_Resize_reallocate<unsigned int>'::`1'::catch$0
+0x1800454d8 `std::vector<enum gsl::byte,std::allocator<enum gsl::byte> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x180045502 `Concurrency::create_task<<lambda_4e74f1e14f4b121e9385f2ad0bfe5279> >'::`1'::dtor$0
+0x180045514 `Concurrency::create_task<<lambda_4e74f1e14f4b121e9385f2ad0bfe5279> >'::`1'::dtor$1
+0x180045526 `ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Mixin<VirtualDeviceBaseLegacy>'::`1'::dtor$2
+0x180045538 `ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Mixin<VirtualDeviceBaseLegacy>'::`1'::dtor$3
+0x180045551 `std::vector<bool,std::allocator<bool> >::vector<bool,std::allocator<bool> >'::`1'::dtor$0
+0x180045563 `GpupVdev::GpupVdev'::`1'::dtor$0
+0x180045597 `GpupVdev::GpupVdev'::`1'::dtor$1
+0x1800455a9 `<lambda_2fa3e3d11fb97352afa77a4a13bfb543>::operator()'::`1'::dtor$0
+0x1800455bb `<lambda_2fa3e3d11fb97352afa77a4a13bfb543>::operator()'::`1'::dtor$2
+0x1800455cd `Concurrency::details::_Task_impl_base::_ScheduleTask'::`1'::dtor$0
+0x1800455df `<lambda_2fa3e3d11fb97352afa77a4a13bfb543>::operator()'::`1'::catch$8
+0x180045663 `wil::details::ScopeExitFnGuard<<lambda_2c30eec4792cfb38aa0749274fb79dec> >::operator()'::`1'::catch$0
+0x1800456da `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$0
+0x1800456ec `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$1
+0x1800456fe `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$2
+0x180045710 `GpupVdev::FreeGpupDeviceFromPool'::`1'::dtor$2
+0x180045722 `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$5
+0x180045734 `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$6
+0x180045746 `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$7
+0x180045758 `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$8
+0x18004576a `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$6
+0x18004577c `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$10
+0x18004578e `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$11
+0x1800457a0 `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$13
+0x1800457b2 `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$14
+0x1800457c4 `GpupVdev::AllocateGpupDeviceFromPool'::`1'::dtor$15
+0x1800457f7 `GpupVdev::AllocateGpupDeviceFromPool'::`1'::catch$33
+0x180045839 `GpupVdev::AllocateResources'::`1'::dtor$0
+0x18004584b `GpupVdev::AllocateResources'::`1'::dtor$2
+0x180045878 `GpupVdev::CreateUMED'::`1'::dtor$0
+0x18004588a `GpupVdev::CreateUMED'::`1'::dtor$1
+0x18004589c `GpupVdev::CreateUMED'::`1'::dtor$2
+0x1800458ae `GpupVdev::CreateUMED'::`1'::dtor$3
+0x1800458c0 `GpupVdev::CreateUMED'::`1'::dtor$4
+0x1800458d2 `GpupVdev::Save'::`1'::dtor$3
+0x1800458e4 `Vml::VmSharableObject::DecrementUserCount'::`1'::catch$0
+0x18004591e `GpupVdev::FinishReservingResources'::`1'::dtor$0
+0x180045930 `GpupVdev::FinishReservingResources'::`1'::catch$2
+0x18004596c `Vml::FormatString'::`1'::dtor$0
+0x180045999 `GpupVdev::FreeGpupDeviceFromPool'::`1'::dtor$0
+0x1800459ab `GpupVdev::FreeGpupDeviceFromPool'::`1'::dtor$3
+0x1800459bd `GpupVdev::FreeGpupDeviceFromPool'::`1'::dtor$10
+0x1800459ed `GpupVdev::FreeReservedResources'::`1'::dtor$0
+0x1800459ff `GpupVdev::Reset'::`1'::dtor$1
+0x180045a11 `GpupVdev::FreeReservedResources'::`1'::catch$4
+0x180045a50 `GpupVdev::PowerOnRestore'::`1'::dtor$3
+0x180045a62 `GpupVdev::GetUMEDPath'::`1'::dtor$1
+0x180045a74 `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_UnregisterClass'::`1'::dtor$0
+0x180045a86 `GpupVdev::GetUMEDPath'::`1'::catch$28
+0x180045ab2 `Marshal::Details::GetXmlString'::`1'::dtor$0
+0x180045adf `Vml::GuidToString'::`1'::dtor$0
+0x180045b0c `ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Initialize'::`1'::dtor$0
+0x180045b1e `ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Initialize'::`1'::catch$4
+0x180045b7c `ConfigurationSchema<Config::Devices::Gpup::GpuPartition,256,256,4294967295>::Mixin<VirtualDeviceBaseLegacy>::Initialize'::`1'::catch$5
+0x180045bbb `GpupVdev::Initialize'::`1'::dtor$0
+0x180045bcd `GpupVdev::Initialize'::`1'::dtor$1
+0x180045bdf `GpupVdev::Initialize'::`1'::dtor$5
+0x180045bf1 `GpupVdev::Initialize'::`1'::catch$13
+0x180045c30 `VirtualDeviceBase::Initialize'::`1'::dtor$0
+0x180045c42 `VirtualDeviceBase::Initialize'::`1'::dtor$3
+0x180045c6f `VirtualDeviceBase::Initialize'::`1'::dtor$7
+0x180045c9c `VirtualDeviceBase::Initialize'::`1'::catch$11
+0x180045cdb `VirtualDeviceBaseLegacy::Initialize'::`1'::catch$0
+0x180045d17 `GpupVdev::NotifyBarsUpdated'::`1'::dtor$0
+0x180045d29 `GpupVdev::PostReset'::`1'::dtor$3
+0x180045d3b `GpupVdev::NotifyBarsUpdated'::`1'::catch$9
+0x180045d7a `GpupVdev::NotifyVpPausedForMmioUpdate'::`1'::catch$0
+0x180045db6 `GpupVdev::NotifyVpResumedForMmioUpdate'::`1'::catch$0
+0x180045df2 `Marshal::Details::ObjectFromJson'::`1'::dtor$0
+0x180045e04 `GpupVdev::OnHandleTransferPhuFailure'::`1'::dtor$0
+0x180045e16 `GpupVdev::OnHandleTransferPhuFailure'::`1'::catch$11
+0x180045e55 `Marshal::JsonParser::ParseNumber'::`1'::catch$0
+0x180045e80 `GpupVdev::Pause'::`1'::dtor$0
+0x180045e92 `GpupVdev::Pause'::`1'::dtor$1
+0x180045ea4 `GpupVdev::Pause'::`1'::dtor$4
+0x180045ed1 `GpupVdev::Pause'::`1'::catch$8
+0x180045f0e `GpupVdev::PerformHandleTransfer'::`1'::dtor$0
+0x180045f20 `GpupVdev::PerformHandleTransfer'::`1'::catch$6
+0x180045f5f `GpupVdev::PostReset'::`1'::dtor$0
+0x180045f71 `GpupVdev::PostReset'::`1'::dtor$1
+0x180045f83 `GpupVdev::PostReset'::`1'::dtor$2
+0x180045f95 `GpupVdev::PostReset'::`1'::catch$9
+0x180045fd4 `GpupVdev::PowerOff'::`1'::dtor$0
+0x180045fe6 `GpupVdev::Reset'::`1'::dtor$2
+0x180045ff8 `GpupVdev::PowerOff'::`1'::catch$7
+0x180046035 `GpupVdev::PowerOnCold'::`1'::dtor$0
+0x180046047 `GpupVdev::PowerOnCold'::`1'::catch$3
+0x180046086 `GpupVdev::PowerOnRestore'::`1'::dtor$0
+0x180046098 `GpupVdev::PowerOnRestore'::`1'::dtor$1
+0x1800460aa `GpupVdev::PowerOnRestore'::`1'::dtor$2
+0x1800460bc `GpupVdev::PowerOnRestore'::`1'::dtor$11
+0x1800460ec `GpupVdev::PowerOnRestore'::`1'::catch$16
+0x18004612b `GpupVdev::PowerOnShared'::`1'::dtor$0
+0x18004613d `GpupVdev::PowerOnShared'::`1'::dtor$1
+0x18004614f `GpupVdev::PowerOnShared'::`1'::dtor$2
+0x180046161 `PciUtilities::PrivateUtilities::QueryGpupDeviceCapabilityProperty'::`1'::dtor$0
+0x180046173 `Marshal::Details::ReadObjectXml'::`1'::dtor$0
+0x180046185 `GpupVdev::ReserveResources'::`1'::dtor$0
+0x180046197 `GpupVdev::ReserveResources'::`1'::dtor$1
+0x1800461a9 `GpupVdev::ReserveResources'::`1'::dtor$2
+0x1800461bb `GpupVdev::ReserveResources'::`1'::dtor$3
+0x1800461cd `GpupVdev::ReserveResources'::`1'::dtor$4
+0x1800461df `GpupVdev::ReserveResources'::`1'::dtor$6
+0x1800461f5 `GpupVdev::ReserveResources'::`1'::dtor$7
+0x18004620e `GpupVdev::ReserveResources'::`1'::catch$21
+0x180046250 `GpupVdev::Reset'::`1'::dtor$0
+0x180046262 `GpupVdev::Reset'::`1'::catch$7
+0x1800462a1 `GpupVdev::Resume'::`1'::dtor$0
+0x1800462b3 `GpupVdev::Resume'::`1'::dtor$1
+0x1800462c5 `GpupVdev::Resume'::`1'::dtor$2
+0x1800462d7 `GpupVdev::Resume'::`1'::catch$8
+0x180046316 `GpupVdev::Save'::`1'::dtor$0
+0x180046328 `GpupVdev::Save'::`1'::dtor$1
+0x18004633a `GpupVdev::Save'::`1'::dtor$2
+0x18004634c `GpupVdev::Save'::`1'::dtor$6
+0x18004637c `GpupVdev::Save'::`1'::dtor$9
+0x1800463ac `GpupVdev::Save'::`1'::catch$15
+0x1800463ee `GpupVdev::SaveReservedResources'::`1'::dtor$0
+0x180046400 `GpupVdev::SaveReservedResources'::`1'::catch$2
+0x18004643c `GpupVdev::SendIoctlSync'::`1'::dtor$0
+0x18004644e `GpupVdev::SendIoctlSync'::`1'::dtor$1
+0x180046460 `GpupVdev::SendIoctlSync'::`1'::catch$6
+0x18004649f `Marshal::JsonParser::SkipValue'::`1'::dtor$0
+0x1800464b1 `GpupVdev::StartReservingResources'::`1'::dtor$0
+0x1800464c3 `GpupVdev::StartReservingResources'::`1'::dtor$1
+0x1800464d5 `GpupVdev::StartReservingResources'::`1'::dtor$6
+0x1800464e7 `GpupVdev::StartReservingResources'::`1'::dtor$7
+0x1800464f9 `GpupVdev::StartReservingResources'::`1'::dtor$12
+0x18004651d `GpupVdev::StartReservingResources'::`1'::catch$30
+0x18004655c `GpupVdev::Teardown'::`1'::catch$2
+0x180046598 `VmEventReportCommon'::`1'::dtor$0
+0x1800465aa `Marshal::Details::UTF16StringWriter::Write'::`1'::catch$0
+0x1800465e6 `Concurrency::details::_TaskProcThunk::_Bridge'::`1'::dtor$0
+0x1800465f8 `Concurrency::details::_ContextCallback::_CallInContext'::`1'::dtor$0
+0x18004660a `Concurrency::details::_ContextCallback::_CallInContext'::`1'::dtor$3
+0x18004661c `std::_Packaged_state<long __cdecl(void)>::_Call_immediate'::`1'::dtor$1
+0x18004662e `std::_Packaged_state<long __cdecl(void)>::_Call_immediate'::`1'::catch$2
+0x180046668 `Concurrency::details::_DefaultPPLTaskScheduler::_PPLTaskChore::_Callback'::`1'::dtor$0
+0x18004667a `Concurrency::details::_Task_impl<unsigned char>::_CancelAndRunContinuations'::`1'::dtor$1
+0x18004668c `Concurrency::details::_Task_impl_base::_CancelWithException'::`1'::dtor$0
+0x18004669e `Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::invoke'::`1'::dtor$0
+0x1800466b0 `Concurrency::details::_Task_impl_base::_CancelWithException'::`1'::dtor$3
+0x1800466d4 `Concurrency::details::_Task_impl_base::_CancelWithException'::`1'::dtor$5
+0x1800466ea `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$9
+0x1800466fc `Concurrency::details::_ScheduleFuncWithAutoInline'::`1'::dtor$2
+0x18004670e `Concurrency::details::_Task_impl_base::_RegisterCancellation'::`1'::dtor$5
+0x180046720 `std::_Associated_state<int>::_Get_value'::`1'::dtor$0
+0x180046732 `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$2
+0x180046744 `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$4
+0x180046756 `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$7
+0x180046768 `Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>::_Init'::`1'::dtor$8
+0x18004677a `Concurrency::details::_Task_impl_base::_RegisterCancellation'::`1'::dtor$0
+0x18004678c `Concurrency::details::_Task_impl_base::_RegisterCancellation'::`1'::dtor$1
+0x18004679e `Concurrency::details::_TaskProcHandle::_RunChoreBridge'::`1'::dtor$0
+0x1800467b0 `Concurrency::details::_Task_impl_base::_RunTaskContinuations'::`1'::dtor$0
+0x1800467c2 `Concurrency::details::_Task_impl_base::_RunTaskContinuations'::`1'::dtor$1
+0x1800467d4 `Concurrency::details::_ScheduleFuncWithAutoInline'::`1'::dtor$0
+0x1800467f8 `Concurrency::details::_Task_impl_base::_ScheduleTask'::`1'::dtor$1
+0x18004680a `Concurrency::details::_Task_impl_base::_ScheduleTask'::`1'::catch$3
+0x18004682e `Concurrency::details::_Task_impl_base::_ScheduleTask'::`1'::catch$4
+0x1800468b6 `std::_Associated_state<int>::_Set_exception'::`1'::dtor$3
+0x1800468c8 `std::_Associated_state<long>::_Set_exception'::`1'::dtor$1
+0x1800468da `std::rethrow_exception'::`1'::dtor$0
+0x1800468ec `std::_Associated_state<int>::_Wait_for<__int64,std::ratio<1,1> >'::`1'::dtor$0
+0x1800468fe `Concurrency::details::_Task_impl_base::_Wait'::`1'::dtor$0
+0x180046910 `Concurrency::details::_Task_impl_base::_Wait'::`1'::catch$2
+0x180046934 `Concurrency::details::_Task_impl_base::_Wait'::`1'::catch$3
+0x180046989 `std::future<long>::get'::`1'::dtor$0
+0x18004699b `Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::invoke'::`1'::catch$3
+0x1800469e5 `Concurrency::details::_PPLTaskHandle<unsigned char,Concurrency::task<unsigned char>::_InitialTaskHandle<void,<lambda_4e74f1e14f4b121e9385f2ad0bfe5279>,Concurrency::details::_TypeSelectorNoAsync>,Concurrency::details::_TaskProcHandle>::invoke'::`1'::catch$4
+0x180046a6a `std::map<void *,Vml::VmpModuleInfo,std::less<void *>,std::allocator<std::pair<void * const,Vml::VmpModuleInfo> > >::insert<std::pair<void *,Vml::VmpModuleInfo>,0>'::`1'::dtor$1
+0x180046a7c `Vml::VmDllModule<GpupVdevModule>::AttachToProcess'::`1'::catch$0
+0x180046aa4 `Vml::Details::CacheModulePath'::`1'::dtor$0
+0x180046ab6 `Vml::VmComClassObject<GpupVdev>::CreateInstance'::`1'::dtor$0
+0x180046ada `Vml::VmComClassObject<GpupVdev>::CreateInstance'::`1'::catch$1
+0x180046b16 `Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule> >::DllGetClassObject'::`1'::dtor$0
+0x180046b28 `Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule> >::DllGetClassObject'::`1'::catch$1
+0x180046b64 `Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule> >::DllRegisterServer'::`1'::catch$0
+0x180046ba0 `Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule> >::DllUnregisterServer'::`1'::catch$0
+0x180046bdc `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$0
+0x180046bee `Vml::VmpModuleInfo::GetModuleInfoFromPc'::`1'::dtor$1
+0x180046c00 `Vml::VmpModuleInfo::Initalize'::`1'::dtor$0
+0x180046c24 `Vml::VmComClassObject<GpupVdev>::LockServer'::`1'::catch$0
+0x180046c60 `Vml::VmSharableObject::OnFirstUserAdded'::`1'::catch$0
+0x180046c9b `Vml::VmSingletonObject<Vml::VmComClassObject<GpupVdev>,Vml::VmComClassObject<GpupVdev> >::OpenSharedInternal'::`1'::catch$0
+0x180046d15 `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_UnregisterClass'::`1'::dtor$2
+0x180046d27 `Vml::VmComDllModule<GpupVdevModule,Vml::VmDllModule<GpupVdevModule> >::RegisterServer'::`1'::dtor$1
+0x180046d39 `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_UnregisterClass'::`1'::dtor$4
+0x180046d4b `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_RegisterClass'::`1'::dtor$1
+0x180046d5d `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_RegisterClass'::`1'::dtor$3
+0x180046d6f `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_RegisterClass'::`1'::dtor$4
+0x180046d81 `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_UnregisterClass'::`1'::dtor$1
+0x180046d93 `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_RegisterClass'::`1'::dtor$6
+0x180046da5 `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_UnregisterClass'::`1'::dtor$3
+0x180046db7 `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_RegisterClass'::`1'::catch$9
+0x180046df7 `Vml::VmComObjectBase<GpupVdev,Vml::VmComMultiInstanceObject<GpupVdev>,0>::_UnregisterClass'::`1'::catch$5
+0x180046e31 `Marshal::FromJson<Config::Devices::Gpup::GpuSavedMsixState>'::`1'::dtor$0_0
+0x180046e43 `Marshal::FromJson<Config::Devices::Gpup::GpuSavedMsixState>'::`1'::dtor$2
+0x180046e70 `Marshal::FromJson<Config::Devices::Gpup::GpuSavedMsixState>'::`1'::dtor$4
+0x180046ea4 `Marshal::FromJson<Config::Devices::Gpup::GpuSavedMsixState>'::`1'::dtor$5
+0x180046eb6 `Marshal::FromJson<Config::Devices::Gpup::GpuSavedMsixState>'::`1'::catch$11
+0x180046f84 `Marshal::ToJson<Config::Devices::Gpup::GpuSavedMsixState &>'::`1'::dtor$0
+0x180046fb1 `GpupVdevMsix::FreeReservedResources'::`1'::catch$5
+0x180046fed `GpupVdevMsix::Initialize'::`1'::catch$0
+0x180047029 `GpupVdevMsix::NotifyGlobalMsixEnablementChanged'::`1'::catch$0
+0x180047063 `GpupVdevMsix::NotifyInterruptEntryChanged'::`1'::catch$0
+0x1800470a0 `GpupVdevMsix::Pause'::`1'::catch$0
+0x1800470dc `GpupVdevMsix::ReserveResources'::`1'::catch$5
+0x180047118 `GpupVdevMsix::RestoreState'::`1'::dtor$0
+0x18004712a `GpupVdevMsix::RestoreState'::`1'::dtor$2
+0x18004713c `GpupVdevMsix::RestoreState'::`1'::dtor$3
+0x18004714e `GpupVdevMsix::RestoreState'::`1'::dtor$4
+0x180047160 `GpupVdevMsix::RestoreState'::`1'::dtor$5
+0x180047172 `GpupVdevMsix::RestoreState'::`1'::dtor$6
+0x180047184 `GpupVdevMsix::RestoreState'::`1'::catch$15
+0x1800471c3 `GpupVdevMsix::Resume'::`1'::dtor$0
+0x1800471d5 `GpupVdevMsix::Resume'::`1'::catch$6
+0x180047211 `GpupVdevMsix::SaveState'::`1'::dtor$0
+0x180047223 `GpupVdevMsix::SaveState'::`1'::dtor$2
+0x180047235 `GpupVdevMsix::SaveState'::`1'::dtor$3
+0x180047247 `GpupVdevMsix::SaveState'::`1'::dtor$4
+0x180047259 `GpupVdevMsix::SaveState'::`1'::catch$13
+0x18004729b `GpupVdevMsix::Teardown'::`1'::catch$0
+0x1800472d7 `wil::shared_any_t<wil::event_t<wil::details::shared_storage<wil::unique_any_t<wil::event_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_exception_policy> > >,wil::err_exception_policy> >::shared_any_t<wil::event_t<wil::details::shared_storage<wil::unique_any_t<wil::event_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (__cdecl*)(void *) noexcept,&wil::details::CloseHandle,wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t> >,wil::err_exception_policy> > >,wil::err_exception_policy> ><enum wil::EventOptions>'::`1'::dtor$3
+0x1800472e9 `std::optional<GpupVdevLm::MigrationSessionInfo>::emplace<enum _GPUP_MIGRATION_TYPE,_GUID const &,Gpup::LmConfig::MigrationSettings &>'::`1'::dtor$0
+0x1800472ff `std::optional<GpupVdevLm::MigrationSessionInfo>::emplace<enum _GPUP_MIGRATION_TYPE,_GUID const &,Gpup::LmConfig::MigrationSettings &>'::`1'::dtor$1
+0x180047315 `std::optional<GpupVdevLm::MigrationSessionInfo>::emplace<enum _GPUP_MIGRATION_TYPE,_GUID const &,Gpup::LmConfig::MigrationSettings &>'::`1'::dtor$2
+0x18004732b `std::make_shared<GpupVdevLmTransferCompletionTracker>'::`1'::dtor$0
+0x18004734f `std::make_shared<GpupVdevLmTransferCompletionTracker>'::`1'::dtor$2
+0x180047361 `std::make_shared<GpupVdevLmTransferCompletionTracker>'::`1'::dtor$3
+0x180047377 `GpupVdevLm::CleanupMigrationAtSource'::`1'::catch$8
+0x1800473b6 `GpupVdevLm::CleanupMigrationAtTarget'::`1'::catch$8
+0x1800473f5 `GpupVdevLm::CreateSourceTransferObjects'::`1'::dtor$0
+0x180047407 `GpupVdevLm::CreateSourceTransferObjects'::`1'::dtor$1
+0x180047419 `GpupVdevLm::CreateSourceTransferObjects'::`1'::dtor$4
+0x18004742b `GpupVdevLm::CreateSourceTransferObjects'::`1'::catch$29
+0x18004746d `GpupVdevLmTransferTarget::OnMessageReceivedAtTarget'::`1'::dtor$2
+0x18004747f `GpupVdevLm::CreateTargetTransferObjects'::`1'::dtor$1
+0x180047491 `GpupVdevLm::CreateTargetTransferObjects'::`1'::catch$16
+0x1800474d0 `GpupVdevLm::SetupMigrationAtTarget'::`1'::dtor$0
+0x1800474e2 `GpupVdevLm::FinishPreparingForMigrationBlackoutAtSource'::`1'::dtor$1
+0x1800474f4 `GpupVdevLm::FinishPreparingForMigrationBlackoutAtSource'::`1'::catch$8
+0x180047533 `GpupVdevLm::FreeReservedResources'::`1'::catch$5
+0x18004756f `GpupVdevLm::Initialize'::`1'::catch$5
+0x1800475ab `GpupVdevLm::InitializeMigrationAtSource'::`1'::dtor$0
+0x1800475bd `GpupVdevLm::InitializeMigrationAtSource'::`1'::dtor$1
+0x1800475cf `GpupVdevLm::InitializeMigrationAtSource'::`1'::catch$8
+0x18004760e `GpupVdevLm::InitializeMigrationAtTarget'::`1'::dtor$0
+0x180047620 `GpupVdevLmTransferCompletionTracker::CompleteTransferAtSource'::`1'::dtor$0
+0x180047632 `GpupVdevLm::InitializeMigrationAtTarget'::`1'::catch$8
+0x180047671 `GpupVdevLm::NotifyMigrationBrownoutTransferProgressAtSource'::`1'::catch$8
+0x1800476b0 `GpupVdevLm::OnMigrationRecoveryCompletionAtSource'::`1'::catch$8
+0x1800476ef `GpupVdevLm::OnMigrationResumeCompletionAtTarget'::`1'::catch$5
+0x18004772b `GpupVdevLm::OnVdevPausedAtMigrationSource'::`1'::catch$5
+0x180047754 `GpupVdevLm::PowerOff'::`1'::dtor$0
+0x180047766 `GpupVdevLm::PowerOff'::`1'::catch$5
+0x1800477a0 `GpupVdevLm::PowerOff'::`1'::catch$6
+0x1800477c9 `GpupVdevLm::PrepareForMigrationBrownoutTransferAtSource'::`1'::catch$8
+0x180047808 `GpupVdevLm::QueryMigrationStatusAtSource'::`1'::dtor$1
+0x18004781a `GpupVdevLm::QueryMigrationStatusAtSource'::`1'::catch$8
+0x180047859 `GpupVdevLm::ReserveResources'::`1'::dtor$0
+0x18004786b `GpupVdevLm::ReserveResources'::`1'::dtor$2
+0x18004787d `GpupVdevLm::ReserveResources'::`1'::dtor$3
+0x18004788f `GpupVdevLm::ReserveResources'::`1'::dtor$4
+0x1800478a1 `GpupVdevLm::ReserveResources'::`1'::dtor$8
+0x1800478c8 `GpupVdevLm::ReserveResources'::`1'::catch$15
+0x18004790a `GpupVdevLm::RestoreState'::`1'::dtor$0
+0x18004791c `GpupVdevLm::RestoreState'::`1'::dtor$1
+0x18004792e `GpupVdevLm::RestoreState'::`1'::catch$6
+0x180047970 `GpupVdevLm::ResumeOnMigrationFailureAtSource'::`1'::catch$5
+0x180047999 `GpupVdevLm::SaveReservedResources'::`1'::dtor$0
+0x1800479ab `GpupVdevLm::SaveReservedResources'::`1'::dtor$1
+0x1800479bd `GpupVdevLm::SaveReservedResources'::`1'::dtor$3
+0x1800479cf `GpupVdevLm::SaveReservedResources'::`1'::catch$12
+0x180047a11 `GpupVdevLm::SaveState'::`1'::dtor$0
+0x180047a23 `GpupVdevLm::SaveState'::`1'::dtor$1
+0x180047a35 `GpupVdevLm::SaveState'::`1'::catch$6
+0x180047a77 `GpupVdevLm::SetupMigrationAtTarget'::`1'::dtor$1
+0x180047a89 `GpupVdevLm::SetupMigrationAtSource'::`1'::dtor$7
+0x180047aad `GpupVdevLm::SetupMigrationAtSource'::`1'::catch$12
+0x180047aec `GpupVdevLm::SetupMigrationAtTarget'::`1'::catch$8
+0x180047b2b `GpupVdevLm::StartPreparingForMigrationBlackoutAtSource'::`1'::dtor$1
+0x180047b3d `GpupVdevLm::StartPreparingForMigrationBlackoutAtSource'::`1'::catch$8
+0x180047b7c `std::_Associated_state<int>::_Set_exception'::`1'::dtor$0
+0x180047b8e `std::_Associated_state<int>::_Set_exception'::`1'::dtor$1
+0x180047ba0 `GpupVdevLmTransferCompletionTracker::CompleteFinalBrownoutTransferAtSource'::`1'::catch$0
+0x180047be0 `GpupVdevLmTransferCompletionTracker::CompleteTransferAtSource'::`1'::catch$2
+0x180047c20 `GpupVdevLmTransferCompletionTracker::FinalizeTransfersInternal'::`1'::dtor$2
+0x180047c32 `GpupVdevLmTransferCompletionTracker::FinalizeTransfersInternal'::`1'::dtor$0
+0x180047c44 `GpupVdevLmTransferCompletionTracker::FailTransfer'::`1'::dtor$2
+0x180047c56 `GpupVdevLmTransferCompletionTracker::FailTransfer'::`1'::catch$9
+0x180047c93 `GpupVdevLmTransferCompletionTracker::FinalizeTransfersAtTarget'::`1'::catch$0
+0x180047cd3 `GpupVdevLmTransferCompletionTracker::Initialize'::`1'::dtor$0
+0x180047ce5 `GpupVdevLmTransferCompletionTracker::Initialize'::`1'::dtor$1
+0x180047cf7 `GpupVdevLmTransferCompletionTracker::Initialize'::`1'::catch$5
+0x180047d31 `GpupVdevLmTransferCompletionTracker::Initialize'::`1'::catch$6
+0x180047db9 `GpupVdevLmTransferCompletionTracker::LockAndValidateState'::`1'::dtor$0
+0x180047dcb `GpupVdevLmTransferCompletionTracker::OnTransferCompletedAtTarget'::`1'::catch$2
+0x180047e0b `GpupVdevLmTransferCompletionTracker::WaitForCompletionAndFinalizeTransfersAtSource'::`1'::catch$0
+0x180047e4b `GpupVdevLmTransferCompletionTracker::WaitForFinalBrownoutTransferCompletionAtSource'::`1'::catch$0
+0x180047e8b `std::thread::thread<std::packaged_task<long __cdecl(void)>,0>'::`1'::dtor$0
+0x180047e9d `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$2
+0x180047eaf `GpupVdevLmTransferSource::GpupVdevLmTransferSource'::`1'::dtor$1
+0x180047ec1 `GpupVdevLmTransferSource::GpupVdevLmTransferSource'::`1'::dtor$2
+0x180047ed3 `GpupVdevLmTransferSource::GpupVdevLmTransferSource'::`1'::dtor$3
+0x180047f10 `GpupVdevLmTransferSource::GpupVdevLmTransferSource'::`1'::dtor$5
+0x180047f22 `GpupVdevLmTransferSource::GpupVdevLmTransferSource'::`1'::dtor$6
+0x180047f38 `GpupVdevLmTransferSource::GpupVdevLmTransferSource'::`1'::dtor$7
+0x180047f4e `GpupVdevLmTransferSource::GpupVdevLmTransferSource'::`1'::dtor$8
+0x180047f64 `GpupVdevLmTransferSource::GpupVdevLmTransferSource'::`1'::dtor$9
+0x180047f7d `GpupVdevLmTransferSource::BeginTransferPassAtSource'::`1'::catch$3
+0x180047fcf `GpupVdevLmTransferSource::CompleteSourceInitialization'::`1'::dtor$0
+0x180047fe1 `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$1
+0x180047ff3 `GpupVdevLmTransferSource::CompleteSourceInitialization'::`1'::dtor$2
+0x180048005 `GpupVdevLmTransferSource::CompleteSourceInitialization'::`1'::dtor$3
+0x180048017 `GpupVdevLmTransferSource::CompleteSourceInitialization'::`1'::dtor$4
+0x180048029 `GpupVdevLmTransferSource::CompleteSourceInitialization'::`1'::dtor$5
+0x18004803b `GpupVdevLmTransferSource::CompleteSourceInitialization'::`1'::dtor$6
+0x18004804d `GpupVdevLmTransferSource::CompleteSourceInitialization'::`1'::dtor$7
+0x18004805f `GpupVdevLmTransferSource::CompleteSourceInitialization'::`1'::catch$22
+0x1800480b1 `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$0
+0x1800480c3 `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$1
+0x1800480d5 `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$3
+0x1800480e7 `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$4
+0x1800480f9 `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$8
+0x18004810b `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$11
+0x18004813b `CreateGpupDirtyDataTransferObjectsSource'::`1'::dtor$12
+0x180048162 `GpupVdevLmTransferTarget::RunTransferWorker'::`1'::dtor$1
+0x180048174 `GpupVdevLmTransferSource::OnMessageSendCompletionAtSource'::`1'::dtor$0
+0x180048186 `GpupVdevLmTransferSource::OnMessageSendCompletionAtSource'::`1'::dtor$1
+0x180048198 `GpupVdevLmTransferSource::OnMessageSendCompletionAtSource'::`1'::catch$5
+0x1800481ec `GpupVdevLmTransferBase<GpupVdevLmTransferTarget>::OnTransferError'::`1'::catch$0
+0x180048215 `GpupVdevLmTransferSource::RunTransferWorker'::`1'::dtor$0
+0x180048227 `GpupVdevLmTransferSource::RunTransferWorker'::`1'::dtor$2
+0x180048239 `GpupVdevLmTransferSource::RunTransferWorker'::`1'::dtor$4
+0x18004824b `GpupVdevLmTransferSource::RunTransferWorker'::`1'::catch$6
+0x1800482a3 `GpupVdevLmTransferSource::StartSourceInitialization'::`1'::dtor$0
+0x1800482b5 `GpupVdevLmTransferSource::StartSourceInitialization'::`1'::dtor$1
+0x1800482c7 `GpupVdevLmTransferSource::StartSourceInitialization'::`1'::catch$5
+0x180048319 `std::_Associated_state<long>::_Abandon'::`1'::dtor$0
+0x18004832b `std::_Associated_state<long>::_Abandon'::`1'::dtor$1
+0x18004833d `GpupVdevLmTransferTarget::GpupVdevLmTransferTarget'::`1'::dtor$0
+0x18004834f `GpupVdevLmTransferTarget::GpupVdevLmTransferTarget'::`1'::dtor$1
+0x180048389 `GpupVdevLmTransferTarget::GpupVdevLmTransferTarget'::`1'::dtor$3
+0x18004839b `GpupVdevLmTransferTarget::GpupVdevLmTransferTarget'::`1'::dtor$4
+0x1800483b1 `GpupVdevLmTransferTarget::GpupVdevLmTransferTarget'::`1'::dtor$5
+0x1800483c7 `CreateGpupDirtyDataTransferObjectsTarget'::`1'::dtor$1
+0x1800483d9 `CreateGpupDirtyDataTransferObjectsTarget'::`1'::dtor$2
+0x1800483eb `CreateGpupDirtyDataTransferObjectsTarget'::`1'::dtor$4
+0x1800483fd `CreateGpupDirtyDataTransferObjectsTarget'::`1'::dtor$6
+0x18004840f `CreateGpupDirtyDataTransferObjectsTarget'::`1'::dtor$9
+0x18004843c `CreateGpupDirtyDataTransferObjectsTarget'::`1'::dtor$10
+0x180048460 `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$0
+0x180048472 `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$2
+0x180048484 `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$4
+0x180048496 `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$5
+0x1800484a8 `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$6
+0x1800484ba `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$7
+0x1800484cc `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$8
+0x1800484de `GpupVdevLmTransferTarget::InitializeTarget'::`1'::dtor$9
+0x1800484f0 `GpupVdevLmTransferTarget::InitializeTarget'::`1'::catch$24
+0x180048542 `GpupVdevLmTransferTarget::OfferBufferToTransport'::`1'::dtor$0
+0x180048554 `GpupVdevLmTransferTarget::OnMessageReceivedAtTarget'::`1'::dtor$0
+0x180048566 `GpupVdevLmTransferTarget::OnMessageReceivedAtTarget'::`1'::dtor$1
+0x180048578 `GpupVdevLmTransferTarget::OnMessageReceivedAtTarget'::`1'::catch$10
+0x1800485cc `GpupVdevLmTransferTarget::OnMigrationTransferCompletedAtTarget'::`1'::dtor$0
+0x1800485de `GpupVdevLmTransferTarget::OnMigrationTransferCompletedAtTarget'::`1'::catch$8
+0x180048632 `GpupVdevLmTransferTarget::RunTransferWorker'::`1'::dtor$0
+0x180048644 `GpupVdevLmTransferTarget::RunTransferWorker'::`1'::dtor$2
+0x180048656 `GpupVdevLmTransferTarget::RunTransferWorker'::`1'::catch$12
+0x1800486ab `MigrationBufferManager::MigrationBufferManager'::`1'::dtor$0
+0x1800486c1 `MigrationBufferManager::MigrationBufferManager'::`1'::dtor$1
+0x1800486d7 `MigrationBufferManager::MigrationBufferManager'::`1'::dtor$2
+0x1800486ed `MigrationBufferManager::MigrationBufferManager'::`1'::dtor$3
+0x1800486ff `MigrationBufferManager::MigrationBufferManager'::`1'::dtor$5
+0x180048711 `Details::PrepareKernelMigration'::`1'::dtor$0
+0x180048723 `Details::PrepareKernelMigration'::`1'::dtor$3
+0x180048747 `std::_System_error::_System_error'::`1'::dtor$5
+0x180048759 `std::_System_error::_System_error'::`1'::dtor$6
+0x18004876b `std::system_error::system_error'::`1'::dtor$0
+0x18004877d ``anonymous namespace'::_Assign_cpp_exception_ptr_from_record'::`1'::catch$10
+0x180048822 ``anonymous namespace'::_Assign_cpp_exception_ptr_from_record'::`1'::catch$11
+0x180048b14 `Vpci::Client::Factory::CreateMsixEmulator'::`1'::dtor$2
+0x180048b38 `Vpci::Client::Factory::CreateMsixEmulator'::`1'::dtor$4
+0x180048b4e `std::vector<PCI_MSIX_TABLE_ENTRY,std::allocator<PCI_MSIX_TABLE_ENTRY> >::_Resize_reallocate<std::_Value_init_tag>'::`1'::catch$0
+0x180048b78 `Vpci::Client::MsixEmulator::GetVirtualMsixTableContents'::`1'::catch$0
+0x180048bb4 `Vpci::Client::MsixEmulator::HandleConfigSpaceRead'::`1'::catch$0
+0x180048bf0 `Vpci::Client::MsixEmulator::HandleConfigSpaceWrite'::`1'::catch$0
+0x180048c2c `Vpci::Client::MsixEmulator::HandleMmioSpaceRead'::`1'::catch$0
+0x180048c68 `Vpci::Client::MsixEmulator::HandleMmioSpaceWrite'::`1'::catch$0
+0x180048ca4 `Vpci::Client::MsixEmulator::SetVirtualMsixTableContents'::`1'::catch$0
+0x180048ce0 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x180048d30 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x180048d90 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x180048dc0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x180048de0 `dynamic atexit destructor for 'GpupTraceProvider::g_VirtualMachineName''
+0x180048e00 `Concurrency::details::_GetStaticAmbientSchedulerStorage(void)'::`2'::`dynamic atexit destructor for '_S_scheduler''(void)
+0x180048e60 `dynamic atexit destructor for 'Vml::VmSingletonObject<Vml::VmComClassObject<GpupVdev>,Vml::VmComClassObject<GpupVdev> >::gm_SingletonLock''
+0x180048e80 `dynamic atexit destructor for 'g_GpupVdevEtwTrace''
+0x180048e90 `dynamic atexit destructor for 'g_Module''
+0x180048eb0 Concurrency::details::`anonymous namespace'::`dynamic atexit destructor for '_Task_cv''
+0x180048ec0 Concurrency::details::`anonymous namespace'::`dynamic atexit destructor for '_Task_cv_mutex''
+0x180048ed0 Concurrency::details::`anonymous namespace'::`dynamic atexit destructor for '_Task_scheduler_main_block_instance''_0
+0x180048ef0 `dynamic atexit destructor for 'initlocks''
+0x180048f10 ??__F?$_Immortalize_impl@V?$_ExceptionPtr_static@Vbad_alloc@std@@@?A0x327206fc@@@?A0x327206fc@@YAXXZ
+0x180048f20 ??__F?$_Immortalize_impl@V?$_ExceptionPtr_static@Vbad_exception@std@@@?A0x327206fc@@@?A0x327206fc@@YAXXZ
+0x180048f30 std::`dynamic atexit destructor for 'initlocks''
+0x180049010 _guard_dispatch_icall$thunk$10345483385596137414

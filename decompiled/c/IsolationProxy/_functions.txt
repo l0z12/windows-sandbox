@@ -1,0 +1,633 @@
+// Binary: IsolationProxy.exe (sub_=0/630)
+// Total: 630 | Decompiled: 150
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &)
+0x1400012c0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<wchar_t>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<wchar_t> const &)
+0x1400013c4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001450 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &)
+0x14000150c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &)
+0x1400017b0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<wchar_t>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<wchar_t> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x140001ab0 _tlgEnableCallback
+0x140001b2c _tlgWriteTransfer_EventWriteTransfer
+0x140001bd0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x140001c10 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x140001c50 `dynamic initializer for 'g_header_init_ResultStowedExceptionInitialize''
+0x140001cf0 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x140001d70 wil::details::`dynamic initializer for 'g_processLocalData''
+0x140001d90 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x140001db0 IsoSession::ProxyStub::Detail::`dynamic initializer for 'g_reregisterMutex''
+0x140001df0 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x140001e10 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x140001eb0 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x140001f10 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x140001f28 __std_init_once_link_alternate_names_and_abort
+0x140001f50 initialize_legacy_wide_specifiers
+0x140001f74 __local_stdio_printf_options
+0x140001f84 __local_stdio_scanf_options
+0x140001fa0 initialize_msvcrt_compatibility
+0x140001fd0 pre_c_initialization
+0x140002080 post_pgo_initialization
+0x1400020a0 pre_cpp_initialization
+0x1400020c0 __scrt_common_main_seh
+0x140002250 wmainCRTStartup
+0x140002280 __security_check_cookie
+0x1400022a4 __scrt_acquire_startup_lock
+0x1400022e4 __scrt_initialize_crt
+0x140002324 __scrt_initialize_onexit_tables
+0x1400023b8 __scrt_is_nonwritable_in_current_image
+0x140002458 __scrt_release_startup_lock
+0x140002484 __scrt_uninitialize_crt
+0x1400024b4 _onexit
+0x1400024f4 atexit
+0x140002514 operator delete(void *,unsigned __int64)
+0x140002520 type_info::`scalar deleting destructor'(uint)
+0x14000254c operator delete(void *)
+0x140002558 operator new(unsigned __int64)
+0x14000259c operator new(unsigned __int64,std::nothrow_t const &)
+0x1400025c0 __security_init_cookie
+0x140002678 _get_startup_argv_mode
+0x140002684 __scrt_initialize_winrt
+0x140002690 _get_startup_file_mode
+0x14000269c __scrt_initialize_type_info(void)
+0x1400026b0 __scrt_stub_for_acrt_uninitialize
+0x1400026c0 _guard_check_icall_nop
+0x1400026cc __scrt_initialize_default_local_stdio_options
+0x1400026f0 __scrt_get_dyn_tls_init_callback
+0x140002700 __scrt_get_dyn_tls_dtor_callback
+0x140002710 __crt_debugger_hook
+0x140002720 __scrt_fastfail
+0x140002888 __scrt_initialize_mta
+0x140002894 __scrt_is_managed_app
+0x1400028ec __scrt_set_unhandled_exception_filter
+0x140002900 __scrt_unhandled_exception_filter
+0x140002964 _RTC_Initialize
+0x1400029b0 _RTC_Terminate
+0x1400029f8 __raise_securityfailure
+0x140002a40 __report_gsfailure
+0x140002b18 capture_previous_context
+0x140002ba4 __isa_available_init
+0x140002d58 __scrt_is_ucrt_dll_in_use
+0x140002d6c std::bad_alloc::bad_alloc(void)
+0x140002d90 __scrt_throw_std_bad_alloc(void)
+0x140002db6 _initterm_0
+0x140002dc2 _initterm_e_0
+0x140002dce _c_exit_0
+0x140002dda _register_thread_local_exe_atexit_callback_0
+0x140002de6 __CxxFrameHandler4_0
+0x140002df2 __std_terminate_0
+0x140002dfe _o___acrt_iob_func_0
+0x140002e0a __p___argc
+0x140002e16 __p___wargv
+0x140002e22 __p__commode
+0x140002e2e _o___std_exception_copy_0
+0x140002e3a _o___std_exception_destroy_0
+0x140002e46 __stdio_common_vfwprintf
+0x140002e52 __stdio_common_vsnwprintf_s
+0x140002e5e _o___stdio_common_vswprintf_0
+0x140002e6a __stdio_common_vswprintf_s
+0x140002e76 _o__callnewh_0
+0x140002e82 _o__cexit_0
+0x140002e8e _configthreadlocale
+0x140002e9a _o__configure_wide_argv_0
+0x140002ea6 _crt_atexit
+0x140002eb2 _o__exit_0
+0x140002ebe _get_initial_wide_environment
+0x140002eca _initialize_onexit_table
+0x140002ed6 _o__initialize_wide_environment_0
+0x140002ee2 _invalid_parameter_noinfo
+0x140002ef0 _purecall
+0x140002efc _o__register_onexit_function_0
+0x140002f08 _seh_filter_exe
+0x140002f14 _set_app_type
+0x140002f20 _o__set_fmode_0
+0x140002f2c _o__set_new_mode_0
+0x140002f38 _o_exit_0
+0x140002f44 free
+0x140002f50 _o_malloc_0
+0x140002f5c _o_terminate_0
+0x140002f68 __C_specific_handler_0
+0x140002f74 __current_exception_0
+0x140002f80 __current_exception_context_0
+0x140002f8c __CxxFrameHandler3_0
+0x140002f98 memset_0
+0x140002fa4 _CxxThrowException_0
+0x140002fb0 fwprintf
+0x140002ffc _vsnwprintf_s
+0x14000306c _vsnwprintf
+0x1400030d4 vswprintf_s
+0x140003138 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140003144 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140003188 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x1400031c0 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x140003244 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x140003310 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003368 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1400033c8 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003428 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x1400036bc wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x14000397c wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140003a98 wil::details::WriteResultString<wchar_t const *>(uchar *,uchar *,wchar_t const *,wchar_t const * *)
+0x140003b20 wil::verify_hresult<long>(long)
+0x140003b2c wil::ResultException::ResultException(wil::FailureInfo const &)
+0x140003b80 wil::ResultException::ResultException(wil::ResultException const &)
+0x140003c94 std::exception::exception(std::exception const &)
+0x140003cd0 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x140003d4c wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x140003dd0 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<wchar_t *,void (*)(wchar_t *),&SysFreeString(wchar_t *),wistd::integral_constant<unsigned __int64,0>,wchar_t *,wchar_t *,0,std::nullptr_t>>>(void)
+0x140003df4 wil::ResultException::~ResultException(void)
+0x140003e7c wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x140003ee4 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x140003f54 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x140004020 wil::ResultException::`scalar deleting destructor'(uint)
+0x140004060 std::bad_alloc::`vector deleting destructor'(uint)
+0x1400040ac wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x1400044ac wil::details_abi::SemaphoreValue::CreateFromPointer(wchar_t const *,void *)
+0x140004670 wil::details::DebugBreak(void)
+0x140004684 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x1400046a0 wil::details::FailfastWithContextCallback(wil::FailureInfo const &)
+0x1400047b0 wil::details::FormatNtStatusMsg(long,wchar_t *,ulong)
+0x140004830 wil::details::ResultStatus::FromResult(long)
+0x140004860 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x1400049e0 wil::details::GetCurrentModuleName(void)
+0x140004a24 wil::GetFailureLogString(wchar_t *,unsigned __int64,wil::FailureInfo const &)
+0x140004cec wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x140004d58 wil::details::GetLastErrorFailHr(void)
+0x140004db4 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::GetLocal(bool)
+0x140004e70 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x140004fb4 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x1400050ac wil::details_abi::GetThreadLocalDataCache(bool)
+0x140005178 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x140005300 wil::details::HrToNtStatus(long)
+0x1400054d0 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,wchar_t const *,bool,wchar_t *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x1400057e8 wil::details::LogStringPrintf(wchar_t *,wchar_t const *,wchar_t const *,...)
+0x140005870 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x140005990 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x140005a50 wil::details::RaiseRoOriginateOnWilExceptions(wil::FailureInfo const &)
+0x140005bb4 wil::details::RecognizeCaughtExceptionFromCallback(wchar_t *,unsigned __int64)
+0x140005c00 wil::details::RecordException(long)
+0x140005c20 wil::details::RecordFailFast(long)
+0x140005c34 wil::details::RecordLog(long)
+0x140005c54 wil::details::RecordReturn(long)
+0x140005c74 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x140005e10 wil::details::ResultFromCaughtExceptionInternal(wchar_t *,unsigned __int64,bool *)
+0x140005f10 wil::details::Rethrow(void)
+0x140005f24 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x140005f44 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x140005f70 wil::details::RtlDllShutdownInProgress(void)
+0x140005ff0 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x140006070 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x140006284 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x1400067b4 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x1400068b8 StringCchCatW(wchar_t *,unsigned __int64,wchar_t const *)
+0x140006960 StringCchPrintfW(wchar_t *,unsigned __int64,wchar_t const *,...)
+0x1400069d4 wil::ThrowResultException(wil::FailureInfo const &)
+0x140006a00 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x140006a2c wil::details_abi::SemaphoreValue::TryGetValueInternal(wchar_t const *,bool,unsigned __int64 *,bool *)
+0x140006d20 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x140006d8c wil::details::WilFailFast(wil::FailureInfo const &)
+0x140006e40 wil::details::WilInternalTelAssertUM(char const *,void const *)
+0x140006ef8 wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x140006f24 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x140006f2b nullsub_1
+0x140006f34 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x140006f50 wil::details::shared_buffer::create(unsigned __int64)
+0x14000704c ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x1400070d0 wil::ResultException::what(void)
+0x1400071e0 std::exception::what(void)
+0x1400071fc memcpy_s
+0x1400072a0 `IsolationProxyLogging::Instance(void)'::`2'::<lambda_1>::<lambda_invoker_cdecl>(void)
+0x1400072fc wil::details::ReportFailure_Base<0,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140007328 wil::details::ReportFailure_GetLastError<0>(void *,uint,char const *,char const *,char const *,void *)
+0x1400073a4 wil::details::ReportFailure_NoReturn<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,wchar_t const *,wil::details::ReportFailureOptions)
+0x140007668 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Allocate_for_capacity<0>(std::allocator<wchar_t> &,unsigned __int64 &)
+0x1400076e8 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Construct<1,wchar_t const *>(wchar_t const * const,unsigned __int64)
+0x1400077b4 std::_Destroy_range<std::allocator<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>>>(std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>> *,std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>> * const,std::allocator<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>> &)
+0x14000780c std::vector<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>,std::allocator<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>>>::_Emplace_reallocate<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>>(std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>> * const,std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>> &&)
+0x140007a50 std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *>>>(std::allocator<std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *>> &,std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *> *)
+0x140007b0c std::_Tree<std::_Tmap_traits<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>,std::less<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>,0>>::_Find_lower_bound<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>>(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x140007bc8 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Reallocate_for<`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::assign(wchar_t const * const,unsigned __int64)'::`2'::<lambda_1>,wchar_t const *>(unsigned __int64,`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::assign(wchar_t const * const,unsigned __int64)'::`2'::<lambda_1>,wchar_t const *)
+0x140007cc4 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::push_back(char)'::`2'::<lambda_1>,char>(unsigned __int64,`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::push_back(char)'::`2'::<lambda_1>,char)
+0x140007e40 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::reserve(unsigned __int64)'::`2'::<lambda_1>,>(unsigned __int64,`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::reserve(unsigned __int64)'::`2'::<lambda_1>)
+0x140007f98 _tlgWriteActivityAutoStop<70368744177664,5>(_tlgProvider_t const *,_GUID const *)
+0x14000800c std::make_unique<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,,0>(void)
+0x140008108 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>(char const *,bool)
+0x1400081cc std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x140008294 std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x1400082d8 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x14000831c std::bad_array_new_length::bad_array_new_length(void)
+0x140008344 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>(void)
+0x1400083b8 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityData<IsolationProxyLogging,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<IsolationProxyLogging,_TlgReflectorTag_Param0IsProviderType>(void)
+0x140008440 Microsoft::WRL::ComPtr<IComSessionProxyCallback>::~ComPtr<IComSessionProxyCallback>(void)
+0x14000846c Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IComSessionProxyCallback>::~RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IComSessionProxyCallback>(void)
+0x14000847c std::_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *>>>::~_Tree_temp_node_alloc<std::allocator<std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *>>>(void)
+0x1400084a0 std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *>>>::~_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *>>>(void)
+0x140008534 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::~basic_string<char,std::char_traits<char>,std::allocator<char>>(void)
+0x1400085a0 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::~basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>(void)
+0x140008610 wil::com_ptr_t<IOleInPlaceObject,wil::err_returncode_policy>::~com_ptr_t<IOleInPlaceObject,wil::err_returncode_policy>(void)
+0x140008638 std::deque<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion,std::allocator<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion>>::~deque<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion,std::allocator<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion>>(void)
+0x140008720 std::map<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>,std::less<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>>::~map<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>,std::less<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>>(void)
+0x140008750 std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>::~shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>(void)
+0x1400087a4 ??1?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@QEAA@XZ
+0x1400087dc wil::unique_any_t<wil::details::unique_storage<wil::details::handle_null_resource_policy<int (*)(void *),&CloseHandle(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_null_resource_policy<int (*)(void *),&CloseHandle(void *)>>>(void)
+0x140008808 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x14000882c std::unique_ptr<ProxyTimer,std::default_delete<ProxyTimer>>::~unique_ptr<ProxyTimer,std::default_delete<ProxyTimer>>(void)
+0x14000885c std::vector<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>,std::allocator<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>>>::~vector<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>,std::allocator<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>>>(void)
+0x140008914 wil::details::static_lazy<IsolationProxyLogging>::Completer::~Completer(void)
+0x140008a14 IsoSession::DevInstanceInfo::~DevInstanceInfo(void)
+0x140008a44 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::~IsolationProxyRunner(void)
+0x140008afc IsolationProxyTelemetry::ProxyStartSessionActivity::~ProxyStartSessionActivity(void)
+0x140008b28 IsolationProxyTelemetry::ProxyStartupActivity::~ProxyStartupActivity(void)
+0x140008b54 IsolationProxyTelemetry::ProxyStopSessionActivity::~ProxyStopSessionActivity(void)
+0x140008b80 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData::~SessionData(void)
+0x140008c04 wil::details::ThreadFailureCallbackHolder::~ThreadFailureCallbackHolder(void)
+0x140008c78 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion::~WorkerCompletion(void)
+0x140008ca0 std::bad_array_new_length::~bad_array_new_length(void)
+0x140008cbc std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::operator=(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x140008d34 std::map<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>,std::less<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>>::operator[](std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x140008e88 `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::Run'::`2'::<lambda_1>::operator()
+0x140008fd0 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IComSessionProxyCallback>::`vector deleting destructor'(uint)
+0x140009000 std::_Ref_count_obj2<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>::`scalar deleting destructor'(uint)
+0x140009040 IsolationProxyLogging::`vector deleting destructor'(uint)
+0x1400090b0 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::`vector deleting destructor'(uint)
+0x1400090f0 wil::TraceLoggingProvider::`vector deleting destructor'(uint)
+0x140009160 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IComSessionProxyCallback>::AddRef(void)
+0x140009190 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::Cleanup(void)
+0x14000933c Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::CompleteSession(Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion const &)
+0x1400097a0 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::CreateSessionAsync(wchar_t const *,wchar_t const *,wchar_t const *,wchar_t const *,IComSessionProxySessionCallback *,wchar_t const *)
+0x140009eb4 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x140009fd0 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::DestroySessionAsync(wchar_t const *,IComSessionProxySessionCallback *,wchar_t const *)
+0x14000a4a8 IsolationProxyTelemetry::DiagnosticMessage(wchar_t const *,wchar_t const *)
+0x14000a5d0 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::EnqueueWorkerCompletion(Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion &&)
+0x14000a754 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::EnsureWatchingCurrentThread(void)
+0x14000a7d8 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::GetSessionTransitionTimeoutMs(void)
+0x14000a868 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::IgnoreCurrentThread(void)
+0x14000a8e4 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::Initialize(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &,_GUID const *)
+0x14000acf0 wil_StagingConfig_LogFeatureProcessUsage
+0x14000acfc IsoProxyLogFormatted(wchar_t const *,bool,wchar_t const *,...)
+0x14000adcc wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(void)
+0x14000ae78 IsolationProxyTelemetry::ProxyStartSessionActivity::LogError(wchar_t const *,long,wchar_t const *)
+0x14000af38 IsolationProxyTelemetry::ProxyStartupActivity::LogError(wchar_t const *,long,wchar_t const *)
+0x14000aff4 IsolationProxyTelemetry::ProxyStopSessionActivity::LogError(wchar_t const *,long,wchar_t const *)
+0x14000b0b4 IsolationProxyTelemetry::ProxyShutdownActivity::LogResult(uint,long)
+0x14000b150 IsolationProxyTelemetry::ProxyStartSessionActivity::LogResult(wchar_t const *,wchar_t const *,int,unsigned __int64,long)
+0x14000b2c4 IsolationProxyTelemetry::ProxyStartupActivity::LogResult(wchar_t const *,long)
+0x14000b3dc IsolationProxyTelemetry::ProxyStopSessionActivity::LogResult(wchar_t const *,wchar_t const *,unsigned __int64,long)
+0x14000b550 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x14000b8c0 wil::TraceLoggingProvider::NotifyFailure(wil::FailureInfo const &)
+0x14000b900 wil::TraceLoggingProvider::OnErrorReported(bool,wil::FailureInfo const &)
+0x14000b93c IsolationProxyLogging::Provider(void)
+0x14000b9ec ProxyNarrowCv(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x14000bac0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IComSessionProxyCallback>::QueryInterface(_GUID const &,void * *)
+0x14000bb40 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::ReapWorker(std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>> &)
+0x14000bbe0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IComSessionProxyCallback>::Release(void)
+0x14000bc48 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::RemoveSessionEntry(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData> const &)
+0x14000bd30 wil::TraceLoggingProvider::ReportTelemetryFailure(wil::FailureInfo const &)
+0x14000be94 wil::TraceLoggingProvider::ReportTraceLoggingFailure(wil::FailureInfo const &)
+0x14000c000 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::RequestProxyAsyncShutdown(void)
+0x14000c238 IsolationProxyTelemetry::ProxyShutdownActivity::StartActivityWithHostEnvironment(void)
+0x14000c31c IsolationProxyTelemetry::ProxyStartupActivity::StartActivityWithHostEnvironment(void)
+0x14000c400 IsolationProxyTelemetry::ProxyStartSessionActivity::StartActivityWithHostEnvironmentCorrelationVector(char const *)
+0x14000c4fc IsolationProxyTelemetry::ProxyStopSessionActivity::StartActivityWithHostEnvironmentCorrelationVector(char const *)
+0x14000c5f8 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x14000c730 IsolationProxyTelemetry::ProxyShutdownActivity::StopActivity(void)
+0x14000c9c0 IsolationProxyTelemetry::ProxyStartSessionActivity::StopActivity(void)
+0x14000cc50 IsolationProxyTelemetry::ProxyStartupActivity::StopActivity(void)
+0x14000cee0 IsolationProxyTelemetry::ProxyStopSessionActivity::StopActivity(void)
+0x14000d170 wil::details::in1diag3::Throw_GetLastError(void *,uint,char const *)
+0x14000d198 Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WaitForEventsWithMessagePump(void * const *,ulong,ulong,ulong *)
+0x14000d2d0 IsolationProxyTelemetry::ProxyStopSessionActivity::WasAlreadyReportedToTelemetry(long)
+0x14000d2f0 std::_Ref_count_obj2<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>::_Delete_this(void)
+0x14000d320 std::_Ref_count_obj2<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>::_Destroy(void)
+0x14000d330 std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>>::_Extract(std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>>,std::_Iterator_base0>)
+0x14000d7b0 RdpManager::OnInPlaceDeactivate(void)
+0x14000d7bc std::deque<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion,std::allocator<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion>>::_Growmap(unsigned __int64)
+0x14000d998 std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>>::_Insert_node(std::_Tree_id<std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *> *>,std::_Tree_node<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>,void *> * const)
+0x14000dbc8 wil::details::in1diag3::_Log_Hr(void *,uint,char const *,long)
+0x14000dbf8 __scrt_throw_std_bad_array_new_length(void)
+0x14000dc20 std::_Throw_tree_length_error(void)
+0x14000dc40 std::deque<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion,std::allocator<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::WorkerCompletion>>::_Xlen(void)
+0x14000dc60 std::_Xlen_string(void)
+0x14000dc80 std::vector<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>,std::allocator<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>>>::_Xlength(void)
+0x14000dca0 std::allocator<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>>>::deallocate(std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread>> * const,unsigned __int64)
+0x14000dcf0 std::_Tree<std::_Tmap_traits<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>,std::less<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>>,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>>>,0>>::find(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x14000dd98 std::chrono::steady_clock::now(void)
+0x14000de70 wil::ActivityBase<IsolationProxyLogging,1,70368744177664,5,16777216,_TlgReflectorTag_Param0IsProviderType>::zInternalStart(void)
+0x14000defc wil::details::ReportFailure_GetLastErrorHrMsg<1>(void *,uint,char const *,char const *,char const *,void *,char const *,char *)
+0x14000e004 wil::details::ReportFailure_HrMsg<1>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x14000e0c0 swprintf_s<512>(wchar_t (&)[512],wchar_t const *,...)
+0x14000e0f0 IsoSession::ProxyStub::Detail::EnsurePerApartmentRegistration(void)
+0x14000e330 IsoSession::ProxyStub::Detail::LoadProxyStubOnce(HINSTANCE__ *)
+0x14000e5f0 wil::details::PrintLoggingMessage(wchar_t *,unsigned __int64,char const *,char *)
+0x14000e694 wil::details::in1diag3::Return_GetLastErrorMsg(void *,uint,char const *,char const *,...)
+0x14000e6c8 wil::details::in1diag3::Return_HrMsg(void *,uint,char const *,long,char const *,...)
+0x14000e700 wmain
+0x14000ee10 `wil::details::EnabledStateManager::EnsureSubscribedToFeatureConfigurationChangesImpl(void)'::`5'::<lambda_1>::<lambda_invoker_cdecl>(void *)
+0x14000ee20 `wil::details::FeatureStateManager::EnsureSubscribedToProcessWideUsageFlushUnderLock(void)'::`5'::<lambda_1>::<lambda_invoker_cdecl>(void *)
+0x14000ee50 `wil::details::FeatureStateManager::EnsureSubscribedToStateChangesUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (*)(void *),&wil::details::UnregisterWilFeatureConfigurationChange(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>> &,void *)'::`5'::<lambda_1>::<lambda_invoker_cdecl>(void *)
+0x14000ee80 `wil::details::EnsureCoalescedTimer<wil::details::EnabledStateManager>(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>> &,bool &,wil::details::EnabledStateManager *)'::`8'::<lambda_1>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x14000eee0 `wil::details::EnsureCoalescedTimer<wil::details::FeatureStateManager>(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>> &,bool &,wil::details::FeatureStateManager *)'::`8'::<lambda_1>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x14000ef80 `wil::details::EnsureCoalescedTimerSRUM<wil::details::FeatureStateManager>(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>> &,bool &,wil::details::FeatureStateManager *)'::`8'::<lambda_1>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x14000f000 `wil::details::RecordFeatureUsageCallback(uint,wil_details_ServiceReportingKind,uint,wil_details_FeatureReportingCache *,wil_details_RecordUsageResult *)'::`17'::<lambda_1>::<lambda_invoker_cdecl>(void *)
+0x14000f060 Microsoft::WRL::Details::MakeAndInitialize<RdpManager,RdpManager,wchar_t const *,wchar_t const *>(RdpManager * *,wchar_t const * &&,wchar_t const * &&)
+0x14000f124 wil::details::ReportFailure_HrMsg<3>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x14000f19c wil::details::ReportFailure_Msg<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x14000f20c RdpManager::RdpManager(void)
+0x14000f37c wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x14000f43c Microsoft::WRL::Details::MakeAllocator<RdpManager>::~MakeAllocator<RdpManager>(void)
+0x14000f460 wistd::function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::~function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>(void)
+0x14000f488 wil::details::lambda_call<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStop'::`2'::<lambda_1> >::~lambda_call<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStop'::`2'::<lambda_1> >
+0x14000f4e0 wil::details::lambda_call<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::ThreadProc'::`2'::<lambda_1> >::~lambda_call<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::ThreadProc'::`2'::<lambda_1> >
+0x14000f508 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_CRITICAL_SECTION *,void (*)(_RTL_CRITICAL_SECTION *),&LeaveCriticalSection(_RTL_CRITICAL_SECTION *),wistd::integral_constant<unsigned __int64,1>,_RTL_CRITICAL_SECTION *,_RTL_CRITICAL_SECTION *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_CRITICAL_SECTION *,void (*)(_RTL_CRITICAL_SECTION *),&LeaveCriticalSection(_RTL_CRITICAL_SECTION *),wistd::integral_constant<unsigned __int64,1>,_RTL_CRITICAL_SECTION *,_RTL_CRITICAL_SECTION *,0,std::nullptr_t>>>(void)
+0x14000f52c wil::details::EnabledStateManager::~EnabledStateManager(void)
+0x14000f678 wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x14000f760 wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x14000f940 IsolationProxyTelemetry::ProxyRdpConnectActivity::~ProxyRdpConnectActivity(void)
+0x14000f96c IsolationProxyTelemetry::ProxyRdpDisconnectActivity::~ProxyRdpDisconnectActivity(void)
+0x14000f998 IsolationProxyTelemetry::ProxyWorkerAbandonedActivity::~ProxyWorkerAbandonedActivity(void)
+0x14000f9c4 Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::~ProxyWorkerThread(void)
+0x14000fb00 wil::details_abi::RawUsageIndex::~RawUsageIndex(void)
+0x14000fb44 RdpManager::~RdpManager(void)
+0x14000fc64 wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x14000fd14 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::operator=(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> &&)
+0x14000fdc0 wistd::__function::__func<`wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)'::`4'::<lambda_1>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x14000fe30 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::`scalar deleting destructor'(uint)
+0x14000fe60 wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x14000fea0 wistd::__function::__func<`wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)'::`4'::<lambda_1>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`scalar deleting destructor'(uint)
+0x14000fee0 RdpManager::`scalar deleting destructor'(uint)
+0x14000ff1c wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x140010330 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::AddRef(void)
+0x140010360 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::AddRef`adjustor{8}' (void)
+0x140010370 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::AddRef`adjustor{16}' (void)
+0x140010380 RdpManager::ContextSensitiveHelp(int)
+0x140010390 wil::details::FeatureStateManager::EnsureStateData(void)
+0x140010470 wil::details::EnsureSubscribedToFeatureConfigurationChanges(void)
+0x140010544 wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x1400105f4 wil::details::in1diag3::FailFast_HrMsg(void *,uint,char const *,long,char const *,...)
+0x140010624 wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x140010900 wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave1>::GetCachedFeatureEnabledState(void)
+0x1400109e8 wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave2>::GetCachedFeatureEnabledState(void)
+0x140010ad0 wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave3>::GetCachedFeatureEnabledState(void)
+0x140010bb8 wil::details::FeatureImpl<__WilFeatureTraits_Feature_IsoSessionProxyAgentSessionMatch>::GetCachedFeatureEnabledState(void)
+0x140010ca0 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Standalone_26_08_NonSec>::GetCachedFeatureEnabledState(void)
+0x140010e14 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Standalone_26_09_NonSec>::GetCachedFeatureEnabledState(void)
+0x140010f88 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Standalone_26_10_NonSec>::GetCachedFeatureEnabledState(void)
+0x1400110fc wil::details::FeatureImpl<__WilFeatureTraits_Feature_Standalone_Future>::GetCachedFeatureEnabledState(void)
+0x1400112ac wil::details::FeatureImpl<__WilFeatureTraits_Feature_Tessera_202605Retail>::GetCachedFeatureEnabledState(void)
+0x140011394 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Tessera_Phase2>::GetCachedFeatureEnabledState(void)
+0x14001147c wil::details::FeatureImpl<__WilFeatureTraits_Feature_UxAccOptimization>::GetCachedFeatureEnabledState(void)
+0x140011570 RdpManager::GetContainer(IOleContainer * *)
+0x140011584 wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave1>::GetCurrentFeatureEnabledState(int *)
+0x140011688 wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave2>::GetCurrentFeatureEnabledState(int *)
+0x1400117f0 wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave3>::GetCurrentFeatureEnabledState(int *)
+0x140011908 wil::details::FeatureImpl<__WilFeatureTraits_Feature_IsoSessionProxyAgentSessionMatch>::GetCurrentFeatureEnabledState(int *)
+0x140011a0c wil::details::FeatureImpl<__WilFeatureTraits_Feature_Tessera_202605Retail>::GetCurrentFeatureEnabledState(int *)
+0x140011b48 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Tessera_Phase2>::GetCurrentFeatureEnabledState(int *)
+0x140011cb8 wil::details::FeatureImpl<__WilFeatureTraits_Feature_UxAccOptimization>::GetCurrentFeatureEnabledState(int *)
+0x140011dc0 RdpManager::GetWindow(HWND__ * *)
+0x140011de0 RdpManager::GetWindowContext(IOleInPlaceFrame * *,IOleInPlaceUIWindow * *,tagRECT *,tagRECT *,tagOIFI *)
+0x140011df4 Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart(void)
+0x14001245c Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStop(void)
+0x140012878 wil::details::IsFeatureConfigured(wil_FeatureState *,uint,bool,wil_FeatureStore,int *)
+0x140012954 IsolationProxyTelemetry::ProxyRdpConnectActivity::LogError(wchar_t const *,long,wchar_t const *)
+0x140012a10 IsolationProxyTelemetry::ProxyRdpDisconnectActivity::LogError(wchar_t const *,long,wchar_t const *)
+0x140012acc IsolationProxyTelemetry::ProxyRdpConnectActivity::LogResult(wchar_t const *,wchar_t const *,long)
+0x140012c1c IsolationProxyTelemetry::ProxyRdpDisconnectActivity::LogResult(wchar_t const *,bool,long)
+0x140012d50 IsolationProxyTelemetry::ProxyWorkerAbandonedActivity::LogResult(wchar_t const *,wchar_t const *,wchar_t const *,uint,long)
+0x140012ee4 wil::details::NtStatusToHr(long)
+0x140012f40 wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x140013064 wil::details::EnabledStateManager::OnStateChange(void)
+0x1400130f8 Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::PostCommandAndWait(Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::Command,ulong)
+0x14001332c Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::PostCommandAsync(Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::Command,std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x140013554 wil::details::EnabledStateManager::ProcessShutdown(void)
+0x140013610 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::QueryInterface(_GUID const &,void * *)
+0x140013720 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140013730 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x140013740 wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x140013888 wil::details::EnabledStateManager::QueueBackgroundUsageReporting(uint,wil_details_FeatureReportingCache *)
+0x1400139ec wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x140013b18 wil::details_abi::UsageIndexes::Record(void)
+0x140013c28 wil::details::EnabledStateManager::RecordCachedUsageUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> const &)
+0x140013dfc wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x140013f50 wil::details::RecordSRUMFeatureUsage(uint,uint,uint)
+0x140013f84 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x140013fbc wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x140013ff4 wil::details_abi::FeatureStateData::RecordUsage(void)
+0x140014098 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x140014210 wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x140014604 wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x1400149c8 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x140014c00 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::Release(void)
+0x140014c70 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::Release`adjustor{8}' (void)
+0x140014c80 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IMsTscAxEvents,IOleClientSite,IOleInPlaceSite>::Release`adjustor{16}' (void)
+0x140014c90 wil::details::ReportUsageToService(wil_details_FeatureReportingCache *,uint,int,int,FEATURE_LOGGED_TRAITS const *,int,wil_ReportingKind,unsigned __int64)
+0x140014ddc wil::details::ReportUsageToServiceDirect(wil_details_FeatureReportingCache *,uint,int,int,wil_details_ServiceReportingKind,uint,unsigned __int64,uchar)
+0x140014fac wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x1400150e0 Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::Shutdown(void)
+0x140015320 Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::Spawn(Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner *,std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &,std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &,std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x1400156a4 IsolationProxyTelemetry::ProxyWorkerAbandonedActivity::StartActivityWithHostEnvironment(void)
+0x140015788 IsolationProxyTelemetry::ProxyRdpConnectActivity::StartActivityWithHostEnvironmentCorrelationVector(char const *)
+0x140015884 IsolationProxyTelemetry::ProxyRdpDisconnectActivity::StartActivityWithHostEnvironmentCorrelationVector(char const *)
+0x140015980 IsolationProxyTelemetry::ProxyRdpConnectActivity::StopActivity(void)
+0x140015c10 IsolationProxyTelemetry::ProxyRdpDisconnectActivity::StopActivity(void)
+0x140015ea0 IsolationProxyTelemetry::ProxyWorkerAbandonedActivity::StopActivity(void)
+0x140016130 wil::details::SubscribeFeatureStateCacheToConfigurationChanges(wil_details_FeatureStateCache *,wil_FeatureChangeTime,uint)
+0x1400161d8 wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x1400162e8 wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x14001640c wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x1400164a4 wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x140016598 Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::ThreadProc(void)
+0x140016c30 Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::ThreadProcStatic(void *)
+0x140016c3c wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x140016cb0 wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x140016d50 wil::details::WilApiImpl_GetFeatureEnabledState(uint,FEATURE_CHANGE_TIME,int *)
+0x140016dc0 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x140016f00 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x140016f40 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x140016f98 wil::details::WilApi_RecordFeatureUsageReports(__WIL_RTL_FEATURE_USAGE_DATA *,unsigned __int64)
+0x140016ff8 wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x140017110 std::_Func_impl_no_alloc<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`11'::<lambda_2>,void>::_Move
+0x140017130 std::_Func_impl_no_alloc<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`11'::<lambda_3>,void>::_Move
+0x140017150 std::_Func_impl_no_alloc<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`11'::<lambda_3>,void>::_Delete_this
+0x140017170 std::_Func_impl_no_alloc<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`11'::<lambda_3>,void>::_Do_call
+0x140017190 std::_Func_impl_no_alloc<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`11'::<lambda_3>,void>::_Get
+0x1400171a0 std::_Func_impl_no_alloc<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`11'::<lambda_2>,void>::_Target_type
+0x1400171b0 std::_Func_impl_no_alloc<`Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`11'::<lambda_3>,void>::_Target_type
+0x1400171c0 wistd::__function::__func<`wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)'::`4'::<lambda_1>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__clone(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x1400171e4 wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave1>::__private_IsEnabled(wil::ReportingKind)
+0x1400172ac wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave2>::__private_IsEnabled(wil::ReportingKind)
+0x140017374 wil::details::FeatureImpl<__WilFeatureTraits_Feature_AgentSessionsWave3>::__private_IsEnabled(wil::ReportingKind)
+0x14001743c wil::details::FeatureImpl<__WilFeatureTraits_Feature_IsoSessionProxyAgentSessionMatch>::__private_IsEnabled(void)
+0x140017508 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Standalone_Future>::__private_IsEnabled(wil::ReportingKind)
+0x1400175d0 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Tessera_202605Retail>::__private_IsEnabled(wil::ReportingKind)
+0x140017698 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Tessera_Phase2>::__private_IsEnabled(wil::ReportingKind)
+0x140017760 wil::details::FeatureImpl<__WilFeatureTraits_Feature_UxAccOptimization>::__private_IsEnabled(wil::ReportingKind)
+0x140017828 wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x1400178cc wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x1400179bc wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x140017a54 std::function<void (void)>::swap(std::function<void (void)> &)
+0x140017bb0 wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x140017da4 wil_QueryFeatureState
+0x140017f10 wil_StagingConfig_LogStagedFeatureUsage
+0x140017fb4 wil_details_FeatureReporting_RecordUsageInCache
+0x14001829c wil_details_NtQueryWnfStateData
+0x140018344 wil_details_NtUpdateWnfStateData
+0x140018400 wil::details::ReportFailure_CaughtException<1>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x140018550 wil::details::ReportFailure_Hr<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1400185ac wil::unique_struct<tagVARIANT,long (*)(tagVARIANT *),&VariantClear(tagVARIANT *),void (*)(tagVARIANT *),&VariantInit(tagVARIANT *)>::~unique_struct<tagVARIANT,long (*)(tagVARIANT *),&VariantClear(tagVARIANT *),void (*)(tagVARIANT *),&VariantInit(tagVARIANT *)>(void)
+0x1400185c0 RdpManager::Connect(void)
+0x14001878c RdpManager::HandleOnDisconnected(void)
+0x140018970 RdpManager::Invoke(long,_GUID const &,ulong,ushort,tagDISPPARAMS *,tagVARIANT *,tagEXCEPINFO *,uint *)
+0x140018bac RdpManager::IsAgentSession(ulong)
+0x140018d1c RdpManager::OnWmWtsSessionChange(unsigned __int64,__int64)
+0x140018e74 wil::details::in1diag3::Return_CaughtException(void *,uint,char const *)
+0x140018e94 RdpManager::RuntimeClassInitialize(wchar_t const *,wchar_t const *)
+0x14001a09c RdpManager::Teardown(void)
+0x14001a358 wil::details::in1diag3::Throw_Hr(void *,uint,char const *,long)
+0x14001a384 RdpManager::WndProc(HWND__ *,uint,unsigned __int64,__int64)
+0x14001a600 RdpManager::WndProcStatic(HWND__ *,uint,unsigned __int64,__int64)
+0x14001a69c _com_issue_errorex(long,IUnknown *,_GUID const &)
+0x14001a6d0 std::_Destroy_range<std::allocator<StepLedger::Record>>(StepLedger::Record *,StepLedger::Record * const,std::allocator<StepLedger::Record> &)
+0x14001a708 std::vector<COM_SESSION_TIMING_STEP,std::allocator<COM_SESSION_TIMING_STEP>>::_Emplace_reallocate<COM_SESSION_TIMING_STEP const &>(COM_SESSION_TIMING_STEP * const,COM_SESSION_TIMING_STEP const &)
+0x14001a8b8 std::vector<COM_SESSION_TIMING_STEP,std::allocator<COM_SESSION_TIMING_STEP>>::_Reallocate<0>(unsigned __int64 &)
+0x14001a998 std::vector<StepLedger::Record,std::allocator<StepLedger::Record>>::_Reallocate<0>(unsigned __int64 &)
+0x14001aac4 ProxyTimer::ProxyTimer(wchar_t const *,std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &,std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &,IComSessionProxyConnection *)
+0x14001abe4 StepLedger::StepLedger(void)
+0x14001ac7c std::vector<COM_SESSION_TIMING_STEP,std::allocator<COM_SESSION_TIMING_STEP>>::~vector<COM_SESSION_TIMING_STEP,std::allocator<COM_SESSION_TIMING_STEP>>(void)
+0x14001acfc std::vector<StepLedger::Record,std::allocator<StepLedger::Record>>::~vector<StepLedger::Record,std::allocator<StepLedger::Record>>(void)
+0x14001adac ProxyTimer::~ProxyTimer(void)
+0x14001adf4 StepLedger::Record::~Record(void)
+0x14001ae00 StepLedger::~StepLedger(void)
+0x14001ae10 ProxyTimer::EmitAndFinish(void)
+0x14001b164 std::vector<COM_SESSION_TIMING_STEP,std::allocator<COM_SESSION_TIMING_STEP>>::_Change_array(COM_SESSION_TIMING_STEP * const,unsigned __int64,unsigned __int64)
+0x14001b21c std::vector<StepLedger::Record,std::allocator<StepLedger::Record>>::_Change_array(StepLedger::Record * const,unsigned __int64,unsigned __int64)
+0x14001b2f8 std::allocator<COM_SESSION_TIMING_STEP>::deallocate(COM_SESSION_TIMING_STEP * const,unsigned __int64)
+0x14001b348 std::allocator<StepLedger::Record>::deallocate(StepLedger::Record * const,unsigned __int64)
+0x14001b398 std::vector<StepLedger::Record,std::allocator<StepLedger::Record>>::_Emplace_reallocate<StepLedger::Record>(StepLedger::Record * const,StepLedger::Record &&)
+0x14001b670 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Reallocate_grow_by<`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::append(wchar_t const * const,unsigned __int64)'::`2'::<lambda_1>,wchar_t const *,unsigned __int64>(unsigned __int64,`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::append(wchar_t const * const,unsigned __int64)'::`2'::<lambda_1>,wchar_t const *,unsigned __int64)
+0x14001b7c8 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Reallocate_grow_by<`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::push_back(wchar_t)'::`2'::<lambda_1>,wchar_t>(unsigned __int64,`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::push_back(wchar_t)'::`2'::<lambda_1>,wchar_t)
+0x14001b900 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::_Reallocate_grow_by<`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::reserve(unsigned __int64)'::`2'::<lambda_1>,>(unsigned __int64,`std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::reserve(unsigned __int64)'::`2'::<lambda_1>)
+0x14001ba0c StepLedger::CompactStringV2(long)
+0x14001bc28 StepLedger::FinalizeWithTail(long)
+0x14001bdc0 `anonymous namespace'::SanitizeForTimingLineV2
+0x14001bf54 StepLedger::Step(wchar_t const *,long)
+0x14001c20c StepLedger::ToHex8(uint)
+0x14001c2c4 std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>>::append(std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t>> const &)
+0x14001c350 std::to_wstring(__int64)
+0x14001c4f8 IsoEnvBroker::IsRunningOnCloudPc(void)
+0x14001c5dc IsoSession::FindDevInstance(std::basic_string_view<wchar_t,std::char_traits<wchar_t>>)
+0x14001c754 IsoSession::IsValidDevInstanceName(std::basic_string_view<wchar_t,std::char_traits<wchar_t>>)
+0x14001c82c IsoSession::MakeDevInstance(std::basic_string_view<wchar_t,std::char_traits<wchar_t>>)
+0x14001cbec wil::details::in1diag3::_Throw_Hr(void *,uint,char const *,long)
+0x14001cc18 wil::details::ReportFailure_NtStatus<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x14001cc78 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(char const * const,unsigned __int64)'::`2'::<lambda_1>,char const *,unsigned __int64>(unsigned __int64,`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(char const * const,unsigned __int64)'::`2'::<lambda_1>,char const *,unsigned __int64)
+0x14001ce10 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Reallocate_grow_by<`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(unsigned __int64,char)'::`2'::<lambda_1>,unsigned __int64,char>(unsigned __int64,`std::basic_string<char,std::char_traits<char>,std::allocator<char>>::append(unsigned __int64,char)'::`2'::<lambda_1>,unsigned __int64,char)
+0x14001cf9c IsoSession::DeriveDevInstanceGuid(_GUID const &,std::basic_string_view<wchar_t,std::char_traits<wchar_t>>)
+0x14001d358 wil::details::ResultStatus::FromStatus(long)
+0x14001d390 wil::details::in1diag3::_Throw_GetLastError(void *,uint,char const *)
+0x14001d3b4 wil::details::in1diag3::_Throw_NtStatus(void *,uint,char const *,long)
+0x14001d3d4 __GSHandlerCheck
+0x14001d3f8 __GSHandlerCheckCommon
+0x14001d45c __GSHandlerCheck_EH4
+0x14001d4f0 _alloca_probe
+0x14001d544 memcmp_0
+0x14001d550 memcpy_0
+0x14001d55c memmove_0
+0x14001d590 _guard_dispatch_icall
+0x14001d5b0 _guard_dispatch_icall_nop
+0x14001d5d0 _guard_xfg_dispatch_icall_nop
+0x14001d61e `operator new'::`1'::catch$0
+0x14001d63f `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x14001d6a4 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x14001d6c8 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x14001d731 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x14001d7a4 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x14001d7fc `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x14001d865 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x14001d8d8 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x14001d94b `StepLedger::Step'::`1'::catch$34
+0x14001d96f `std::vector<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread> >,std::allocator<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread> > > >::_Emplace_reallocate<std::unique_ptr<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread,std::default_delete<Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread> > >'::`1'::catch$0
+0x14001d9af `std::map<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> >,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData>,std::less<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> > >,std::allocator<std::pair<std::basic_string<wchar_t,std::char_traits<wchar_t>,std::allocator<wchar_t> > const ,std::shared_ptr<Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::SessionData> > > >::operator[]'::`1'::dtor$1
+0x14001d9c1 ``Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::Run'::`2'::<lambda_1>::operator()'::`1'::dtor$0
+0x14001d9d3 `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::Cleanup'::`1'::dtor$0
+0x14001d9e5 `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::CompleteSession'::`1'::dtor$0
+0x14001d9f7 `RdpManager::Teardown'::`1'::dtor$1
+0x14001da09 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::ThreadProc'::`1'::dtor$2
+0x14001da1b `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::CompleteSession'::`1'::dtor$4
+0x14001da2d `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::CompleteSession'::`1'::dtor$5
+0x14001da3f `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::CompleteSession'::`1'::dtor$6
+0x14001da51 `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::CompleteSession'::`1'::dtor$7
+0x14001da63 `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::EnqueueWorkerCompletion'::`1'::dtor$0
+0x14001da75 `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::Initialize'::`1'::dtor$0
+0x14001da87 `Windows::AI::IsolationSession::Internal::implementation::IsolationProxyRunner::Initialize'::`1'::dtor$2
+0x14001da99 `ProxyNarrowCv'::`1'::dtor$0
+0x14001dac6 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStop'::`1'::dtor$20
+0x14001dad8 wmain$dtor$0
+0x14001daea wmain$dtor$1
+0x14001dafc wmain$dtor$10
+0x14001db0e wmain$dtor$11
+0x14001db24 wmain$dtor$12
+0x14001db3a wmain$dtor$13
+0x14001db50 `Microsoft::WRL::Details::MakeAndInitialize<RdpManager,RdpManager,wchar_t const *,wchar_t const *>'::`1'::dtor$0
+0x14001db62 `Microsoft::WRL::Details::MakeAndInitialize<RdpManager,RdpManager,wchar_t const *,wchar_t const *>'::`1'::dtor$1
+0x14001db74 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`1'::dtor$0
+0x14001db86 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`1'::dtor$1
+0x14001db98 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStop'::`1'::dtor$2
+0x14001dbaa `RdpManager::HandleOnDisconnected'::`1'::dtor$1
+0x14001dbbc `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStart'::`1'::dtor$4
+0x14001dbce `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStop'::`1'::dtor$0
+0x14001dbe0 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStop'::`1'::dtor$1
+0x14001dbf2 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::HandleStop'::`1'::dtor$3
+0x14001dc04 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::PostCommandAsync'::`1'::dtor$0
+0x14001dc16 `wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$1
+0x14001dc28 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x14001dc3a `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x14001dc4c `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::Shutdown'::`1'::dtor$0
+0x14001dc5e `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::Spawn'::`1'::dtor$0
+0x14001dc70 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::Spawn'::`1'::dtor$1
+0x14001dc82 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::ThreadProc'::`1'::dtor$0
+0x14001dc94 `Windows::AI::IsolationSession::Internal::implementation::ProxyWorkerThread::ThreadProc'::`1'::dtor$6
+0x14001dca6 `RdpManager::HandleOnDisconnected'::`1'::dtor$0
+0x14001dcb8 `RdpManager::Connect'::`1'::catch$13
+0x14001dced `RdpManager::Invoke'::`1'::dtor$0
+0x14001dcff `RdpManager::RuntimeClassInitialize'::`1'::dtor$0
+0x14001dd11 `RdpManager::RuntimeClassInitialize'::`1'::dtor$2
+0x14001dd23 `RdpManager::RuntimeClassInitialize'::`1'::dtor$3
+0x14001dd35 `RdpManager::RuntimeClassInitialize'::`1'::dtor$14
+0x14001dd47 `RdpManager::RuntimeClassInitialize'::`1'::dtor$5
+0x14001dd59 `RdpManager::RuntimeClassInitialize'::`1'::dtor$8
+0x14001dd6b `RdpManager::RuntimeClassInitialize'::`1'::dtor$10
+0x14001dd7d `RdpManager::RuntimeClassInitialize'::`1'::dtor$12
+0x14001dd8f `RdpManager::RuntimeClassInitialize'::`1'::catch$95
+0x14001ddca `RdpManager::Teardown'::`1'::dtor$0
+0x14001dddc `RdpManager::Teardown'::`1'::dtor$2
+0x14001ddee `RdpManager::Teardown'::`1'::dtor$3
+0x14001de00 `RdpManager::WndProc'::`1'::dtor$1
+0x14001de12 `std::vector<COM_SESSION_TIMING_STEP,std::allocator<COM_SESSION_TIMING_STEP> >::_Emplace_reallocate<COM_SESSION_TIMING_STEP const &>'::`1'::catch$0
+0x14001de3c `std::vector<COM_SESSION_TIMING_STEP,std::allocator<COM_SESSION_TIMING_STEP> >::_Reallocate<0>'::`1'::catch$0
+0x14001de69 `std::vector<StepLedger::Record,std::allocator<StepLedger::Record> >::_Reallocate<0>'::`1'::catch$5
+0x14001de96 `ProxyTimer::ProxyTimer'::`1'::dtor$0
+0x14001dea8 `ProxyTimer::ProxyTimer'::`1'::dtor$1
+0x14001debe `ProxyTimer::ProxyTimer'::`1'::dtor$2
+0x14001ded4 `ProxyTimer::ProxyTimer'::`1'::dtor$3
+0x14001deea `StepLedger::StepLedger'::`1'::dtor$0
+0x14001df00 `ProxyTimer::EmitAndFinish'::`1'::dtor$0
+0x14001df12 `ProxyTimer::EmitAndFinish'::`1'::dtor$1
+0x14001df24 `ProxyTimer::EmitAndFinish'::`1'::catch$3
+0x14001df48 `std::vector<StepLedger::Record,std::allocator<StepLedger::Record> >::_Emplace_reallocate<StepLedger::Record>'::`1'::catch$19
+0x14001df82 ``anonymous namespace'::SanitizeForTimingLineV2'::`1'::dtor$0
+0x14001df94 `StepLedger::CompactStringV2'::`1'::dtor$3
+0x14001dfa6 ``anonymous namespace'::SanitizeForTimingLineV2'::`1'::catch$11
+0x14001dfeb `StepLedger::Step'::`1'::dtor$1
+0x14001dffd `StepLedger::Step'::`1'::dtor$2
+0x14001e02a `StepLedger::Step'::`1'::dtor$3
+0x14001e05a `StepLedger::Step'::`1'::dtor$5
+0x14001e06c `IsoSession::MakeDevInstance'::`1'::dtor$3
+0x14001e07e `IsoSession::MakeDevInstance'::`1'::dtor$5
+0x14001e090 `IsoSession::MakeDevInstance'::`1'::dtor$6
+0x14001e0a2 `IsoSession::DeriveDevInstanceGuid'::`1'::dtor$0
+0x14001e0c0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x14001e0f0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x14001e110 IsoSession::ProxyStub::Detail::`dynamic atexit destructor for 'g_reregisterMutex''
+0x14001e130 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x14001e180 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x14001f010 _guard_dispatch_icall$thunk$10345483385596137414

@@ -1,0 +1,386 @@
+// Binary: wcsetupagent.exe
+// Total functions: 383 | Decompiled (non-boilerplate): 80
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &)
+0x1400012c0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &)
+0x140001564 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x140001860 _tlgEnableCallback
+0x1400018dc _tlgWriteTransfer_EventWriteTransfer
+0x140001980 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x1400019c0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x140001a00 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x140001a80 wil::details::`dynamic initializer for 'g_processLocalData''
+0x140001aa0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x140001ac0 initialize_legacy_wide_specifiers
+0x140001ae4 __local_stdio_printf_options
+0x140001af4 __local_stdio_scanf_options
+0x140001b10 initialize_msvcrt_compatibility
+0x140001b40 pre_c_initialization
+0x140001bf0 post_pgo_initialization
+0x140001c10 pre_cpp_initialization
+0x140001c30 __scrt_common_main_seh
+0x140001dc0 wmainCRTStartup
+0x140001df0 __security_check_cookie
+0x140001e14 operator delete(void *,unsigned __int64)
+0x140001e20 operator new(unsigned __int64)
+0x140001e64 operator new(unsigned __int64,std::nothrow_t const &)
+0x140001e88 __scrt_acquire_startup_lock
+0x140001ec8 __scrt_initialize_crt
+0x140001f08 __scrt_initialize_onexit_tables
+0x140001f9c __scrt_is_nonwritable_in_current_image
+0x14000203c __scrt_release_startup_lock
+0x140002068 __scrt_uninitialize_crt
+0x140002098 _onexit
+0x1400020d8 atexit
+0x1400020f8 operator new[](unsigned __int64)
+0x140002110 type_info::`scalar deleting destructor'(uint)
+0x14000213c __security_init_cookie
+0x1400021f4 _get_startup_argv_mode
+0x140002200 __scrt_initialize_winrt
+0x14000220c _get_startup_file_mode
+0x140002218 __scrt_initialize_type_info(void)
+0x14000222c __scrt_stub_for_acrt_uninitialize
+0x140002240 _guard_check_icall_nop
+0x14000224c __scrt_initialize_default_local_stdio_options
+0x140002270 __scrt_get_dyn_tls_init_callback
+0x140002280 __scrt_get_dyn_tls_dtor_callback
+0x140002290 __crt_debugger_hook
+0x1400022a0 __scrt_fastfail
+0x140002408 __scrt_initialize_mta
+0x140002414 __scrt_is_managed_app
+0x14000246c __scrt_set_unhandled_exception_filter
+0x140002480 __scrt_unhandled_exception_filter
+0x1400024e4 _RTC_Initialize
+0x140002530 _RTC_Terminate
+0x140002578 __raise_securityfailure
+0x1400025c0 __report_gsfailure
+0x140002698 capture_previous_context
+0x140002724 operator delete(void *)
+0x140002730 std::bad_alloc::bad_alloc(void)
+0x140002754 __scrt_throw_std_bad_alloc(void)
+0x14000277c __isa_available_init
+0x140002930 __scrt_is_ucrt_dll_in_use
+0x140002946 _initterm_0
+0x140002952 _initterm_e_0
+0x14000295e _c_exit_0
+0x14000296a _register_thread_local_exe_atexit_callback_0
+0x140002976 __CxxFrameHandler4_0
+0x140002982 __std_terminate_0
+0x14000298e _o___acrt_iob_func_0
+0x14000299a __p___argc
+0x1400029a6 __p___wargv
+0x1400029b2 __p__commode
+0x1400029be _o___std_exception_copy_0
+0x1400029ca _o___std_exception_destroy_0
+0x1400029d6 __stdio_common_vfwprintf
+0x1400029e2 _o___stdio_common_vswprintf_0
+0x1400029ee _o__callnewh_0
+0x1400029fa _o__cexit_0
+0x140002a06 _configthreadlocale
+0x140002a12 _o__configure_wide_argv_0
+0x140002a1e _crt_atexit
+0x140002a2a _o__exit_0
+0x140002a36 _get_initial_wide_environment
+0x140002a42 _initialize_onexit_table
+0x140002a4e _o__initialize_wide_environment_0
+0x140002a5a _invalid_parameter_noinfo
+0x140002a70 _purecall
+0x140002a7c _o__register_onexit_function_0
+0x140002a88 _seh_filter_exe
+0x140002a94 _set_app_type
+0x140002aa0 _o__set_fmode_0
+0x140002aac _o__set_new_mode_0
+0x140002ab8 _o_exit_0
+0x140002ac4 free
+0x140002ad0 _o_malloc_0
+0x140002adc _o_terminate_0
+0x140002ae8 __C_specific_handler_0
+0x140002af4 __CxxFrameHandler3_0
+0x140002b00 __current_exception_0
+0x140002b0c __current_exception_context_0
+0x140002b18 memset_0
+0x140002b24 _CxxThrowException_0
+0x140002b30 wprintf
+0x140002b84 _vsnwprintf
+0x140002bf0 <lambda_7bfc563e62d11073b240ef5765cda9be>::<lambda_invoker_cdecl>(void)
+0x140002c50 <lambda_a14e49ce427a1853f087bba834558a2c>::<lambda_invoker_cdecl>(_WNF_STATE_NAME,ulong,_WNF_TYPE_ID *,void *,void const *,ulong)
+0x140002cc0 <lambda_d93655bd33d44513d4ad201382c30aa7>::<lambda_invoker_cdecl>(_WNF_STATE_NAME,ulong,_WNF_TYPE_ID *,void *,void const *,ulong)
+0x140002cf4 std::experimental::filesystem::v1::path::path(ushort const *)
+0x140002e40 std::operator+<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &&,ushort const * const)
+0x140002f10 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002f1c wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002f64 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002f9c wil::details::ReportFailure_Base<0,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140002fc8 wil::details::ReportFailure_CaughtException<1>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x140003120 wil::details::ReportFailure_CaughtException<2>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x140003288 wil::details::ReportFailure_GetLastError<2>(void *,uint,char const *,char const *,char const *,void *)
+0x140003360 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x1400033e4 wil::details::ReportFailure_GetLastError<0>(void *,uint,char const *,char const *,char const *,void *)
+0x140003460 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x140003528 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003580 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1400035e4 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003644 wil::details::ReportFailure_Hr<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1400036a0 wil::details::ReportFailure_HrMsg<2>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x14000370c wil::details::ReportFailure_Msg<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x140003818 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140003aac wil::details::ReportFailure_NoReturn<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140003d70 wil::details::ReportFailure_NtStatus<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003e00 wil::details::ReportFailure_NtStatus<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140003e60 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140004120 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x14000423c wil::details::ReportFailure_Win32<0>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x1400042a8 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x140004330 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Allocate_for_capacity<0>(std::allocator<ushort> &,unsigned __int64 &)
+0x1400043b0 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Construct<1,ushort const *>(ushort const * const,unsigned __int64)
+0x14000447c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_3fdb14453883e86a37ebade6a7a0ebb0>,ushort>(unsigned __int64,<lambda_3fdb14453883e86a37ebade6a7a0ebb0>,ushort)
+0x1400045b4 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Reallocate_grow_by<<lambda_7030d12a21dba11210293044e97fe9c7>,ushort const *,unsigned __int64>(unsigned __int64,<lambda_7030d12a21dba11210293044e97fe9c7>,ushort const *,unsigned __int64)
+0x140004710 _tlgWriteActivityAutoStop<70368744177664,5>(_tlgProvider_t const *,_GUID const *)
+0x140004784 std::experimental::filesystem::v1::path::append<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x1400049f8 wil::details::make_wnf_subscription_state<ulong>(_WNF_STATE_NAME const &,wistd::function<void (ulong const &)> &&,ulong,wil::details::wnf_subscription_state<ulong> * *)
+0x140004bdc wil::details::make_wnf_subscription_state<wil::details::empty_wnf_state>(_WNF_STATE_NAME const &,wistd::function<void (void)> &&,ulong,wil::details::wnf_subscription_state<wil::details::empty_wnf_state> * *)
+0x140004dc0 wil::verify_hresult<long>(long)
+0x140004dcc wil::ResultException::ResultException(wil::FailureInfo const &)
+0x140004e20 wil::ResultException::ResultException(wil::ResultException const &)
+0x140004f34 std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x140004f78 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x140004fbc std::bad_array_new_length::bad_array_new_length(void)
+0x140004fe4 std::exception::exception(std::exception const &)
+0x140005020 std::experimental::filesystem::v1::path::path(std::experimental::filesystem::v1::path const &)
+0x1400050f0 wil::ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>(void)
+0x140005164 wil::ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>::ActivityData<SetupProvider,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<SetupProvider,_TlgReflectorTag_Param0IsProviderType>(void)
+0x1400051ec wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x140005268 wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x1400052ec std::experimental::filesystem::v1::_Path_iterator<std::experimental::filesystem::v1::path>::~_Path_iterator<std::experimental::filesystem::v1::path>(void)
+0x1400052fc std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x14000536c wistd::function<void (ulong const &)>::~function<void (ulong const &)>(void)
+0x140005394 wil::details::lambda_call<<lambda_3e4ab0a78724ff9f3ae9829567e8bac8> >::~lambda_call<<lambda_3e4ab0a78724ff9f3ae9829567e8bac8> >
+0x1400053cc wil::details::lambda_call<<lambda_8cac84ade22d76bdf73870eab2ac5edc> >::~lambda_call<<lambda_8cac84ade22d76bdf73870eab2ac5edc> >
+0x140005410 wil::details::out_param_t<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_WNF_USER_SUBSCRIPTION *,long (*)(_WNF_USER_SUBSCRIPTION *),&RtlUnsubscribeWnfStateChangeNotification(_WNF_USER_SUBSCRIPTION *),wistd::integral_constant<unsigned __int64,0>,_WNF_USER_SUBSCRIPTION *,_WNF_USER_SUBSCRIPTION *,0,std::nullptr_t>>>>::~out_param_t<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_WNF_USER_SUBSCRIPTION *,long (*)(_WNF_USER_SUBSCRIPTION *),&RtlUnsubscribeWnfStateChangeNotification(_WNF_USER_SUBSCRIPTION *),wistd::integral_constant<unsigned __int64,0>,_WNF_USER_SUBSCRIPTION *,_WNF_USER_SUBSCRIPTION *,0,std::nullptr_t>>>>(void)
+0x140005484 ??1?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_exception_policy@3@@wil@@@wil@@QEAA@XZ
+0x1400054bc wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&FindClose(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&FindClose(void *)>>>(void)
+0x1400054e8 wil::unique_any_t<wil::details::unique_storage<wil::details::handle_null_resource_policy<int (*)(void *),&CloseHandle(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_null_resource_policy<int (*)(void *),&CloseHandle(void *)>>>(void)
+0x140005514 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>(void)
+0x140005538 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HKEY__ *,long (*)(HKEY__ *),&RegCloseKey(HKEY__ *),wistd::integral_constant<unsigned __int64,0>,HKEY__ *,HKEY__ *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HKEY__ *,long (*)(HKEY__ *),&RegCloseKey(HKEY__ *),wistd::integral_constant<unsigned __int64,0>,HKEY__ *,HKEY__ *,0,std::nullptr_t>>>(void)
+0x14000555c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_USER_INFO_23 *,ulong (*)(void *),&NetApiBufferFree(void *),wistd::integral_constant<unsigned __int64,0>,_USER_INFO_23 *,_USER_INFO_23 *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_USER_INFO_23 *,ulong (*)(void *),&NetApiBufferFree(void *),wistd::integral_constant<unsigned __int64,0>,_USER_INFO_23 *,_USER_INFO_23 *,0,std::nullptr_t>>>(void)
+0x140005580 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&LsaDeregisterLogonProcess(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&LsaDeregisterLogonProcess(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>(void)
+0x1400055a4 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&LsaFreeReturnBuffer(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&LsaFreeReturnBuffer(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>(void)
+0x1400055c8 std::unique_ptr<ushort [0],std::default_delete<ushort [0]>>::~unique_ptr<ushort [0],std::default_delete<ushort [0]>>(void)
+0x1400055e8 wil::details::wnf_subscription_state<wil::details::empty_wnf_state>::~wnf_subscription_state<wil::details::empty_wnf_state>(void)
+0x14000568c wil::details::static_lazy<SetupProvider>::Completer::~Completer(void)
+0x14000578c SetupProvider::FirstUserLogon::~FirstUserLogon(void)
+0x1400057b8 SetupProvider::PrepareForSnapshot::~PrepareForSnapshot(void)
+0x1400057e4 wil::ResultException::~ResultException(void)
+0x14000586c wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x1400058d4 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x140005944 wil::details::ThreadFailureCallbackHolder::~ThreadFailureCallbackHolder(void)
+0x1400059b8 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x140005a78 std::bad_array_new_length::~bad_array_new_length(void)
+0x140005a94 std::experimental::filesystem::v1::path::~path(void)
+0x140005aa0 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::operator=(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &&)
+0x140005b40 std::experimental::filesystem::v1::_Path_iterator<std::experimental::filesystem::v1::path>::operator++(void)
+0x140005c80 std::experimental::filesystem::v1::operator/(std::experimental::filesystem::v1::path const &,std::experimental::filesystem::v1::path const &)
+0x140005cd0 wistd::__function::__func<<lambda_3f1989c14857519c6e96138c09a0591a>,void __cdecl(unsigned long const &)>::operator()
+0x140005d00 wistd::__function::__func<<lambda_d72589d41335f9b77950bd372aafed24>,void __cdecl(void)>::operator()
+0x140005d20 wistd::__function::__base<void (ulong const &)>::`vector deleting destructor'(uint)
+0x140005d60 wistd::__function::__func<<lambda_d72589d41335f9b77950bd372aafed24>,void __cdecl(void)>::`scalar deleting destructor'
+0x140005da0 wil::details::wnf_subscription_state<ulong>::`scalar deleting destructor'(uint)
+0x140005de0 wil::ResultException::`scalar deleting destructor'(uint)
+0x140005e20 SetupProvider::`vector deleting destructor'(uint)
+0x140005e90 wil::TraceLoggingProvider::`vector deleting destructor'(uint)
+0x140005f00 std::bad_alloc::`vector deleting destructor'(uint)
+0x140005f50 wil::details::wnf_subscription_state_base::`vector deleting destructor'(uint)
+0x140005fa8 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x14000629c AddUserToGroup(ushort const *,ushort const *)
+0x14000640c BackupWnfActivationKeys(void)
+0x140006710 ConfigureAutologon(void)
+0x1400068b0 ConvertSidStringToGroupString(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x140006a4c ConvertUsernameToSidString(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x140006c90 wil::details::DebugBreak(void)
+0x140006ca4 wil::ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x140006dbc DirectoryIsEmpty(std::experimental::filesystem::v1::path const &)
+0x140006f6c DisableGlassSession(void)
+0x14000702c EnableAutologon(ushort const *,ushort const *)
+0x140007230 ExpandEnvironmentString(ushort const *,ushort const *)
+0x1400073cc wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x1400073e8 FlushCertCache(void)
+0x14000749c FlushTlsCache(void)
+0x140007620 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x1400076a0 wil::details::ResultStatus::FromResult(long)
+0x1400076c8 wil::details::ResultStatus::FromStatus(long)
+0x140007700 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x140007880 wil::details::GetCurrentModuleName(void)
+0x1400078c4 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x140007b8c GetIdentityTokenForUser(ushort const *,ushort const *)
+0x140007e10 wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x140007e7c wil::details::GetLastErrorFailHr(void)
+0x140007ed8 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::GetLocal(bool)
+0x140007f94 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x1400080d8 GetSystemPath(void)
+0x14000830c wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x140008404 wil::details_abi::GetThreadLocalDataCache(bool)
+0x1400084d0 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x140008650 wil::details::HrToNtStatus(long)
+0x140008820 wil::ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>::IgnoreCurrentThread(void)
+0x1400088a0 wil::TraceLoggingProvider::Initialize(void)
+0x1400088ac InitiateShutdownContainer(void)
+0x140008974 wil::ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(void)
+0x140008a20 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x140008d38 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x140008db8 wil::details::in1diag3::Log_CaughtException(void *,uint,char const *)
+0x140008dd8 wil::details::in1diag3::Log_HrIfMsg(void *,uint,char const *,long,bool,char const *,...)
+0x140008e24 wil::details::in1diag3::Log_HrMsg(void *,uint,char const *,long,char const *,...)
+0x140008e60 ?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z
+0x140009130 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x140009250 wil::ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x1400095c0 wil::TraceLoggingProvider::NotifyFailure(wil::FailureInfo const &)
+0x1400095fc wil::details::NtStatusToHr(long)
+0x140009660 wil::TraceLoggingProvider::OnErrorReported(bool,wil::FailureInfo const &)
+0x14000969c PrepareForSnapshot(ulong,bool)
+0x140009950 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x140009a10 SetupProvider::Provider(void)
+0x140009ac0 wil::details::RecognizeCaughtExceptionFromCallback(ushort *,unsigned __int64)
+0x140009b0c wil::details::RecordException(long)
+0x140009b30 wil::details::RecordFailFast(long)
+0x140009b44 wil::details::RecordLog(long)
+0x140009b64 wil::details::RecordReturn(long)
+0x140009b84 RefreshCIPolicy(int)
+0x140009c04 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x140009d9c wil::TraceLoggingProvider::ReportTelemetryFailure(wil::FailureInfo const &)
+0x140009f00 wil::TraceLoggingProvider::ReportTraceLoggingFailure(wil::FailureInfo const &)
+0x14000a070 wil::details::ResultFromCaughtExceptionInternal(ushort *,unsigned __int64,bool *)
+0x14000a170 wil::details::Rethrow(void)
+0x14000a184 wil::details::in1diag3::Return_CaughtException(void *,uint,char const *)
+0x14000a1a4 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x14000a1c4 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x14000a1ec wil::details::in1diag3::Return_NtStatus(void *,uint,char const *,long)
+0x14000a220 wil::details::RtlDllShutdownInProgress(void)
+0x14000a2a0 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x14000a320 ServiceControlHandler(ulong,ulong,void *,void *)
+0x14000a340 ServiceEntryPoint(ulong,ushort * *)
+0x14000a7d8 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x14000a9ec wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x14000af1c wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x14000b020 SetupProvider::FirstUserLogon::StartActivity(void)
+0x14000b1a0 SetupProvider::PrepareForSnapshot::StartActivity(void)
+0x14000b320 wil::ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x14000b4b0 SetupProvider::FirstUserLogon::StopActivity(void)
+0x14000b7a0 SetupProvider::PrepareForSnapshot::StopActivity(void)
+0x14000ba90 StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x14000bb38 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x14000bbac wil::ThrowResultException(wil::FailureInfo const &)
+0x14000bbd0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x14000bbfc wil::details::in1diag3::Throw_GetLastError(void *,uint,char const *)
+0x14000bc18 wil::details::in1diag3::Throw_Hr(void *,uint,char const *,long)
+0x14000bc40 wil::details::in1diag3::Throw_Win32(void *,uint,char const *,ulong)
+0x14000bc68 wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x14000bf40 UpdateCIPolicy(std::experimental::filesystem::v1::path)
+0x14000c038 ValidatePersistenceDisk(void)
+0x14000c18c WaitForFirstUserLogonComplete(void)
+0x14000c28c WaitForWnf(_WNF_STATE_NAME const &)
+0x14000c4a4 WaitForWnfNoPayload(_WNF_STATE_NAME const &)
+0x14000c6b0 SetupProvider::FirstUserLogon::WasAlreadyReportedToTelemetry(long)
+0x14000c6d0 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x14000c73c wil::details::WilFailFast(wil::FailureInfo const &)
+0x14000c7f0 wil::details::WilInternalTelAssertUM(char const *,void const *)
+0x14000c8a8 wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x14000c8d4 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x14000c8db nullsub_1
+0x14000c8e4 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x14000c900 std::experimental::filesystem::v1::_Path_iterator<std::experimental::filesystem::v1::path>::_Getval(void)
+0x14000cbb4 wil::details::in1diag3::_Log_GetLastError(void *,uint,char const *)
+0x14000cbd4 std::experimental::filesystem::v1::path::_Prefix_end(void)
+0x14000cd00 wil::details::in1diag3::_Throw_GetLastError(void *,uint,char const *)
+0x14000cd24 wil::details::in1diag3::_Throw_Hr(void *,uint,char const *,long)
+0x14000cd44 wil::details::in1diag3::_Throw_NtStatus(void *,uint,char const *,long)
+0x14000cd64 wil::details::in1diag3::_Throw_Win32(void *,uint,char const *,ulong)
+0x14000cd84 __scrt_throw_std_bad_array_new_length(void)
+0x14000cdac std::_Xlen_string(void)
+0x14000cdcc std::_String_val<std::_Simple_types<ushort>>::_Xran(void)
+0x14000cdf0 wistd::__function::__func<<lambda_3f1989c14857519c6e96138c09a0591a>,void __cdecl(unsigned long const &)>::__move
+0x14000ce10 wistd::__function::__func<<lambda_d72589d41335f9b77950bd372aafed24>,void __cdecl(void)>::__move
+0x14000ce2c wil::details::shared_buffer::create(unsigned __int64)
+0x14000cf28 std::experimental::filesystem::v1::path::parent_path(void)
+0x14000d0b4 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x14000d134 std::stoul(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,unsigned __int64 *,int)
+0x14000d1d0 wil::ResultException::what(void)
+0x14000d2e0 std::exception::what(void)
+0x14000d2fc wil::ActivityBase<SetupProvider,1,70368744177664,5,0,_TlgReflectorTag_Param0IsProviderType>::zInternalStart(void)
+0x14000d388 memcpy_s
+0x14000d424 wmain
+0x14000db40 __GSHandlerCheck
+0x14000db64 __GSHandlerCheckCommon
+0x14000dbc8 __GSHandlerCheck_EH4
+0x14000dc60 _alloca_probe
+0x14000dcb4 wcscmp_0
+0x14000dcc0 memcpy_0
+0x14000dccc memmove_0
+0x14000dd00 _guard_dispatch_icall
+0x14000dd20 _guard_dispatch_icall_nop
+0x14000dd40 _guard_xfg_dispatch_icall_nop
+0x14000dd70 `operator new'::`1'::catch$0
+0x14000ddaf `std::experimental::filesystem::v1::path::path<unsigned short const *,0>'::`1'::dtor$0
+0x14000ddc1 wmain$dtor$2
+0x14000ddd3 `std::experimental::filesystem::v1::_Path_iterator<std::experimental::filesystem::v1::path>::_Getval'::`1'::dtor$13
+0x14000dde5 `std::experimental::filesystem::v1::operator/'::`1'::dtor$0
+0x14000de12 `AddUserToGroup'::`1'::dtor$0
+0x14000de24 `AddUserToGroup'::`1'::dtor$1
+0x14000de36 `AddUserToGroup'::`1'::dtor$2
+0x14000de48 `AddUserToGroup'::`1'::dtor$3
+0x14000de5a `AddUserToGroup'::`1'::dtor$4
+0x14000de6c `BackupWnfActivationKeys'::`1'::dtor$0
+0x14000de7e `BackupWnfActivationKeys'::`1'::dtor$1
+0x14000de90 `ServiceEntryPoint'::`1'::dtor$1
+0x14000dea2 `std::experimental::filesystem::v1::_Path_iterator<std::experimental::filesystem::v1::path>::_Getval'::`1'::dtor$14
+0x14000deb4 `ServiceEntryPoint'::`1'::dtor$8
+0x14000dec6 `ServiceEntryPoint'::`1'::dtor$10
+0x14000ded8 `ServiceEntryPoint'::`1'::dtor$9
+0x14000deea `ConfigureAutologon'::`1'::dtor$0
+0x14000defc `ConfigureAutologon'::`1'::dtor$1
+0x14000df0e `ConvertUsernameToSidString'::`1'::dtor$2
+0x14000df20 `ConvertSidStringToGroupString'::`1'::dtor$1
+0x14000df32 `ConvertUsernameToSidString'::`1'::dtor$1
+0x14000df44 `ConvertUsernameToSidString'::`1'::dtor$0
+0x14000df56 `ValidatePersistenceDisk'::`1'::dtor$1
+0x14000df68 `ValidatePersistenceDisk'::`1'::dtor$0
+0x14000df7a `DirectoryIsEmpty'::`1'::dtor$2
+0x14000df8c `DisableGlassSession'::`1'::dtor$0
+0x14000df9e `ServiceEntryPoint'::`1'::dtor$0
+0x14000dfb0 `ExpandEnvironmentString'::`1'::dtor$0
+0x14000dfc2 `ExpandEnvironmentString'::`1'::dtor$1
+0x14000dfd4 `GetIdentityTokenForUser'::`1'::dtor$0
+0x14000dfe6 `GetIdentityTokenForUser'::`1'::dtor$1
+0x14000dff8 `GetIdentityTokenForUser'::`1'::dtor$2
+0x14000e00a `GetIdentityTokenForUser'::`1'::dtor$3
+0x14000e01c `GetSystemPath'::`1'::dtor$0
+0x14000e02e `GetSystemPath'::`1'::dtor$4
+0x14000e040 `GetSystemPath'::`1'::dtor$5
+0x14000e052 `GetSystemPath'::`1'::dtor$6
+0x14000e064 `PrepareForSnapshot'::`1'::dtor$0
+0x14000e076 `PrepareForSnapshot'::`1'::dtor$1
+0x14000e088 `PrepareForSnapshot'::`1'::dtor$2
+0x14000e09a `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x14000e0ff `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x14000e123 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x14000e18c `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x14000e1ff `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x14000e257 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x14000e2c0 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x14000e333 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x14000e3a6 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6
+0x14000e3ca `ServiceEntryPoint'::`1'::dtor$11
+0x14000e3dc `ServiceEntryPoint'::`1'::dtor$23
+0x14000e3ee `ServiceEntryPoint'::`1'::catch$26
+0x14000e41f `UpdateCIPolicy'::`1'::dtor$0
+0x14000e431 `ValidatePersistenceDisk'::`1'::dtor$2
+0x14000e45e `WaitForFirstUserLogonComplete'::`1'::dtor$0
+0x14000e470 `WaitForWnf'::`1'::dtor$0
+0x14000e482 `WaitForWnfNoPayload'::`1'::dtor$0
+0x14000e494 `std::experimental::filesystem::v1::path::parent_path'::`1'::dtor$0
+0x14000e4c1 `std::experimental::filesystem::v1::path::parent_path'::`1'::dtor$3
+0x14000e4d3 `std::experimental::filesystem::v1::path::parent_path'::`1'::dtor$2
+0x14000e4e5 `std::experimental::filesystem::v1::path::parent_path'::`1'::dtor$16
+0x14000e4fb wmain$catch$10
+0x14000e530 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x14000e560 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x14000f010 _guard_dispatch_icall$thunk$10345483385596137414

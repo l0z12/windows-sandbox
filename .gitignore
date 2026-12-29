@@ -1,0 +1,21 @@
+# Copied Microsoft Windows binaries, Store AppX assemblies, and IDA Pro databases
+binaries/
+
+# IDA Pro databases and temporary lock files
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+
+# .NET build artifacts
+bin/
+obj/
+
+# OS / local tooling
+Thumbs.db
+.DS_Store
+__pycache__/
+.venv/

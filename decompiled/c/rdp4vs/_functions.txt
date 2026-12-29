@@ -1,0 +1,579 @@
+// Binary: rdp4vs.dll (sub_=0/576)
+// Total: 576 | Decompiled: 196
+
+0x180001010 std::`dynamic initializer for 'initlocks''
+0x180001040 std::`dynamic initializer for 'classic_locale''
+0x180001060 std::`dynamic atexit destructor for '_Fac_tidy_reg''
+0x180001080 std::`dynamic initializer for 'initlocks''_0
+0x1800010b0 `dynamic atexit destructor for 'init_atexit''
+0x1800010d0 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x1800010f0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180001130 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderApi''
+0x180001190 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x1800011b0 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x1800011d0 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem_SuppressPrivateApiUse''
+0x180001210 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180001230 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x180001250 `dynamic initializer for 'std::_Error_objects<int>::_Generic_object''
+0x180001270 `dynamic initializer for 'std::_Error_objects<int>::_Iostream_object''
+0x180001290 `dynamic initializer for 'std::_Error_objects<int>::_System_object''
+0x1800012b0 `dynamic initializer for 'TokenValidator::expiresKey''
+0x1800012f0 `dynamic initializer for 'TokenValidator::vmIdKey''
+0x180001330 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180001354 operator new(unsigned __int64)
+0x18000138c std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x1800013b4 std::bad_alloc::bad_alloc(void)
+0x1800013fc std::logic_error::logic_error(std::logic_error const &)
+0x180001424 std::length_error::length_error(char const *)
+0x18000145c std::bad_alloc::~bad_alloc(void)
+0x180001480 std::bad_alloc::`vector deleting destructor'(uint)
+0x1800014c0 std::length_error::`scalar deleting destructor'(uint)
+0x1800014f8 std::_Xbad_alloc(void)
+0x180001520 std::_Xlength_error(char const *)
+0x18000154c std::_Xout_of_range(char const *)
+0x180001578 std::_Syserror_map(int)
+0x1800015a8 std::_Winerror_map(int)
+0x1800015e0 pre_c_init
+0x18000161c _CRT_INIT
+0x180001860 _DllMainCRTStartup
+0x1800018a4 __DllMainCRTStartup
+0x180001ac6 operator delete(void *)
+0x180001ad4 _onexit_0
+0x180001b6c atexit
+0x180001b8c operator new(unsigned __int64,std::nothrow_t const &)
+0x180001bb4 operator new[](unsigned __int64,std::nothrow_t const &)
+0x180001bbf _callnewh_0
+0x180001bd0 _purecall_0
+0x180001bdc exception::exception(void)
+0x180001be8 exception::exception(char const * const &)
+0x180001bf4 exception::exception(char const * const &,int)
+0x180001c00 exception::exception(exception const &)
+0x180001c0c exception::~exception(void)
+0x180001c20 exception::what(void)
+0x180001c2c _CxxThrowException_0
+0x180001c38 __CxxFrameHandler3_0
+0x180001c46 memcpy_0
+0x180001c52 memmove_0
+0x180001c60 type_info::`scalar deleting destructor'(uint)
+0x180001c96 _XcptFilter_0
+0x180001ca2 _amsg_exit_0
+0x180001cb0 _FindPESection
+0x180001d00 _IsNonwritableInCurrentImage
+0x180001d60 _ValidateImageBase
+0x180001d94 __security_init_cookie
+0x180001e73 _initterm_0
+0x180001e7f __C_specific_handler_0
+0x180001e8c __raise_securityfailure
+0x180001ed0 __report_gsfailure
+0x180002074 _lock_0
+0x180002080 _unlock_0
+0x18000208c __dllonexit_0
+0x1800020a8 std::_Init_locks::_Init_locks(void)
+0x1800020fc std::_Lockit::_Lockit(int)
+0x180002140 std::_Init_locks::~_Init_locks(void)
+0x18000218c std::_Lockit::~_Lockit(void)
+0x1800021c8 std::_Yarn<char>::operator=(char const *)
+0x180002250 std::locale::_Locimp::`scalar deleting destructor'(uint)
+0x1800022b8 std::_Facet_Register(std::_Facet_base *)
+0x1800022f8 std::locale::_Getgloballocale(void)
+0x180002308 std::locale::_Init(bool)
+0x1800023b8 std::locale::_Locimp::_Locimp_dtor(std::locale::_Locimp *)
+0x180002444 std::_Locinfo::_Locinfo_ctor(std::_Locinfo *,char const *)
+0x1800024b8 std::_Locinfo::_Locinfo_dtor(std::_Locinfo *)
+0x1800024d8 std::locale::_Locimp::_New_Locimp(bool)
+0x180002550 std::locale::_Setgloballocale(void *)
+0x180002588 _Deletegloballocale
+0x1800025d0 tidy_global
+0x18000260c _Getctype
+0x1800026e0 _Getcvt
+0x180002794 _Wcrtomb
+0x180002854 _Mbrtowc
+0x180002a44 _Getwctype
+0x180002a80 _Getwctypes
+0x180002ab4 _Towlower
+0x180002b44 _Towupper
+0x180002bdc std::ios_base::_Ios_base_dtor(std::ios_base *)
+0x180002c5c std::ios_base::_Tidy(void)
+0x180002cd8 std::uncaught_exception(void)
+0x180002ce8 _Mtxdst
+0x180002cf8 _Mtxinit
+0x180002d0c _Mtxlock
+0x180002d1c _Mtxunlock
+0x180002d2c _Atexit(void (*)(void))
+0x180002d70 _GetLocaleHandleByType
+0x180002d7c _GetLocaleName
+0x180002db8 __crtInitializeCriticalSectionEx
+0x180002dc8 __crtLCMapStringW_Stub
+0x180002e08 __CxxFrameHandler4_0
+0x180002e14 __std_terminate
+0x180002e25 bad_cast::bad_cast(bad_cast const &)
+0x180002e31 bad_cast::~bad_cast(void)
+0x180002e40 __GSHandlerCheck
+0x180002e64 __GSHandlerCheckCommon
+0x180002ec5 memset_0
+0x180002ed1 __crtLCMapStringW_0
+0x180002ee0 <lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x180002f40 <lambda_aa194dc0bf891154933407eb98fb868a>::<lambda_invoker_cdecl>(void *)
+0x180002fa0 <lambda_fee8cea507d2413a58be13acfb66740a>::<lambda_invoker_cdecl>(void *)
+0x180002fac wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180002fb8 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180002ffc wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003028 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x1800030a0 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x180003158 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800031ac wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000320c wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180003260 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800034e0 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003790 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800038ac wil::details::WriteResultString<char const *>(uchar *,uchar *,char const *,char const * *)
+0x18000392c wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x1800039bc CRdp4vsGfxProvider::CRdp4vsGfxProvider(void)
+0x180003ac0 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x180003b3c wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x180003bc0 CRdp4vsGfxProvider::~CRdp4vsGfxProvider(void)
+0x180003cf8 CTSUnknown::~CTSUnknown(void)
+0x180003d1c wil::details::EnabledStateManager::~EnabledStateManager(void)
+0x180003e54 PixelMap::~PixelMap(void)
+0x180003ec0 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x180003f28 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x180003ff0 [thunk]:CRdp4vsGfxProvider::`vector deleting destructor'`adjustor{8}' (uint)
+0x180004000 [thunk]:CTSUnknown::`vector deleting destructor'`adjustor{8}' (uint)
+0x180004010 [thunk]:RefCountedBuffer::`vector deleting destructor'`adjustor{8}' (uint)
+0x180004020 CRdp4vsGfxProvider::`scalar deleting destructor'(uint)
+0x180004060 CTSObject::`scalar deleting destructor'(uint)
+0x180004098 CTSUnknown::`scalar deleting destructor'(uint)
+0x1800040dc RefCountedBuffer::`scalar deleting destructor'(uint)
+0x180004170 CRdp4vsGfxProvider::AccquireUpdateContext(IRdpGFXSourceUpdateContext * *)
+0x180004488 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x1800047a0 CRdp4vsGfxProvider::AddRef(void)
+0x1800047c0 [thunk]:CRdp4vsGfxProvider::AddRef`adjustor{8}' (void)
+0x1800047d0 PixelMap::Attach(uchar *,int,int,int,int,int)
+0x1800048b8 PixelMap::AttachInternal(TCntPtr<RefCountedBuffer> const &,uchar *,int,int,int,RdpPixelFormat,int,int,int,int)
+0x180004b14 PixelMap::BitBlt(PixelMap &,uint,uint,uint,uint,uint,uint)
+0x180004e20 CRdp4vsGfxProvider::ChangeDesktopSettings(ulong,ulong,ulong)
+0x180004f6c PixelMap::CopyFrom(PixelMap const &)
+0x1800050b8 PixelMap::CopyFrom(uchar const *,uint,uint,int,uint,uint,uint,uint,uint,uint,uint)
+0x1800052ac PixelMap::CopyPixel(uchar const * &,int,uchar * &,int)
+0x1800054f8 RefCountedBuffer::Create(uint,uchar,RefCountedBuffer * *)
+0x180005600 wil::details::DebugBreak(void)
+0x180005614 wil::details::EnsureSubscribedToFeatureConfigurationChanges(void)
+0x1800056f4 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x180005710 wil::details::ResultStatus::FromResult(long)
+0x180005738 wil::details::FeatureImpl<__WilFeatureTraits_Feature_2709915960>::GetCachedFeatureEnabledState(void)
+0x1800058f0 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x180005a70 wil::details::GetCurrentModuleName(void)
+0x180005ab4 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x180005d80 wil::details::GetFeatureEnabledStateHelper(uint,FEATURE_CHANGE_TIME,int *)
+0x180005d9c wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x180005e08 wil::details::GetLastErrorFailHr(void)
+0x180005e60 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x180005fa4 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x1800060a4 wil::details_abi::GetThreadLocalDataCache(bool)
+0x180006170 std::basic_streambuf<ushort,std::char_traits<ushort>>::sync(void)
+0x18000617c wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x1800062f4 wil::details::HrToNtStatus(long)
+0x1800064d0 CRdp4vsGfxProvider::Initialize(void)
+0x1800066e0 CTSObject::Initialize(void)
+0x1800066f0 CRdp4vsGfxProvider::InvalidateRects(tagRECT *,int *,ulong)
+0x180006850 CTSObject::IsValid(void)
+0x180006860 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x180006b70 std::basic_ios<ushort,std::char_traits<ushort>>::_Add_vtordisp2(void)
+0x180006b7c wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x180006c00 ?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z
+0x180006ec0 CRdp4vsGfxProvider::MoveLocalCursor(long,long)
+0x180006fe0 CTSUnknown::NonDelegatingAddRef(void)
+0x180007010 CRdp4vsGfxProvider::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x1800070d0 CTSUnknown::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x180007120 CTSUnknown::NonDelegatingRelease(void)
+0x180007174 wil::details::EnabledStateManager::OnStateChange(void)
+0x180007208 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x1800072c8 wil::details::EnabledStateManager::ProcessShutdown(void)
+0x180007380 CRdp4vsGfxProvider::QueryInterface(_GUID const &,void * *)
+0x1800073a0 [thunk]:CRdp4vsGfxProvider::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1800073b0 wil::details::EnabledStateManager::QueueBackgroundUsageReporting(uint,wil_details_FeatureReportingCache *)
+0x180007510 RdpWppGetCurrentThreadActivityIdPrefix(void)
+0x1800075b4 wil::details::EnabledStateManager::RecordCachedUsageUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> const &)
+0x180007788 wil::details::RecordException(long)
+0x1800077b0 wil::details::RecordFailFast(long)
+0x1800077c4 wil::details::RecordLog(long)
+0x1800077e4 wil::details::RecordReturn(long)
+0x180007810 wil::details::RecordSRUMFeatureUsage(uint,uint,uint)
+0x180007850 CRdp4vsGfxProvider::Refresh(void)
+0x1800083d8 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x180008570 CRdp4vsGfxProvider::Release(void)
+0x180008590 [thunk]:CRdp4vsGfxProvider::Release`adjustor{8}' (void)
+0x1800085a0 wil::details::ReportUsageToService(wil_details_FeatureReportingCache *,uint,int,int,FEATURE_LOGGED_TRAITS const *,int,wil_ReportingKind,unsigned __int64)
+0x1800086ec wil::details::ReportUsageToServiceDirect(wil_details_FeatureReportingCache *,uint,int,int,wil_details_ServiceReportingKind,uint,unsigned __int64,uchar)
+0x1800088bc CRdp4vsGfxProvider::ResetFrameBuffers(void)
+0x180008aa4 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x180008ac4 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x180008af0 wil::details::RtlDllShutdownInProgress(void)
+0x180008b64 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x180008dc0 CRdp4vsGfxProvider::SetLocalCursorShape(long,long,long,long,ulong,uchar *,ulong,uchar *,ulong)
+0x180009280 CRdp4vsGfxProvider::SetRemoteCursorShape(long,long,long,long,ulong,uchar *,ulong,uchar *,ulong)
+0x180009428 PixelMap::SetupImage(int,int,int,int,uchar)
+0x180009594 StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x18000963c StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x1800096b8 wil::details::SubscribeFeatureStateCacheToConfigurationChanges(wil_details_FeatureStateCache *,wil_FeatureChangeTime,uint)
+0x180009760 CRdp4vsGfxProvider::Terminate(void)
+0x1800097c0 CTSObject::Terminate(void)
+0x1800097d0 CRdp4vsGfxProvider::TerminateInstance(void)
+0x180009880 wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x180009b40 wil::details::WilApi_RecordFeatureUsageReports(__WIL_RTL_FEATURE_USAGE_DATA *,unsigned __int64)
+0x180009ba0 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x180009c0c wil::details::WilFailFast(wil::FailureInfo const &)
+0x180009cbc wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x180009ce8 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x180009cef nullsub_1
+0x180009cf8 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x180009d14 wil::details::FeatureImpl<__WilFeatureTraits_Feature_2709915960>::__private_IsEnabled(void)
+0x180009de0 wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x180009e84 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x180009f7c wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x18000a014 ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x18000a094 WPP_SF_D
+0x18000a0d8 WPP_SF_DD
+0x18000a128 WPP_SF_Ddddddd
+0x18000a1c0 WPP_SF_Ds
+0x18000a240 WPP_SF_DsD
+0x18000a2d8 wil_details_FeatureReporting_RecordUsageInCache
+0x18000a5c0 CRDP4VS::CRDP4VS(void)
+0x18000a6cc CRDP4VS::~CRDP4VS(void)
+0x18000a8c0 [thunk]:CRDP4VS::`vector deleting destructor'`adjustor{48}' (uint)
+0x18000a8d0 CRDP4VS::`scalar deleting destructor'(uint)
+0x18000a910 CRDP4VS::AddRef(void)
+0x18000a930 [thunk]:CRDP4VS::AddRef`adjustor{8}' (void)
+0x18000a940 [thunk]:CRDP4VS::AddRef`adjustor{16}' (void)
+0x18000a950 [thunk]:CRDP4VS::AddRef`adjustor{24}' (void)
+0x18000a960 [thunk]:CRDP4VS::AddRef`adjustor{32}' (void)
+0x18000a970 CRDP4VS::VerifyAutoReconnectCookie(ulong,uchar *,ulong,ARCResult *)
+0x18000a980 CRDP4VS::CanAuthorizeClient(int *)
+0x18000a990 CRDP4VS::CanValidateFedAuthToken(int *)
+0x18000a9b0 CRDP4VS::CancelIO(void)
+0x18000a9d0 CRDP4VS::ChangeConnectionControlState(ulong,int,int)
+0x18000ab30 CRDP4VS::ChangeScreenSettings(uint,uint,uint)
+0x18000adb8 CRDP4VS::CleanupTokenValidator(void)
+0x18000aed0 CRDP4VS::CreateRDPConnection(uchar *,ulong)
+0x18000b0d0 CRDP4VS::CreateRDPConnection(void *)
+0x18000b460 CRDP4VS::CreateRDPStream(uchar *,ulong,IRDPENCNetStream * *)
+0x18000b480 CRDP4VS::CreateRDPStream(void *,IRDPENCNetStream * *)
+0x18000b490 CRDP4VS::CreateRDPStreamInternal(uchar *,ulong,int,IRDPENCNetStream * *)
+0x18000bd7c CRDP4VS::CreateRDPStreamInternal(void *,IRDPENCNetStream * *)
+0x18000bf70 CRDP4VS::CreateVirtualChannel(ushort const *,void * *)
+0x18000c05c CRDP4VS::GenerateToggleKeys(ushort,ulong,_KEYBOARD_INPUT_DATA *,uint *)
+0x18000c21c wil::details::FeatureImpl<__WilFeatureTraits_Feature_3595961658>::GetCachedFeatureEnabledState(void)
+0x18000c3d0 CRDP4VS::Initialize(void)
+0x18000cc90 CRDP4VS::InvalidateRects(tagRECT *,int *,ulong)
+0x18000cd60 CRDP4VS::MoveLocalCursor(long,long)
+0x18000ce30 CRDP4VS::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x18000cf60 CRDP4VS::OnAttendeeConnected(ulong,tagRDPENC_CLIENT_INFO_EX *,IRDPENCNetStream *,int *)
+0x18000d2c0 CRDP4VS::OnAttendeeDisconnected(ulong,int,long)
+0x18000d380 CRDP4VS::OnAttendeeReady(ulong,IUnknown *)
+0x18000d4a0 CRDP4VS::OnChannelBound(ulong,void *)
+0x18000d560 CRDP4VS::OnChannelDataReceived(ulong,void *,uchar *,ulong)
+0x18000d640 CRDP4VS::OnChannelDataSent(ulong,void *,ulong)
+0x18000d710 CRDP4VS::OnInputPacket(int,uchar *,ulong,ulong)
+0x18000da30 CRDP4VS::OnSessionError(long)
+0x18000dae0 CRDP4VS::QueryInterface(_GUID const &,void * *)
+0x18000db00 [thunk]:CRDP4VS::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x18000db10 [thunk]:CRDP4VS::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x18000db20 [thunk]:CRDP4VS::QueryInterface`adjustor{24}' (_GUID const &,void * *)
+0x18000db30 [thunk]:CRDP4VS::QueryInterface`adjustor{32}' (_GUID const &,void * *)
+0x18000db40 CRDP4VS::Release(void)
+0x18000db60 [thunk]:CRDP4VS::Release`adjustor{8}' (void)
+0x18000db70 [thunk]:CRDP4VS::Release`adjustor{16}' (void)
+0x18000db80 [thunk]:CRDP4VS::Release`adjustor{24}' (void)
+0x18000db90 [thunk]:CRDP4VS::Release`adjustor{32}' (void)
+0x18000dba0 CRDP4VS::SendVirtualChannelData(ulong,void *,uchar *,ulong)
+0x18000dcb0 CRDP4VS::SetKeyboardIndicators(uint)
+0x18000dd70 CRDP4VS::SetLocalCursorShape(long,long,long,long,ulong,uchar *,ulong,uchar *,ulong)
+0x18000de90 CRDP4VS::SetMouseInputMode(int)
+0x18000df50 CRDP4VS::SetRemoteCursorShape(long,long,long,long,ulong,uchar *,ulong,uchar *,ulong)
+0x18000e070 CRDP4VS::SetVirtualChannelPermissions(ulong,void *,int)
+0x18000e170 CRDP4VS::StartIO(_GUID const &,IRDP4VSEvents *,void *,void * *,ulong,ushort const * *,ulong)
+0x18000e780 CRDP4VS::Terminate(void)
+0x18000ea20 CRDP4VS::TerminateRDPConnection(ulong,long,ulong)
+0x18000eba0 CRDP4VS::ValidateFedAuthToken(uchar *,ulong)
+0x18000ed70 wil::details::FeatureImpl<__WilFeatureTraits_Feature_3595961658>::__private_IsEnabled(void)
+0x18000ee3c RDP4VSIMPL_CreateInstance
+0x18000efd4 WPP_SF_DL
+0x18000f02c WPP_SF_Dd
+0x18000f084 WPP_SF_Ddd
+0x18000f0e8 DllMain
+0x18000f220 RDP4VS_CreateInstance
+0x18000f2c8 RDPAPI_CreateInstance
+0x18000f330 WppControlCallback
+0x18000f3c8 CRDP4VPCNamedPipeListener::~CRDP4VPCNamedPipeListener(void)
+0x18000f494 CRDP4VSListener::~CRDP4VSListener(void)
+0x18000f560 [thunk]:CRDP4VPCNamedPipeListener::`vector deleting destructor'`adjustor{24}' (uint)
+0x18000f570 [thunk]:CRDP4VSListener::`vector deleting destructor'`adjustor{24}' (uint)
+0x18000f580 CRDP4VPCNamedPipeListener::`vector deleting destructor'(uint)
+0x18000f5c0 CRDP4VSListener::`vector deleting destructor'(uint)
+0x18000f600 CRDP4VPCNamedPipeListener::AddRef(void)
+0x18000f620 [thunk]:CRDP4VSListener::AddRef`adjustor{8}' (void)
+0x18000f630 CRDP4VPCNamedPipeListener::CreateInstance(_GUID const &,void * *)
+0x18000f838 CRDP4VSListener::CreateInstance(_GUID const &,void * *)
+0x18000fa00 CRDP4VSListener::CreateSocketMarshalingInfo(void *,ulong,uchar *,ulong *)
+0x18000fad0 CRDP4VPCNamedPipeListener::Initialize(void)
+0x18000fb70 CRDP4VSListener::Initialize(void)
+0x18000fc10 CRDP4VPCNamedPipeListener::InitializeInstance(ushort const *,ushort const * *,ulong,IRDP4VPCNamedPipeListenerEvents *)
+0x180010000 CRDP4VSListener::InitializeInstance(ulong,IRDP4VSListenerEvents *)
+0x180010500 CRDP4VPCNamedPipeListener::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x1800105c0 CRDP4VSListener::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x180010680 CRDP4VPCNamedPipeListener::OnConnectionCompleted(void *)
+0x180010760 CRDP4VSListener::OnConnectionCompleted(IRDPENCConnectorEndpoint *)
+0x180010840 CRDP4VPCNamedPipeListener::OnConnectorError(long)
+0x180010930 CRDP4VSListener::OnConnectorError(long)
+0x1800109d0 CRDP4VSListener::QueryInterface(_GUID const &,void * *)
+0x1800109f0 [thunk]:CRDP4VSListener::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x180010a00 CRDP4VPCNamedPipeListener::Release(void)
+0x180010a20 [thunk]:CRDP4VPCNamedPipeListener::Release`adjustor{8}' (void)
+0x180010a30 CRDP4VPCNamedPipeListener::TerminateInstance(void)
+0x180010b50 CRDP4VSListener::TerminateInstance(void)
+0x180010c4c std::_Tree_buy<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>>::_Buynode<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *>>(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *> &&)
+0x180010cb0 std::_Tree_buy<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>::_Buynode<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>(std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>> &&)
+0x180010d38 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,TokenValidator::ci_less,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>,0>>::_Insert_at<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *>(bool,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *)
+0x180010fbc std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>::_Insert_at<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *>(bool,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *)
+0x180011240 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>,0>>::_Insert_hint<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *>(std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>>>,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *)
+0x1800114a0 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,TokenValidator::ci_less,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>,0>>::_Insert_hint<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *>(std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>>>,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *)
+0x1800117d0 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>::_Insert_hint<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *>(std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>>,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *)
+0x180011a30 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>,0>>::_Insert_nohint<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *>(bool,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *)
+0x180011b84 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,TokenValidator::ci_less,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>,0>>::_Insert_nohint<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *>(bool,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *)
+0x180011d18 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>::_Insert_nohint<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *>(bool,std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>> &,std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *)
+0x180011e40 std::_Uninit_move<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,std::_Wrap_alloc<std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>> &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *,std::_Nonscalar_ptr_iterator_tag)
+0x180011eb4 std::_Wrap_alloc<std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::destroy<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> *)
+0x180011ef4 std::getline<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_istream<ushort,std::char_traits<ushort>> &&,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &,ushort)
+0x1800120dc std::use_facet<std::ctype<ushort>>(std::locale const &)
+0x180012228 std::basic_istringstream<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_istringstream<ushort,std::char_traits<ushort>,std::allocator<ushort>>(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,int)
+0x180012510 wil::ResultException::ResultException(wil::FailureInfo const &)
+0x180012570 wil::ResultException::ResultException(wil::ResultException const &)
+0x180012668 TokenValidator::TokenValidator(void)
+0x180012720 std::_Locinfo::_Locinfo(char const *)
+0x1800127b4 std::ios_base::failure::failure(std::ios_base::failure const &)
+0x1800127fc std::ios_base::failure::failure(char const *,std::error_code const &)
+0x1800128dc std::runtime_error::runtime_error(std::runtime_error const &)
+0x180012904 std::runtime_error::runtime_error(char const *)
+0x180012938 std::system_error::system_error(std::system_error const &)
+0x180012978 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>::~_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>(void)
+0x180012a08 std::_Yarn<char>::~_Yarn<char>(void)
+0x180012a38 std::basic_ios<ushort,std::char_traits<ushort>>::~basic_ios<ushort,std::char_traits<ushort>>(void)
+0x180012a58 std::basic_istream<ushort,std::char_traits<ushort>>::~basic_istream<ushort,std::char_traits<ushort>>(void)
+0x180012a88 std::basic_istringstream<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_istringstream<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x180012b0c std::basic_streambuf<ushort,std::char_traits<ushort>>::~basic_streambuf<ushort,std::char_traits<ushort>>(void)
+0x180012b70 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::~basic_string<char,std::char_traits<char>,std::allocator<char>>(void)
+0x180012bac std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *>::~pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *>(void)
+0x180012bec std::basic_stringbuf<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_stringbuf<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x180012cb0 std::map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,TokenValidator::ci_less,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>>::~map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,TokenValidator::ci_less,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>>(void)
+0x180012cdc std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>::~pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>(void)
+0x180012d4c std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::~vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>(void)
+0x180012d58 wil::ResultException::~ResultException(void)
+0x180012dd8 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x180012e48 TokenValidator::~TokenValidator(void)
+0x180012f1c std::_Locinfo::~_Locinfo(void)
+0x180012fdc std::basic_istream<ushort,std::char_traits<ushort>>::_Sentry_base::~_Sentry_base(void)
+0x180013010 std::ios_base::failure::~failure(void)
+0x18001301c std::locale::~locale(void)
+0x18001305c std::basic_istream<ushort,std::char_traits<ushort>>::sentry::~sentry(void)
+0x180013090 std::basic_ostream<ushort,std::char_traits<ushort>>::sentry::~sentry(void)
+0x1800130dc std::map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>::operator[](std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180013214 std::_Tree_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>>>::operator--(void)
+0x180013290 std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>::operator()(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x180013300 std::basic_istringstream<ushort,std::char_traits<ushort>,std::allocator<ushort>>::`vbase destructor'(void)
+0x180013340 [thunk]:std::basic_istream<ushort,std::char_traits<ushort>>::`vector deleting destructor'`vtordisp{4294967292,0}' (uint)
+0x180013360 [thunk]:std::basic_istringstream<ushort,std::char_traits<ushort>,std::allocator<ushort>>::`vector deleting destructor'`vtordisp{4294967292,0}' (uint)
+0x180013380 [thunk]:TokenValidator::`vector deleting destructor'`adjustor{16}' (uint)
+0x180013390 std::ios_base::`scalar deleting destructor'(uint)
+0x1800133d8 std::basic_istream<ushort,std::char_traits<ushort>>::`scalar deleting destructor'(uint)
+0x180013444 std::basic_istringstream<ushort,std::char_traits<ushort>,std::allocator<ushort>>::`vector deleting destructor'(uint)
+0x1800134b0 std::basic_streambuf<ushort,std::char_traits<ushort>>::`vector deleting destructor'(uint)
+0x180013550 std::basic_stringbuf<ushort,std::char_traits<ushort>,std::allocator<ushort>>::`vector deleting destructor'(uint)
+0x180013590 std::ctype<ushort>::`vector deleting destructor'(uint)
+0x180013610 wil::ResultException::`scalar deleting destructor'(uint)
+0x180013650 TokenValidator::`vector deleting destructor'(uint)
+0x180013690 std::_Facet_base::`scalar deleting destructor'(uint)
+0x1800136d0 std::_Iostream_error_category::`scalar deleting destructor'(uint)
+0x180013710 std::system_error::`scalar deleting destructor'(uint)
+0x180013750 TokenValidator::AddRef(void)
+0x180013768 TokenValidator::Cleanup(void)
+0x18001388c wil::details::FeatureImpl<__WilFeatureTraits_Feature_ConfAccImp>::GetCachedFeatureEnabledState(void)
+0x180013974 wil::details::FeatureImpl<__WilFeatureTraits_Feature_MSRC99039>::GetCachedFeatureEnabledState(void)
+0x180013a5c wil::details::FeatureImpl<__WilFeatureTraits_Feature_Standalone_26_09_NonSec>::GetCachedFeatureEnabledState(void)
+0x180013bd0 wil::details::FeatureImpl<__WilFeatureTraits_Feature_Standalone_26_10_NonSec>::GetCachedFeatureEnabledState(void)
+0x180013d44 wil::details::FeatureImpl<__WilFeatureTraits_Feature_TestUxGate>::GetCachedFeatureEnabledState(void)
+0x180013eb8 wil::details::FeatureImpl<__WilFeatureTraits_Feature_ValUxPerf2>::GetCachedFeatureEnabledState(void)
+0x180013fa0 wil::details::FeatureImpl<__WilFeatureTraits_Feature_ConfAccImp>::GetCurrentFeatureEnabledState(int *)
+0x180014140 wil::details::FeatureImpl<__WilFeatureTraits_Feature_MSRC99039>::GetCurrentFeatureEnabledState(int *)
+0x180014244 wil::details::FeatureImpl<__WilFeatureTraits_Feature_ValUxPerf2>::GetCurrentFeatureEnabledState(int *)
+0x1800143b4 TokenValidator::InitializeAlgMap(ushort const * const *,ulong)
+0x180014678 TokenValidator::InitializeKeyMap(void * const *,ulong)
+0x180014cc0 TokenValidator::IsSignatureValid(ushort const *,int *)
+0x180015604 TokenValidator::IsTimewiseValid(ushort const *,int *)
+0x180015720 TokenValidator::NonDelegatingQueryInterface(_GUID const &,void * *)
+0x1800157ac TokenValidator::ParseToken(ushort const *,std::map<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>> &)
+0x180015d10 TokenValidator::QueryInterface(_GUID const &,void * *)
+0x180015d30 TokenValidator::Release(void)
+0x180015d50 wil::details::Rethrow(void)
+0x180015d64 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x1800160bc TokenValidator::Split(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,ushort)
+0x1800162f0 TokenValidator::Start(void * const *,ulong,ushort const * const *,ulong,_GUID const &)
+0x180016570 TokenValidator::Stop(void)
+0x180016590 TokenValidator::Terminate(void)
+0x1800165b0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x1800165dc TokenValidator::Unescape(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x180016750 TokenValidator::ValidateToken(ushort const *,int *)
+0x180016a48 TokenValidator::VerifySignature(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,uchar const *,ulong,uchar const *,ulong,int *)
+0x1800170f0 [thunk]:std::basic_istream<ushort,std::char_traits<ushort>>::_Add_vtordisp1`vtordisp{4294967292,0}' (void)
+0x180017110 [thunk]:std::basic_istream<ushort,std::char_traits<ushort>>::_Add_vtordisp1`vtordisp{4294967292,120}' (void)
+0x180017128 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Assign_rv(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &&)
+0x18001719c std::_Tree_alloc<0,std::_Tree_base_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>>>::_Buyheadnode(void)
+0x1800171dc std::_Tree_alloc<0,std::_Tree_base_types<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>>::_Buyheadnode(void)
+0x18001721c std::_Tree_buy<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>>::_Buynode0(void)
+0x180017268 std::_Tree_buy<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>>::_Buynode0(void)
+0x1800172b4 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Copy(unsigned __int64,unsigned __int64)
+0x1800173b4 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Copy(unsigned __int64,unsigned __int64)
+0x1800174e0 std::locale::facet::_Decref(void)
+0x1800174f8 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,TokenValidator::ci_less,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>,0>>::_Destroy_if_not_nil(std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *)
+0x180017544 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>::_Destroy_if_not_nil(std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *)
+0x180017570 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>,0>>::_Erase(std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>,void *> *)
+0x180017600 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>::_Erase(std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *)
+0x180017668 std::_Wrap_alloc<std::allocator<std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *>>>::deallocate(std::_Tree_node<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,void *> *,unsigned __int64)
+0x180017680 std::ctype<ushort>::_Getcat(std::locale::facet const * *,std::locale const *)
+0x180017784 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Grow(unsigned __int64,bool)
+0x180017870 std::locale::facet::_Incref(void)
+0x18001787c std::basic_istream<ushort,std::char_traits<ushort>>::_Ipfx(bool)
+0x1800178e4 std::basic_ostream<ushort,std::char_traits<ushort>>::_Osfx(void)
+0x180017940 std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Reallocate(unsigned __int64)
+0x180017a4c std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Tidy(bool,unsigned __int64)
+0x180017ab4 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Tidy(bool,unsigned __int64)
+0x180017b2c std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Tidy(void)
+0x180017bb8 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Xlen(void)
+0x180017bd0 std::vector<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::allocator<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>::_Xlen(void)
+0x180017be8 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::_Xran(void)
+0x180017c00 wil::details::FeatureImpl<__WilFeatureTraits_Feature_ConfAccImp>::__private_IsEnabled(wil::ReportingKind)
+0x180017cc8 wil::details::FeatureImpl<__WilFeatureTraits_Feature_MSRC99039>::__private_IsEnabled(void)
+0x180017d94 wil::details::FeatureImpl<__WilFeatureTraits_Feature_ValUxPerf2>::__private_IsEnabled(wil::ReportingKind)
+0x180017e5c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::append(unsigned __int64,ushort)
+0x180017f30 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign(std::basic_string<char,std::char_traits<char>,std::allocator<char>> const &,unsigned __int64,unsigned __int64)
+0x18001803c std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign(char const *,unsigned __int64)
+0x180018138 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::assign(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &,unsigned __int64,unsigned __int64)
+0x180018228 std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::assign(ushort const *,unsigned __int64)
+0x180018318 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,void *,TokenValidator::ci_less,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,void *>>,0>>::clear(void)
+0x1800183c4 std::ios_base::clear(int,bool)
+0x180018468 std::_Tree<std::_Tmap_traits<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>,std::less<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>,std::allocator<std::pair<std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>>>,0>>::count(std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> const &)
+0x18001858c wil::details::shared_buffer::create(unsigned __int64)
+0x180018690 std::_System_error_category::default_error_condition(int)
+0x1800186e0 std::error_category::default_error_condition(int)
+0x180018700 std::ctype<ushort>::do_is(ushort const *,ushort const *,short *)
+0x180018730 std::ctype<ushort>::do_is(short,ushort)
+0x180018760 std::ctype<ushort>::do_narrow(ushort,char)
+0x1800187c0 std::ctype<ushort>::do_narrow(ushort const *,ushort const *,char,char *)
+0x180018860 std::ctype<ushort>::do_scan_is(short,ushort const *,ushort const *)
+0x1800188d0 std::ctype<ushort>::do_scan_not(short,ushort const *,ushort const *)
+0x180018940 std::ctype<ushort>::do_tolower(ushort)
+0x180018960 std::ctype<ushort>::do_tolower(ushort *,ushort const *)
+0x1800189b0 std::ctype<ushort>::do_toupper(ushort)
+0x1800189d0 std::ctype<ushort>::do_toupper(ushort *,ushort const *)
+0x180018a20 std::ctype<ushort>::do_widen(char)
+0x180018a80 std::ctype<ushort>::do_widen(char const *,char const *,ushort *)
+0x180018b20 std::error_category::equivalent(std::error_code const &,int)
+0x180018b40 std::error_category::equivalent(int,std::error_condition const &)
+0x180018b80 std::basic_string<char,std::char_traits<char>,std::allocator<char>>::erase(unsigned __int64,unsigned __int64)
+0x180018c1c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::erase(unsigned __int64,unsigned __int64)
+0x180018ccc std::basic_ostream<ushort,std::char_traits<ushort>>::flush(void)
+0x180018da0 std::make_error_code(std::io_errc::io_errc)
+0x180018dc0 std::_Generic_error_category::message(int)
+0x180018e30 std::_Iostream_error_category::message(int)
+0x180018ec0 std::_System_error_category::message(int)
+0x180018f30 std::_Generic_error_category::name(void)
+0x180018f40 std::_Iostream_error_category::name(void)
+0x180018f50 std::_System_error_category::name(void)
+0x180018f60 std::basic_streambuf<ushort,std::char_traits<ushort>>::overflow(ushort)
+0x180018f70 std::basic_stringbuf<ushort,std::char_traits<ushort>,std::allocator<ushort>>::overflow(ushort)
+0x180019210 std::basic_stringbuf<ushort,std::char_traits<ushort>,std::allocator<ushort>>::pbackfail(ushort)
+0x180019280 std::basic_streambuf<ushort,std::char_traits<ushort>>::seekpos(std::fpos<int>,int)
+0x1800192a0 std::basic_stringbuf<ushort,std::char_traits<ushort>,std::allocator<ushort>>::seekoff(__int64,int,int)
+0x180019460 std::basic_stringbuf<ushort,std::char_traits<ushort>,std::allocator<ushort>>::seekpos(std::fpos<int>,int)
+0x1800195a0 std::basic_streambuf<ushort,std::char_traits<ushort>>::setbuf(ushort *,__int64)
+0x1800195ac std::basic_streambuf<ushort,std::char_traits<ushort>>::snextc(void)
+0x180019650 std::basic_streambuf<ushort,std::char_traits<ushort>>::uflow(void)
+0x1800196a0 std::basic_stringbuf<ushort,std::char_traits<ushort>,std::allocator<ushort>>::underflow(void)
+0x180019720 wil::ResultException::what(void)
+0x180019830 std::basic_streambuf<ushort,std::char_traits<ushort>>::xsgetn(ushort *,__int64)
+0x180019910 std::basic_streambuf<ushort,std::char_traits<ushort>>::xsputn(ushort const *,__int64)
+0x1800199e8 TokenValidatorImpl_CreateInstance
+0x180019b60 __GSHandlerCheck_EH4
+0x180019be6 wcscmp_0
+0x180019c10 __security_check_cookie
+0x180019c50 _guard_dispatch_icall
+0x180019c80 _guard_dispatch_icall_nop
+0x180019cb0 _guard_xfg_dispatch_icall_nop
+0x180019cd0 _alloca_probe
+0x18001a03a `operator new'::`1'::catch$0
+0x18001a086 `std::locale::_Locimp::_Locimp_dtor'::`1'::dtor$0
+0x18001a098 `std::_Tree_buy<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > >::_Buynode0'::`1'::catch$0
+0x18001a0be `std::_Tree<std::_Tmap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,void *,TokenValidator::ci_less,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,void *> >,0> >::_Insert_nohint<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,void *> &,std::_Tree_node<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,void *>,void *> *>'::`1'::catch$1
+0x18001a0e7 `std::_Tree<std::_Tmap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::less<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,0> >::_Insert_hint<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > &,std::_Tree_node<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,void *> *>'::`1'::catch$0
+0x18001a110 `std::_Tree<std::_Tmap_traits<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::less<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >,0> >::_Insert_nohint<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > &,std::_Tree_node<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,void *> *>'::`1'::catch$0
+0x18001a136 `std::_Uninit_move<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > *,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > *,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >'::`1'::catch$0
+0x18001a16c `std::getline<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$0
+0x18001a17e `std::getline<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$1
+0x18001a190 `std::getline<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::catch$4
+0x18001a1df `std::use_facet<std::ctype<unsigned short> >'::`1'::dtor$0
+0x18001a1f1 `std::basic_istringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_istringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$0
+0x18001a225 `std::basic_istringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_istringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$1
+0x18001a23b `std::basic_istringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_istringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$5
+0x18001a24d `std::basic_istringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::basic_istringstream<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >'::`1'::dtor$8
+0x18001a25f `TokenValidator::TokenValidator'::`1'::dtor$0
+0x18001a275 `TokenValidator::TokenValidator'::`1'::dtor$1
+0x18001a28b `std::_Locinfo::_Locinfo'::`1'::dtor$0
+0x18001a29d `std::_Locinfo::_Locinfo'::`1'::dtor$1
+0x18001a2b3 `std::_Locinfo::_Locinfo'::`1'::dtor$2
+0x18001a2c9 `std::_Locinfo::_Locinfo'::`1'::dtor$3
+0x18001a2df `std::_Locinfo::_Locinfo'::`1'::dtor$4
+0x18001a2f5 `std::_Locinfo::_Locinfo'::`1'::dtor$5
+0x18001a30b `std::_Locinfo::_Locinfo'::`1'::dtor$6
+0x18001a321 `std::ios_base::failure::failure'::`1'::dtor$0
+0x18001a333 `std::map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::less<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > >::operator[]'::`1'::dtor$0
+0x18001a345 `std::map<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::less<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > >::operator[]'::`1'::dtor$1
+0x18001a357 `TokenValidator::InitializeAlgMap'::`1'::dtor$1
+0x18001a369 `TokenValidator::InitializeAlgMap'::`1'::dtor$2
+0x18001a37b `TokenValidator::InitializeKeyMap'::`1'::dtor$0
+0x18001a38d `TokenValidator::InitializeKeyMap'::`1'::dtor$1
+0x18001a39f `TokenValidator::IsSignatureValid'::`1'::dtor$0
+0x18001a3b1 `TokenValidator::IsSignatureValid'::`1'::dtor$1
+0x18001a3c3 `TokenValidator::IsSignatureValid'::`1'::dtor$2
+0x18001a3d5 `TokenValidator::ParseToken'::`1'::dtor$0
+0x18001a3e7 `TokenValidator::ParseToken'::`1'::dtor$1
+0x18001a3f9 `TokenValidator::ParseToken'::`1'::dtor$2
+0x18001a40b `TokenValidator::ParseToken'::`1'::dtor$3
+0x18001a41d `TokenValidator::ParseToken'::`1'::dtor$4
+0x18001a42f `TokenValidator::ParseToken'::`1'::dtor$5
+0x18001a441 `TokenValidator::Split'::`1'::dtor$0
+0x18001a46e `TokenValidator::Split'::`1'::dtor$1
+0x18001a480 `TokenValidator::Split'::`1'::dtor$2
+0x18001a492 `TokenValidator::VerifySignature'::`1'::dtor$0
+0x18001a4a4 `std::_Tree_alloc<0,std::_Tree_base_types<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > >,std::allocator<std::pair<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > const ,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > > > >::_Buyheadnode'::`1'::catch$0
+0x18001a4ca `std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$0
+0x18001a4f5 `std::basic_string<char,std::char_traits<char>,std::allocator<char> >::_Copy'::`1'::catch$1
+0x18001a542 `std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Copy'::`1'::catch$0
+0x18001a56d `std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >::_Copy'::`1'::catch$1
+0x18001a5c6 `std::ctype<unsigned short>::_Getcat'::`1'::dtor$0
+0x18001a5df `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::_Osfx'::`1'::catch$0
+0x18001a603 `std::vector<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> >,std::allocator<std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > > >::_Reallocate'::`1'::catch$0
+0x18001a629 `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::flush'::`1'::dtor$0
+0x18001a63b `std::basic_ostream<unsigned short,std::char_traits<unsigned short> >::flush'::`1'::dtor$1
+0x18001a650 std::`dynamic atexit destructor for 'initlocks''
+0x18001a670 std::`dynamic atexit destructor for '_Fac_tidy_reg''_0
+0x18001a6e0 std::`dynamic atexit destructor for 'classic_locale''
+0x18001a730 `dynamic atexit destructor for 'init_atexit''_0
+0x18001a780 std::`dynamic atexit destructor for 'initlocks''_0
+0x18001a7a0 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x18001a7f0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x18001a820 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x18001a840 `dynamic atexit destructor for 'std::_Error_objects<int>::_Generic_object''
+0x18001a860 `dynamic atexit destructor for 'std::_Error_objects<int>::_Iostream_object''
+0x18001a880 `dynamic atexit destructor for 'std::_Error_objects<int>::_System_object''
+0x18001a8a0 `dynamic atexit destructor for 'TokenValidator::expiresKey''
+0x18001a8f0 `dynamic atexit destructor for 'TokenValidator::vmIdKey''
+0x18001b010 _guard_dispatch_icall$thunk$10345483385596137414

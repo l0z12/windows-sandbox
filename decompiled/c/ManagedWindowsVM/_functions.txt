@@ -1,0 +1,971 @@
+// Binary: ManagedWindowsVM.exe
+// Total functions: 968 | Decompiled (non-boilerplate): 371
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &)
+0x1400012c0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x1400015d4 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001664 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EventWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapSz<char>,_tlgWrapSz<ushort>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapSz<char>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &,_tlgWrapSz<ushort> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapSz<char> const &)
+0x140001960 _tlgEnableCallback
+0x1400019dc _tlgWriteTransfer_EventWriteTransfer
+0x140001a80 `dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''
+0x140001aa0 `dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<2>,1,int>::instance_''
+0x140001ac0 `dynamic initializer for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::OutOfProcModuleBase<Microsoft::WRL::Details::DefaultModule<2> >::GenericReleaseNotifier<void (__cdecl*)(void) noexcept>,2,Microsoft::WRL::Details::DefaultModule<2> >::instance_''
+0x140001ae0 `dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<1> >::isInitialized''
+0x140001b20 `dynamic initializer for 'Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<2> >::isInitialized''
+0x140001b60 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x140001b90 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x140001c10 `dynamic initializer for 'g_stopEvent''
+0x140001c30 wil::details::`dynamic initializer for 'g_enabledStateManager''
+0x140001c50 wil::details::`dynamic initializer for 'g_featureStateManager''
+0x140001cf0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x140001d30 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingHeaderInternalApi''
+0x140001d90 wil::details::`dynamic initializer for 'g_header_init_InitializeStagingSRUMFeatureReporting''
+0x140001db0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x140001dd0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x140001df0 initialize_legacy_wide_specifiers
+0x140001e14 __local_stdio_printf_options
+0x140001e24 __local_stdio_scanf_options
+0x140001e40 initialize_msvcrt_compatibility
+0x140001e70 pre_c_initialization
+0x140001f20 post_pgo_initialization
+0x140001f40 pre_cpp_initialization
+0x140001f60 __scrt_common_main_seh
+0x1400020f0 wmainCRTStartup
+0x140002120 __security_check_cookie
+0x140002144 operator delete(void *,std::nothrow_t const &)
+0x140002150 operator delete[](void *,unsigned __int64)
+0x14000215c operator new(unsigned __int64,std::nothrow_t const &)
+0x140002180 `eh vector destructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x1400021f0 __ArrayUnwind(void *,unsigned __int64,unsigned __int64,void (*)(void *))
+0x140002258 __scrt_acquire_startup_lock
+0x140002298 __scrt_initialize_crt
+0x1400022d8 __scrt_initialize_onexit_tables
+0x14000236c __scrt_is_nonwritable_in_current_image
+0x14000240c __scrt_release_startup_lock
+0x140002438 __scrt_uninitialize_crt
+0x140002468 _onexit
+0x1400024a8 atexit
+0x1400024c8 operator new[](unsigned __int64,std::nothrow_t const &)
+0x1400024e0 type_info::`scalar deleting destructor'(uint)
+0x14000250c __security_init_cookie
+0x1400025c4 _get_startup_argv_mode
+0x1400025d0 __scrt_initialize_winrt
+0x1400025dc _get_startup_file_mode
+0x1400025e8 __scrt_initialize_type_info(void)
+0x1400025fc __scrt_stub_for_acrt_uninitialize
+0x140002610 _guard_check_icall_nop
+0x14000261c __scrt_initialize_default_local_stdio_options
+0x140002640 __scrt_get_dyn_tls_init_callback
+0x140002650 __scrt_get_dyn_tls_dtor_callback
+0x140002660 __crt_debugger_hook
+0x140002670 __scrt_fastfail
+0x1400027d8 __scrt_initialize_mta
+0x1400027e4 __scrt_is_managed_app
+0x14000283c __scrt_set_unhandled_exception_filter
+0x140002850 __scrt_unhandled_exception_filter
+0x1400028b4 _RTC_Initialize
+0x140002900 _RTC_Terminate
+0x140002948 __raise_securityfailure
+0x140002990 __report_gsfailure
+0x140002a68 capture_previous_context
+0x140002af4 operator delete(void *)
+0x140002b00 operator new(unsigned __int64)
+0x140002b44 __isa_available_init
+0x140002cf8 __scrt_is_ucrt_dll_in_use
+0x140002d0c std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x140002d50 std::bad_alloc::bad_alloc(void)
+0x140002d74 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x140002db8 std::bad_array_new_length::bad_array_new_length(void)
+0x140002ddc std::bad_array_new_length::~bad_array_new_length(void)
+0x140002e00 std::bad_alloc::`vector deleting destructor'(uint)
+0x140002e44 __scrt_throw_std_bad_alloc(void)
+0x140002e6c __scrt_throw_std_bad_array_new_length(void)
+0x140002e96 _initterm_0
+0x140002ea2 _initterm_e_0
+0x140002eae _c_exit_0
+0x140002eba _register_thread_local_exe_atexit_callback_0
+0x140002ec6 __CxxFrameHandler4_0
+0x140002ed2 __std_terminate_0
+0x140002ede __p___argc
+0x140002eea __p___wargv
+0x140002ef6 __p__commode
+0x140002f02 _o___std_exception_copy_0
+0x140002f0e _o___std_exception_destroy_0
+0x140002f1a _o___stdio_common_vswprintf_0
+0x140002f26 _o__callnewh_0
+0x140002f32 _o__cexit_0
+0x140002f3e _configthreadlocale
+0x140002f4a _o__configure_wide_argv_0
+0x140002f56 _crt_atexit
+0x140002f62 _o__exit_0
+0x140002f6e _get_initial_wide_environment
+0x140002f7a _initialize_onexit_table
+0x140002f86 _o__initialize_wide_environment_0
+0x140002f92 _invalid_parameter_noinfo
+0x140002fa0 _purecall
+0x140002fac _o__register_onexit_function_0
+0x140002fb8 _seh_filter_exe
+0x140002fc4 _set_app_type
+0x140002fd0 _o__set_fmode_0
+0x140002fdc _o__set_new_mode_0
+0x140002fe8 _o_exit_0
+0x140002ff4 free
+0x140003000 _o_malloc_0
+0x14000300c _o_terminate_0
+0x140003018 __C_specific_handler_0
+0x140003024 __CxxFrameHandler3_0
+0x140003030 __current_exception_0
+0x14000303c __current_exception_context_0
+0x140003048 memset_0
+0x140003054 _CxxThrowException_0
+0x140003060 _vsnwprintf
+0x1400030c8 `eh vector constructor iterator'(void *,unsigned __int64,unsigned __int64,void (*)(void *),void (*)(void *))
+0x140003134 __tailMerge_api_ms_win_containers_cmclient_l1_1_0_dll
+0x1400031b3 __imp_load_CmsGetProcessExitCode
+0x1400031c5 __imp_load_CmsTerminateProcess
+0x1400031d7 __imp_load_CmsGetNetworkId
+0x1400031e3 __tailMerge_api_ms_win_containers_cmclient_l1_4_0_dll
+0x140003262 __imp_load_CmsUnmapFolderFromContainer
+0x140003274 __imp_load_CmsCloseStorage
+0x140003286 __imp_load_CmsCloseProcess
+0x140003292 __tailMerge_api_ms_win_containers_cmclient_l1_2_0_dll
+0x140003311 __imp_load_CmsCloseActivity
+0x140003323 __imp_load_CmsStartActivityAsync
+0x140003335 __imp_load_CmsGetStorageId
+0x140003341 __tailMerge_api_ms_win_containers_cmclient_l1_5_0_dll
+0x1400033c0 __imp_load_CmsCreateContainer
+0x1400033cc __tailMerge_api_ms_win_containers_cmclient_l1_5_2_dll
+0x14000344b __imp_load_CmsCreateProcessInContainer
+0x140003457 __tailMerge_api_ms_win_containers_cmclient_l1_1_1_dll
+0x1400034d6 __imp_load_CmsTerminateContainer
+0x1400034e8 __imp_load_CmsMapFolderToContainerEx
+0x1400034fa __imp_load_CmsQueryInformationNetwork
+0x14000350c __imp_load_CmsRegisterForContainerNotifications
+0x14000351e __imp_load_CmsAddHostNetworkToContainer
+0x14000352a __tailMerge_api_ms_win_containers_cmclient_l1_5_1_dll
+0x1400035a9 __imp_load_CmsOpenContainerStorage
+0x1400035bb __imp_load_CmsCreateActivity
+0x1400035c7 __tailMerge_api_ms_win_containers_cmclient_l1_5_3_dll
+0x140003646 __imp_load_CmsHasContainerStarted
+0x140003658 __imp_load_CmsCloseContainer
+0x14000366a __imp_load_CmsOpenContainer
+0x140003680 <lambda_5f1dd388c03885d19ee806198d2ac5ef>::<lambda_invoker_cdecl>(_RTL_RUN_ONCE *,void *,void * *)
+0x1400036b0 <lambda_d8060e9898d30266921a8bb8ec051092>::<lambda_invoker_cdecl>(_RTL_RUN_ONCE *,void *,void * *)
+0x1400036f0 Microsoft::WRL::Details::ActivationFactoryCallback<2>(HSTRING__ *,IActivationFactory * *)
+0x140003890 Microsoft::WRL::Details::CreateActivationFactory<Microsoft::WRL::SimpleSealedActivationFactory<Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions,0>>(uint *,Microsoft::WRL::Details::CreatorMap const *,_GUID const &,IUnknown * *)
+0x1400039f0 Microsoft::WRL::Details::CreateActivationFactory<Microsoft::WRL::SimpleSealedActivationFactory<Windows::Internal::Security::Isolation::Implementation::VMOptions,0>>(uint *,Microsoft::WRL::Details::CreatorMap const *,_GUID const &,IUnknown * *)
+0x140003b50 Microsoft::WRL::Details::CreateActivationFactory<Microsoft::WRL::SimpleSealedActivationFactory<Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions,0>>(uint *,Microsoft::WRL::Details::CreatorMap const *,_GUID const &,IUnknown * *)
+0x140003cb0 Microsoft::WRL::Details::CreateActivationFactory<Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfigurationFactory>(uint *,Microsoft::WRL::Details::CreatorMap const *,_GUID const &,IUnknown * *)
+0x140003e70 Microsoft::WRL::Details::CreateActivationFactory<Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVMFactory>(uint *,Microsoft::WRL::Details::CreatorMap const *,_GUID const &,IUnknown * *)
+0x140003fd8 Microsoft::WRL::Details::RegisterObjects<2>(Microsoft::WRL::Details::ModuleBase *,ushort const *)
+0x140004320 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x14000432c wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140004370 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x14000439c wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x14000441c wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x140004470 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1400044d0 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x14000474c wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1400049f4 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x140004b10 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x140004b98 wil::ResultException::ResultException(wil::FailureInfo const &)
+0x140004bec wil::ResultException::ResultException(wil::ResultException const &)
+0x140004d00 std::exception::exception(std::exception const &)
+0x140004d40 Microsoft::WRL::ComPtr<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>>::~ComPtr<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>>(void)
+0x140004d6c Microsoft::WRL::Details::OutOfProcModuleBase<Microsoft::WRL::Details::DefaultModule<2>>::~OutOfProcModuleBase<Microsoft::WRL::Details::DefaultModule<2>>(void)
+0x140004dd4 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IHyperVSocketServiceConfiguration>::~RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IHyperVSocketServiceConfiguration>(void)
+0x140004dfc ??1?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@QEAA@XZ
+0x140004e34 wil::ResultException::~ResultException(void)
+0x140004ebc wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x140004f2c Windows::Internal::Security::Isolation::Implementation::VMOptions::~VMOptions(void)
+0x140004fa0 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::`vector deleting destructor'(uint)
+0x140004fd0 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::`scalar deleting destructor'(uint)
+0x140005000 Microsoft::WRL::ActivationFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::`scalar deleting destructor'(uint)
+0x140005030 Microsoft::WRL::Details::DefaultModule<1>::`scalar deleting destructor'(uint)
+0x140005090 Microsoft::WRL::Details::DefaultModule<2>::`scalar deleting destructor'(uint)
+0x1400050d0 ??_E?$GenericReleaseNotifier@P6AXX_E@?$OutOfProcModuleBase@V?$DefaultModule@$01@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@UEAAPEAXI@Z
+0x140005110 Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<2>>::`vector deleting destructor'(uint)
+0x140005170 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,IWeakReference>::`scalar deleting destructor'(uint)
+0x1400051a0 Microsoft::WRL::RuntimeClass<Windows::Internal::Security::Isolation::IVMShareFolderResult>::`vector deleting destructor'(uint)
+0x1400051e0 Microsoft::WRL::Details::OutOfProcModuleBase<Microsoft::WRL::Details::DefaultModule<2>>::ReleaseNotifier::`vector deleting destructor'(uint)
+0x140005220 wil::ResultException::`scalar deleting destructor'(uint)
+0x140005260 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::`scalar deleting destructor'(uint)
+0x1400052d0 Windows::Internal::Security::Isolation::Implementation::VMOptions::`vector deleting destructor'(uint)
+0x140005310 Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::`vector deleting destructor'(uint)
+0x140005350 Microsoft::WRL::Details::WeakReferenceImpl::`vector deleting destructor'(uint)
+0x140005390 std::exception::`scalar deleting destructor'(uint)
+0x1400053e0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::GetRuntimeClassName(HSTRING__ * *)
+0x140005410 Microsoft::WRL::SimpleActivationFactory<Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions,0>::ActivateInstance(IInspectable * *)
+0x1400054d0 Microsoft::WRL::SimpleActivationFactory<Windows::Internal::Security::Isolation::Implementation::VMOptions,0>::ActivateInstance(IInspectable * *)
+0x1400055a0 Microsoft::WRL::SimpleActivationFactory<Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions,0>::ActivateInstance(IInspectable * *)
+0x140005660 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::AddRef(void)
+0x1400056c0 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::AddRef`adjustor{8}' (void)
+0x1400056d0 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::AddRef(void)
+0x140005730 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::AddRef`adjustor{8}' (void)
+0x140005740 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::AddRef`adjustor{16}' (void)
+0x140005750 Microsoft::WRL::ActivationFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::AddRef(void)
+0x1400057b0 Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult::AddRef(void)
+0x140005810 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions::AddRef`adjustor{8}' (void)
+0x140005820 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IUnknown>::AddRef(void)
+0x140005850 Microsoft::WRL::Details::ImplementsHelper<Microsoft::WRL::RuntimeClassFlags<13>,0,IActivationFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil>::CanCastTo(_GUID const &,void * *,bool *)
+0x1400058e4 Microsoft::WRL::Details::CreateWeakReference(IUnknown *)
+0x140005970 wil::details::DebugBreak(void)
+0x140005990 Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<2>>::DecrementObjectCount(void)
+0x1400059b0 Microsoft::WRL::Module<2,Microsoft::WRL::Details::DefaultModule<2>>::DecrementObjectCount(void)
+0x140005a00 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x140005a80 wil::details::ResultStatus::FromResult(long)
+0x140005aa8 Microsoft::WRL::Details::GetCacheEntry(Microsoft::WRL::Details::ModuleBase *,uint *,_GUID const &,Microsoft::WRL::Details::CreatorMap const *,IUnknown * *)
+0x140005c70 wil::details::GetCurrentModuleName(void)
+0x140005cb4 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x140005f80 Microsoft::WRL::Details::ModuleBase::GetFirstEntryPointer(void)
+0x140005f90 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::GetIids(ulong *,_GUID * *)
+0x140006000 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::GetIids`adjustor{8}' (ulong *,_GUID * *)
+0x140006010 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::GetIids(ulong *,_GUID * *)
+0x140006090 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::GetIids`adjustor{8}' (ulong *,_GUID * *)
+0x1400060a0 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::GetIids`adjustor{16}' (ulong *,_GUID * *)
+0x1400060b0 Microsoft::WRL::ActivationFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::GetIids(ulong *,_GUID * *)
+0x140006120 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessOptions>::GetIids(ulong *,_GUID * *)
+0x140006190 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMOptions>::GetIids(ulong *,_GUID * *)
+0x140006200 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMShareFolderOptions>::GetIids(ulong *,_GUID * *)
+0x140006270 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::GetIids(ulong *,_GUID * *)
+0x140006280 Windows::Internal::Security::Isolation::Implementation::VMOptions::GetIids(ulong *,_GUID * *)
+0x140006290 Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions::GetIids(ulong *,_GUID * *)
+0x1400062a0 Microsoft::WRL::Details::ModuleBase::GetLastEntryPointer(void)
+0x1400062b0 wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x14000631c wil::details::GetLastErrorFailHr(void)
+0x140006380 Microsoft::WRL::Details::ModuleBase::GetLock(void)
+0x140006390 Microsoft::WRL::Details::ModuleBase::GetMidEntryPointer(void)
+0x1400063a0 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x1400064f0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::InternalGetTrustLevel(void)
+0x140006500 Microsoft::WRL::Details::ModuleBase::GetObjectCount(void)
+0x140006510 Microsoft::WRL::ActivationFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::GetRuntimeClassName(HSTRING__ * *)
+0x140006540 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::GetRuntimeClassName`adjustor{8}' (HSTRING__ * *)
+0x140006550 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::GetRuntimeClassName`adjustor{16}' (HSTRING__ * *)
+0x140006560 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::GetRuntimeClassName(HSTRING__ * *)
+0x140006590 Windows::Internal::Security::Isolation::Implementation::VMOptions::GetRuntimeClassName(HSTRING__ * *)
+0x1400065c0 Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions::GetRuntimeClassName(HSTRING__ * *)
+0x1400065f0 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::GetTrustLevel(TrustLevel *)
+0x140006630 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::GetTrustLevel`adjustor{8}' (TrustLevel *)
+0x140006640 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::GetTrustLevel(TrustLevel *)
+0x140006680 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::GetTrustLevel`adjustor{8}' (TrustLevel *)
+0x140006690 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::GetTrustLevel`adjustor{16}' (TrustLevel *)
+0x1400066a0 Microsoft::WRL::ActivationFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::GetTrustLevel(TrustLevel *)
+0x1400066e0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMNetworkInformation>::GetTrustLevel(TrustLevel *)
+0x140006710 Windows::Internal::Security::Isolation::Implementation::VMNetworkInterface::GetTrustLevel(TrustLevel *)
+0x140006720 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMUnshareFolderResult>::GetWeakReference(IWeakReference * *)
+0x140006830 wil::details::HrToNtStatus(long)
+0x140006a00 Microsoft::WRL::Module<1,Microsoft::WRL::Details::DefaultModule<2>>::IncrementObjectCount(void)
+0x140006a20 Microsoft::WRL::Module<2,Microsoft::WRL::Details::DefaultModule<2>>::IncrementObjectCount(void)
+0x140006a40 Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::InternalGetRuntimeClassName(void)
+0x140006a50 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::InternalGetRuntimeClassName(void)
+0x140006a60 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::InternalGetRuntimeClassName(void)
+0x140006a70 Windows::Internal::Security::Isolation::Implementation::VMOptions::InternalGetRuntimeClassName(void)
+0x140006a80 Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions::InternalGetRuntimeClassName(void)
+0x140006a90 ?Invoke@?$GenericReleaseNotifier@P6AXX_E@?$OutOfProcModuleBase@V?$DefaultModule@$01@Details@WRL@Microsoft@@@Details@WRL@Microsoft@@UEAAXXZ
+0x140006aac wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x140006dbc wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x140006e40 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x140006f60 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::QueryInterface(_GUID const &,void * *)
+0x140007040 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140007050 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::QueryInterface(_GUID const &,void * *)
+0x1400070f0 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140007100 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x140007110 Microsoft::WRL::ActivationFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::QueryInterface(_GUID const &,void * *)
+0x1400071c0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessOptions>::QueryInterface(_GUID const &,void * *)
+0x1400072a0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessOptions>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400072b0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMOptions>::QueryInterface(_GUID const &,void * *)
+0x140007390 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMOptions>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400073a0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMShareFolderOptions>::QueryInterface(_GUID const &,void * *)
+0x140007480 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMShareFolderOptions>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140007490 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IWeakReference>::QueryInterface(_GUID const &,void * *)
+0x140007510 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::QueryInterface(_GUID const &,void * *)
+0x140007520 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140007530 Windows::Internal::Security::Isolation::Implementation::VMOptions::QueryInterface(_GUID const &,void * *)
+0x140007540 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMOptions::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140007550 Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions::QueryInterface(_GUID const &,void * *)
+0x140007560 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140007570 wil::details::RecordException(long)
+0x140007590 wil::details::RecordFailFast(long)
+0x1400075a4 wil::details::RecordLog(long)
+0x1400075c4 wil::details::RecordReturn(long)
+0x1400075f0 Microsoft::WRL::Module<2,Microsoft::WRL::Details::DefaultModule<2>>::RegisterCOMObject(ushort const *,_GUID *,IClassFactory * *,ulong *,uint)
+0x1400076c0 Microsoft::WRL::Module<2,Microsoft::WRL::Details::DefaultModule<2>>::RegisterWinRTObject(ushort const *,ushort const * *,_RO_REGISTRATION_COOKIE * *,uint)
+0x140007820 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::Release(void)
+0x1400078c0 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IHyperVSocketServiceConfigurationFactory,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::Release`adjustor{8}' (void)
+0x1400078d0 Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::Release(void)
+0x140007970 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::Release`adjustor{8}' (void)
+0x140007980 [thunk]:Microsoft::WRL::ActivationFactory<Windows::Internal::Security::Isolation::IManagedWindowsVMFactory,Windows::Internal::Security::Isolation::IManagedWindowsVMStatics,Microsoft::WRL::Details::Nil,0>::Release`adjustor{16}' (void)
+0x140007990 Microsoft::WRL::ActivationFactory<Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,Microsoft::WRL::Details::Nil,0>::Release(void)
+0x140007a30 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessOptions>::Release(void)
+0x140007ad0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessOptions>::Release`adjustor{8}' (void)
+0x140007ae0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMOptions>::Release(void)
+0x140007b80 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMOptions>::Release`adjustor{8}' (void)
+0x140007b90 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMUnshareFolderResult>::Release(void)
+0x140007c30 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMShareFolderOptions>::Release`adjustor{8}' (void)
+0x140007c40 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,Windows::Internal::IComPoolTask>::Release(void)
+0x140007cb0 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::Release(void)
+0x140007cc0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::Release`adjustor{8}' (void)
+0x140007cd0 Windows::Internal::Security::Isolation::Implementation::VMOptions::Release(void)
+0x140007ce0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMOptions::Release`adjustor{8}' (void)
+0x140007cf0 Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult::Release(void)
+0x140007d00 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMNetworkInformation::Release`adjustor{8}' (void)
+0x140007d10 Microsoft::WRL::Details::WeakReferenceImpl::Resolve(_GUID const &,IInspectable * *)
+0x140007d80 wil::details::Rethrow(void)
+0x140007d94 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x140007dc0 wil::details::RtlDllShutdownInProgress(void)
+0x140007e40 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x140007ec0 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x1400083f0 ShutDown(void)
+0x14000842c StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x1400084a0 Microsoft::WRL::Details::TerminateMap(Microsoft::WRL::Details::ModuleBase *,ushort const *,bool)
+0x1400085f0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x140008620 Microsoft::WRL::Module<2,Microsoft::WRL::Details::DefaultModule<2>>::UnregisterCOMObject(ushort const *,ulong *,uint)
+0x14000867c Microsoft::WRL::Module<2,Microsoft::WRL::Details::DefaultModule<2>>::UnregisterObjects(ushort const *)
+0x140008820 Microsoft::WRL::Module<2,Microsoft::WRL::Details::DefaultModule<2>>::UnregisterWinRTObject(ushort const *,_RO_REGISTRATION_COOKIE *)
+0x140008850 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x1400088bc wil::details::WilFailFast(wil::FailureInfo const &)
+0x140008970 wil::details::WilInternalTelAssertUM(char const *,void const *)
+0x140008a28 wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x140008a54 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x140008a5b nullsub_1
+0x140008a64 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x140008a80 wil::details::in1diag3::_Log_Hr(void *,uint,char const *,long)
+0x140008ab0 wil::details::shared_buffer::create(unsigned __int64)
+0x140008bac ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x140008c30 wil::ResultException::what(void)
+0x140008d40 std::exception::what(void)
+0x140008d60 DllCanUnloadNow
+0x140008db0 DllGetActivationFactory
+0x140008f90 DllGetClassObject
+0x140009080 memcpy_s
+0x14000911c wmain
+0x1400092b0 <lambda_0374aa0a5d1201b2358c6bce99369c58>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140009310 <lambda_152aa9d2a3a0648fa2fa7fcef514b376>::<lambda_invoker_cdecl>(void *)
+0x140009340 <lambda_1ad7ecfab602a777ecf020873216a663>::<lambda_invoker_cdecl>(void *)
+0x140009370 <lambda_3933b0acec87c136a395e381ed108326>::<lambda_invoker_cdecl>(void)
+0x1400093f0 <lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140009470 <lambda_aa194dc0bf891154933407eb98fb868a>::<lambda_invoker_cdecl>(void *)
+0x1400094d0 <lambda_d51448ba32f8ef42e59400edd4566183>::<lambda_invoker_cdecl>(_TP_CALLBACK_INSTANCE *,void *,_TP_TIMER *)
+0x140009570 <lambda_fee8cea507d2413a58be13acfb66740a>::<lambda_invoker_cdecl>(void *)
+0x14000957c Microsoft::WRL::Wrappers::HStringReference::HStringReference(ushort const * const &,Microsoft::WRL::Details::Dummy)
+0x1400095fc Microsoft::WRL::Details::CreateAgileHelper<Windows::Foundation::IEventHandler<IInspectable *>>(Windows::Foundation::IEventHandler<IInspectable *> *,Windows::Foundation::IEventHandler<IInspectable *> * *)
+0x140009784 Windows::Foundation::Collections::Internal::detail::CreateExternalObjectVector<Windows::Internal::Security::Isolation::HyperVSocketServiceConfiguration,Windows::Foundation::Collections::Internal::AgileVector<Windows::Internal::Security::Isolation::HyperVSocketServiceConfiguration *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<Windows::Internal::Security::Isolation::HyperVSocketServiceConfiguration *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<Windows::Internal::Security::Isolation::HyperVSocketServiceConfiguration *>,0>>(long (Windows::Foundation::Collections::Detail::IVectorStatics::*)(Windows::Foundation::Collections::Detail::ObjectVectorInfo const *,IInspectable * *),Windows::Foundation::Collections::Internal::AgileVector<Windows::Internal::Security::Isolation::HyperVSocketServiceConfiguration *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<Windows::Internal::Security::Isolation::HyperVSocketServiceConfiguration *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<Windows::Internal::Security::Isolation::HyperVSocketServiceConfiguration *>,0> * *)
+0x140009988 Windows::Foundation::Collections::Internal::detail::CreateExternalObjectVector<Windows::Internal::Security::Isolation::VMNetworkInterface,Windows::Foundation::Collections::Internal::AgileVector<Windows::Internal::Security::Isolation::VMNetworkInterface *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<Windows::Internal::Security::Isolation::VMNetworkInterface *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<Windows::Internal::Security::Isolation::VMNetworkInterface *>,0>>(long (Windows::Foundation::Collections::Detail::IVectorStatics::*)(Windows::Foundation::Collections::Detail::ObjectVectorInfo const *,IInspectable * *),Windows::Foundation::Collections::Internal::AgileVector<Windows::Internal::Security::Isolation::VMNetworkInterface *,Windows::Foundation::Collections::Internal::DefaultEqualityPredicate<Windows::Internal::Security::Isolation::VMNetworkInterface *>,Windows::Foundation::Collections::Internal::DefaultLifetimeTraits<Windows::Internal::Security::Isolation::VMNetworkInterface *>,0> * *)
+0x140009b8c ManagedWindowsVMTraceProvider::CreateProcessW::CreateProcessStatus<ulong>(ulong &&)
+0x140009c24 Windows::Internal::GitPtrSupportsAgile<Windows::Internal::INilDelegate>::Initialize<Windows::Internal::INilDelegate>(Windows::Internal::INilDelegate *)
+0x140009cc0 Microsoft::WRL::EventSource<Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::InvokeModeOptions<-2>>::InvokeAll<std::nullptr_t,std::nullptr_t>(std::nullptr_t,std::nullptr_t)
+0x140009d88 Microsoft::WRL::InvokeTraits<-2>::InvokeDelegates<<lambda_b9c6a9526e98e8096438348dee47a029>,Windows::Foundation::IEventHandler<IInspectable *>>(<lambda_b9c6a9526e98e8096438348dee47a029>,Microsoft::WRL::Details::EventTargetArray *,Microsoft::WRL::EventSource<Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::InvokeModeOptions<-2>> *)
+0x140009f18 Microsoft::WRL::Details::MakeAndInitialize<Microsoft::WRL::Details::EventTargetArray,Microsoft::WRL::Details::EventTargetArray,unsigned __int64 &>(Microsoft::WRL::Details::EventTargetArray * *,unsigned __int64 &)
+0x140009fe4 Microsoft::WRL::Details::MakeAndInitialize<Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult,Windows::Internal::Security::Isolation::IVMCreateProcessResult,Windows::Internal::Security::Isolation::VMCreateProcessStatus &,long &,Microsoft::WRL::ComPtr<Windows::Internal::Security::Isolation::IVMProcess>>(Microsoft::WRL::Details::ComPtrRef<Microsoft::WRL::ComPtr<Windows::Internal::Security::Isolation::IVMCreateProcessResult>>,Windows::Internal::Security::Isolation::VMCreateProcessStatus &,long &,Microsoft::WRL::ComPtr<Windows::Internal::Security::Isolation::IVMProcess> &&)
+0x14000a114 ??$MakeAndInitialize@VVMProcess@Implementation@Isolation@Security@Internal@Windows@@UIVMProcess@3456@PEAVManagedWindowsVM@23456@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseCmsProcess@Helpers@Manager@Container@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@@Details@WRL@Microsoft@@YAJV?$ComPtrRef@V?$ComPtr@UIVMProcess@Isolation@Security@Internal@Windows@@@WRL@Microsoft@@@012@$$QEAPEAVManagedWindowsVM@Implementation@Isolation@Security@Internal@Windows@@$$QEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseCmsProcess@Helpers@Manager@Container@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@$$QEAV?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@@Z
+0x14000a250 Microsoft::WRL::Details::MakeAndInitialize<Windows::Internal::Security::Isolation::Implementation::VMShareFolderResult,Windows::Internal::Security::Isolation::IVMShareFolderResult,Windows::Internal::Security::Isolation::VMShareFolderStatus,long>(Microsoft::WRL::Details::ComPtrRef<Microsoft::WRL::ComPtr<Windows::Internal::Security::Isolation::IVMShareFolderResult>>,Windows::Internal::Security::Isolation::VMShareFolderStatus &&,long &&)
+0x14000a33c Microsoft::WRL::Details::MakeAndInitialize<Windows::Internal::Security::Isolation::Implementation::VMStorage,Windows::Internal::Security::Isolation::IVMStorage,wistd::unique_ptr<Container::Manager::Helpers::ContainerStorageHelper,wistd::default_delete<Container::Manager::Helpers::ContainerStorageHelper>>>(Microsoft::WRL::Details::ComPtrRef<Microsoft::WRL::ComPtr<Windows::Internal::Security::Isolation::IVMStorage>>,wistd::unique_ptr<Container::Manager::Helpers::ContainerStorageHelper,wistd::default_delete<Container::Manager::Helpers::ContainerStorageHelper>> &&)
+0x14000a45c Microsoft::WRL::Details::MakeAndInitialize<Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult,Windows::Internal::Security::Isolation::IVMUnshareFolderResult,Windows::Internal::Security::Isolation::VMUnshareFolderStatus &,long &>(Microsoft::WRL::Details::ComPtrRef<Microsoft::WRL::ComPtr<Windows::Internal::Security::Isolation::IVMUnshareFolderResult>>,Windows::Internal::Security::Isolation::VMUnshareFolderStatus &,long &)
+0x14000a548 Windows::Internal::MakeAsyncActionHelper<Windows::Internal::ComTaskPoolHandler,Microsoft::WRL::DisableCausality>(Windows::Internal::ComTaskPoolHandler &&,Windows::Foundation::IAsyncAction * *,TrustLevel,Windows::Internal::AsyncCallbackBase<Windows::Internal::CNoResult> *)
+0x14000a618 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x14000a6dc wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x14000a738 wil::details::ReportFailure_Win32<1>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x14000a7a4 ManagedWindowsVMTraceProvider::ShareFolder::ShareFolderStatus<ulong>(ulong &&)
+0x14000a83c ManagedWindowsVMTraceProvider::UnshareFolder::UnshareFolderStatus<ulong>(ulong &&)
+0x14000a8d4 ManagedWindowsVMTraceProvider::VmCreated<_GUID &,ulong &,ulong,ulong &>(_GUID &,ulong &,ulong &&,ulong &)
+0x14000aa0c ManagedWindowsVMTraceProvider::VmDestroyed<_GUID &>(_GUID &)
+0x14000aa98 _tlgWriteActivityAutoStop<0,5>(_tlgProvider_t const *,_GUID const *)
+0x14000aaf0 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::assign<utl::_ArrayIt<char>,void>(utl::_ArrayIt<char>,utl::_ArrayIt<char>)
+0x14000abec utl::_Tree<Windows::Internal::Security::Isolation::IVMRunningReference *,utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>,utl::less<Windows::Internal::Security::Isolation::IVMRunningReference *>,utl::allocator<utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>>,0>::emplace<Windows::Internal::Security::Isolation::IVMRunningReference *,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>,0>(Windows::Internal::Security::Isolation::IVMRunningReference * &&,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper> &&)
+0x14000ad30 utl::_Tree<_GUID,_GUID,utl::less<_GUID>,utl::allocator<_GUID>,0>::emplace<_GUID,0>(_GUID &&)
+0x14000ae30 utl::vector<_EXPLICIT_ACCESS_W,utl::allocator<_EXPLICIT_ACCESS_W>>::emplace_back<_EXPLICIT_ACCESS_W,0>(_EXPLICIT_ACCESS_W &&)
+0x14000aed4 wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>(char const *,bool)
+0x14000af98 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>(Windows::Internal::ComTaskPoolHandler &&,ushort const * const,TrustLevel)
+0x14000b234 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>(Windows::Internal::ComTaskPoolHandler &&,ushort const * const,TrustLevel)
+0x14000b4c0 Microsoft::WRL::AgileRef::AgileRef(void)
+0x14000b4d0 Microsoft::WRL::FtmBase::FtmBase(void)
+0x14000b58c Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::ManagedWindowsVM(void)
+0x14000b6f8 wil::details_abi::UsageIndexes::UsageIndexes(void)
+0x14000b7b8 wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::~ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>(void)
+0x14000b82c wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::ActivityData<ManagedWindowsVMTraceProvider,_TlgReflectorTag_Param0IsProviderType>::~ActivityData<ManagedWindowsVMTraceProvider,_TlgReflectorTag_Param0IsProviderType>(void)
+0x14000b8b4 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::~AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>(void)
+0x14000b964 Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::~AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>(void)
+0x14000b9d8 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::~AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>(void)
+0x14000bafc Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::~AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>(void)
+0x14000bbdc AutoStubBias<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>>::~AutoStubBias<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>>(void)
+0x14000bc38 Microsoft::WRL::ComPtr<Microsoft::WRL::Details::EventTargetArray>::~ComPtr<Microsoft::WRL::Details::EventTargetArray>(void)
+0x14000bc5c Microsoft::WRL::Details::ImplementsHelper<Microsoft::WRL::RuntimeClassFlags<3>,1,Microsoft::WRL::Details::ImplementsMarker<Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>>,Microsoft::WRL::FtmBase>::~ImplementsHelper<Microsoft::WRL::RuntimeClassFlags<3>,1,Microsoft::WRL::Details::ImplementsMarker<Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>>,Microsoft::WRL::FtmBase>(void)
+0x14000bcd0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::~RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>(void)
+0x14000bcf8 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::~RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>(void)
+0x14000bd30 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::~RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>(void)
+0x14000bda4 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x14000be20 wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x14000bea4 utl::_Tree<Windows::Internal::Security::Isolation::IVMRunningReference *,utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>,utl::less<Windows::Internal::Security::Isolation::IVMRunningReference *>,utl::allocator<utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>>,0>::~_Tree<Windows::Internal::Security::Isolation::IVMRunningReference *,utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>,utl::less<Windows::Internal::Security::Isolation::IVMRunningReference *>,utl::allocator<utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>>,0>(void)
+0x14000bf44 utl::_Tree<_GUID,_GUID,utl::less<_GUID>,utl::allocator<_GUID>,0>::~_Tree<_GUID,_GUID,utl::less<_GUID>,utl::allocator<_GUID>,0>(void)
+0x14000bfcc wistd::function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::~function<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>(void)
+0x14000bff4 utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>::~shared_ptr<Container::Manager::Helpers::ActivityHelper>(void)
+0x14000c07c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WORK *,void (*)(_TP_WORK *),&wil::details::DestroyThreadPoolWork<2>::Destroy(_TP_WORK *),wistd::integral_constant<unsigned __int64,0>,_TP_WORK *,_TP_WORK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_TP_WORK *,void (*)(_TP_WORK *),&wil::details::DestroyThreadPoolWork<2>::Destroy(_TP_WORK *),wistd::integral_constant<unsigned __int64,0>,_TP_WORK *,_TP_WORK *,0,std::nullptr_t>>>(void)
+0x14000c0a0 wil::details::static_lazy<ManagedWindowsVMTraceProvider>::Completer::~Completer(void)
+0x14000c1a0 wil::details::EnabledStateManager::~EnabledStateManager(void)
+0x14000c2ec Microsoft::WRL::Details::EventTargetArray::~EventTargetArray(void)
+0x14000c35c wil::details_abi::FeatureStateData::~FeatureStateData(void)
+0x14000c444 wil::details::FeatureStateManager::~FeatureStateManager(void)
+0x14000c624 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::~ManagedWindowsVM(void)
+0x14000c830 wil::details_abi::RawUsageIndex::~RawUsageIndex(void)
+0x14000c874 wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x14000c8dc wil::details::ThreadFailureCallbackHolder::~ThreadFailureCallbackHolder(void)
+0x14000c950 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x14000ca10 wil::details_abi::UsageIndexes::~UsageIndexes(void)
+0x14000cac0 Windows::Internal::Security::Isolation::Implementation::Wrappers::VMOptions::~VMOptions(void)
+0x14000cb24 Windows::Internal::Security::Isolation::Implementation::VMProcess::~VMProcess(void)
+0x14000cb94 Windows::Internal::Security::Isolation::Implementation::VMRunningReference::~VMRunningReference(void)
+0x14000cbf4 Windows::Internal::Security::Isolation::Implementation::VMStorage::~VMStorage(void)
+0x14000cc64 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::operator=(utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &&)
+0x14000cd24 utl::set<_GUID,utl::less<_GUID>,utl::allocator<_GUID>>::operator=(utl::set<_GUID,utl::less<_GUID>,utl::allocator<_GUID>> &&)
+0x14000ce1c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::operator=(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> &&)
+0x14000cea4 <lambda_725be1bb26140f0c00c0243964c1e761>::operator()
+0x14000cfb0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::operator()(void * &&,unsigned __int64 &&,void * &&,unsigned __int64 &&,uint &&)
+0x14000d018 [thunk]: Windows::Foundation::Collections::Detail::IVectorStatics::`vcall'{216,{flat}}
+0x14000d030 [thunk]: Windows::Foundation::Collections::Detail::IVectorStatics::`vcall'{248,{flat}}
+0x14000d050 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::`vector deleting destructor'`adjustor{8}' (uint)
+0x14000d060 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::`vector deleting destructor'`adjustor{8}' (uint)
+0x14000d070 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::`scalar deleting destructor'(uint)
+0x14000d0b0 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::`vector deleting destructor'(uint)
+0x14000d130 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::`vector deleting destructor'(uint)
+0x14000d1b0 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncActionCompletedHandler,1,Microsoft::WRL::DisableCausality>::`vector deleting destructor'(uint)
+0x14000d210 Windows::Internal::AsyncCallbackBase<Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>>::`vector deleting destructor'(uint)
+0x14000d244 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::`scalar deleting destructor'(uint)
+0x14000d280 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::`vector deleting destructor'(uint)
+0x14000d2c0 Windows::Internal::COperationLambdaVar<0,<lambda_725be1bb26140f0c00c0243964c1e761> &,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference> >::`scalar deleting destructor'
+0x14000d340 Windows::Internal::COperationLambdaVar<0,<lambda_f46bf7600b36afc6ba095afd565aed6f> &,Windows::Internal::CNoResult>::`scalar deleting destructor'
+0x14000d3c0 Windows::Internal::ComTaskPool::CTaskWrapper<<lambda_c2fd7731c5ae0d37e65ea73be67c0f1b>>::`vector deleting destructor'(uint)
+0x14000d420 Microsoft::WRL::Details::DelegateArgTraits<long (Windows::Foundation::IEventHandler_impl<IInspectable *>::*)(IInspectable *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_02a86428158461f4dc557e8a6d2b58da>,-1,IInspectable *,IInspectable *>::`scalar deleting destructor'(uint)
+0x14000d4a0 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<2>,Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>>::`vector deleting destructor'(uint)
+0x14000d500 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<3>,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::`vector deleting destructor'(uint)
+0x14000d540 Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<3>,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::`scalar deleting destructor'(uint)
+0x14000d580 Microsoft::WRL::RuntimeClass<Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::`scalar deleting destructor'(uint)
+0x14000d5c0 wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x14000d600 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::`vector deleting destructor'(uint)
+0x14000d640 Microsoft::WRL::Details::EventTargetArray::`scalar deleting destructor'(uint)
+0x14000d680 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::`scalar deleting destructor'(uint)
+0x14000d6c0 ManagedWindowsVMTraceProvider::`vector deleting destructor'(uint)
+0x14000d730 wil::TraceLoggingProvider::`vector deleting destructor'(uint)
+0x14000d7a0 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::`vector deleting destructor'(uint)
+0x14000d800 Windows::Internal::Security::Isolation::Implementation::VMNetworkInterface::`scalar deleting destructor'(uint)
+0x14000d860 Windows::Internal::Security::Isolation::Implementation::VMProcess::`scalar deleting destructor'(uint)
+0x14000d8a0 Windows::Internal::Security::Isolation::Implementation::VMRunningReference::`scalar deleting destructor'(uint)
+0x14000d8e0 Windows::Internal::Security::Isolation::Implementation::VMShareFolderResult::`scalar deleting destructor'(uint)
+0x14000d920 Windows::Internal::Security::Isolation::Implementation::VMStorage::`vector deleting destructor'(uint)
+0x14000d95c wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x14000dd54 wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData> * *)
+0x14000e160 Microsoft::WRL::EventSource<Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::InvokeModeOptions<-2>>::AddInternal(Windows::Foundation::IEventHandler<IInspectable *> *,void *,EventRegistrationToken *)
+0x14000e360 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::AddRef(void)
+0x14000e3c0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMStorage::AddRef`adjustor{8}' (void)
+0x14000e3d0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMRunningReference::AddRef`adjustor{16}' (void)
+0x14000e3e0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>>::AddRef(void)
+0x14000e410 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>>::AddRef`adjustor{8}' (void)
+0x14000e420 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::AddRef(void)
+0x14000e490 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::AddRef`adjustor{80}' (void)
+0x14000e4a0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::AddRef`adjustor{168}' (void)
+0x14000e4c0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::AddRef`adjustor{176}' (void)
+0x14000e4e0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::AddRef`adjustor{184}' (void)
+0x14000e500 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::AddRef`adjustor{192}' (void)
+0x14000e520 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::AddRef`adjustor{200}' (void)
+0x14000e540 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::AddRef`adjustor{208}' (void)
+0x14000e554 Microsoft::WRL::Details::EventTargetArray::AddTail(IUnknown *,void *)
+0x14000e5dc Microsoft::WRL::Details::ImplementsHelper<Microsoft::WRL::RuntimeClassFlags<3>,1,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::CanCastTo(_GUID const &,void * *,bool *)
+0x14000e6a0 Microsoft::WRL::Details::ImplementsHelper<Microsoft::WRL::RuntimeClassFlags<3>,0,Microsoft::WRL::Details::ImplementsMarker<Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>>,IWeakReferenceSource,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::CanCastTo(_GUID const &,void * *,bool *)
+0x14000e7c0 Microsoft::WRL::Details::ImplementsHelper<Microsoft::WRL::RuntimeClassFlags<3>,0,Microsoft::WRL::Details::ImplementsMarker<Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>>,IWeakReferenceSource,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::CanCastTo(_GUID const &,void * *,bool *)
+0x14000e8e0 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Cancel(void)
+0x14000e980 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::Cancel(void)
+0x14000e9cc Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CheckDeleteContainer(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> &)
+0x14000ebb0 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncActionCompletedHandler,1,Microsoft::WRL::DisableCausality>::CheckExecutionEnvironment(_RTL_RUN_ONCE *,void *,void * *)
+0x14000ece0 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::Close(void)
+0x14000ed64 Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>::Close(void)
+0x14000ee10 Windows::Internal::Security::Isolation::Implementation::VMRunningReference::Close(void)
+0x14000ef60 Windows::Internal::Security::Isolation::Implementation::VMStorage::Close(void)
+0x14000f010 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Complete(long)
+0x14000f050 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::Complete(long)
+0x14000f090 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::ContainerNotificationCallback(_CMS_CONTAINER_NOTIFICATION *,void *)
+0x14000f220 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateAndStartActivity(_CMS_ACTIVITY_ID,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper> &)
+0x14000f554 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateContainer(wistd::unique_ptr<Container::Manager::Helpers::ContainerHelper,wistd::default_delete<Container::Manager::Helpers::ContainerHelper>> &)
+0x14000fc70 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateContainerIfNeededAndStartActivity(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> &,_CMS_ACTIVITY_ID,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper> &)
+0x1400101ec wil::details_abi::SemaphoreValue::CreateFromPointer(ushort const *,void *)
+0x1400103b0 Windows::Internal::Security::Isolation::Implementation::`anonymous namespace'::CreateHyperVSocketServiceDefaultSecurityDescriptorString
+0x1400109e0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVMFactory::CreateInstance2(Windows::Internal::Security::Isolation::IVMOptions *,Windows::Internal::Security::Isolation::IVMStorage *,Windows::Internal::Security::Isolation::IManagedWindowsVM * *)
+0x140010b40 Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfigurationFactory::CreateInstance(_GUID,Windows::Internal::Security::Isolation::IHyperVSocketServiceConfiguration * *)
+0x140010ca0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVMFactory::CreateInstance(Windows::Internal::Security::Isolation::IVMOptions *,Windows::Internal::Security::Isolation::IManagedWindowsVM * *)
+0x140010e00 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateProcessInVM(Windows::Internal::Security::Isolation::IVMRunningReference *,HSTRING__ *,Windows::Internal::Security::Isolation::IVMCreateProcessOptions *,Windows::Internal::Security::Isolation::IVMCreateProcessResult * *)
+0x1400117e0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateRunningReference(Windows::Internal::Security::Isolation::IVMRunningReference * *)
+0x140011830 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateRunningReferenceAsync(Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *> * *)
+0x140011874 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateRunningReferenceInternal(Windows::Internal::Security::Isolation::VMRunningReferencePriority,Microsoft::WRL::ComPtr<Windows::Internal::Security::Isolation::IVMRunningReference> &)
+0x140011d20 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateRunningReferenceWithPriority(Windows::Internal::Security::Isolation::VMRunningReferencePriority,Windows::Internal::Security::Isolation::IVMRunningReference * *)
+0x140011dc0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::CreateRunningReferenceWithPriorityAsync(Windows::Internal::Security::Isolation::VMRunningReferencePriority,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *> * *)
+0x140011fb0 wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::Destroy(void)
+0x1400120d0 Microsoft::WRL::FtmBase::DisconnectObject(ulong)
+0x140012100 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Dismiss(void)
+0x14001212c Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::EnableNetworkingIfNeeded(utl::shared_ptr<Container::Manager::Helpers::ActivityHelper> const &,utl::set<_GUID,utl::less<_GUID>,utl::allocator<_GUID>> &)
+0x140012284 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::EnableNetworkingIfNeeded(utl::shared_ptr<Container::Manager::Helpers::ActivityHelper> const &,bool,utl::set<_GUID,utl::less<_GUID>,utl::allocator<_GUID>> &)
+0x140012404 Microsoft::WRL::DelegateTraits<-1>::EnsureStackSnapshot(long)
+0x140012460 wil::details::FeatureStateManager::EnsureStateData(void)
+0x140012540 wil::details::EnsureSubscribedToFeatureConfigurationChanges(void)
+0x140012614 wil::details::FeatureStateManager::EnsureTimerUnderLock(void)
+0x1400126c4 wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::EnsureWatchingCurrentThread(void)
+0x140012748 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::ExpandGuestEnvironmentString(Container::Manager::Helpers::ActivityHelper const &,ushort const *,utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>> &)
+0x140013120 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x140013144 wil::details_abi::RawUsageIndex::FindInsertionPointOrIncrement(wil::details_abi::UsageIndexProperty &,uchar *,void *,unsigned __int64,uint)
+0x140013420 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::FireCompletion(void)
+0x140013610 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::FireCompletion(void)
+0x140013730 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::FireCompletion(void)
+0x140013aa0 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncActionCompletedHandler,1,Microsoft::WRL::DisableCausality>::FireCompletion(void)
+0x140013d30 Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::FireCompletion(void)
+0x140013d90 Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>::FireCompletion(void)
+0x140013df0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::FireCompletion(void)
+0x140013e34 Windows::Internal::ComTaskPoolHandler::FireCompletion(Windows::Internal::IAsyncFireCompletion *)
+0x140013fc4 Microsoft::WRL::ErrorPropagationPolicyTraits<-1>::FireProgressErrorPropagationPolicyFilter(long,IUnknown *,void *)
+0x1400140c8 Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::FireProgress(int)
+0x1400143c4 Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>::FireProgress(int)
+0x140014664 Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>::Get(Windows::Internal::Security::Isolation::IVMRunningReference * *)
+0x140014804 wil::details::FeatureImpl<__WilFeatureTraits_Feature_TestConfVar>::GetCachedFeatureEnabledState(void)
+0x140014978 wil::details::FeatureImpl<__WilFeatureTraits_Feature_UndockedWindowsSandboxParity>::GetCachedFeatureEnabledState(void)
+0x140014a60 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x140014bd4 wil::details::FeatureImpl<__WilFeatureTraits_Feature_UndockedWindowsSandboxParity>::GetCurrentFeatureEnabledState(int *)
+0x140014d10 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IHyperVSocketServiceConfiguration>::GetIids(ulong *,_GUID * *)
+0x140014d80 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IManagedWindowsVM>::GetIids(ulong *,_GUID * *)
+0x140014df0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessResult>::GetIids(ulong *,_GUID * *)
+0x140014e60 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMNetworkInformation>::GetIids(ulong *,_GUID * *)
+0x140014ed0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMNetworkInterface>::GetIids(ulong *,_GUID * *)
+0x140014f40 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMProcess>::GetIids(ulong *,_GUID * *)
+0x140014fb0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::GetIids(ulong *,_GUID * *)
+0x140015030 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::GetIids`adjustor{16}' (ulong *,_GUID * *)
+0x140015040 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMShareFolderResult>::GetIids(ulong *,_GUID * *)
+0x1400150b0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::GetIids(ulong *,_GUID * *)
+0x140015130 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::GetIids`adjustor{16}' (ulong *,_GUID * *)
+0x140015140 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMUnshareFolderResult>::GetIids(ulong *,_GUID * *)
+0x1400151b0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMVirtualGpuOptions>::GetIids(ulong *,_GUID * *)
+0x140015220 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::GetIids(ulong *,_GUID * *)
+0x1400152b0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::GetIids`adjustor{176}' (ulong *,_GUID * *)
+0x1400152d0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::GetIids(ulong *,_GUID * *)
+0x140015360 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::GetIids`adjustor{176}' (ulong *,_GUID * *)
+0x140015380 Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::GetIids(ulong *,_GUID * *)
+0x140015390 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::GetIids(ulong *,_GUID * *)
+0x1400153a0 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::GetIids(ulong *,_GUID * *)
+0x1400153b0 Windows::Internal::Security::Isolation::Implementation::VMNetworkInformation::GetIids(ulong *,_GUID * *)
+0x1400153c0 Windows::Internal::Security::Isolation::Implementation::VMNetworkInterface::GetIids(ulong *,_GUID * *)
+0x1400153d0 Windows::Internal::Security::Isolation::Implementation::VMProcess::GetIids(ulong *,_GUID * *)
+0x1400153e0 Windows::Internal::Security::Isolation::Implementation::VMRunningReference::GetIids(ulong *,_GUID * *)
+0x1400153f0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMRunningReference::GetIids`adjustor{16}' (ulong *,_GUID * *)
+0x140015400 Windows::Internal::Security::Isolation::Implementation::VMShareFolderResult::GetIids(ulong *,_GUID * *)
+0x140015410 Windows::Internal::Security::Isolation::Implementation::VMStorage::GetIids(ulong *,_GUID * *)
+0x140015420 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMStorage::GetIids`adjustor{16}' (ulong *,_GUID * *)
+0x140015430 Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult::GetIids(ulong *,_GUID * *)
+0x140015440 Windows::Internal::Security::Isolation::Implementation::VMVirtualGpuOptions::GetIids(ulong *,_GUID * *)
+0x14001544c wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::GetLocal(bool)
+0x140015510 Microsoft::WRL::FtmBase::GetMarshalSizeMax(_GUID const &,void *,ulong,void *,ulong,ulong *)
+0x140015570 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::GetNetworkInformation(Windows::Internal::Security::Isolation::IVMRunningReference *,Windows::Internal::Security::Isolation::IVMNetworkInformation * *)
+0x140015660 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::GetNetworkingInformationInternal(Microsoft::WRL::ComPtr<Windows::Internal::Security::Isolation::IVMNetworkInformation> &)
+0x1400160a4 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::GetNetworkingMode(Windows::Internal::Security::Isolation::VMNetworkingMode &)
+0x1400161b0 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::GetOnComplete(Windows::Foundation::IAsyncActionCompletedHandler * *)
+0x140016270 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::GetOnComplete(Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *> * *)
+0x140016360 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncActionCompletedHandler,1,Microsoft::WRL::DisableCausality>::GetOnComplete(Windows::Foundation::IAsyncActionCompletedHandler * *)
+0x140016450 Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::GetOnProgress(Windows::Internal::INilDelegate * *)
+0x140016550 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::GetResults(Windows::Internal::Security::Isolation::IVMRunningReference * *)
+0x140016610 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::GetResults(void)
+0x1400166e8 RpcOptionsHelper::GetRpcOptions(IUnknown *,IRpcOptions * *)
+0x1400167b0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::GetRuntimeClassName(HSTRING__ * *)
+0x1400167f0 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::GetRuntimeClassName`adjustor{176}' (HSTRING__ * *)
+0x140016810 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::GetRuntimeClassName`adjustor{16}' (HSTRING__ * *)
+0x140016820 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::GetRuntimeClassName`adjustor{176}' (HSTRING__ * *)
+0x140016840 Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::GetRuntimeClassName(HSTRING__ * *)
+0x140016870 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::GetRuntimeClassName(HSTRING__ * *)
+0x1400168a0 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::GetRuntimeClassName(HSTRING__ * *)
+0x1400168d0 Windows::Internal::Security::Isolation::Implementation::VMNetworkInformation::GetRuntimeClassName(HSTRING__ * *)
+0x140016900 Windows::Internal::Security::Isolation::Implementation::VMNetworkInterface::GetRuntimeClassName(HSTRING__ * *)
+0x140016930 Windows::Internal::Security::Isolation::Implementation::VMProcess::GetRuntimeClassName(HSTRING__ * *)
+0x140016960 Windows::Internal::Security::Isolation::Implementation::VMRunningReference::GetRuntimeClassName(HSTRING__ * *)
+0x140016990 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMRunningReference::GetRuntimeClassName`adjustor{16}' (HSTRING__ * *)
+0x1400169a0 Windows::Internal::Security::Isolation::Implementation::VMShareFolderResult::GetRuntimeClassName(HSTRING__ * *)
+0x1400169d0 Windows::Internal::Security::Isolation::Implementation::VMStorage::GetRuntimeClassName(HSTRING__ * *)
+0x140016a00 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMStorage::GetRuntimeClassName`adjustor{16}' (HSTRING__ * *)
+0x140016a10 Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult::GetRuntimeClassName(HSTRING__ * *)
+0x140016a40 Windows::Internal::Security::Isolation::Implementation::VMVirtualGpuOptions::GetRuntimeClassName(HSTRING__ * *)
+0x140016a68 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x140016b60 wil::details_abi::GetThreadLocalDataCache(bool)
+0x140016c30 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::GetTrustLevel(TrustLevel *)
+0x140016c50 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::GetTrustLevel`adjustor{176}' (TrustLevel *)
+0x140016c70 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::GetTrustLevel`adjustor{16}' (TrustLevel *)
+0x140016c80 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::GetTrustLevel`adjustor{176}' (TrustLevel *)
+0x140016ca0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMRunningReference::GetTrustLevel`adjustor{16}' (TrustLevel *)
+0x140016cb0 Microsoft::WRL::FtmBase::GetUnmarshalClass(_GUID const &,void *,ulong,void *,ulong,_GUID *)
+0x140016d0c wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x140016ea0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::GetWeakReference(IWeakReference * *)
+0x140016fb0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::GetWeakReference(IWeakReference * *)
+0x1400170c4 wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::IgnoreCurrentThread(void)
+0x140017140 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::InitCausality(_RTL_RUN_ONCE *,void *,void * *)
+0x1400171d0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::destroy(void)
+0x1400171e0 Microsoft::WRL::Details::DelegateArgTraits<long (Windows::Foundation::IEventHandler_impl<IInspectable *>::*)(IInspectable *,IInspectable *)>::DelegateInvokeHelper<Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>,<lambda_02a86428158461f4dc557e8a6d2b58da>,-1,IInspectable *,IInspectable *>::Invoke(IInspectable *,IInspectable *)
+0x1400172b0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::InvokeFireCompletion(void)
+0x140017310 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::InvokeFireCompletion(void)
+0x140017370 wil::details::IsFeatureConfigured(wil_FeatureState *,uint,bool,wil_FeatureStore,int *)
+0x14001744c wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::LockExclusive(void)
+0x140017500 Microsoft::WRL::FtmBase::MarshalInterface(IStream *,_GUID const &,void *,ulong,void *,ulong)
+0x140017560 wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::NotifyFailure(wil::FailureInfo const &)
+0x140017740 wil::TraceLoggingProvider::NotifyFailure(wil::FailureInfo const &)
+0x14001777c wil::details::NtStatusToHr(long)
+0x1400177e0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::OnCancel(void)
+0x140017800 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::OnCancel(void)
+0x140017820 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::OnClose(void)
+0x140017850 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::OnClose(void)
+0x140017860 wil::TraceLoggingProvider::OnErrorReported(bool,wil::FailureInfo const &)
+0x14001789c wil::details_abi::SubscriptionList::OnSignaled(wil::srwlock &)
+0x1400179c0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::OnStart(void)
+0x140017af0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::OnStart(void)
+0x140017c20 wil::details::EnabledStateManager::OnStateChange(void)
+0x140017cc0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVMFactory::Open(_GUID,Windows::Internal::Security::Isolation::IManagedWindowsVM * *)
+0x140017df4 wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x140017eb4 wil::details::EnabledStateManager::ProcessShutdown(void)
+0x140017f68 ManagedWindowsVMTraceProvider::Provider(void)
+0x140018020 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::PutOnComplete(Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *> *)
+0x140018170 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::PutOnComplete(Windows::Foundation::IAsyncActionCompletedHandler *)
+0x140018280 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::PutOnComplete(Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *> *)
+0x140018410 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncActionCompletedHandler,1,Microsoft::WRL::DisableCausality>::PutOnComplete(Windows::Foundation::IAsyncActionCompletedHandler *)
+0x140018560 Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::PutOnProgress(Windows::Internal::INilDelegate *)
+0x140018650 Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>::PutOnProgress(Windows::Internal::INilDelegate *)
+0x140018700 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IHyperVSocketServiceConfiguration>::QueryInterface(_GUID const &,void * *)
+0x1400187e0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IHyperVSocketServiceConfiguration>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400187f0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IManagedWindowsVM>::QueryInterface(_GUID const &,void * *)
+0x1400188d0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IManagedWindowsVM>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400188e0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessResult>::QueryInterface(_GUID const &,void * *)
+0x1400189c0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessResult>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400189d0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMNetworkInformation>::QueryInterface(_GUID const &,void * *)
+0x140018ab0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMNetworkInformation>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140018ac0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMNetworkInterface>::QueryInterface(_GUID const &,void * *)
+0x140018ba0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMNetworkInterface>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140018bb0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMProcess>::QueryInterface(_GUID const &,void * *)
+0x140018c90 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMProcess>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140018ca0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::QueryInterface(_GUID const &,void * *)
+0x140018dd0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140018de0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x140018df0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMShareFolderResult>::QueryInterface(_GUID const &,void * *)
+0x140018ed0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMShareFolderResult>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140018ee0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::QueryInterface(_GUID const &,void * *)
+0x140019010 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019020 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x140019030 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMUnshareFolderResult>::QueryInterface(_GUID const &,void * *)
+0x140019110 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMUnshareFolderResult>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019120 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMVirtualGpuOptions>::QueryInterface(_GUID const &,void * *)
+0x140019200 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMVirtualGpuOptions>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019210 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>>::QueryInterface(_GUID const &,void * *)
+0x140019320 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>>::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019330 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,Windows::Internal::IComPoolTask>::QueryInterface(_GUID const &,void * *)
+0x1400193b0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IUnknown>::QueryInterface(_GUID const &,void * *)
+0x140019420 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface(_GUID const &,void * *)
+0x1400194c0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{80}' (_GUID const &,void * *)
+0x1400194d0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{168}' (_GUID const &,void * *)
+0x1400194f0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{176}' (_GUID const &,void * *)
+0x140019510 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{184}' (_GUID const &,void * *)
+0x140019530 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{192}' (_GUID const &,void * *)
+0x140019550 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{200}' (_GUID const &,void * *)
+0x140019570 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{208}' (_GUID const &,void * *)
+0x140019590 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface(_GUID const &,void * *)
+0x140019630 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{80}' (_GUID const &,void * *)
+0x140019640 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{168}' (_GUID const &,void * *)
+0x140019660 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{176}' (_GUID const &,void * *)
+0x140019680 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{184}' (_GUID const &,void * *)
+0x1400196a0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{192}' (_GUID const &,void * *)
+0x1400196c0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{200}' (_GUID const &,void * *)
+0x1400196e0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::QueryInterface`adjustor{208}' (_GUID const &,void * *)
+0x140019700 Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::QueryInterface(_GUID const &,void * *)
+0x140019710 [thunk]:Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019720 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::QueryInterface(_GUID const &,void * *)
+0x140019730 [thunk]:Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019740 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::QueryInterface(_GUID const &,void * *)
+0x140019750 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019760 Windows::Internal::Security::Isolation::Implementation::VMNetworkInformation::QueryInterface(_GUID const &,void * *)
+0x140019770 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMNetworkInformation::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019780 Windows::Internal::Security::Isolation::Implementation::VMNetworkInterface::QueryInterface(_GUID const &,void * *)
+0x140019790 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMNetworkInterface::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400197a0 Windows::Internal::Security::Isolation::Implementation::VMProcess::QueryInterface(_GUID const &,void * *)
+0x1400197b0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMProcess::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400197c0 Windows::Internal::Security::Isolation::Implementation::VMRunningReference::QueryInterface(_GUID const &,void * *)
+0x1400197d0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMRunningReference::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x1400197e0 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMRunningReference::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x1400197f0 Windows::Internal::Security::Isolation::Implementation::VMShareFolderResult::QueryInterface(_GUID const &,void * *)
+0x140019800 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMShareFolderResult::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019810 Windows::Internal::Security::Isolation::Implementation::VMStorage::QueryInterface(_GUID const &,void * *)
+0x140019820 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMStorage::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019830 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMStorage::QueryInterface`adjustor{16}' (_GUID const &,void * *)
+0x140019840 Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult::QueryInterface(_GUID const &,void * *)
+0x140019850 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019860 Windows::Internal::Security::Isolation::Implementation::VMVirtualGpuOptions::QueryInterface(_GUID const &,void * *)
+0x140019870 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMVirtualGpuOptions::QueryInterface`adjustor{8}' (_GUID const &,void * *)
+0x140019880 wil::details::FeatureStateManager::QueueBackgroundSRUMUsageReporting(uint,ushort,uint)
+0x1400199c8 wil::details::EnabledStateManager::QueueBackgroundUsageReporting(uint,wil_details_FeatureReportingCache *)
+0x140019b2c Microsoft::WRL::Details::RaiseException(long,ulong)
+0x140019b48 wil::details_abi::UsageIndexProperty::Read(uchar * &,uchar *)
+0x140019c74 wil::details_abi::UsageIndexes::Record(void)
+0x140019d84 wil::details::EnabledStateManager::RecordCachedUsageUnderLock(wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>> const &)
+0x140019f58 wil::details::FeatureStateManager::RecordFeatureUsage(uint,wil_details_ServiceReportingKind,unsigned __int64)
+0x14001a0b0 wil::details::RecordSRUMFeatureUsage(uint,uint,uint)
+0x14001a0e4 wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,2>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x14001a11c wil::details_abi::UsageIndex<wil_details_ServiceReportingKind,uint,0>::RecordUsage(wil_details_ServiceReportingKind,uint,uint)
+0x14001a154 wil::details_abi::FeatureStateData::RecordUsage(void)
+0x14001a1f8 wil::details_abi::RawUsageIndex::RecordUsage(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x14001a370 wil::details_abi::RawUsageIndex::RecordUsageInternal(void *,unsigned __int64,void *,unsigned __int64,uint)
+0x14001a764 wil::details_abi::RecordWnfUsageIndex(__WIL__WNF_STATE_NAME const *,unsigned __int64,wil::details_abi::RawUsageIndex const &)
+0x14001ab30 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::Release(void)
+0x14001ab40 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Release`adjustor{80}' (void)
+0x14001ab50 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Release`adjustor{168}' (void)
+0x14001ab70 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Release`adjustor{176}' (void)
+0x14001ab90 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Release`adjustor{184}' (void)
+0x14001abb0 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Release`adjustor{192}' (void)
+0x14001abd0 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Release`adjustor{200}' (void)
+0x14001abf0 [thunk]:Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Release`adjustor{208}' (void)
+0x14001ac04 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x14001ad9c wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release(void)
+0x14001afc0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IHyperVSocketServiceConfiguration>::Release(void)
+0x14001b060 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IHyperVSocketServiceConfiguration>::Release`adjustor{8}' (void)
+0x14001b070 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IManagedWindowsVM>::Release(void)
+0x14001b110 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IManagedWindowsVM>::Release`adjustor{8}' (void)
+0x14001b120 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessResult>::Release(void)
+0x14001b1c0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMCreateProcessResult>::Release`adjustor{8}' (void)
+0x14001b1d0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMProcess>::Release(void)
+0x14001b270 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMProcess>::Release`adjustor{8}' (void)
+0x14001b280 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::Release(void)
+0x14001b320 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMRunningReference,Windows::Foundation::IClosable>::Release`adjustor{8}' (void)
+0x14001b330 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<1>,1,1,0,Windows::Internal::Security::Isolation::IVMStorage,Windows::Foundation::IClosable>::Release`adjustor{16}' (void)
+0x14001b340 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>>::Release(void)
+0x14001b3b0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,Microsoft::WRL::Implements<Microsoft::WRL::RuntimeClassFlags<2>,Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::FtmBase>>::Release`adjustor{8}' (void)
+0x14001b3c0 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<2>,1,0,0,IUnknown>::Release(void)
+0x14001b430 Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::Release(void)
+0x14001b4e0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::Release`adjustor{80}' (void)
+0x14001b4f0 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>,Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::Release`adjustor{168}' (void)
+0x14001b510 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::Release`adjustor{176}' (void)
+0x14001b530 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::Release`adjustor{184}' (void)
+0x14001b550 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::Release`adjustor{192}' (void)
+0x14001b570 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::Release`adjustor{200}' (void)
+0x14001b590 [thunk]:Microsoft::WRL::Details::RuntimeClassImpl<Microsoft::WRL::RuntimeClassFlags<3>,1,1,0,Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>,Windows::Foundation::IAsyncAction,Windows::Internal::IAsyncOperationLocal,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncDeferral>,Microsoft::WRL::CloakedIid<Windows::Internal::IComPoolTask>,Microsoft::WRL::CloakedIid<Windows::Internal::IAsyncFireCompletion>>::Release`adjustor{208}' (void)
+0x14001b5b0 Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::Release(void)
+0x14001b5c0 [thunk]:Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::Release`adjustor{8}' (void)
+0x14001b5d0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::Release(void)
+0x14001b5e0 [thunk]:Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::Release`adjustor{8}' (void)
+0x14001b5f0 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::Release(void)
+0x14001b600 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::Release`adjustor{8}' (void)
+0x14001b610 Windows::Internal::Security::Isolation::Implementation::VMProcess::Release(void)
+0x14001b620 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMProcess::Release`adjustor{8}' (void)
+0x14001b630 Windows::Internal::Security::Isolation::Implementation::VMStorage::Release(void)
+0x14001b640 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMRunningReference::Release`adjustor{8}' (void)
+0x14001b650 [thunk]:Windows::Internal::Security::Isolation::Implementation::VMStorage::Release`adjustor{16}' (void)
+0x14001b660 Microsoft::WRL::FtmBase::ReleaseMarshalData(IStream *)
+0x14001b684 Microsoft::WRL::EventSource<Windows::Foundation::IEventHandler<IInspectable *>,Microsoft::WRL::InvokeModeOptions<-2>>::Remove(EventRegistrationToken)
+0x14001b844 wil::TraceLoggingProvider::ReportTelemetryFailure(wil::FailureInfo const &)
+0x14001b9a4 wil::TraceLoggingProvider::ReportTraceLoggingFailure(wil::FailureInfo const &)
+0x14001bb0c wil::details::ReportUsageToService(wil_details_FeatureReportingCache *,uint,int,int,FEATURE_LOGGED_TRAITS const *,int,wil_ReportingKind,unsigned __int64)
+0x14001bc58 wil::details::ReportUsageToServiceDirect(wil_details_FeatureReportingCache *,uint,int,int,wil_details_ServiceReportingKind,uint,unsigned __int64,uchar)
+0x14001be28 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x14001be48 wil::details::in1diag3::Return_Win32(void *,uint,char const *,ulong)
+0x14001be70 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Run(void)
+0x14001bf70 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::Run(void)
+0x14001c070 Windows::Internal::COperationLambdaVar<0,<lambda_725be1bb26140f0c00c0243964c1e761> &,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference> >::Run
+0x14001c0b0 Windows::Internal::COperationLambdaVar<0,<lambda_dc37afd8032053f4815c00228a25d2f1> &,Windows::Internal::CNoResult>::Run
+0x14001c110 Windows::Internal::COperationLambdaVar<0,<lambda_f46bf7600b36afc6ba095afd565aed6f> &,Windows::Internal::CNoResult>::Run
+0x14001c170 Windows::Internal::ComTaskPool::CTaskWrapper<<lambda_c2fd7731c5ae0d37e65ea73be67c0f1b>>::Run(void)
+0x14001c188 Microsoft::WRL::Details::EventTargetArray::RuntimeClassInitialize(unsigned __int64)
+0x14001c298 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::RuntimeClassInitialize(_GUID const &)
+0x14001c67c Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::RuntimeClassInitialize(Windows::Internal::Security::Isolation::IVMOptions *,Windows::Internal::Security::Isolation::IVMStorage *)
+0x14001cc08 ?RuntimeClassInitialize@VMProcess@Implementation@Isolation@Security@Internal@Windows@@QEAAJV?$ComPtr@UIManagedWindowsVM@Isolation@Security@Internal@Windows@@@WRL@Microsoft@@V?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseCmsProcess@Helpers@Manager@Container@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@wil@@V?$unique_any_t@V?$event_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@wil@@@Z
+0x14001ce94 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x14001d0a8 wil::details_abi::RawUsageIndex::SetBuffer(void *,unsigned __int64,unsigned __int64)
+0x14001d1dc wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x14001d2e0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::SetProgress(int)
+0x14001d300 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::SetProgress(int)
+0x14001d320 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::ShareFolder(Windows::Internal::Security::Isolation::IVMRunningReference *,HSTRING__ *,HSTRING__ *,Windows::Internal::Security::Isolation::IVMShareFolderOptions *,Windows::Internal::Security::Isolation::IVMShareFolderResult * *)
+0x14001d7d0 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::Start(void)
+0x14001d930 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::Start(void)
+0x14001d9c8 ManagedWindowsVMTraceProvider::CreateProcessW::StartActivity(_GUID const &,ushort const *,ushort const *,ushort const *)
+0x14001dbc8 ManagedWindowsVMTraceProvider::CreateRunningReference::StartActivity(_GUID const &,ulong)
+0x14001dd44 ManagedWindowsVMTraceProvider::GetNetworkInformation::StartActivity(_GUID const &)
+0x14001deac ManagedWindowsVMTraceProvider::ShareFolder::StartActivity(_GUID const &,ushort const *,ushort const *,bool)
+0x14001e08c ManagedWindowsVMTraceProvider::TerminateVM::StartActivity(_GUID const &)
+0x14001e1f4 ManagedWindowsVMTraceProvider::UnshareFolder::StartActivity(_GUID const &,ushort const *)
+0x14001e390 Windows::Internal::Security::Isolation::Implementation::VMProcess::StartTermination(Windows::Internal::Security::Isolation::IVMRunningReference *)
+0x14001e530 wil::ActivityBase<ManagedWindowsVMTraceProvider,0,0,5,16777216,_TlgReflectorTag_Param0IsProviderType>::Stop(long)
+0x14001e640 ManagedWindowsVMTraceProvider::CreateProcessW::StopActivity(void)
+0x14001e8d0 ManagedWindowsVMTraceProvider::CreateRunningReference::StopActivity(void)
+0x14001eb60 ManagedWindowsVMTraceProvider::GetNetworkInformation::StopActivity(void)
+0x14001edf0 ManagedWindowsVMTraceProvider::ShareFolder::StopActivity(void)
+0x14001f080 ManagedWindowsVMTraceProvider::TerminateVM::StopActivity(void)
+0x14001f310 ManagedWindowsVMTraceProvider::UnshareFolder::StopActivity(void)
+0x14001f5a0 StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x14001f648 wil::details::SubscribeFeatureStateCacheToConfigurationChanges(wil_details_FeatureStateCache *,wil_FeatureChangeTime,uint)
+0x14001f6f0 wil::details::FeatureStateManager::SubscribeToEnabledStateChanges(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x14001f800 wil::details::FeatureStateManager::SubscribeToUsageFlush(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *))
+0x14001f924 wil::details_abi::SubscriptionList::SubscribeUnderLock(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x14001f9bc wil::details_abi::RawUsageIndex::Swap(wil::details_abi::RawUsageIndex &)
+0x14001fab0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::Terminate(void)
+0x14001ff40 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::TerminateAsync(Windows::Foundation::IAsyncAction * *)
+0x1400200a0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::TerminatedEventSourceWork(_TP_CALLBACK_INSTANCE *,void *,_TP_WORK *)
+0x1400201f0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::TryGetActivity(Windows::Internal::Security::Isolation::IVMRunningReference *)
+0x1400202d0 Windows::Internal::Security::Isolation::Implementation::VMProcess::TryGetExitCode(uint *,uchar *)
+0x14002043c wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x140020724 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::TryTransitionToError(long,Microsoft::WRL::CancelTransitionPolicy,void *)
+0x1400207f8 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::TryTransitionToError(long,Microsoft::WRL::CancelTransitionPolicy,void *)
+0x140020890 Microsoft::WRL::FtmBase::UnmarshalInterface(IStream *,_GUID const &,void * *)
+0x1400208bc wil::details::UnregisterWilFeatureConfigurationChange(void *)
+0x140020930 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::UnshareFolder(Windows::Internal::Security::Isolation::IVMRunningReference *,HSTRING__ *,Windows::Internal::Security::Isolation::IVMUnshareFolderResult * *)
+0x140020c84 wil::details_abi::SubscriptionList::Unsubscribe(wil::srwlock &,FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x140020d30 Windows::Internal::Security::Isolation::Implementation::VMProcess::WaitForExit(void)
+0x140020d80 Windows::Internal::Security::Isolation::Implementation::VMProcess::WaitForExitAsync(Windows::Foundation::IAsyncAction * *)
+0x140020ee0 ManagedWindowsVMTraceProvider::ShareFolder::WasAlreadyReportedToTelemetry(long)
+0x140020f00 wil::details::WilApiImpl_GetFeatureEnabledState(uint,FEATURE_CHANGE_TIME,int *)
+0x140020f70 wil::details::WilApiImpl_RecordFeatureUsage(uint,uint,uint,char const *)
+0x1400210b0 wil::details::WilApiImpl_SubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ * *,void (*)(void *),void *)
+0x1400210f0 wil::details::WilApiImpl_UnsubscribeFeatureStateChangeNotification(FEATURE_STATE_CHANGE_SUBSCRIPTION__ *)
+0x140021148 wil::details::WilApi_RecordFeatureUsageReports(__WIL_RTL_FEATURE_USAGE_DATA *,unsigned __int64)
+0x1400211a8 wil::details_abi::UsageIndexProperty::Write(uchar * &,uchar *)
+0x1400212b4 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::_AfterComplete(void)
+0x14002135c Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::_AfterComplete(void)
+0x140021404 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::_AfterExecute(long)
+0x1400214c0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::_AfterExecute(long)
+0x140021580 utl::_RefCountVtable<utl::_RefCountStored<Container::Manager::Helpers::ActivityHelper,utl::allocator<int>,0>,0>::_CallDeleter(void)
+0x140021590 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x1400215ac utl::_Tree<_GUID,_GUID,utl::less<_GUID>,utl::allocator<_GUID>,0>::_FindInsertionPointUniqueUpper(utl::_TreeNode<_GUID> * &,_GUID const &)
+0x140021670 utl::_RefCountVtable<utl::_RefCountStored<Container::Manager::Helpers::ActivityHelper,utl::allocator<int>,0>,0>::_FreeRefCount(void)
+0x140021684 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::_GrowAlloc(unsigned __int64)
+0x14002172c utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::_GrowTo(unsigned __int64)
+0x1400217ec utl::_TreeNodeHeader<utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>>::_HeadUnlinkNode(utl::_TreeNode<utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>> *)
+0x140021b20 utl::_Tree<_CMS_ACTIVITY_NOTIFICATION_TYPE,utl::pair<_CMS_ACTIVITY_NOTIFICATION_TYPE const,_CMS_ACTIVITY_NOTIFICATION>,utl::less<_CMS_ACTIVITY_NOTIFICATION_TYPE>,utl::allocator<utl::pair<_CMS_ACTIVITY_NOTIFICATION_TYPE const,_CMS_ACTIVITY_NOTIFICATION>>,0>::_InsertAt(utl::pair<utl::_TreeNode<utl::pair<_CMS_ACTIVITY_NOTIFICATION_TYPE const,_CMS_ACTIVITY_NOTIFICATION>> *,bool> const &,utl::_TreeNode<utl::pair<_CMS_ACTIVITY_NOTIFICATION_TYPE const,_CMS_ACTIVITY_NOTIFICATION>> *)
+0x140021c20 utl::_Tree<_GUID,_GUID,utl::less<_GUID>,utl::allocator<_GUID>,0>::_InsertAt(utl::pair<utl::_TreeNode<_GUID> *,bool> const &,utl::_TreeNode<_GUID> *)
+0x140021d90 utl::_TreeNodeHeader<utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>>::_NodeRotate(bool,bool,bool)
+0x140021e28 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::_Run(Windows::Internal::AsyncStage,long)
+0x140021f48 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::_Run(Windows::Internal::AsyncStage,long)
+0x140022068 utl::vector<_EXPLICIT_ACCESS_W,utl::allocator<_EXPLICIT_ACCESS_W>>::_SetCapacity(unsigned __int64)
+0x140022148 utl::_TreeNodeHeader<utl::pair<Windows::Internal::Security::Isolation::IVMRunningReference * const,utl::shared_ptr<Container::Manager::Helpers::ActivityHelper>>>::_Traverse(bool)
+0x1400221d0 wistd::__function::__func<<lambda_8db0ce862824541f40dfb767113f1e28>,bool (void *,unsigned __int64,void *,unsigned __int64,uint)>::__move(wistd::__function::__base<bool (void *,unsigned __int64,void *,unsigned __int64,uint)> *)
+0x1400221f4 wil::details::FeatureImpl<__WilFeatureTraits_Feature_UndockedWindowsSandboxParity>::__private_IsEnabled(void)
+0x1400222c0 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::add_TerminatedReasonChanged(Windows::Foundation::IEventHandler<IInspectable *> *,EventRegistrationToken *)
+0x1400223a4 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::append(ushort const *,unsigned __int64)
+0x1400224c8 utl::basic_string<ushort,utl::char_traits<ushort>,utl::allocator<ushort>>::assign(ushort const *,unsigned __int64)
+0x1400225c0 Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions::get_AllowWrite(uchar *)
+0x140022650 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::get_Completed(Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *> * *)
+0x140022670 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::get_Completed(Windows::Foundation::IAsyncActionCompletedHandler * *)
+0x140022690 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::get_DefaultUserName(HSTRING__ * *)
+0x140022740 Windows::Internal::Security::Isolation::Implementation::VMOptions::get_DisplayName(HSTRING__ * *)
+0x140022810 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::get_ErrorCode(long *)
+0x1400228c0 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::get_ExtendedError(long *)
+0x1400228d0 Windows::Internal::Security::Isolation::Implementation::VMShareFolderResult::get_ExtendedError(long *)
+0x140022910 Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult::get_ExtendedError(long *)
+0x140022950 Windows::Internal::Security::Isolation::Implementation::VMOptions::get_HyperVSocketServiceConfigurations(Windows::Foundation::Collections::IVector<Windows::Internal::Security::Isolation::HyperVSocketServiceConfiguration *> * *)
+0x140022a60 Windows::Internal::Security::Isolation::Implementation::VMNetworkInterface::get_IPAddresses(Windows::Foundation::Collections::IVectorView<HSTRING__ *> * *)
+0x140022ac0 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::get_Id(uint *)
+0x140022b20 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::get_Id(_GUID *)
+0x140022b70 Windows::Internal::Security::Isolation::Implementation::VMNetworkInterface::get_Id(_GUID *)
+0x140022bc0 Windows::Internal::Security::Isolation::Implementation::VMStorage::get_Id(_GUID *)
+0x140022cd0 Windows::Internal::Security::Isolation::Implementation::VMNetworkInformation::get_Interfaces(Windows::Foundation::Collections::IVectorView<Windows::Internal::Security::Isolation::VMNetworkInterface *> * *)
+0x140022d30 Windows::Internal::Security::Isolation::Implementation::VMOptions::get_MaxMemoryMB(uint *)
+0x140022dc0 Windows::Internal::Security::Isolation::Implementation::VMOptions::get_MaxStorageSizeMB(uint *)
+0x140022e50 Windows::Internal::Security::Isolation::Implementation::VMVirtualGpuOptions::get_MirroringKind(Windows::Internal::Security::Isolation::VMVirtualGpuMirroringKind *)
+0x140022ee0 Windows::Internal::Security::Isolation::Implementation::VMNetworkInformation::get_Mode(Windows::Internal::Security::Isolation::VMNetworkingMode *)
+0x140022f20 Windows::Internal::Security::Isolation::Implementation::VMOptions::get_NetworkingMode(Windows::Internal::Security::Isolation::VMNetworkingMode *)
+0x140022fb0 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::get_Process(Windows::Internal::Security::Isolation::IVMProcess * *)
+0x140023020 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::get_RunAs(Windows::Internal::Security::Isolation::VMCreateProcessRunAs *)
+0x1400230b0 Windows::Internal::Security::Isolation::Implementation::HyperVSocketServiceConfiguration::get_ServiceId(_GUID *)
+0x140023100 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::get_Status(ABI::Windows::Foundation::AsyncStatus *)
+0x140023180 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessResult::get_Status(Windows::Internal::Security::Isolation::VMCreateProcessStatus *)
+0x1400231c0 Windows::Internal::Security::Isolation::Implementation::VMShareFolderResult::get_Status(Windows::Internal::Security::Isolation::VMShareFolderStatus *)
+0x140023200 Windows::Internal::Security::Isolation::Implementation::VMUnshareFolderResult::get_Status(Windows::Internal::Security::Isolation::VMUnshareFolderStatus *)
+0x140023240 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::get_Storage(Windows::Internal::Security::Isolation::IVMStorage * *)
+0x140023470 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::get_TerminatedReason(Windows::Internal::Security::Isolation::VMTerminatedReason *)
+0x140023500 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::get_UseExistingLoginSession(uchar *)
+0x140023590 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::get_UserName(HSTRING__ * *)
+0x140023660 Windows::Internal::Security::Isolation::Implementation::VMRunningReference::get_VM(Windows::Internal::Security::Isolation::IManagedWindowsVM * *)
+0x140023730 Windows::Internal::Security::Isolation::Implementation::VMVirtualGpuOptions::get_VendorExtensionsEnabled(uchar *)
+0x1400237c0 Windows::Internal::Security::Isolation::Implementation::VMOptions::get_VirtualGpuOptions(Windows::Internal::Security::Isolation::IVMVirtualGpuOptions * *)
+0x140023980 Windows::Internal::Security::Isolation::Implementation::VMOptions::get_VirtualProcessorCount(uint *)
+0x140023a10 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::get_WorkingDirectory(HSTRING__ * *)
+0x140023adc wil::details_abi::heap_buffer::push_back(void const *,unsigned __int64)
+0x140023b80 Windows::Internal::Security::Isolation::Implementation::VMShareFolderOptions::put_AllowWrite(uchar)
+0x140023be0 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncOperation<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::CMarshaledInterfaceResult<Windows::Internal::Security::Isolation::IVMRunningReference>,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::AsyncOptions<-1,0,&_GUID const GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2>>::put_Completed(Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *> *)
+0x140023c40 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::put_Completed(Windows::Foundation::IAsyncActionCompletedHandler *)
+0x140023ca0 Windows::Internal::Security::Isolation::Implementation::VMOptions::put_DisplayName(HSTRING__ *)
+0x140023de0 Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::put_Id(uint)
+0x140023e80 Windows::Internal::Security::Isolation::Implementation::VMOptions::put_MaxMemoryMB(uint)
+0x140023f10 Windows::Internal::Security::Isolation::Implementation::VMOptions::put_MaxStorageSizeMB(uint)
+0x140023fa0 Windows::Internal::Security::Isolation::Implementation::VMVirtualGpuOptions::put_MirroringKind(Windows::Internal::Security::Isolation::VMVirtualGpuMirroringKind)
+0x140024000 Windows::Internal::Security::Isolation::Implementation::VMOptions::put_NetworkingMode(Windows::Internal::Security::Isolation::VMNetworkingMode)
+0x140024060 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::put_RunAs(Windows::Internal::Security::Isolation::VMCreateProcessRunAs)
+0x1400240c0 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::put_UseExistingLoginSession(uchar)
+0x140024120 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::put_UserName(HSTRING__ *)
+0x140024260 Windows::Internal::Security::Isolation::Implementation::VMVirtualGpuOptions::put_VendorExtensionsEnabled(uchar)
+0x1400242c0 Windows::Internal::Security::Isolation::Implementation::VMOptions::put_VirtualProcessorCount(uint)
+0x140024340 Windows::Internal::Security::Isolation::Implementation::VMCreateProcessOptions::put_WorkingDirectory(HSTRING__ *)
+0x140024460 Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::remove_TerminatedReasonChanged(EventRegistrationToken)
+0x1400244a4 wil::details_abi::heap_buffer::reserve(unsigned __int64)
+0x140024594 wil::details::unique_storage<wil::details::resource_policy<_TP_TIMER *,void (*)(_TP_TIMER *),&wil::details::DestroyThreadPoolTimer<wil::details::SystemThreadPoolMethods,0>::Destroy(_TP_TIMER *),wistd::integral_constant<unsigned __int64,0>,_TP_TIMER *,_TP_TIMER *,0,std::nullptr_t>>::reset(_TP_TIMER *)
+0x140024630 Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncActionCompletedHandler,1,Microsoft::WRL::DisableCausality>::v_MustDoNoWake(void)
+0x140024640 Windows::Internal::AsyncOperation<Windows::Foundation::IAsyncAction,Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::CNoResult,Windows::Internal::ComTaskPoolHandler,Windows::Internal::INilDelegate,Microsoft::WRL::DisableCausality>::v_MustDoNoWake(void)
+0x14002464c wil_details_WriteSRUMWnfUsageBuffer(wil::details_abi::heap_vector<wil_details_FeatureUsageSRUM> *)
+0x140024840 wil_QueryFeatureState
+0x1400249b0 wil_StagingConfig_LogStagedFeatureUsage
+0x140024a54 wil_details_FeatureReporting_RecordUsageInCache
+0x140024d3c wil_details_NtQueryWnfStateData
+0x140024de4 wil_details_NtUpdateWnfStateData
+0x140024ea0 Windows::Internal::Security::Isolation::Implementation::Wrappers::VMOptions::Initialize(Windows::Internal::Security::Isolation::IVMOptions *)
+0x1400257d8 Windows::Internal::Security::Isolation::Implementation::Wrappers::VMVirtualGpuOptions::Initialize(Windows::Internal::Security::Isolation::IVMVirtualGpuOptions *)
+0x1400258bc utl::vector<Windows::Internal::Security::Isolation::Implementation::Wrappers::HyperVSocketServiceConfiguration,utl::allocator<Windows::Internal::Security::Isolation::Implementation::Wrappers::HyperVSocketServiceConfiguration>>::_SetCapacity(unsigned __int64)
+0x140025984 HviIsAnyHypervisorPresent
+0x1400259e0 HviIsHypervisorMicrosoftCompatible
+0x140025a38 HviIsHypervisorVendorMicrosoft
+0x140025a98 Container::Manager::Helpers::ActivityHelper::~ActivityHelper(void)
+0x140025ae0 Container::Manager::Helpers::ContainerHelper::~ContainerHelper(void)
+0x140025b30 Container::Manager::Helpers::ContainerStorageHelper::~ContainerStorageHelper(void)
+0x140025b90 Container::Manager::Helpers::ActivityHelper::CloseActivity(void)
+0x140025c68 Container::Manager::Helpers::CloseCmsProcess(void *)
+0x140025cb0 Container::Manager::Helpers::ContainerHelper::CreateContainer(_GUID const &,_CMS_CLIENT_ID,_CMS_CONTAINER_PROPERTIES const &,void *,ulong)
+0x140025d70 Container::Manager::Helpers::ContainerHelper::OpenContainer(_GUID const &,_CMS_CLIENT_ID,ulong)
+0x140025e20 Container::Manager::Helpers::ContainerHelper::QueryInformationNetwork(_GUID const &,wistd::unique_ptr<_CMS_NETWORK_INFO,wistd::default_delete<_CMS_NETWORK_INFO>> &)
+0x140025f6c Container::Manager::Helpers::ContainerHelper::RegisterForNotifications(void (*)(_CMS_CONTAINER_NOTIFICATION *,void *),void *)
+0x140025fd0 Container::Manager::Helpers::ActivityHelper::StaticActivityCallback(_CMS_ACTIVITY_NOTIFICATION *,void *)
+0x14002610c Csl::GetUserSidFromToken(void *,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void * (*)(void *),&LocalFree(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>> &)
+0x1400262a8 Csl::QueryUnbiasedInterruptTimeMs(void)
+0x1400262f0 __delayLoadHelper2
+0x140026334 __GSHandlerCheck
+0x140026358 __GSHandlerCheckCommon
+0x1400263bc __GSHandlerCheck_EH4
+0x140026450 _alloca_probe
+0x1400264a4 memcmp_0
+0x1400264b0 memcpy_0
+0x1400264bc memmove_0
+0x1400264f0 _guard_dispatch_icall
+0x140026510 _guard_dispatch_icall_nop
+0x140026530 _guard_xfg_dispatch_icall_nop
+0x140026560 `operator new'::`1'::catch$0
+0x140026668 `Microsoft::WRL::InvokeTraits<-2>::InvokeDelegates<<lambda_b9c6a9526e98e8096438348dee47a029>,Windows::Foundation::IEventHandler<IInspectable *> >'::`1'::dtor$0
+0x14002667a `Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncActionCompletedHandler,1,Microsoft::WRL::DisableCausality>::FireCompletion'::`1'::dtor$0
+0x14002668c `RpcOptionsHelper::GetRpcOptions'::`1'::dtor$0
+0x14002669e `Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireCompletion'::`1'::dtor$1
+0x1400266b0 `Microsoft::WRL::AsyncBase<Windows::Foundation::IAsyncActionCompletedHandler,Microsoft::WRL::Details::Nil,1,Microsoft::WRL::DisableCausality>::FireCompletion'::`1'::dtor$0
+0x1400266c2 `Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireCompletion'::`1'::dtor$0
+0x1400266d4 `Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireCompletion'::`1'::dtor$2
+0x1400266e6 `Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireCompletion'::`1'::dtor$3
+0x1400266f8 `Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireCompletion'::`1'::dtor$4
+0x14002670a `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>::FireProgress'::`1'::dtor$3
+0x14002671c `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>::FireProgress'::`1'::dtor$1
+0x14002672e `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>::FireProgress'::`1'::dtor$0
+0x140026740 `Windows::Internal::AsyncBaseFTM<Windows::Foundation::IAsyncActionCompletedHandler,1,Microsoft::WRL::DisableCausality>::FireCompletion'::`1'::dtor$4
+0x140026752 `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireProgress'::`1'::dtor$1
+0x140026764 `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireProgress'::`1'::dtor$2
+0x140026776 `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireProgress'::`1'::dtor$3
+0x140026788 `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncOperationCompletedHandler<Windows::Internal::Security::Isolation::VMRunningReference *>,Windows::Internal::INilDelegate,1,Microsoft::WRL::AsyncOptions<-1,0,&GUID_CAUSALITY_WINDOWS_PLATFORM_ID,2> >::FireProgress'::`1'::dtor$4
+0x14002679a `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>::FireProgress'::`1'::dtor$2
+0x1400267ac `Windows::Internal::AsyncBaseWithProgressFTM<Windows::Foundation::IAsyncActionCompletedHandler,Windows::Internal::INilDelegate,1,Microsoft::WRL::DisableCausality>::FireProgress'::`1'::dtor$4
+0x1400267be `wil::details_abi::ProcessLocalStorageData<wil::details_abi::FeatureStateData>::Release'::`1'::dtor$1
+0x1400267d0 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$0
+0x1400267e2 `wil::details_abi::RecordWnfUsageIndex'::`1'::dtor$4
+0x1400267f4 `Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::RuntimeClassInitialize'::`1'::dtor$0
+0x140026806 `Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::RuntimeClassInitialize'::`1'::dtor$1
+0x140026818 `Windows::Internal::Security::Isolation::Implementation::ManagedWindowsVM::RuntimeClassInitialize'::`1'::dtor$2
+0x140026830 `dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<1>,0,int>::instance_''
+0x140026870 `dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::DefaultModule<2>,1,int>::instance_''
+0x1400268b0 `dynamic atexit destructor for 'Microsoft::WRL::Details::StaticStorage<Microsoft::WRL::Details::OutOfProcModuleBase<Microsoft::WRL::Details::DefaultModule<2> >::GenericReleaseNotifier<void (__cdecl*)(void) noexcept>,2,Microsoft::WRL::Details::DefaultModule<2> >::instance_''
+0x1400268f0 `dynamic atexit destructor for 'g_stopEvent''
+0x140026930 wil::details::`dynamic atexit destructor for 'g_enabledStateManager''
+0x140026980 wil::details::`dynamic atexit destructor for 'g_featureStateManager''
+0x1400269e0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x140026a10 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x140027010 _guard_dispatch_icall$thunk$10345483385596137414

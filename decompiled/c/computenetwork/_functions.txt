@@ -1,0 +1,500 @@
+// Binary: computenetwork.dll (sub_=0/497)
+// Total: 497 | Decompiled: 196
+
+0x180001010 `dynamic initializer for 'g_GuestNetworkServiceCallbacks''
+0x180001050 `dynamic initializer for 'g_NetworkCallbacks''
+0x180001090 `dynamic initializer for 'g_ServiceCallbacks''
+0x1800010d0 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180001110 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180001150 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x1800011b0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x1800011d0 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x1800011f0 Hns::Client::RpcHelper::`dynamic atexit destructor for 'g_RpcClient''
+0x180001210 initialize_legacy_wide_specifiers
+0x180001234 __local_stdio_printf_options
+0x180001244 __local_stdio_scanf_options
+0x180001260 initialize_msvcrt_compatibility
+0x180001290 dllmain_crt_dispatch
+0x1800012e8 dllmain_crt_process_attach
+0x180001400 dllmain_crt_process_detach
+0x180001488 dllmain_dispatch
+0x1800015c0 _DllMainCRTStartup
+0x180001610 __security_check_cookie
+0x180001634 __scrt_acquire_startup_lock
+0x180001674 __scrt_dllmain_after_initialize_c
+0x1800016b0 __scrt_dllmain_before_initialize_c
+0x1800016cc __scrt_dllmain_crt_thread_attach
+0x1800016fc __scrt_dllmain_crt_thread_detach
+0x180001718 __scrt_dllmain_exception_filter
+0x180001780 __scrt_dllmain_uninitialize_c
+0x1800017b8 __scrt_dllmain_uninitialize_critical
+0x1800017d4 __scrt_initialize_crt
+0x180001814 __scrt_initialize_onexit_tables
+0x1800018a8 __scrt_is_nonwritable_in_current_image
+0x180001948 __scrt_release_startup_lock
+0x180001974 __scrt_uninitialize_crt
+0x1800019a4 _onexit
+0x1800019e4 atexit
+0x180001a04 operator delete(void *,unsigned __int64)
+0x180001a10 type_info::`scalar deleting destructor'(uint)
+0x180001a3c operator new(unsigned __int64)
+0x180001a80 __security_init_cookie
+0x180001b38 DllMain
+0x180001b64 __scrt_initialize_type_info(void)
+0x180001b78 __scrt_uninitialize_type_info(void)
+0x180001b8c __scrt_initialize_default_local_stdio_options
+0x180001bb0 __scrt_get_dyn_tls_init_callback
+0x180001bc0 __crt_debugger_hook
+0x180001bd0 __scrt_fastfail
+0x180001d38 _RTC_Initialize
+0x180001d7c _RTC_Terminate
+0x180001dc8 __raise_securityfailure
+0x180001e10 __report_gsfailure
+0x180001ee8 capture_previous_context
+0x180001f74 __isa_available_init
+0x180002128 _get_startup_argv_mode
+0x180002134 __scrt_is_ucrt_dll_in_use
+0x180002148 operator delete(void *)
+0x180002154 __scrt_throw_std_bad_alloc(void)
+0x180002180 _guard_check_icall_nop
+0x180002196 _initterm_0
+0x1800021a2 _initterm_e_0
+0x1800021ae __CxxFrameHandler3_0
+0x1800021ba __C_specific_handler_0
+0x1800021c6 _o___std_exception_copy_0
+0x1800021d2 _o___std_exception_destroy_0
+0x1800021de __std_type_info_destroy_list
+0x1800021ea _o___stdio_common_vswprintf_0
+0x1800021f6 _o__callnewh_0
+0x180002202 _o__cexit_0
+0x18000220e _o__configure_narrow_argv_0
+0x18000221a _crt_atexit
+0x180002226 _execute_onexit_table
+0x180002232 _initialize_narrow_environment
+0x18000223e _initialize_onexit_table
+0x18000224a _invalid_parameter_noinfo
+0x180002256 _o__register_onexit_function_0
+0x180002262 _o__seh_filter_dll_0
+0x18000226e free
+0x18000227a _o_malloc_0
+0x180002286 __std_terminate
+0x180002292 memset_0
+0x18000229e _CxxThrowException_0
+0x1800022ac _vsnwprintf
+0x180002314 __scrt_stub_for_acrt_uninitialize_critical
+0x180002320 __scrt_stub_for_is_c_termination_complete
+0x18000232c ??$InvokeRpcFunction@P6AJPEAPEAX@ZPEAPEAX@RpcHelper@Client@Hns@@YA?A_TP6AJPEAPEAX@Z$$QEAPEAPEAX@Z
+0x1800023ec ??$InvokeRpcFunction@P6AJPEAXPEBGPEAPEAG2@ZAEAPEAXAEAPEBGAEAPEAPEAGPEAPEAG@RpcHelper@Client@Hns@@YA?A_TP6AJPEAXPEBGPEAPEAG2@ZAEAPEAXAEAPEBGAEAPEAPEAG$$QEAPEAPEAG@Z
+0x1800024d0 ??$InvokeRpcFunction@P6AJPEAXPEBGPEAPEAG@ZAEAPEAXAEAPEBGPEAPEAG@RpcHelper@Client@Hns@@YA?A_TP6AJPEAXPEBGPEAPEAG@ZAEAPEAXAEAPEBG$$QEAPEAPEAG@Z
+0x1800025a4 ??$InvokeRpcFunction@P6AJPEAXW4__MIDL_HnsRpc_0001@@W4__MIDL_HnsRpc_0002@@GGPEAPEAX@ZAEAPEAXW41@W42@AEAGAEAGPEAPEAX@RpcHelper@Client@Hns@@YA?A_TP6AJPEAXW4__MIDL_HnsRpc_0001@@W4__MIDL_HnsRpc_0002@@GGPEAPEAX@ZAEAPEAX$$QEAW43@$$QEAW44@AEAG8$$QEAPEAPEAX@Z
+0x1800026a0 ??$InvokeRpcFunctionInternal@P6AJPEAPEAX@ZPEAPEAX@RpcClient@Rpc@@AEAA?A_TP6AJPEAPEAX@Z$$QEAPEAPEAX@Z
+0x180002704 ??$InvokeRpcFunctionInternal@P6AJPEAXAEBU_GUID@@PEAPEAG@ZAEAPEAXAEBU1@PEAPEAG@RpcClient@Rpc@@AEAA?A_TP6AJPEAXAEBU_GUID@@PEAPEAG@ZAEAPEAX1$$QEAPEAPEAG@Z
+0x180002778 ??$InvokeRpcFunctionInternal@P6AJPEAXAEBU_GUID@@PEAPEAXPEAPEAG@ZAEAPEAXAEBU1@AEAPEAPEAXPEAPEAG@RpcClient@Rpc@@AEAA?A_TP6AJPEAXAEBU_GUID@@PEAPEAXPEAPEAG@ZAEAPEAX1AEAPEAPEAX$$QEAPEAPEAG@Z
+0x1800027fc ??$InvokeRpcFunctionInternal@P6AJPEAXAEBU_GUID@@PEBGPEAPEAXPEAPEAG@ZAEAPEAXAEBU1@AEAPEBGAEAPEAPEAXPEAPEAG@RpcClient@Rpc@@AEAA?A_TP6AJPEAXAEBU_GUID@@PEBGPEAPEAXPEAPEAG@ZAEAPEAX1AEAPEBGAEAPEAPEAX$$QEAPEAPEAG@Z
+0x180002890 ??$InvokeRpcFunctionInternal@P6AJPEAXPEAKPEAPEAU_HNS_PORT_RANGE_ENTRY@@@ZAEAPEAXAEAPEAKPEAPEAU1@@RpcClient@Rpc@@AEAA?A_TP6AJPEAXPEAKPEAPEAU_HNS_PORT_RANGE_ENTRY@@@ZAEAPEAXAEAPEAK$$QEAPEAPEAU2@@Z
+0x180002900 ??$InvokeRpcFunctionInternal@P6AJPEAXPEAPEAG1@ZAEAPEAXAEAPEAPEAGPEAPEAG@RpcClient@Rpc@@AEAA?A_TP6AJPEAXPEAPEAG1@ZAEAPEAXAEAPEAPEAG$$QEAPEAPEAG@Z
+0x180002970 ??$InvokeRpcFunctionInternal@P6AJPEAXPEAPEAXPEAPEAG@ZAEAPEAXPEAPEAXPEAPEAG@RpcClient@Rpc@@AEAA?A_TP6AJPEAXPEAPEAXPEAPEAG@ZAEAPEAX$$QEAPEAPEAX$$QEAPEAPEAG@Z
+0x1800029e0 ??$InvokeRpcFunctionInternal@P6AJPEAXPEAKPEAJPEAPEAG@ZAEAPEAXPEAKPEAJPEAPEAG@RpcClient@Rpc@@AEAA?A_TP6AJPEAXPEAKPEAJPEAPEAG@ZAEAPEAX$$QEAPEAK$$QEAPEAJ$$QEAPEAPEAG@Z
+0x180002a64 ??$InvokeRpcFunctionInternal@P6AJPEAXPEBGPEAPEAG@ZAEAPEAXAEAPEBGPEAPEAG@RpcClient@Rpc@@AEAA?A_TP6AJPEAXPEBGPEAPEAG@ZAEAPEAXAEAPEBG$$QEAPEAPEAG@Z
+0x180002ad8 ??$InvokeRpcFunctionInternal@P6AJPEAXW4__MIDL_HnsRpc_0001@@W4__MIDL_HnsRpc_0002@@GGPEAPEAX@ZAEAPEAXW41@W42@AEAGAEAGPEAPEAX@RpcClient@Rpc@@AEAA?A_TP6AJPEAXW4__MIDL_HnsRpc_0001@@W4__MIDL_HnsRpc_0002@@GGPEAPEAX@ZAEAPEAX$$QEAW42@$$QEAW43@AEAG8$$QEAPEAPEAX@Z
+0x180002b74 ??$InvokeRpcFunctionWithBinding@P6AJPEAXAEBU_GUID@@PEAPEAG@ZAEBU1@PEAPEAG@RpcClient@Rpc@@QEAA?A_TP6AJPEAXAEBU_GUID@@PEAPEAG@Z1$$QEAPEAPEAG@Z
+0x180002c44 ??$InvokeRpcFunctionWithBinding@P6AJPEAXAEBU_GUID@@PEAPEAG@ZAEBU1@PEAPEAG@RpcHelper@Client@Hns@@YA?A_TP6AJPEAXAEBU_GUID@@PEAPEAG@Z1$$QEAPEAPEAG@Z
+0x180002cdc ??$InvokeRpcFunctionWithBinding@P6AJPEAXAEBU_GUID@@PEAPEAXPEAPEAG@ZAEBU1@AEAPEAPEAXPEAPEAG@RpcClient@Rpc@@QEAA?A_TP6AJPEAXAEBU_GUID@@PEAPEAXPEAPEAG@Z1AEAPEAPEAX$$QEAPEAPEAG@Z
+0x180002dbc ??$InvokeRpcFunctionWithBinding@P6AJPEAXAEBU_GUID@@PEAPEAXPEAPEAG@ZAEBU1@AEAPEAPEAXPEAPEAG@RpcHelper@Client@Hns@@YA?A_TP6AJPEAXAEBU_GUID@@PEAPEAXPEAPEAG@Z1AEAPEAPEAX$$QEAPEAPEAG@Z
+0x180002e64 ??$InvokeRpcFunctionWithBinding@P6AJPEAXAEBU_GUID@@PEBGPEAPEAXPEAPEAG@ZAEBU1@AEAPEBGAEAPEAPEAXPEAPEAG@RpcClient@Rpc@@QEAA?A_TP6AJPEAXAEBU_GUID@@PEBGPEAPEAXPEAPEAG@Z1AEAPEBGAEAPEAPEAX$$QEAPEAPEAG@Z
+0x180002f50 ??$InvokeRpcFunctionWithBinding@P6AJPEAXAEBU_GUID@@PEBGPEAPEAXPEAPEAG@ZAEBU1@AEAPEBGAEAPEAPEAXPEAPEAG@RpcHelper@Client@Hns@@YA?A_TP6AJPEAXAEBU_GUID@@PEBGPEAPEAXPEAPEAG@Z1AEAPEBGAEAPEAPEAX$$QEAPEAPEAG@Z
+0x180003008 ??$InvokeRpcFunctionWithBinding@P6AJPEAXPEAKPEAPEAU_HNS_PORT_RANGE_ENTRY@@@ZAEAPEAKPEAPEAU1@@RpcClient@Rpc@@QEAA?A_TP6AJPEAXPEAKPEAPEAU_HNS_PORT_RANGE_ENTRY@@@ZAEAPEAK$$QEAPEAPEAU2@@Z
+0x1800030cc ??$InvokeRpcFunctionWithBinding@P6AJPEAXPEAPEAG1@ZAEAPEAPEAGPEAPEAG@RpcClient@Rpc@@QEAA?A_TP6AJPEAXPEAPEAG1@ZAEAPEAPEAG$$QEAPEAPEAG@Z
+0x180003190 ??$InvokeRpcFunctionWithBinding@P6AJPEAXPEAPEAXPEAPEAG@ZPEAPEAXPEAPEAG@RpcClient@Rpc@@QEAA?A_TP6AJPEAXPEAPEAXPEAPEAG@Z$$QEAPEAPEAX$$QEAPEAPEAG@Z
+0x180003254 ??$InvokeRpcFunctionWithBinding@P6AJPEAXPEBGPEAPEAG2@ZAEAPEBGAEAPEAPEAGPEAPEAG@RpcClient@Rpc@@QEAA?A_TP6AJPEAXPEBGPEAPEAG2@ZAEAPEBGAEAPEAPEAG$$QEAPEAPEAG@Z
+0x180003334 ??$InvokeRpcFunctionWithBinding@P6AJPEAXPEBGPEAPEAG2@ZAEAPEBGAEAPEAPEAGPEAPEAG@RpcHelper@Client@Hns@@YA?A_TP6AJPEAXPEBGPEAPEAG2@ZAEAPEBGAEAPEAPEAG$$QEAPEAPEAG@Z
+0x1800033dc wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800033e8 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003430 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003468 wil::details::ReportFailure_Base<0,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800034a0 wil::details::ReportFailure_CaughtException<1>(void *,uint,char const *,char const *,char const *,void *,wil::SupportedExceptions)
+0x1800035f0 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x180003674 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x180003744 wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x18000379c wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180003800 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180003864 wil::details::ReportFailure_Hr<0>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800038c8 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003b68 wil::details::ReportFailure_NoReturn<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180003e54 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x18000411c wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180004238 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x1800042c0 std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>>>::_Erase_tree<std::allocator<std::_Tree_node<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>,void *>>>(std::allocator<std::_Tree_node<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>,void *>> &,std::_Tree_node<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>,void *> *)
+0x180004354 wil::verify_hresult<long>(long)
+0x180004360 wil::ResultException::ResultException(wil::FailureInfo const &)
+0x1800043b4 wil::ResultException::ResultException(wil::ResultException const &)
+0x1800044c8 std::exception::exception(std::exception const &)
+0x180004504 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x180004580 wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x180004604 std::_Tree<std::_Tmap_traits<void *,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>,std::less<void *>,std::allocator<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>>,0>>::~_Tree<std::_Tmap_traits<void *,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>,std::less<void *>,std::allocator<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>>,0>>(void)
+0x180004694 std::shared_ptr<Rpc::RpcClient>::~shared_ptr<Rpc::RpcClient>(void)
+0x1800046e8 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void (*)(void *),&MIDL_user_free(void *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void (*)(void *),&MIDL_user_free(void *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>(void)
+0x180004708 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockShared(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockShared(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x18000472c std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>::~unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>(void)
+0x18000475c Hns::Client::Notifications::NotificationCallbacks::NotificationContext::~NotificationContext(void)
+0x180004844 wil::ResultException::~ResultException(void)
+0x1800048cc wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x180004934 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x1800049a4 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x180004a70 wil::ResultException::`scalar deleting destructor'(uint)
+0x180004ab0 std::length_error::`scalar deleting destructor'(uint)
+0x180004afc wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x180004df0 wil::details::DebugBreak(void)
+0x180004e04 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x180004e40 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x180004ec0 wil::details::ResultStatus::FromResult(long)
+0x180004ef0 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x180005070 wil::details::GetCurrentModuleName(void)
+0x1800050b4 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x180005388 wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x180005400 wil::details::GetLastErrorFailHr(void)
+0x180005464 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x1800055a8 wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x1800056a0 wil::details_abi::GetThreadLocalDataCache(bool)
+0x18000576c wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x1800058f0 HcnCloseSdnRoute(void *)
+0x180005960 HcnCreateSdnRoute(_GUID const &,ushort const *,void * *,ushort * *)
+0x180005a30 HcnDeleteSdnRoute(_GUID const &,ushort * *)
+0x180005ac0 HcnEnumerateGuestNetworkServices(ushort const *,ushort * *,ushort * *)
+0x180005b80 HcnEnumerateSdnRoutes(ushort const *,ushort * *,ushort * *)
+0x180005c40 HcnModifySdnRoute(void *,ushort const *,ushort * *)
+0x180005d00 HcnOpenGuestNetworkService(_GUID const &,void * *,ushort * *)
+0x180005dc0 HcnOpenSdnRoute(_GUID const &,void * *,ushort * *)
+0x180005e80 HcnQueryGuestNetworkServiceProperties(void *,ushort const *,ushort * *,ushort * *)
+0x180005f80 HcnQueryMetrics(ushort const *,ushort * *,ushort * *)
+0x180006040 HcnQuerySdnRouteProperties(void *,ushort const *,ushort * *,ushort * *)
+0x180006140 HcnRegisterNetworkCallback(void *,void (*)(ulong,void *,long,ushort const *),void *,void * *)
+0x1800061f0 HcnUnregisterNetworkCallback(void *)
+0x180006254 wil::details::HrToNtStatus(long)
+0x180006424 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x180006744 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x1800067c4 ?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z
+0x180006a90 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x180006bbc wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x180006c84 wil::details::RecognizeCaughtExceptionFromCallback(ushort *,unsigned __int64)
+0x180006cd8 wil::details::RecordException(long)
+0x180006d00 wil::details::RecordFailFast(long)
+0x180006d14 wil::details::RecordLog(long)
+0x180006d34 wil::details::RecordReturn(long)
+0x180006d54 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x180006ee4 wil::ResultFromCaughtException(void)
+0x180006f40 wil::details::ResultFromCaughtExceptionInternal(ushort *,unsigned __int64,bool *)
+0x180007040 wil::details::Rethrow(void)
+0x180007054 wil::details::in1diag3::Return_CaughtException(void *,uint,char const *)
+0x180007080 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x1800070ac wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x1800070e0 wil::details::RtlDllShutdownInProgress(void)
+0x18000715c wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x180007370 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x1800078a0 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x1800079a4 StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x180007a4c StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x180007ac0 wil::ThrowResultException(wil::FailureInfo const &)
+0x180007af0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x180007b1c wil::details::in1diag3::Throw_Hr(void *,uint,char const *,long)
+0x180007b44 wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x180007e20 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x180007e8c wil::details::WilFailFast(wil::FailureInfo const &)
+0x180007f3c wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x180007f68 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x180007f6f nullsub_1
+0x180007f78 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x180007f9c wil::details::in1diag3::_FailFast_Hr(void *,uint,char const *,long)
+0x180007fd0 wil::details::in1diag3::_Throw_Hr(void *,uint,char const *,long)
+0x180007ff0 wil::details::shared_buffer::create(unsigned __int64)
+0x1800080ec ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x180008170 wil::ResultException::what(void)
+0x180008280 std::exception::what(void)
+0x1800082a0 HcnCloseEndpoint
+0x180008310 HcnCloseGuestNetworkService
+0x180008380 HcnCloseLoadBalancer
+0x1800083f0 HcnCloseNamespace
+0x180008460 HcnCloseNetwork
+0x1800084d0 HcnCreateEndpoint
+0x180008670 HcnCreateGuestNetworkService
+0x180008740 HcnCreateLoadBalancer
+0x180008810 HcnCreateNamespace
+0x1800088e0 HcnCreateNetwork
+0x1800089b0 HcnDeleteEndpoint
+0x180008a40 HcnDeleteGuestNetworkService
+0x180008ad0 HcnDeleteLoadBalancer
+0x180008b60 HcnDeleteNamespace
+0x180008bf0 HcnDeleteNetwork
+0x180008c80 HcnEnumerateEndpoints
+0x180008d40 HcnEnumerateGuestNetworkPortReservations
+0x180008e60 HcnEnumerateLoadBalancers
+0x180008f20 HcnEnumerateNamespaces
+0x180008fe0 HcnEnumerateNetworks
+0x1800090a0 HcnFreeGuestNetworkPortReservations
+0x1800090c0 HcnModifyEndpoint
+0x180009180 HcnModifyGuestNetworkService
+0x180009240 HcnModifyLoadBalancer
+0x180009300 HcnModifyNamespace
+0x1800093c0 HcnModifyNetwork
+0x180009480 HcnOpenEndpoint
+0x180009540 HcnOpenLoadBalancer
+0x180009600 HcnOpenNamespace
+0x1800096c0 HcnOpenNetwork
+0x180009780 HcnQueryEndpointAddresses
+0x180009880 HcnQueryEndpointProperties
+0x180009980 HcnQueryEndpointStats
+0x180009a80 HcnQueryFeatures
+0x180009b80 HcnQueryLoadBalancerProperties
+0x180009c80 HcnQueryNamespaceProperties
+0x180009d80 HcnQueryNetworkProperties
+0x180009e80 HcnRegisterGuestNetworkServiceCallback
+0x180009f30 HcnRegisterServiceCallback
+0x18000a0a0 HcnReleaseGuestNetworkServicePortReservationHandle
+0x18000a130 HcnReserveGuestNetworkServicePort
+0x18000a1f0 HcnReserveGuestNetworkServicePortRange
+0x18000a3f0 HcnUnregisterGuestNetworkServiceCallback
+0x18000a460 HcnUnregisterServiceCallback
+0x18000a520 MIDL_user_allocate
+0x18000a560 MIDL_user_free
+0x18000a59c memcpy_s
+0x18000a638 wil::details::ReportFailure_GetLastError<0>(void *,uint,char const *,char const *,char const *,void *)
+0x18000a6bc wil::details::ReportFailure_HrMsg<2>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x18000a780 wil::details::ReportFailure_HrMsg<0>(void *,uint,char const *,char const *,char const *,void *,long,char const *,char *)
+0x18000a7f8 wil::details::ReportFailure_Msg<0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x18000a868 Hns::Client::Notifications::NotificationCallbacks::NotificationCallbacks(long (*)(void *,void * *,void * *),long (*)(void *),long (*)(void *,ulong *,long *,ushort * *))
+0x18000a8cc std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x18000a910 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x18000a954 std::bad_array_new_length::bad_array_new_length(void)
+0x18000a97c wil::details::ScopeExitFnGuard<<lambda_ce4f58e6acb0bd507de9c422b318be30> >::~ScopeExitFnGuard<<lambda_ce4f58e6acb0bd507de9c422b318be30> >
+0x18000a988 std::_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>,void *>>>::~_Alloc_construct_ptr<std::allocator<std::_Tree_node<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>,void *>>>(void)
+0x18000a9ac wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_RTL_SRWLOCK *,void (*)(_RTL_SRWLOCK *),&ReleaseSRWLockExclusive(_RTL_SRWLOCK *),wistd::integral_constant<unsigned __int64,1>,_RTL_SRWLOCK *,_RTL_SRWLOCK *,0,std::nullptr_t>>>(void)
+0x18000a9d0 std::length_error::~length_error(void)
+0x18000a9ec wil::details::ScopeExitFnGuard<<lambda_ce4f58e6acb0bd507de9c422b318be30> >::operator()
+0x18000aa30 Hns::Client::Notifications::NotificationCallbacks::CleanupCallback(_TP_CALLBACK_INSTANCE *,void *,_TP_WORK *)
+0x18000aa68 Hns::Client::Notifications::NotificationCallbacks::CleanupNotificationContext(Hns::Client::Notifications::NotificationCallbacks::NotificationContext *)
+0x18000aaf4 Hns::Client::Notifications::NotificationCallbacks::CompleteCallback(Hns::Client::Notifications::NotificationCallbacks::NotificationContext *)
+0x18000ab64 wil::details::in1diag3::FailFast_Hr(void *,uint,char const *,long)
+0x18000ab98 wil::details::in1diag3::Log_Hr(void *,uint,char const *,long)
+0x18000abe4 wil::details::in1diag3::Log_HrMsg(void *,uint,char const *,long,char const *,...)
+0x18000ac28 Hns::Client::Notifications::NotificationCallbacks::OnNotificationPending(Hns::Client::Notifications::NotificationCallbacks::NotificationContext *)
+0x18000ad80 wil::details::PrintLoggingMessage(ushort *,unsigned __int64,char const *,char *)
+0x18000ae24 Hns::Client::Notifications::NotificationCallbacks::RegisterCallback(void *,void *,void (*)(ulong,void *,long,ushort const *))
+0x18000b290 Hns::Client::Notifications::NotificationCallbacks::RemoveNotificationContext(void *)
+0x18000b4a8 Hns::Client::Notifications::NotificationCallbacks::StartCallback(Hns::Client::Notifications::NotificationCallbacks::NotificationContext *)
+0x18000b540 wil::details::in1diag3::Throw_IfFailedMsg(void *,uint,char const *,long,char const *,...)
+0x18000b588 Hns::Client::Notifications::NotificationCallbacks::UnregisterCallback(void *,void * *)
+0x18000b610 Hns::Client::Notifications::NotificationCallbacks::WaitCallback(_TP_CALLBACK_INSTANCE *,void *,_TP_WAIT *,ulong)
+0x18000b664 std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>>>::_Extract(std::_Tree_unchecked_const_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>>>,std::_Iterator_base0>)
+0x18000bad8 std::_Tree_val<std::_Tree_simple_types<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>>>::_Insert_node(std::_Tree_id<std::_Tree_node<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>,void *> *>,std::_Tree_node<std::pair<void * const,std::unique_ptr<Hns::Client::Notifications::NotificationCallbacks::NotificationContext,std::default_delete<Hns::Client::Notifications::NotificationCallbacks::NotificationContext>>>,void *> * const)
+0x18000bd08 wil::details::in1diag3::_Throw_GetLastError(void *,uint,char const *)
+0x18000bd24 wil::details::in1diag3::_Throw_HrMsg(void *,uint,char const *,void *,long,char const *,char *)
+0x18000bd60 __scrt_throw_std_bad_array_new_length(void)
+0x18000bd88 std::_Throw_tree_length_error(void)
+0x18000bda0 wil::details::unique_storage<wil::details::resource_policy<_TP_WAIT *,void (*)(_TP_WAIT *),&wil::details::DestroyThreadPoolWait<0>::Destroy(_TP_WAIT *),wistd::integral_constant<unsigned __int64,0>,_TP_WAIT *,_TP_WAIT *,0,std::nullptr_t>>::reset(_TP_WAIT *)
+0x18000be34 std::_Ref_count_obj2<Rpc::RpcClient>::_Ref_count_obj2<Rpc::RpcClient>(void * &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &,ushort const * const &,std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>> &)
+0x18000bfbc std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(wil::basic_zstring_view<ushort> const &,std::allocator<ushort> const &)
+0x18000c12c std::basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>::~basic_string<ushort,std::char_traits<ushort>,std::allocator<ushort>>(void)
+0x18000c19c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (*)(void *),&wil::details::WpRpcBindingFree(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,void (*)(void *),&wil::details::WpRpcBindingFree(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>(void)
+0x18000c1d0 std::_Ref_count_obj2<Rpc::RpcClient>::`scalar deleting destructor'(uint)
+0x18000c204 Hns::Client::RpcHelper::GetRpcClient(void)
+0x18000c3f0 std::_Ref_count_obj2<Rpc::RpcClient>::_Delete_this(void)
+0x18000c420 std::_Ref_count_obj2<Rpc::RpcClient>::_Destroy(void)
+0x18000c480 std::_Ref_count_base::_Get_deleter(type_info const &)
+0x18000c48c std::_Xlen_string(void)
+0x18000c4a4 std::bad_alloc::bad_alloc(void)
+0x18000c4cc std::length_error::length_error(std::length_error const &)
+0x18000c510 std::length_error::length_error(char const *)
+0x18000c56c std::logic_error::logic_error(std::logic_error const &)
+0x18000c5b0 std::_Xlength_error(char const *)
+0x18000c5dc wil::details::ReportFailure_Win32<0>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x18000c64c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void (*)(ushort *),&wil::details::WpRpcStringFree(ushort *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<ushort *,void (*)(ushort *),&wil::details::WpRpcStringFree(ushort *),wistd::integral_constant<unsigned __int64,0>,ushort *,ushort *,0,std::nullptr_t>>>(void)
+0x18000c67c Rpc::RpcClient::CreateAnonymousCustomBindingHandle(void)
+0x18000c81c Rpc::RpcClient::CreateBindingHandle(bool)
+0x18000ca14 Rpc::RpcClient::CreateIdentifyableLrpcBindingHandle(void)
+0x18000cbbc Rpc::RpcClient::GetBindingHandle(void)
+0x18000cbec wil::details::in1diag3::_Throw_Win32(void *,uint,char const *,ulong)
+0x18000cc10 HnsRpc_CloseEndpoint
+0x18000cc40 HnsRpc_CloseGuestNetworkService
+0x18000cc70 HnsRpc_CloseLoadBalancer
+0x18000cca0 HnsRpc_CloseNamespace
+0x18000ccd0 HnsRpc_CloseNetwork
+0x18000cd00 HnsRpc_CloseSdnRoute
+0x18000cd30 HnsRpc_CloseService
+0x18000cd60 HnsRpc_CreateEndpoint
+0x18000cdb0 HnsRpc_CreateGuestNetworkService
+0x18000ce00 HnsRpc_CreateLoadBalancer
+0x18000ce50 HnsRpc_CreateNamespace
+0x18000cea0 HnsRpc_CreateNetwork
+0x18000cef0 HnsRpc_CreateSdnRoute
+0x18000cf40 HnsRpc_DeleteEndpoint
+0x18000cf80 HnsRpc_DeleteGuestNetworkService
+0x18000cfc0 HnsRpc_DeleteLoadBalancer
+0x18000d000 HnsRpc_DeleteNamespace
+0x18000d040 HnsRpc_DeleteNetwork
+0x18000d080 HnsRpc_DeleteSdnRoute
+0x18000d0b8 HnsRpc_EnumerateAllPortRanges
+0x18000d0f0 HnsRpc_EnumerateEndpoints
+0x18000d130 HnsRpc_EnumerateGuestNetworkServices
+0x18000d170 HnsRpc_EnumerateLoadBalancers
+0x18000d1b0 HnsRpc_EnumerateNamespaces
+0x18000d1f0 HnsRpc_EnumerateNetworks
+0x18000d230 HnsRpc_EnumerateSdnRoutes
+0x18000d270 HnsRpc_ModifyEndpoint
+0x18000d2b0 HnsRpc_ModifyGuestNetworkService
+0x18000d2f0 HnsRpc_ModifyLoadBalancer
+0x18000d330 HnsRpc_ModifyNamespace
+0x18000d370 HnsRpc_ModifyNetwork
+0x18000d3b0 HnsRpc_ModifySdnRoute
+0x18000d3f0 HnsRpc_OpenEndpoint
+0x18000d430 HnsRpc_OpenGuestNetworkService
+0x18000d470 HnsRpc_OpenLoadBalancer
+0x18000d4b0 HnsRpc_OpenNamespace
+0x18000d4f0 HnsRpc_OpenNetwork
+0x18000d530 HnsRpc_OpenSdnRoute
+0x18000d56c HnsRpc_OpenService
+0x18000d5b0 HnsRpc_QueryEndpointAddresses
+0x18000d5f0 HnsRpc_QueryEndpointProperties
+0x18000d630 HnsRpc_QueryEndpointStats
+0x18000d66c HnsRpc_QueryFeatures
+0x18000d6b0 HnsRpc_QueryGuestNetworkServiceNotification
+0x18000d6f0 HnsRpc_QueryGuestNetworkServiceProperties
+0x18000d730 HnsRpc_QueryLoadBalancerProperties
+0x18000d770 HnsRpc_QueryMetrics
+0x18000d7b0 HnsRpc_QueryNamespaceProperties
+0x18000d7f0 HnsRpc_QueryNetworkNotification
+0x18000d830 HnsRpc_QueryNetworkProperties
+0x18000d870 HnsRpc_QuerySdnRouteProperties
+0x18000d8b0 HnsRpc_QueryServiceNotification
+0x18000d8f0 HnsRpc_RegisterGuestNetworkServiceNotifications
+0x18000d930 HnsRpc_RegisterNetworkNotifications
+0x18000d970 HnsRpc_RegisterServiceNotifications
+0x18000d9b0 HnsRpc_ReleasePortRange
+0x18000d9d4 HnsRpc_ReservePortRange
+0x18000da30 HnsRpc_UnregisterGuestNetworkServiceNotifications
+0x18000da60 HnsRpc_UnregisterNetworkNotifications
+0x18000da90 HnsRpc_UnregisterServiceNotifications
+0x18000dab4 __GSHandlerCheck
+0x18000dad8 __GSHandlerCheckCommon
+0x18000db3c __GSHandlerCheck_EH
+0x18000dbd0 _alloca_probe
+0x18000dc24 memcpy_0
+0x18000dc50 _guard_dispatch_icall
+0x18000dc70 _guard_dispatch_icall_nop
+0x18000dc90 _guard_xfg_dispatch_icall_nop
+0x18000dd46 `Hns::Client::RpcHelper::InvokeRpcFunction<long (__cdecl*)(void *),void * &>'::`1'::dtor$0
+0x18000dd58 `Hns::Client::RpcHelper::InvokeRpcFunction<long (__cdecl*)(void *),void * &>'::`1'::dtor$1
+0x18000dd6a `Hns::Client::RpcHelper::InvokeRpcFunction<long (__cdecl*)(void *,unsigned long *,long *,unsigned short * *),void * &,unsigned long *,long *,unsigned short * *>'::`1'::dtor$0
+0x18000dd7c `Hns::Client::RpcHelper::InvokeRpcFunction<long (__cdecl*)(void *,unsigned long *,long *,unsigned short * *),void * &,unsigned long *,long *,unsigned short * *>'::`1'::dtor$1
+0x18000dd8e `Hns::Client::RpcHelper::InvokeRpcFunction<long (__cdecl*)(void *,enum __MIDL_HnsRpc_0001,enum __MIDL_HnsRpc_0002,unsigned short,unsigned short,void * *),void * &,enum __MIDL_HnsRpc_0001,enum __MIDL_HnsRpc_0002,unsigned short &,unsigned short &,void * *>'::`1'::dtor$0
+0x18000dda0 `Hns::Client::RpcHelper::InvokeRpcFunction<long (__cdecl*)(void *,enum __MIDL_HnsRpc_0001,enum __MIDL_HnsRpc_0002,unsigned short,unsigned short,void * *),void * &,enum __MIDL_HnsRpc_0001,enum __MIDL_HnsRpc_0002,unsigned short &,unsigned short &,void * *>'::`1'::dtor$1
+0x18000de02 `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,_GUID const &,unsigned short * *),_GUID const &,unsigned short * *>'::`1'::catch$5
+0x18000de6f `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,unsigned short const *,unsigned short * *,unsigned short * *),unsigned short const * &,unsigned short * * &,unsigned short * *>'::`1'::dtor$0
+0x18000de81 `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,_GUID const &,void * *,unsigned short * *),_GUID const &,void * * &,unsigned short * *>'::`1'::catch$5
+0x18000deee `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,_GUID const &,unsigned short const *,void * *,unsigned short * *),_GUID const &,unsigned short const * &,void * * &,unsigned short * *>'::`1'::catch$5
+0x18000df5e `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,unsigned long *,_HNS_PORT_RANGE_ENTRY * *),unsigned long * &,_HNS_PORT_RANGE_ENTRY * *>'::`1'::catch$5
+0x18000dfd1 `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,void * *,unsigned short * *),void * *,unsigned short * *>'::`1'::dtor$0
+0x18000dfe3 `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,unsigned short * *,unsigned short * *),unsigned short * * &,unsigned short * *>'::`1'::catch$5
+0x18000e056 `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,void * *,unsigned short * *),void * *,unsigned short * *>'::`1'::catch$5
+0x18000e0c9 `Rpc::RpcClient::InvokeRpcFunctionWithBinding<long (__cdecl*)(void *,unsigned short const *,unsigned short * *,unsigned short * *),unsigned short const * &,unsigned short * * &,unsigned short * *>'::`1'::catch$5
+0x18000e136 `HcnCloseSdnRoute'::`1'::catch$0
+0x18000e168 `HcnCreateSdnRoute'::`1'::catch$5
+0x18000e19a HcnQueryNetworkProperties$dtor$0
+0x18000e1ac `HcnDeleteSdnRoute'::`1'::catch$5
+0x18000e1de HcnDeleteNetwork$dtor$0
+0x18000e1f0 `HcnEnumerateGuestNetworkServices'::`1'::catch$5
+0x18000e222 HcnOpenNetwork$dtor$0
+0x18000e234 `HcnEnumerateSdnRoutes'::`1'::catch$5
+0x18000e266 `HcnModifySdnRoute'::`1'::catch$5
+0x18000e298 `HcnOpenGuestNetworkService'::`1'::catch$5
+0x18000e2ca `HcnOpenSdnRoute'::`1'::catch$5
+0x18000e2fc `HcnQueryGuestNetworkServiceProperties'::`1'::catch$5
+0x18000e32e `HcnQueryMetrics'::`1'::catch$5
+0x18000e360 `HcnQuerySdnRouteProperties'::`1'::catch$5
+0x18000e392 `HcnRegisterNetworkCallback'::`1'::catch$0
+0x18000e3c4 `HcnUnregisterNetworkCallback'::`1'::catch$0
+0x18000e3f6 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$0
+0x18000e452 `wil::details::RecognizeCaughtExceptionFromCallback'::`1'::catch$1
+0x18000e473 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$0
+0x18000e4d3 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$1
+0x18000e53d `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$2
+0x18000e589 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$3
+0x18000e5e9 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$4
+0x18000e653 `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$5
+0x18000e6bd `wil::details::ResultFromCaughtExceptionInternal'::`1'::catch$6
+0x18000e6de HcnCloseEndpoint$catch$0
+0x18000e710 HcnCloseGuestNetworkService$catch$0
+0x18000e742 HcnCloseLoadBalancer$catch$0
+0x18000e774 HcnCloseNamespace$catch$0
+0x18000e7a6 HcnCloseNetwork$catch$0
+0x18000e7d8 HcnCreateEndpoint$catch$11
+0x18000e810 HcnCreateEndpoint$dtor$0
+0x18000e822 HcnCreateEndpoint$dtor$4
+0x18000e834 HcnCreateGuestNetworkService$catch$5
+0x18000e866 HcnCreateLoadBalancer$catch$5
+0x18000e898 HcnCreateNamespace$catch$5
+0x18000e8ca HcnCreateNetwork$catch$5
+0x18000e8fc HcnDeleteEndpoint$catch$5
+0x18000e92e HcnDeleteGuestNetworkService$catch$5
+0x18000e960 HcnDeleteLoadBalancer$catch$5
+0x18000e992 HcnDeleteNamespace$catch$5
+0x18000e9c4 HcnDeleteNetwork$catch$5
+0x18000e9f6 HcnEnumerateEndpoints$catch$5
+0x18000ea28 HcnEnumerateGuestNetworkPortReservations$catch$1
+0x18000ea5a HcnEnumerateLoadBalancers$catch$5
+0x18000ea8c HcnEnumerateNamespaces$catch$5
+0x18000eabe HcnEnumerateNetworks$catch$5
+0x18000eaf0 HcnModifyEndpoint$catch$5
+0x18000eb22 HcnModifyGuestNetworkService$catch$5
+0x18000eb54 HcnModifyLoadBalancer$catch$5
+0x18000eb86 HcnModifyNamespace$catch$5
+0x18000ebb8 HcnModifyNetwork$catch$5
+0x18000ebea HcnOpenEndpoint$catch$5
+0x18000ec1c HcnOpenLoadBalancer$catch$5
+0x18000ec4e HcnOpenNamespace$catch$5
+0x18000ec80 HcnOpenNetwork$catch$5
+0x18000ecb2 HcnQueryEndpointAddresses$catch$5
+0x18000ece4 HcnQueryEndpointProperties$catch$5
+0x18000ed16 HcnQueryEndpointStats$catch$5
+0x18000ed48 HcnQueryFeatures$catch$6
+0x18000ed7a HcnQueryFeatures$dtor$0
+0x18000ed8c HcnQueryLoadBalancerProperties$catch$5
+0x18000edbe HcnQueryNamespaceProperties$catch$5
+0x18000edf0 HcnQueryNetworkProperties$catch$5
+0x18000ee22 HcnRegisterGuestNetworkServiceCallback$catch$0
+0x18000ee54 HcnRegisterServiceCallback$catch$6
+0x18000ee86 HcnRegisterServiceCallback$dtor$0
+0x18000ee98 HcnReleaseGuestNetworkServicePortReservationHandle$catch$0
+0x18000eeca HcnReserveGuestNetworkServicePort$catch$0
+0x18000eefc HcnReserveGuestNetworkServicePortRange$catch$0
+0x18000ef31 HcnUnregisterGuestNetworkServiceCallback$catch$0
+0x18000ef63 HcnUnregisterServiceCallback$catch$0
+0x18000ef95 `wil::details::ScopeExitFnGuard<<lambda_ce4f58e6acb0bd507de9c422b318be30> >::operator()'::`1'::catch$0
+0x18000eff1 `Hns::Client::Notifications::NotificationCallbacks::OnNotificationPending'::`1'::catch$7
+0x18000f05a `Hns::Client::Notifications::NotificationCallbacks::OnNotificationPending'::`1'::dtor$0
+0x18000f06c `Hns::Client::Notifications::NotificationCallbacks::RegisterCallback'::`1'::dtor$0
+0x18000f07e `Hns::Client::Notifications::NotificationCallbacks::RegisterCallback'::`1'::dtor$1
+0x18000f090 `Hns::Client::Notifications::NotificationCallbacks::RegisterCallback'::`1'::dtor$2
+0x18000f0a2 `Hns::Client::Notifications::NotificationCallbacks::RegisterCallback'::`1'::dtor$16
+0x18000f0b4 `Hns::Client::Notifications::NotificationCallbacks::RegisterCallback'::`1'::dtor$17
+0x18000f0c6 `Hns::Client::Notifications::NotificationCallbacks::RegisterCallback'::`1'::dtor$27
+0x18000f0d8 `Hns::Client::Notifications::NotificationCallbacks::RemoveNotificationContext'::`1'::catch$10
+0x18000f123 `Hns::Client::Notifications::NotificationCallbacks::RemoveNotificationContext'::`1'::dtor$0
+0x18000f135 `std::_Ref_count_obj2<Rpc::RpcClient>::_Ref_count_obj2<Rpc::RpcClient><void * &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &,unsigned short const * const &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &>'::`1'::dtor$0
+0x18000f147 `std::_Ref_count_obj2<Rpc::RpcClient>::_Ref_count_obj2<Rpc::RpcClient><void * &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &,unsigned short const * const &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &>'::`1'::dtor$1
+0x18000f15d `std::_Ref_count_obj2<Rpc::RpcClient>::_Ref_count_obj2<Rpc::RpcClient><void * &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &,unsigned short const * const &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &>'::`1'::dtor$2
+0x18000f173 `std::_Ref_count_obj2<Rpc::RpcClient>::_Ref_count_obj2<Rpc::RpcClient><void * &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &,unsigned short const * const &,std::basic_string<unsigned short,std::char_traits<unsigned short>,std::allocator<unsigned short> > &>'::`1'::dtor$3
+0x18000f189 `Hns::Client::RpcHelper::GetRpcClient'::`1'::dtor$2
+0x18000f19b `Hns::Client::RpcHelper::GetRpcClient'::`1'::dtor$3
+0x18000f1ad `Hns::Client::RpcHelper::GetRpcClient'::`1'::dtor$16
+0x18000f1d1 `Rpc::RpcClient::CreateAnonymousCustomBindingHandle'::`1'::dtor$0
+0x18000f1e3 `Rpc::RpcClient::CreateAnonymousCustomBindingHandle'::`1'::dtor$1
+0x18000f210 `Rpc::RpcClient::CreateBindingHandle'::`1'::dtor$1
+0x18000f222 `Rpc::RpcClient::CreateBindingHandle'::`1'::dtor$2
+0x18000f234 `Rpc::RpcClient::CreateIdentifyableLrpcBindingHandle'::`1'::dtor$0
+0x18000f270 `dynamic atexit destructor for 'g_GuestNetworkServiceCallbacks''
+0x18000f290 `dynamic atexit destructor for 'g_NetworkCallbacks''
+0x18000f2b0 `dynamic atexit destructor for 'g_ServiceCallbacks''
+0x18000f2d0 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x18000f300 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x18000f320 Hns::Client::RpcHelper::`dynamic atexit destructor for 'g_RpcClient''_0
+0x180010010 _guard_dispatch_icall$thunk$10345483385596137414

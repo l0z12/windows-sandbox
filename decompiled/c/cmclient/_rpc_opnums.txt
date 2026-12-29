@@ -1,0 +1,8 @@
+
+=== Interface @ 0x180015c50 (unk_180015C50) ===
+UUID: f1c37891-201f-4aa3-94b1-a5d131b04920 v1.0  Flags: 0x2000000
+DispTbl: 0x0  InterpInfo: 0x180014e78
+
+=== Interface @ 0x180016c30 (unk_180016C30) ===
+UUID: 015163bb-e769-45e1-afaf-dff7e782b560 v1.0  Flags: 0x2000000
+DispTbl: 0x0  InterpInfo: 0x180016c90

@@ -1,0 +1,38 @@
+// Binary: vmsmb.dll
+// Group:  Vml/VmModule.c
+// Functions: 1
+
+// ==================== 0x18002935c: Vml::VmModule<VSmbModule>::Finalize(void) ====================
+void __fastcall Vml::VmModule<VSmbModule>::Finalize(Vml::VmModule<VSmbModule> *this)
+{
+  std::_Tree<class std::_Tmap_traits<void *, class Vml::VmpModuleInfo, struct std::less<void *>, class std::allocator<struct std::pair<void * const, class Vml::VmpModuleInfo>>, 0>> *v1; // rbx
+  __int64 v2; // rax
+  REGHANDLE v3; // rcx
+
+  Vml::VmSharableObject::WaitUntilAllocatedObjectCountIsZero();
+  if ( g_VmlEtwTrace != nullptr )
+  {
+    _InterlockedExchange64((volatile __int64 *)&g_TraceOutput, (__int64)Vml::VmDelegate::QuiesceSelf);
+    EventUnregister(*((_QWORD *)g_VmlEtwTrace + 2));
+    AcquireSRWLockExclusive(&Vml::VmpModuleInfo::gm_ModuleInfoMapLock);
+    v1 = Vml::VmpModuleInfo::gm_ModuleInfoMap;
+    if ( Vml::VmpModuleInfo::gm_ModuleInfoMap != nullptr )
+    {
+      std::map<void *,Vml::VmpModuleInfo>::~map<void *,Vml::VmpModuleInfo>(Vml::VmpModuleInfo::gm_ModuleInfoMap);
+      operator delete(v1, 0x10u);
+    }
+    Vml::VmpModuleInfo::gm_ModuleInfoMap = nullptr;
+    ReleaseSRWLockExclusive(&Vml::VmpModuleInfo::gm_ModuleInfoMapLock);
+    g_VmlEtwTrace = nullptr;
+  }
+  if ( ((__int64 (__fastcall *)(void ***))g_Module[6])(&g_Module) != 0 )
+  {
+    v2 = ((__int64 (__fastcall *)(void ***))g_Module[5])(&g_Module);
+    v3 = *(_QWORD *)(v2 + 32);
+    *(_QWORD *)(v2 + 32) = 0;
+    *(_DWORD *)v2 = 0;
+    EventUnregister(v3);
+  }
+  Vml::VmModuleBase::gm_ModuleBase = nullptr;
+}
+

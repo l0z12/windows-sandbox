@@ -1,0 +1,660 @@
+// Binary: UnionFS.sys
+// Total functions: 657 | Decompiled (non-boilerplate): 364
+
+0x140001008 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &)
+0x140001110 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001228 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001350 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x140001488 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &)
+0x1400015d0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &)
+0x140001718 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &)
+0x140001834 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,void const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteAgg(_tlgProvider_t const *,void const *,void const *,uint,_EVENT_DATA_DESCRIPTOR *),void const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperArray<4>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperByRef<16>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>>(_tlgProvider_t const *,void const *,void const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperArray<4> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &)
+0x1400019dc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperByVal<2>,_tlgWrapperArray<4>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperByRef<16>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<2> const &,_tlgWrapperArray<4> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &)
+0x140001b80 _tlgWriteTransfer_EtwWriteTransfer
+0x140001c24 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &)
+0x140001d3c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapBuffer<_UNICODE_STRING>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapBuffer<_UNICODE_STRING> const &,_tlgWrapperByVal<8> const &)
+0x140001e7c _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapBuffer<_UNICODE_STRING>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapBuffer<_UNICODE_STRING> const &)
+0x140001fbc _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapBuffer<_UNICODE_STRING>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapBuffer<_UNICODE_STRING> const &)
+0x1400020ec _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>,_tlgWrapperByVal<8>,_tlgWrapBuffer<_UNICODE_STRING>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<8> const &,_tlgWrapBuffer<_UNICODE_STRING> const &)
+0x140002240 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &)
+0x140002358 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &)
+0x140002480 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &)
+0x1400025b8 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>,_tlgWrapBuffer<_UNICODE_STRING>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &,_tlgWrapBuffer<_UNICODE_STRING> const &)
+0x1400026f8 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByVal<2>,_tlgWrapperByVal<4>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<2> const &,_tlgWrapperByVal<4> const &)
+0x1400027f0 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapSz<char>,_tlgWrapperByVal<4>,_tlgWrapperByRef<16>,_tlgWrapperByVal<4>,_tlgWrapperByVal<8>,_tlgWrapBuffer<_UNICODE_STRING>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapSz<char> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByRef<16> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<8> const &,_tlgWrapBuffer<_UNICODE_STRING> const &)
+0x140002958 _tlgWriteTemplate<long (_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),&_tlgWriteTransfer_EtwWriteTransfer(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,uint,_EVENT_DATA_DESCRIPTOR *),_GUID const *,_GUID const *>::Write<_tlgWrapperByVal<8>,_tlgWrapperByVal<4>,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>,_tlgWrapperByRef<16>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<8>,_tlgWrapperByVal<1>,_tlgWrapperBinary,_tlgWrapperByVal<4>,_tlgWrapperByVal<1>>(_tlgProvider_t const *,void const *,_GUID const *,_GUID const *,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &,_tlgWrapperByRef<16> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<8> const &,_tlgWrapperByVal<1> const &,_tlgWrapperBinary const &,_tlgWrapperByVal<4> const &,_tlgWrapperByVal<1> const &)
+0x140002da0 __report_gsfailure
+0x140002dad __C_specific_handler_0
+0x140002dc0 _purecall_0
+0x140002de0 ext_ms_win_ntos_globmerger_l1_1_0_CimfsMountBootVolume2
+0x140002df0 UnionFs::LogStackEventTracerHelper<35184372088832>(UnionFs::StackEventTracer const &,_TAGGED_SOURCE_OPTIONS)
+0x140003174 UnionFs::LogStackEventTracerHelper<70368744177664>(UnionFs::StackEventTracer const &,_TAGGED_SOURCE_OPTIONS)
+0x1400034f8 utl::_RangeDestroyApc<utl::allocator<utl::unique_ptr<UnionFs::UfsEnumContext,utl::default_delete<UnionFs::UfsEnumContext>>>>(utl::allocator<utl::unique_ptr<UnionFs::UfsEnumContext,utl::default_delete<UnionFs::UfsEnumContext>>> &,utl::unique_ptr<UnionFs::UfsEnumContext,utl::default_delete<UnionFs::UfsEnumContext>> *,unsigned __int64)
+0x140003570 utl::_RangeDestroyApc<utl::allocator<utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>>>>(utl::allocator<utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>>> &,utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>> *,unsigned __int64)
+0x1400035f4 utl::_RangeDestroyApc<utl::allocator<utl::weak_ptr<UnionFs::UfsUnionCtx>>>(utl::allocator<utl::weak_ptr<UnionFs::UfsUnionCtx>> &,utl::weak_ptr<UnionFs::UfsUnionCtx> *,unsigned __int64)
+0x14000365c utl::_Tree<_GUID,utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>,UnionFs::Utils::GuidComparator,utl::allocator<utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>>,0>::find<void>(_GUID const &)
+0x140003700 utl::_Tree<_GUID,utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>,UnionFs::Utils::GuidComparator,utl::allocator<utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>>,0>::insert<utl::pair<_GUID,utl::shared_ptr<UnionFs::UfsUnionCtx>>,0>(utl::pair<_GUID,utl::shared_ptr<UnionFs::UfsUnionCtx>> &&)
+0x140003844 utl::make_unique_pool<gsl::byte [0],256,1919960661,0>(unsigned __int64)
+0x1400038b4 utl::pair<wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::shared_ptr<UnionFs::UfsUnionCtx>>::pair<wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::shared_ptr<UnionFs::UfsUnionCtx>>(void)
+0x1400038cc UnionFs::StackEventTracer::StackEventTracer(unsigned __int64)
+0x140003950 UFS_UNION_ENUM_ITEM::UFS_UNION_ENUM_ITEM(void)
+0x140003960 UnionFs::UnionFsFilter::UnionFsFilter(void)
+0x140003bd4 utl::_Tree<_GUID,utl::pair<_GUID const,utl::weak_ptr<UnionFs::UfsUnionCtx>>,UnionFs::Utils::GuidComparator,utl::allocator<utl::pair<_GUID const,utl::weak_ptr<UnionFs::UfsUnionCtx>>>,0>::~_Tree<_GUID,utl::pair<_GUID const,utl::weak_ptr<UnionFs::UfsUnionCtx>>,UnionFs::Utils::GuidComparator,utl::allocator<utl::pair<_GUID const,utl::weak_ptr<UnionFs::UfsUnionCtx>>>,0>(void)
+0x140003ca0 utl::_Tree<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>,UnionFs::UfsStreamCtx::SFOCompare,utl::allocator<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>>,0>::~_Tree<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>,UnionFs::UfsStreamCtx::SFOCompare,utl::allocator<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>>,0>(void)
+0x140003d58 utl::list<UnionFs::UfsInstanceTierNode,utl::allocator<UnionFs::UfsInstanceTierNode>>::~list<UnionFs::UfsInstanceTierNode,utl::allocator<UnionFs::UfsInstanceTierNode>>(void)
+0x140003dd8 utl::pair<wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::shared_ptr<UnionFs::UfsUnionCtx>>::~pair<wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::shared_ptr<UnionFs::UfsUnionCtx>>(void)
+0x140003e14 wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>>::~unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>>(void)
+0x140003e4c utl::unique_ptr<UnionFs::UfsPathTierNode,utl::default_delete<UnionFs::UfsPathTierNode>>::~unique_ptr<UnionFs::UfsPathTierNode,utl::default_delete<UnionFs::UfsPathTierNode>>(void)
+0x140003ec0 utl::vector<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>>::~vector<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>>(void)
+0x140003f3c UnionFs::UfsStreamHandleCtx::EnumSupport::~EnumSupport(void)
+0x140003fc8 UnionFs::StackEventTracer::~StackEventTracer(void)
+0x140004060 UnionFs::UfsFsContext2::~UfsFsContext2(void)
+0x1400040d0 UnionFs::UfsStreamHandleCtx::~UfsStreamHandleCtx(void)
+0x14000418c UnionFs::UnionFsFilter::~UnionFsFilter(void)
+0x140004678 wistd::function<bool (long)>::operator=(std::nullptr_t)
+0x1400046ac <lambda_9c78606761126317dba2c61ab096ee49>::operator()
+0x140004810 wistd::__function::__func<<lambda_9c78606761126317dba2c61ab096ee49>,long __cdecl(UnionFs::UfsUnionCtx const &,bool *,UnionFs::StackEventTracer &)>::operator()
+0x140004830 wistd::__function::__func<<lambda_adb557b312b0a8726ba7b78aa28b811e>,bool __cdecl(long)>::operator()
+0x140004850 wistd::__function::__base<long (UnionFs::UfsUnionCtx const &,bool *,UnionFs::StackEventTracer &)>::`scalar deleting destructor'(uint)
+0x140004890 wistd::__function::__func<<lambda_752473c135c99616e5c87d0550e9a88e>,bool __cdecl(long)>::`scalar deleting destructor'
+0x1400048c8 UnionFs::UnionFsFilter::AcknowledgeRedirectionEcp(_FLT_CALLBACK_DATA &,UnionFs::UfsStreamHandleCtx const &)
+0x1400049c4 UnionFs::UnionFsFilter::AllocAndInit(_DRIVER_OBJECT &,_UNICODE_STRING const &,utl::unique_ptr<UnionFs::UnionFsFilter,utl::default_delete<UnionFs::UnionFsFilter>> &,UnionFs::StackEventTracer &)
+0x140005620 UnionFs::CONTAINER_ROOT_ID::AsUnicodeString(bool)
+0x140005660 UnionFs::UnionFsFilter::CheckAndSwitchTarget(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::StackEventTracer &,bool *,wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> *)
+0x140005924 UnionFs::UnionFsFilter::ClearFilterReferences(void)
+0x140005b40 UnionFs::UnionFsFilter::CommonPreOp(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x140005c70 UnionFs::UnionFsFilter::ContextCleanup(void *,ushort)
+0x140005d20 UnionFs::UnionFsFilter::CreateBootUnion(utl::vector<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>> const &,UnionFs::StackEventTracer &)
+0x140005e68 UnionFs::UnionFsFilter::CreateBootUnionConfigMessage(utl::vector<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>> const &,utl::unique_ptr<UFS_MSG_CREATE_CONFIG_UNION,utl::default_delete<UFS_MSG_CREATE_CONFIG_UNION>> &,ulong *,UnionFs::StackEventTracer &)
+0x1400062b8 UnionFs::UnionFsFilter::CreateConfigureUnion(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,UnionFs::StackEventTracer &,_GUID const *)
+0x1400065f0 UnionFs::UnionFsFilter::CreateConfigureUnion(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,UnionFs::UfsInstanceCtx &,UnionFs::StackEventTracer &,_GUID const *)
+0x140006768 UnionFs::UnionFsFilter::DeleteUnionFromGlobalMapLocked(_GUID const &)
+0x1400067ec UnionFs::UfsPathTable::EmptyAndRunDownTable(void)
+0x1400068e4 UnionFs::UnionFsFilter::FindUnionOnGlobalMap(_GUID const &)
+0x140006984 UnionFs::UnionFsFilter::FsctlSetLayerRoot(_FLT_CALLBACK_DATA &,UnionFs::StackEventTracer &)
+0x140006ca0 UnionFs::UnionFsFilter::InstanceQueryTeardown(_FLT_RELATED_OBJECTS const *,ulong)
+0x140006e10 UnionFs::UnionFsFilter::InstanceSetup(_FLT_RELATED_OBJECTS const *,ulong,ulong,_FLT_FILESYSTEM_TYPE)
+0x140006f44 UnionFs::UnionFsFilter::InstanceSetupInternal(_FLT_RELATED_OBJECTS const *,ulong,ulong,_FLT_FILESYSTEM_TYPE)
+0x140007ee0 UnionFs::UnionFsFilter::InstanceTeardownComplete(_FLT_RELATED_OBJECTS const *,ulong)
+0x140008000 UnionFs::UnionFsFilter::InstanceTeardownStart(_FLT_RELATED_OBJECTS const *,ulong)
+0x140008140 UnionFs::StackEventTracer::LogError(void)
+0x1400086b4 UnionFs::UnionFsFilter::MapShadowFileObjectToBacking(_FLT_INSTANCE const &,_FILE_OBJECT &,UnionFs::MapShadowFileObjectResults &,UnionFs::StackEventTracer &,UnionFs::UfsStreamHandleCtx *)
+0x140008800 UnionFs::UnionFsFilter::MeasureExpandedStackCalloutDepthCallout(UnionFs::UnionFsFilter::MeasureCalloutDepthParams *)
+0x1400088a0 UnionFs::UnionFsFilter::PortConnect(_FLT_PORT *,void *,void *,ulong,void * *)
+0x1400088c0 UnionFs::UnionFsFilter::PortDisconnect(void *)
+0x1400088f0 UnionFs::UnionFsFilter::PortMessage(void *,void *,ulong,void *,ulong,ulong *)
+0x140008f30 UnionFs::UnionFsFilter::PreClose(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x140009020 UnionFs::UnionFsFilter::PreFsControl(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x140009384 UnionFs::UnionFsFilter::ProcessEnumerateUnionsMsg(ulong,utl::unique_ptr<UFS_ENUMERATE_UNIONS_RESPONSE,utl::default_delete<UFS_ENUMERATE_UNIONS_RESPONSE>> &,ulong *,UnionFs::StackEventTracer &)
+0x1400097e0 UnionFs::UnionFsFilter::ProcessRemoveUnionMsg(UFS_MSG_REMOVE_UNION const &,ulong,utl::unique_ptr<UFS_REMOVE_UNION_RESPONSE,utl::default_delete<UFS_REMOVE_UNION_RESPONSE>> &,ulong *,UnionFs::StackEventTracer &)
+0x140009ae4 UnionFs::UnionFsFilter::ReadBootConfigurationFromRegistry(_UNICODE_STRING const &,UnionFs::StackEventTracer &)
+0x14000a0cc UnionFs::StackEventTracer::SetIgnoreStatusCallback(wistd::function<bool (long)>)
+0x14000a140 UnionFs::UnionFsFilter::UnloadFilter(ulong)
+0x14000a184 UnionFs::CONTAINER_ROOT_ID::Validate(ulong,UnionFs::StackEventTracer &)
+0x14000a20c utl::_RefCountBase::_DecStrong(void)
+0x14000a290 utl::_Tree<_GUID,utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>,UnionFs::Utils::GuidComparator,utl::allocator<utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>>,0>::_FindInsertionPointUniqueUpper(utl::_TreeNode<utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>> * &,_GUID const &)
+0x14000a330 utl::vector<_UNICODE_STRING,utl::allocator<_UNICODE_STRING>>::_GrowMinimum(unsigned __int64)
+0x14000a430 utl::_TreeNodeHeader<utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>>::_HeadUnlinkNode(utl::_TreeNode<utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>> *)
+0x14000a778 utl::_Tree<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>,UnionFs::UfsStreamCtx::SFOCompare,utl::allocator<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>>,0>::_InsertAt(utl::pair<utl::_TreeNode<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>> *,bool> const &,utl::_TreeNode<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>> *)
+0x14000a884 utl::_TreeNodeHeader<wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>>::_NodeRotate(bool,bool,bool)
+0x14000a918 utl::vector<ushort,utl::allocator<ushort>>::_SetCapacity(unsigned __int64)
+0x14000a9dc utl::vector<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>>::_SetCapacity(unsigned __int64)
+0x14000ab28 utl::_TreeNodeHeader<utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>>::_Traverse(bool)
+0x14000abb0 wistd::__function::__func<<lambda_9c78606761126317dba2c61ab096ee49>,long __cdecl(UnionFs::UfsUnionCtx const &,bool *,UnionFs::StackEventTracer &)>::__move
+0x14000abe0 wistd::__function::__func<<lambda_adb557b312b0a8726ba7b78aa28b811e>,bool __cdecl(long)>::__move
+0x14000abf4 utl::_Tree<_GUID,utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>,UnionFs::Utils::GuidComparator,utl::allocator<utl::pair<_GUID const,utl::shared_ptr<UnionFs::UfsUnionCtx>>>,0>::clear(void)
+0x14000aca0 _guard_check_icall_nop
+0x14000acac utl::vector<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>>::resize(unsigned __int64)
+0x14000adb4 Cp_DriverEntry
+0x14000af80 Feature_Servicing_MSRC117472__private_IsEnabledDeviceUsageNoInline
+0x14000afb8 Feature_Servicing_MSRC117472__private_IsEnabledFallback
+0x14000afe0 McGenControlCallbackV2
+0x14000b0f0 McGenEventRegister_EtwRegister
+0x14000b130 McGenEventUnregister_EtwUnregister
+0x14000b164 McGenEventWrite_EtwWriteTransfer
+0x14000b1c8 McTemplateK0ddhqdhqhNR7_EtwWriteTransfer
+0x14000b2b8 McTemplateK0dhzr1dhqdhqhNR9_EtwWriteTransfer
+0x14000b3d4 McTemplateK0dhzr1hzr3dhqdhqhNR11_EtwWriteTransfer
+0x14000b52c _tlgDefineProvider_annotation__Tlgg_TraceLoggingProviderProv
+0x14000b538 wil_details_FeatureReporting_RecordUsageInCache
+0x14000b824 wil_details_FeatureReporting_ReportUsageToService
+0x14000b94c wil_details_FeatureReporting_ReportUsageToServiceDirect
+0x14000ba3c wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState
+0x14000bcf4 wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath
+0x14000bd58 wil_details_IsEnabledFallback
+0x14000bdec utl::make_unique<UnionFs::CreateContext,UnionFs::CreateContext,0>(UnionFs::CreateContext &&)
+0x14000bea8 utl::make_unique<UnionFs::FindAndStatResults,,0>(void)
+0x14000bf28 wil::details::lambda_call<<lambda_34fea0926d41c1aab503469367877722> >::~lambda_call<<lambda_34fea0926d41c1aab503469367877722> >
+0x14000bfd8 wil::details::lambda_call<<lambda_49fa87d5dbe2dea0c1e8692f3ad68241> >::~lambda_call<<lambda_49fa87d5dbe2dea0c1e8692f3ad68241> >
+0x14000c088 wil::details::lambda_call<<lambda_8ab0c4d1be1614862209edea8fc22f32> >::~lambda_call<<lambda_8ab0c4d1be1614862209edea8fc22f32> >
+0x14000c138 wil::details::lambda_call<<lambda_dccf1e3402c4043199ac815f39284455> >::~lambda_call<<lambda_dccf1e3402c4043199ac815f39284455> >
+0x14000c1e4 wil::details::lambda_call<<lambda_e25f524a4f84c389c0ad324d40906465> >::~lambda_call<<lambda_e25f524a4f84c389c0ad324d40906465> >
+0x14000c294 utl::unique_ptr<UnionFs::CreateContext,utl::default_delete<UnionFs::CreateContext>>::~unique_ptr<UnionFs::CreateContext,utl::default_delete<UnionFs::CreateContext>>(void)
+0x14000c31c UnionFs::LookupEntryResults::~LookupEntryResults(void)
+0x14000c378 utl::shared_ptr<UnionFs::UfsUnionCtx>::operator=(utl::shared_ptr<UnionFs::UfsUnionCtx> &&)
+0x14000c3c0 wistd::__function::__func<<lambda_752473c135c99616e5c87d0550e9a88e>,bool __cdecl(long)>::operator()
+0x14000c3e0 UnionFs::Utils::GetCreateDisposition(_FLT_CALLBACK_DATA const &,ulong *)
+0x14000c480 UnionFs::UnionFsFilter::PostCreate(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void *,ulong)
+0x14000c750 UnionFs::UnionFsFilter::PreCreate(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x14000dcc0 UnionFs::UnionFsFilter::PreCreateFileCreate(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::UfsUnionCtx const &,_FLT_PREOP_CALLBACK_STATUS &,UnionFs::CreateContext &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x14000e304 UnionFs::UnionFsFilter::PreCreateFileOpen(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::UfsUnionCtx const &,_FLT_PREOP_CALLBACK_STATUS &,UnionFs::CreateContext &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x14000f43c UnionFs::UnionFsFilter::PreCreateFileOpenIf(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::UfsUnionCtx const &,_FLT_PREOP_CALLBACK_STATUS &,UnionFs::CreateContext &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x140010768 UnionFs::UnionFsFilter::PreCreateFileOverwrite(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::UfsUnionCtx const &,_FLT_PREOP_CALLBACK_STATUS &,UnionFs::CreateContext &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x14001141c UnionFs::UnionFsFilter::PreCreateFileOverwriteIf(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::UfsUnionCtx const &,_FLT_PREOP_CALLBACK_STATUS &,UnionFs::CreateContext &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x1400120ac UnionFs::UnionFsFilter::PreCreateFileSupersede(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::UfsUnionCtx const &,_FLT_PREOP_CALLBACK_STATUS &,UnionFs::CreateContext &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x140012cc4 UnionFs::UnionFsFilter::QueryOpen(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,_FLT_FILE_NAME_INFORMATION &,UnionFs::UfsStreamHandleCtx &,UnionFs::UfsUnionCtx const &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x140013634 UnionFs::UfsLayerCtx::TryGetOwningUnion(void)
+0x1400136b0 wistd::__function::__func<<lambda_752473c135c99616e5c87d0550e9a88e>,bool __cdecl(long)>::__move
+0x1400136c4 utl::make_unique_pool<gsl::byte [0],256,1852130901,0>(unsigned __int64)
+0x140013734 wil::details::lambda_call<<lambda_4b638c13e7924154bb29dface3a1bafe> >::~lambda_call<<lambda_4b638c13e7924154bb29dface3a1bafe> >
+0x140013818 UnionFs::UfsEnumContext::AdvanceToNextEnumEntry(void)
+0x14001387c UnionFs::UfsEnumSource::AllocAndInit(UnionFs::UfsLayerCtx const &,_UNICODE_STRING const &,_EJOB const &,utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>> &,UnionFs::StackEventTracer &,ulong,_FLT_INSTANCE const *,void *)
+0x140013fd8 UnionFs::UfsEnumContext::GetCurrentEntryFileName(ushort * *)
+0x14001401c UnionFs::UfsEnumContext::GetCurrentEnumEntry(UnionFs::EnumEntryInfo &)
+0x140014150 UnionFs::UnionFsFilter::PreDirControl(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x1400147a8 UnionFs::UfsEnumContext::ResetBuffer(ulong,_FILE_INFORMATION_CLASS,uchar,ulong,UnionFs::StackEventTracer &,bool)
+0x1400148d4 UnionFs::UfsEnumContext::SkipTombstoneInEnumeration(_UNICODE_STRING const &,_UNICODE_STRING const &,bool,bool *,UnionFs::StackEventTracer &)
+0x140014c40 gsl::details::default_terminate_handler(void)
+0x140014c44 nullsub_1
+0x140014c4c gsl::details::terminate(void)
+0x140014c68 utl::vector<utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>>,utl::allocator<utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>>>>::_PushBackOne2<utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>>>(utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>> &&)
+0x140014d64 UnionFs::UfsStreamHandleCtx::UfsStreamHandleCtx(UnionFs::UfsLayerCtx const &,_FILE_OBJECT const &,UnionFs::HandleCtxFlags)
+0x140014e44 <lambda_e5d8ea48da01c435e7d77d60c3f41ae3>::operator()
+0x140014f2c UnionFs::UfsStreamHandleCtx::AddSubContext(_FLT_INSTANCE const &,_FILE_OBJECT const &,ulong,_FILE_INFORMATION_CLASS,uchar,UnionFs::StackEventTracer &,bool)
+0x1400152b4 UnionFs::UfsInstanceCtx::AddUnion(utl::shared_ptr<UnionFs::UfsUnionCtx>,UnionFs::StackEventTracer &)
+0x1400154b0 UnionFs::UfsStreamHandleCtx::BuildEnumerationSourceList(UnionFs::StackEventTracer &,bool)
+0x140015cfc UnionFs::UfsStreamHandleCtx::CreateShadowFsContext2(utl::shared_ptr<UnionFs::UfsLayerCtx> &&,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&ZwClose(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>> &&,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>> &&,UnionFs::StackEventTracer &)
+0x140015e94 UnionFs::UfsStreamHandleCtx::EnumerateDirectoryWithMerge(_FILE_INFORMATION_CLASS,_UNICODE_STRING const &,ulong,uchar,UnionFs::EnumerateDirResults &,UnionFs::StackEventTracer &,bool)
+0x140016420 UnionFs::UfsStreamHandleCtx::EnumerateLayeredDirectories(_UNICODE_STRING const &,ulong,UnionFs::StackEventTracer &)
+0x1400166a0 UnionFs::UfsInstanceCtx::FltAllocAndInit(_FLT_INSTANCE const &,_FLT_VOLUME const &,_FLT_FILESYSTEM_TYPE,wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x140016b24 UnionFs::UfsStreamCtx::FltAllocAndInit(_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::UfsFileCtx const &,wistd::unique_ptr<UnionFs::UfsStreamCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x140016e34 UnionFs::UfsStreamHandleCtx::FltAllocAndInit(UnionFs::UfsLayerCtx const &,_FILE_OBJECT const &,_UNICODE_STRING const &,_UNICODE_STRING const &,_FLT_CALLBACK_DATA const &,wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x140016e7c UnionFs::UfsStreamHandleCtx::FltAllocAndInit(UnionFs::UfsLayerCtx const &,_FILE_OBJECT const &,_UNICODE_STRING const &,_UNICODE_STRING const &,UnionFs::HandleCtxFlags,wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x140017144 UnionFs::UfsInstanceCtx::FltGet(_FILE_OBJECT const &,bool,wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x1400172a8 UnionFs::UfsInstanceCtx::FltGet(_FLT_INSTANCE const &,bool,wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x1400173c4 UnionFs::UfsStreamHandleCtx::FltGet(_FLT_INSTANCE const &,_FILE_OBJECT const &)
+0x140017478 UnionFs::UfsStreamHandleCtx::FltGet(_FLT_INSTANCE const &,_FILE_OBJECT const &,bool,utl::pair<wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::shared_ptr<UnionFs::UfsUnionCtx>> &,UnionFs::StackEventTracer &)
+0x14001769c UnionFs::UfsFileCtx::FltGetSet(_FLT_INSTANCE const &,_FILE_OBJECT &,wistd::unique_ptr<UnionFs::UfsFileCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &,UnionFs::UfsFileID *)
+0x1400179a8 UnionFs::UfsStreamCtx::FltGetSet(_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::UfsFileCtx const &,wistd::unique_ptr<UnionFs::UfsStreamCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x140017ccc UnionFs::UfsFileCtx::FltSet(_FLT_INSTANCE const &,_FILE_OBJECT &,wistd::unique_ptr<UnionFs::UfsFileCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &,_FLT_SET_CONTEXT_OPERATION)
+0x140017fe4 UnionFs::UfsStreamHandleCtx::FltSet(_FLT_INSTANCE const &,_FILE_OBJECT const &,wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x140018110 UnionFs::UfsInstanceCtx::ForgetDependentUnion(utl::shared_ptr<UnionFs::UfsUnionCtx>)
+0x14001824c UnionFs::UfsStreamHandleCtx::GetNormalizedScratchRootPath(wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &,bool)
+0x1400183c4 UnionFs::UfsStreamHandleCtx::GetOpenedScratchRootPath(wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &,bool)
+0x1400185c4 UnionFs::UfsFileCtx::GetOrCreateFileID(_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::UfsUnionCtx &,UnionFs::UfsFileID &,UnionFs::StackEventTracer &,UnionFs::UfsStreamHandleCtx const *)
+0x140018bb0 UnionFs::UfsStreamHandleCtx::IsDirectoryEmpty(bool *,UnionFs::StackEventTracer &,bool)
+0x140018ddc UnionFs::UfsStreamHandleCtx::MergeEnumerationResults(_FILE_INFORMATION_CLASS,UnionFs::MergeResults &,UnionFs::StackEventTracer &)
+0x1400193c4 UnionFs::UfsStreamHandleCtx::PrepareEnumerationContexts(ulong,_FILE_INFORMATION_CLASS,uchar,UnionFs::StackEventTracer &)
+0x1400195dc UnionFs::UfsInstanceCtx::RememberDependentUnion(utl::shared_ptr<UnionFs::UfsUnionCtx>,UnionFs::StackEventTracer &)
+0x1400197a8 UnionFs::UfsStreamCtx::RememberSFO(_FILE_OBJECT &,UnionFs::StackEventTracer &)
+0x14001995c UnionFs::UfsInstanceCtx::RemoveDependentUnions(void)
+0x140019d08 UnionFs::UfsStreamHandleCtx::ResetEnumerationContexts(bool)
+0x140019da0 UnionFs::UfsStreamHandleCtx::SetBackingLayer(UnionFs::UfsLayerCtx &)
+0x140019e0c UnionFs::UfsFileCtx::SetFileID(UnionFs::UfsFileID const &)
+0x140019e60 UnionFs::UfsStreamHandleCtx::TryGetBackingLayer(void)
+0x140019ef4 UnionFs::UfsStreamHandleCtx::TryGetScratchLayer(void)
+0x140019f68 UnionFs::UfsStreamHandleCtx::TryLockOwningUnion(void)
+0x14001a024 utl::_Tree<_GUID,utl::pair<_GUID const,utl::weak_ptr<UnionFs::UfsUnionCtx>>,UnionFs::Utils::GuidComparator,utl::allocator<utl::pair<_GUID const,utl::weak_ptr<UnionFs::UfsUnionCtx>>>,0>::_InsertAt(utl::pair<utl::_TreeNode<utl::pair<_GUID const,utl::weak_ptr<UnionFs::UfsUnionCtx>>> *,bool> const &,utl::_TreeNode<utl::pair<_GUID const,utl::weak_ptr<UnionFs::UfsUnionCtx>>> *)
+0x14001a130 utl::vector<utl::unique_ptr<UnionFs::UfsEnumContext,utl::default_delete<UnionFs::UfsEnumContext>>,utl::allocator<utl::unique_ptr<UnionFs::UfsEnumContext,utl::default_delete<UnionFs::UfsEnumContext>>>>::_SetCapacity(unsigned __int64)
+0x14001a234 utl::vector<utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>>,utl::allocator<utl::unique_ptr<UnionFs::UfsEnumSource,utl::default_delete<UnionFs::UfsEnumSource>>>>::_SetCapacity(unsigned __int64)
+0x14001a338 utl::vector<utl::weak_ptr<UnionFs::UfsUnionCtx>,utl::allocator<utl::weak_ptr<UnionFs::UfsUnionCtx>>>::_SetCapacity(unsigned __int64)
+0x14001a450 Feature_1613393208__private_IsEnabledDeviceUsageNoInline
+0x14001a488 Feature_1613393208__private_IsEnabledFallback
+0x14001a4a4 Feature_3760603450__private_IsEnabledDeviceUsageNoInline
+0x14001a4dc Feature_3760603450__private_IsEnabledFallback
+0x14001a4f8 utl::make_unique<UnionFs::LinkContext,UnionFs::LinkContext,0>(UnionFs::LinkContext &&)
+0x14001a568 utl::make_unique<UnionFs::RenameContext,UnionFs::RenameContext,0>(UnionFs::RenameContext &&)
+0x14001a630 UnionFs::RenameContext::RenameContext(utl::shared_ptr<UnionFs::UfsPathCachePayload>,utl::shared_ptr<UnionFs::UfsPathCachePayload>,wistd::unique_ptr<_FLT_FILE_NAME_INFORMATION,wil::function_deleter<void (*)(_FLT_FILE_NAME_INFORMATION *),&FltReleaseFileNameInformation(_FLT_FILE_NAME_INFORMATION *)>>,wistd::unique_ptr<_FLT_FILE_NAME_INFORMATION,wil::function_deleter<void (*)(_FLT_FILE_NAME_INFORMATION *),&FltReleaseFileNameInformation(_FLT_FILE_NAME_INFORMATION *)>>,utl::unique_ptr<UnionFs::CONTAINER_ROOT_ID,utl::default_delete<UnionFs::CONTAINER_ROOT_ID>>,utl::unique_ptr<UnionFs::CONTAINER_ROOT_ID,utl::default_delete<UnionFs::CONTAINER_ROOT_ID>>,UnionFs::UfsLayerCtx const *,UnionFs::UfsLayerCtx *,UnionFs::RenameFlags)
+0x14001a778 wil::details::lambda_call<<lambda_29c72fc68805dc382815b6e73037d70f> >::~lambda_call<<lambda_29c72fc68805dc382815b6e73037d70f> >
+0x14001a824 wil::details::lambda_call<<lambda_50fd21b03954a7184790f9c5910b5b6f> >::~lambda_call<<lambda_50fd21b03954a7184790f9c5910b5b6f> >
+0x14001a8fc wil::details::lambda_call<<lambda_7d4772a76a9248a2016a1367551e9ccf> >::~lambda_call<<lambda_7d4772a76a9248a2016a1367551e9ccf> >
+0x14001a9e4 wil::details::lambda_call<<lambda_f83a153429767fb89d9a871c336c4a06> >::~lambda_call<<lambda_f83a153429767fb89d9a871c336c4a06> >
+0x14001aa60 utl::unique_ptr<UnionFs::CleanupContext,utl::default_delete<UnionFs::CleanupContext>>::~unique_ptr<UnionFs::CleanupContext,utl::default_delete<UnionFs::CleanupContext>>(void)
+0x14001aae4 utl::unique_ptr<UnionFs::LinkContext,utl::default_delete<UnionFs::LinkContext>>::~unique_ptr<UnionFs::LinkContext,utl::default_delete<UnionFs::LinkContext>>(void)
+0x14001ab44 utl::unique_ptr<UnionFs::RenameContext,utl::default_delete<UnionFs::RenameContext>>::~unique_ptr<UnionFs::RenameContext,utl::default_delete<UnionFs::RenameContext>>(void)
+0x14001ab84 UnionFs::RenameContext::~RenameContext(void)
+0x14001ac18 utl::unique_ptr<UnionFs::LinkContext,utl::default_delete<UnionFs::LinkContext>>::operator=(utl::unique_ptr<UnionFs::LinkContext,utl::default_delete<UnionFs::LinkContext>> &&)
+0x14001ac90 wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>>::operator=(wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &&)
+0x14001acd4 UnionFs::HandleHardLinkInfo(UnionFs::UfsStreamHandleCtx const &,_FLT_CALLBACK_DATA &,UnionFs::StackEventTracer &)
+0x14001ae04 UnionFs::HandlePreQueryVolumeInfo(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::PreQueryVolumeResults &)
+0x14001b0b0 UnionFs::UnionFsFilter::PostCleanup(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void *,ulong)
+0x14001b2b0 UnionFs::UnionFsFilter::PostQueryInfo(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void *,ulong)
+0x14001b42c UnionFs::PostRename(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,void *,UnionFs::StackEventTracer &)
+0x14001bc50 UnionFs::UnionFsFilter::PostSetInfo(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void *,ulong)
+0x14001bea0 UnionFs::UnionFsFilter::PreCleanup(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x14001c6c0 UnionFs::UnionFsFilter::PreQueryInfo(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x14001cf30 UnionFs::UnionFsFilter::PreQueryVolumeInfo(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x14001cfa4 UnionFs::PreRename(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,void * *,UnionFs::StackEventTracer &,UnionFs::UfsStreamHandleCtx const *)
+0x14001ff6c UnionFs::PreSetDispositionInformation(UnionFs::UfsStreamHandleCtx const &,_FLT_RELATED_OBJECTS const &,_FLT_CALLBACK_DATA &)
+0x1400201bc UnionFs::PreSetHardLink(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,void * *,UnionFs::StackEventTracer &,UnionFs::UfsStreamHandleCtx const *)
+0x140022290 UnionFs::UnionFsFilter::PreSetInfo(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x1400226b0 UnionFs::PrepareForDelete(_FLT_CALLBACK_DATA &,_FLT_RELATED_OBJECTS const &,UnionFs::UfsStreamHandleCtx const &,UnionFs::UfsFileCtx &,UnionFs::StackEventTracer &)
+0x140022a44 RtlUnicodeStringCopy(_UNICODE_STRING *,_UNICODE_STRING const *)
+0x140022b4c utl::shared_ptr<UnionFs::UfsPathTree>::operator=(utl::shared_ptr<UnionFs::UfsPathTree> const &)
+0x140022b8c UnionFs::UfsInstanceTierNode::AllocAndInit(_FLT_INSTANCE const &,utl::unique_ptr<UnionFs::UfsInstanceTierNode,utl::default_delete<UnionFs::UfsInstanceTierNode>> &,UnionFs::StackEventTracer &)
+0x140022dac UnionFs::UfsPathTierNode::SetPayload(utl::shared_ptr<UnionFs::UfsTablePayload>)
+0x140022dfc UnionFs::UfsInstanceTierNode::SetVolumeRootMapping(utl::shared_ptr<UnionFs::UfsTablePayload>,utl::shared_ptr<UnionFs::UfsUnionCtx> const &,UnionFs::StackEventTracer &)
+0x140022f24 UnionFs::UfsInstanceTierNode::UpdateMaxStoredPathLengthDiff(ushort,UnionFs::StackEventTracer &)
+0x140022f80 UnionFs::UfsLayerCtx::~UfsLayerCtx(void)
+0x140023038 UnionFs::UfsLayerCtx::AllocAndInitShared(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,int,utl::shared_ptr<UnionFs::UfsLayerCtx> &,UnionFs::StackEventTracer &)
+0x140023360 UnionFs::UfsLayerCtx::GetNormalizedLayerRootPath(_UNICODE_STRING &,bool)
+0x140023410 utl::_RefCountVtable<utl::_RefCountNormal<UnionFs::UfsLayerCtx *,utl::default_delete<UnionFs::UfsLayerCtx>,utl::allocator<int>>,0>::_CallDeleter(void)
+0x140023450 utl::_RefCountVtable<utl::_RefCountNormal<UnionFs::UfsPathCachePayload *,utl::default_delete<UnionFs::UfsPathCachePayload>,utl::allocator<int>>,0>::_FreeRefCount(void)
+0x140023474 utl::make_unique_pool<gsl::byte [0],256,1835943509,0>(unsigned __int64)
+0x1400234d4 UnionFs::UnionFsFilter::GenerateFileName(_FLT_INSTANCE const &,_FILE_OBJECT &,ulong,bool *,_FLT_NAME_CONTROL *,UnionFs::StackEventTracer &,_FLT_CALLBACK_DATA *)
+0x140023b20 UnionFs::UnionFsFilter::GenerateFileNameCallback(_FLT_INSTANCE *,_FILE_OBJECT *,_FLT_CALLBACK_DATA *,ulong,uchar *,_FLT_NAME_CONTROL *)
+0x140023c18 UnionFs::UnionFsFilter::GeneratePostCreateName(_FLT_INSTANCE const &,_FILE_OBJECT const &,ulong,UnionFs::UfsStreamHandleCtx &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &,_FLT_INSTANCE const *)
+0x140023e2c UnionFs::UnionFsFilter::GeneratePostCreateName(_FLT_INSTANCE const &,_FILE_OBJECT const &,ulong,UnionFs::UfsStreamHandleCtx &,_FLT_NAME_CONTROL *,UnionFs::StackEventTracer &,_FLT_INSTANCE const *)
+0x140023f24 UnionFs::UnionFsFilter::GeneratePreCreateNormalizedName(_FLT_INSTANCE const &,_FILE_OBJECT const &,_FLT_CALLBACK_DATA &,ulong,_FLT_NAME_CONTROL *,UnionFs::StackEventTracer &)
+0x140025768 UnionFs::UnionFsFilter::GeneratePreCreateOpenedName(_FLT_INSTANCE const &,_FILE_OBJECT const &,ulong,_FLT_NAME_CONTROL *,UnionFs::StackEventTracer &,_FLT_CALLBACK_DATA *)
+0x140025bfc UnionFs::UnionFsFilter::NormalizeNameComponentEx(_FLT_INSTANCE const &,_FILE_OBJECT const &,_UNICODE_STRING const &,ushort,_UNICODE_STRING const &,_FILE_NAMES_INFORMATION *,ulong,ulong,void * *,UnionFs::StackEventTracer &)
+0x1400266c0 UnionFs::UnionFsFilter::NormalizeNameComponentExCallback(_FLT_INSTANCE *,_FILE_OBJECT *,_UNICODE_STRING const *,ushort,_UNICODE_STRING const *,_FILE_NAMES_INFORMATION *,ulong,ulong,void * *)
+0x1400267d0 UnionFs::UnionFsFilter::PassthroughNameQuery(UnionFs::Utils::NameInfoParams,ulong,_FLT_NAME_CONTROL *,UnionFs::StackEventTracer &)
+0x1400268f4 wistd::function<bool (long)>::function<bool (long)>(wistd::function<bool (long)> const &)
+0x140026938 UnionFs::UfsPathTable::UfsPathTable(UnionFs::PATH_TABLE_CONFIGURATION)
+0x1400269ec UnionFs::UfsPathCache::~UfsPathCache(void)
+0x140026ac4 UnionFs::UfsPathCacheListItem::~UfsPathCacheListItem(void)
+0x140026be8 <lambda_b063b8ee95ec9fe25fbc19238d8cc4d9>::operator()
+0x140026ce4 <lambda_b9562ce45c6f76fa271705af6b9707c0>::operator()
+0x140026ef8 <lambda_eb4d02aaec6876dc9eb709da937797b7>::operator()
+0x140027038 <lambda_fda386a36866e0eaad095fb1d7d1b6b1>::operator()
+0x140027580 wistd::__function::__func<<lambda_073de178abc0a2607926728a92f2c552>,bool __cdecl(long)>::operator()
+0x1400275a0 wistd::__function::__func<<lambda_224dfcb6b58a8501349258a73faf2750>,long __cdecl(UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)>::operator()
+0x140027680 wistd::__function::__func<<lambda_b9562ce45c6f76fa271705af6b9707c0>,long __cdecl(utl::shared_ptr<UnionFs::UfsTablePayload>,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (__cdecl*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource> > &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (__cdecl*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource> > &> &,UnionFs::StackEventTracer &)>::operator()
+0x1400276d0 wistd::__function::__func<<lambda_fda386a36866e0eaad095fb1d7d1b6b1>,long __cdecl(UnionFs::UfsPathTierNode const &,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (__cdecl*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource> > &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (__cdecl*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource> > &> &,UnionFs::StackEventTracer &)>::operator()
+0x1400276f8 UnionFs::UfsPathCache::AddToCacheListAfterInsertion(UnionFs::UfsPathCachePayload &)
+0x1400277dc UnionFs::UfsPathCache::AllocAndInit(utl::unique_ptr<UnionFs::UfsPathCache,utl::default_delete<UnionFs::UfsPathCache>> &,UnionFs::StackEventTracer &)
+0x140027958 UnionFs::UfsPathCache::CollapseSubtree(_FLT_INSTANCE const &,_UNICODE_STRING const &,bool *,UnionFs::StackEventTracer &)
+0x140027b48 UnionFs::UfsPathCache::DeleteEntry(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,UnionFs::StackEventTracer &,UnionFs::PathTableOptions,UnionFs::UfsUnionCtx const *)
+0x140027bd8 UnionFs::UfsPathCache::InsertEntry(_FLT_INSTANCE const &,_FLT_FILE_NAME_INFORMATION &,UnionFs::InsertEntryFlags,UnionFs::InsertEntryResults &,utl::shared_ptr<UnionFs::UfsPathCachePayload> &,UnionFs::StackEventTracer &,utl::shared_ptr<UnionFs::UfsUnionCtx> const *)
+0x140027d14 UnionFs::UfsPathCache::InsertEntry(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,UnionFs::InsertEntryFlags,UnionFs::InsertEntryResults &,utl::shared_ptr<UnionFs::UfsPathCachePayload> &,UnionFs::StackEventTracer &,utl::shared_ptr<UnionFs::UfsUnionCtx> const *)
+0x1400281c8 UnionFs::UfsPathCache::InvalidatePath(_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::StackEventTracer &,bool)
+0x140028308 UnionFs::UfsPathCache::LookupEntry(_FLT_INSTANCE const &,_FLT_FILE_NAME_INFORMATION &,UnionFs::LookupEntryFlags,UnionFs::LookupEntryResults &,UnionFs::StackEventTracer &)
+0x1400283e4 UnionFs::UfsPathCache::LookupEntryPriv(_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::LookupEntryFlags,UnionFs::PrivateLookupEntryFlags,UnionFs::LookupEntryResults &,UnionFs::StackEventTracer &)
+0x140028714 UnionFs::UfsPathCache::ProcessSubtreeCollapseList(bool *,UnionFs::StackEventTracer &)
+0x1400289a4 UnionFs::UfsPathCache::RemoveFromCacheList(UnionFs::UfsPathCachePayload &,bool)
+0x140028ae0 wistd::__function::__func<<lambda_073de178abc0a2607926728a92f2c552>,bool __cdecl(long)>::__move
+0x140028b00 wistd::__function::__func<<lambda_224dfcb6b58a8501349258a73faf2750>,long __cdecl(UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)>::__move
+0x140028b20 wistd::__function::__func<<lambda_b9562ce45c6f76fa271705af6b9707c0>,long __cdecl(utl::shared_ptr<UnionFs::UfsTablePayload>,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (__cdecl*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource> > &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (__cdecl*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource> > &> &,UnionFs::StackEventTracer &)>::__move
+0x140028b40 wistd::__function::__func<<lambda_fda386a36866e0eaad095fb1d7d1b6b1>,long __cdecl(UnionFs::UfsPathTierNode const &,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (__cdecl*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource> > &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (__cdecl*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource> > &> &,UnionFs::StackEventTracer &)>::__move
+0x140028b5c wistd::__throw_bad_function_call(void)
+0x140028b63 nullsub_2
+0x140028b6c UnionFs::UfsPathCacheManager::UfsPathCacheManager(void)
+0x140028d20 utl::_Tree<UnionFs::UfsPathCache *,UnionFs::UfsPathCache *,utl::less<UnionFs::UfsPathCache *>,utl::allocator<UnionFs::UfsPathCache *>,0>::~_Tree<UnionFs::UfsPathCache *,UnionFs::UfsPathCache *,utl::less<UnionFs::UfsPathCache *>,utl::allocator<UnionFs::UfsPathCache *>,0>(void)
+0x140028db0 wil::details::lambda_call<<lambda_90c8f2e607214e2792b7aa8cdd49375f> >::~lambda_call<<lambda_90c8f2e607214e2792b7aa8cdd49375f> >
+0x140028e7c wil::details::lambda_call<<lambda_9559f04a20e41150acbfaba3f61ca883> >::~lambda_call<<lambda_9559f04a20e41150acbfaba3f61ca883> >
+0x140028f18 UnionFs::UfsPathCacheManager::~UfsPathCacheManager(void)
+0x140028f70 UnionFs::UfsPathCacheManager::AddToRemovalList(utl::unique_ptr<UnionFs::UfsPathCacheListItem,utl::default_delete<UnionFs::UfsPathCacheListItem>> &&)
+0x140028fec UnionFs::UfsPathCacheManager::AllocAndInit(utl::unique_ptr<UnionFs::UfsPathCacheManager,utl::default_delete<UnionFs::UfsPathCacheManager>> &,UnionFs::StackEventTracer &)
+0x1400291a0 UnionFs::UfsPathCacheManager::RemovalListWorker(_FLT_GENERIC_WORKITEM *,void *,void *)
+0x140029248 UnionFs::UfsPathCacheManager::RemovalListWorkerImpl(UnionFs::StackEventTracer &)
+0x140029760 UnionFs::UfsPathCacheManager::RemovalTimerDpcRoutine(_KDPC *,void *,void *,void *)
+0x14002985c UnionFs::UfsPathCacheManager::StopCacheManagerWorkers(void)
+0x1400299cc UnionFs::UfsPathCacheManager::TransferFromCacheAgingToRemovalList(UnionFs::UfsPathCacheListItem &,UnionFs::PayloadRemovalReason,bool)
+0x140029ab0 UnionFs::UfsPathCacheManager::TrimmerWorker(_FLT_GENERIC_WORKITEM *,void *,void *)
+0x140029ad0 UnionFs::UfsPathCacheManager::TrimmerWorkerImpl(void)
+0x14002a02c utl::_HashTable<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,UnionFs::UfsPathCachePayload::SidHash,UnionFs::UfsPathCachePayload::SidEqualsPred,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>,0>::_InsertImpl<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>(wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &&)
+0x14002a280 utl::shared_ptr<UnionFs::UfsPathCachePayload>::reset<UnionFs::UfsPathCachePayload,0>(UnionFs::UfsPathCachePayload *)
+0x14002a380 UnionFs::UfsPathCachePayload::UfsPathCachePayload(utl::unique_ptr<UnionFs::UfsPathCachePayloadNP const,utl::default_delete<UnionFs::UfsPathCachePayloadNP const>>,utl::shared_ptr<UnionFs::UfsLayerCtx>,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&FltClose(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>,utl::unique_ptr<_SECURITY_DESCRIPTOR,utl::default_delete<_SECURITY_DESCRIPTOR>>,bool)
+0x14002a55c UnionFs::UfsPathCachePayload::UfsPathCachePayload(utl::unique_ptr<UnionFs::UfsPathCachePayloadNP const,utl::default_delete<UnionFs::UfsPathCachePayloadNP const>>,bool)
+0x14002a64c UnionFs::UfsPathCachePayloadNP::UfsPathCachePayloadNP(void)
+0x14002a7d4 utl::_HashTable<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,UnionFs::UfsPathCachePayload::SidHash,UnionFs::UfsPathCachePayload::SidEqualsPred,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>,0>::~_HashTable<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,UnionFs::UfsPathCachePayload::SidHash,UnionFs::UfsPathCachePayload::SidEqualsPred,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>,0>(void)
+0x14002a844 UnionFs::UfsPathCachePayload::~UfsPathCachePayload(void)
+0x14002aa18 UnionFs::UfsPathCachePayloadNP::~UfsPathCachePayloadNP(void)
+0x14002aa54 <lambda_36400d8c6255eeb702107f507080889a>::operator()
+0x14002ab40 UnionFs::UfsPathCachePayloadNP::AllocAndInit(utl::unique_ptr<UnionFs::UfsPathCachePayloadNP,utl::default_delete<UnionFs::UfsPathCachePayloadNP>> &,UnionFs::StackEventTracer &)
+0x14002ac2c UnionFs::UfsPathCachePayload::AllocAndInitShared(_FLT_CALLBACK_DATA &,UnionFs::UfsLayerCtx const &,utl::shared_ptr<UnionFs::UfsLayerCtx>,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &&,utl::pair<utl::shared_ptr<UnionFs::UfsPathCachePayload>,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>> &,UnionFs::StackEventTracer &,utl::pair<_UNICODE_STRING const &,_UNICODE_STRING const &> *)
+0x14002b49c UnionFs::UfsPathCachePayload::AllocAndInitSharedEmpty(utl::shared_ptr<UnionFs::UfsPathCachePayload> &,UnionFs::StackEventTracer &,bool)
+0x14002b674 UnionFs::UfsPathCachePayload::AllocAndInitSharedForTombstone(utl::shared_ptr<UnionFs::UfsUnionCtx> &&,utl::unique_ptr<UnionFs::CONTAINER_ROOT_ID const,utl::default_delete<UnionFs::CONTAINER_ROOT_ID const>> &&,TombstoneState,utl::shared_ptr<UnionFs::UfsPathCachePayload> &,UnionFs::StackEventTracer &,_UNICODE_STRING const *)
+0x14002b8c8 UnionFs::UfsPathCachePayload::AllocateCacheControl(UnionFs::UfsPathCache &,_FLT_INSTANCE const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &&,UnionFs::StackEventTracer &)
+0x14002ba3c UnionFs::UfsPathCachePayload::CheckAndCacheCallerAccess(_FLT_CALLBACK_DATA &,ulong *,UnionFs::StackEventTracer &,bool)
+0x14002be74 UnionFs::UfsPathCachePayload::ConvertToSoftTombstone(utl::shared_ptr<UnionFs::UfsUnionCtx>,_FLT_FILE_NAME_INFORMATION &,UnionFs::SoftTombstoneReason,UnionFs::StackEventTracer &)
+0x14002bfa4 UnionFs::UfsPathCachePayload::ConvertToSoftTombstone(utl::shared_ptr<UnionFs::UfsUnionCtx>,_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::SoftTombstoneReason,UnionFs::StackEventTracer &)
+0x14002c1d8 UnionFs::UfsPathCachePayload::ConvertToSoftTombstonePriv(utl::shared_ptr<UnionFs::UfsUnionCtx>,utl::unique_ptr<UnionFs::CONTAINER_ROOT_ID,utl::default_delete<UnionFs::CONTAINER_ROOT_ID>> &&,UnionFs::SoftTombstoneReason,UnionFs::StackEventTracer &)
+0x14002c730 UnionFs::UfsPathCachePayload::HardenTombstone(UnionFs::StackEventTracer &)
+0x14002c998 UnionFs::UfsPathCachePayload::InvalidateNoRevertSoftTombstone(_TAGGED_SOURCE)
+0x14002caa4 UnionFs::UfsPathCachePayload::IsHardTombstone(bool *,UnionFs::StackEventTracer &,bool)
+0x14002cb40 UnionFs::UfsPathCachePayload::IsMapping(void)
+0x14002cb70 UnionFs::UfsPathCachePayload::IsPayloadLocked(void)
+0x14002cba0 UnionFs::UfsTablePayload::IsPayloadLockedShared(void)
+0x14002cbb0 UnionFs::UfsPathCachePayload::IsPayloadLockedExclusive(void)
+0x14002cbe0 UnionFs::UfsPathCachePayload::IsPayloadLockedShared(void)
+0x14002cc40 UnionFs::UfsPathCachePayload::LockPayloadExclusive(void)
+0x14002cc70 UnionFs::UfsTablePayload::LockPayloadExclusive(void)
+0x14002cc80 UnionFs::UfsPathCachePayload::LockPayloadShared(void)
+0x14002ccb0 UnionFs::UfsPathCachePayload::MarkAccessed(UnionFs::UfsPathCache &)
+0x14002cd78 UnionFs::UfsPathCachePayload::MarkRenamed(wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,UnionFs::StackEventTracer &)
+0x14002d058 UnionFs::UfsPathCachePayload::MarkReplaced(UnionFs::StackEventTracer &)
+0x14002d260 UnionFs::UfsPathCachePayload::PayloadLockTypeSupported(void)
+0x14002d270 UnionFs::UfsTablePayload::PayloadLockTypeSupported(void)
+0x14002d27c UnionFs::UfsPathCachePayload::RevertSoftTombstone(void)
+0x14002d5c4 UnionFs::UfsPathCachePayload::RevertSoftTombstone(UnionFs::StackEventTracer &)
+0x14002d618 UnionFs::UfsPathCachePayload::WaitForSoftTombstone(bool,UnionFs::StackEventTracer &)
+0x14002d790 utl::_RefCountVtable<utl::_RefCountNormal<UnionFs::UfsPathCachePayload *,utl::default_delete<UnionFs::UfsPathCachePayload>,utl::allocator<int>>,0>::_CallDeleter(void)
+0x14002d7d4 utl::_HashTable<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,UnionFs::UfsPathCachePayload::SidHash,UnionFs::UfsPathCachePayload::SidEqualsPred,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>,0>::_Rehash(uchar)
+0x14002d90c Feature_4009908538__private_IsEnabledDeviceUsageNoInline
+0x14002d944 Feature_4009908538__private_IsEnabledFallback
+0x14002d960 UnionFs::UfsPathTierNode::AddPayloadToInnerNode(utl::shared_ptr<UnionFs::UfsTablePayload>)
+0x14002d9d4 UnionFs::UfsPathTierNode::AllocAndInitEmptyNode(_UNICODE_STRING const &,utl::shared_ptr<UnionFs::UfsUnionCtx> const &,utl::unique_ptr<UnionFs::UfsPathTierNode,utl::default_delete<UnionFs::UfsPathTierNode>> &,UnionFs::StackEventTracer &,UnionFs::PathTierNodeFlags)
+0x14002db7c UnionFs::UfsPathTierNode::AllocAndInitInnerNode(_UNICODE_STRING const &,utl::shared_ptr<UnionFs::UfsUnionCtx> const &,utl::unique_ptr<UnionFs::UfsPathTierNode,utl::default_delete<UnionFs::UfsPathTierNode>> &,UnionFs::StackEventTracer &)
+0x14002dc6c UnionFs::UfsPathTierNode::AllocAndInitInnerShortNameNode(_UNICODE_STRING const &,utl::shared_ptr<UnionFs::UfsUnionCtx> const &,utl::shared_ptr<UnionFs::UfsPathTree>,UnionFs::UfsPathTierNode &,utl::unique_ptr<UnionFs::UfsPathTierNode,utl::default_delete<UnionFs::UfsPathTierNode>> &,UnionFs::StackEventTracer &)
+0x14002dd90 UnionFs::UfsPathTierNode::AllocAndInitPayloadNode(_UNICODE_STRING const &,utl::shared_ptr<UnionFs::UfsUnionCtx> const &,utl::shared_ptr<UnionFs::UfsTablePayload>,utl::unique_ptr<UnionFs::UfsPathTierNode,utl::default_delete<UnionFs::UfsPathTierNode>> &,UnionFs::StackEventTracer &,utl::shared_ptr<UnionFs::UfsPathTree> *,UnionFs::PathTierNodeFlags)
+0x14002dedc UnionFs::UfsPathTierNode::AllocAndInitPayloadShortNameNode(_UNICODE_STRING const &,utl::shared_ptr<UnionFs::UfsUnionCtx> const &,utl::shared_ptr<UnionFs::UfsTablePayload>,UnionFs::UfsPathTierNode &,utl::unique_ptr<UnionFs::UfsPathTierNode,utl::default_delete<UnionFs::UfsPathTierNode>> &,UnionFs::StackEventTracer &,utl::shared_ptr<UnionFs::UfsPathTree> *)
+0x14002e040 UnionFs::UfsPathTierNode::ClearOwningUnion(void)
+0x14002e0ac UnionFs::UfsPathTierNode::ConvertFinalNodeToInner(utl::shared_ptr<UnionFs::UfsPathTree>,UnionFs::StackEventTracer &)
+0x14002e144 UnionFs::UfsPathTierNode::OnlyDependentUnion(UnionFs::UfsUnionCtx const &)
+0x14002e1c0 UnionFs::UfsPathTierNode::RBComparePathTierNodes(void *,_RTL_BALANCED_NODE *)
+0x14002e24c UnionFs::UfsPathTierNode::RemoveDependentUnion(UnionFs::UfsUnionCtx const &)
+0x14002e2ec UnionFs::UfsPathTierNode::SetOwningUnion(utl::shared_ptr<UnionFs::UfsUnionCtx> const &)
+0x14002e374 utl::unique_ptr<UnionFs::UfsPathTierNode,utl::default_delete<UnionFs::UfsPathTierNode>>::reset(UnionFs::UfsPathTierNode *)
+0x14002e3ec wil::details::lambda_call<<lambda_d873fa54eef333d66018b5b0729b0ffe> >::~lambda_call<<lambda_d873fa54eef333d66018b5b0729b0ffe> >
+0x14002e444 utl::list<UnionFs::UfsPathTierNode *,utl::allocator<UnionFs::UfsPathTierNode *>>::~list<UnionFs::UfsPathTierNode *,utl::allocator<UnionFs::UfsPathTierNode *>>(void)
+0x14002e488 <lambda_2415cd067be6410a9ce9a2da0d0b12f1>::operator()
+0x14002e5a8 <lambda_3f3c4ece2fa46cfeb7e142451b58408a>::operator()
+0x14002e63c <lambda_5e5f1ca0a8ae2b41318f02c1e2dca1ef>::operator()
+0x14002e7d0 <lambda_74ef00246ed4f39f4b3952b432c6c5e8>::operator()
+0x14002eaa0 <lambda_818ab5a8893e5f538cf0e8f002adaa8b>::operator()
+0x14002eb28 <lambda_d70ae9a8789ced8bfda419a8be493431>::operator()
+0x14002ec80 wistd::__function::__func<<lambda_38760aef673482de4d7d8c6dbeee7f3a>,long __cdecl(UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)>::operator()
+0x14002ed20 wistd::__function::__func<<lambda_7c2b66d32fb45c17c69f59d16ebb9bf3>,long __cdecl(UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)>::operator()
+0x14002ee90 wistd::function<long (utl::shared_ptr<UnionFs::UfsTablePayload>,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &> &,UnionFs::StackEventTracer &)>::operator()(utl::shared_ptr<UnionFs::UfsTablePayload>,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &> &,UnionFs::StackEventTracer &)
+0x14002eef4 UnionFs::UfsPathTable::AddOrReplaceSubtree(UnionFs::UfsPathTierNode &,utl::shared_ptr<UnionFs::UfsPathTree>,UnionFs::StackEventTracer &,UnionFs::UfsPathTierNode *)
+0x14002f220 UnionFs::UfsPathTierNode::ClearPayload(void)
+0x14002f260 UnionFs::UfsPathTable::Delete(_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::StackEventTracer &,UnionFs::PathTableOptions,UnionFs::UfsUnionCtx const *)
+0x140030c18 UnionFs::UfsPathTierNode::GetOwningUnion(void)
+0x140030c78 UnionFs::UfsInstanceTierNode::HasVolumeRootMapping(void)
+0x140030cfc UnionFs::UfsPathTable::InitializeRundown(UnionFs::StackEventTracer &)
+0x140030d98 UnionFs::UfsPathTable::Insert(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,UnionFs::InsertResults &,utl::shared_ptr<UnionFs::UfsTablePayload> &,UnionFs::StackEventTracer &,UnionFs::PathTableOptions,wistd::function<long (utl::shared_ptr<UnionFs::UfsTablePayload>,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &> &,UnionFs::StackEventTracer &)> *,utl::shared_ptr<UnionFs::UfsUnionCtx> const *)
+0x140030f78 UnionFs::UfsPathTable::InsertPriv(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,UnionFs::InsertResults &,utl::shared_ptr<UnionFs::UfsTablePayload> &,UnionFs::StackEventTracer &,UnionFs::PathTableOptions,utl::pair<utl::shared_ptr<UnionFs::UfsPathTree>,ushort> *,wistd::function<long (utl::shared_ptr<UnionFs::UfsTablePayload>,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &> &,UnionFs::StackEventTracer &)> *,utl::shared_ptr<UnionFs::UfsUnionCtx> const *)
+0x140035320 UnionFs::UfsPathTable::InsertPrivCallout(UnionFs::UFS_CALLOUT_PARAMETERS *)
+0x140035380 UnionFs::UfsPathTable::LockPayloadPerCallerIntent(UnionFs::LookupFlags,utl::shared_ptr<UnionFs::UfsTablePayload> const &,UnionFs::PayloadLockType *)
+0x140035428 UnionFs::UfsPathTable::Lookup(_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::LookupFlags,UnionFs::LookupResults &,UnionFs::StackEventTracer &,UnionFs::PathTableOptions,wistd::function<long (UnionFs::UfsPathTierNode const &,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &> &,UnionFs::StackEventTracer &)> *)
+0x1400355f4 UnionFs::UfsPathTable::LookupPriv(_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::LookupFlags,UnionFs::LookupResults &,UnionFs::StackEventTracer &,UnionFs::PathTableOptions,wistd::function<long (UnionFs::UfsPathTierNode const &,bool *,utl::pair<wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &,wistd::unique_ptr<_ERESOURCE,wil::function_deleter<void (*)(_ERESOURCE *),&FsFltWil::Details::ReleaseResource(_ERESOURCE *)>> &> &,UnionFs::StackEventTracer &)> *)
+0x1400368c0 UnionFs::UfsPathTable::LookupPrivCallout(UnionFs::UFS_CALLOUT_PARAMETERS *)
+0x140036910 UnionFs::UfsPathTable::MoveSubtree(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,UnionFs::CONTAINER_ROOT_ID &,UnionFs::StackEventTracer &)
+0x140036e60 UnionFs::UfsPathTable::Traverse(_FLT_INSTANCE const &,UnionFs::UfsPathTierNode &,UnionFs::TraverseFlags,wistd::function<long (UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)> const &,UnionFs::StackEventTracer &,UnionFs::UfsPathTierNode *)
+0x14003702c UnionFs::UfsPathTable::Traverse(_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::TraverseFlags,wistd::function<long (UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)> const &,UnionFs::StackEventTracer &)
+0x140037740 wistd::__function::__func<<lambda_38760aef673482de4d7d8c6dbeee7f3a>,long __cdecl(UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)>::__move
+0x140037760 wistd::__function::__func<<lambda_7c2b66d32fb45c17c69f59d16ebb9bf3>,long __cdecl(UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)>::__move
+0x14003777c utl::list<UnionFs::UfsInstanceTierNode,utl::allocator<UnionFs::UfsInstanceTierNode>>::erase(utl::_DlistConstIt<utl::_DlistNode<UnionFs::UfsInstanceTierNode>,UnionFs::UfsInstanceTierNode>)
+0x140037810 UnionFs::UfsPathTree::AllocAndInitShared(utl::shared_ptr<UnionFs::UfsPathTree> &,UnionFs::StackEventTracer &)
+0x140037944 UnionFs::UfsPathTree::DeleteNode(UnionFs::UfsPathTierNode * *)
+0x1400379ec UnionFs::UfsPathTree::EmptyTree(void)
+0x140037ab4 UnionFs::UfsPathTree::FindNode(UnionFs::UFS_COMPARE_KEY const &)
+0x140037b30 UnionFs::UfsPathTree::InsertNode(UnionFs::UFS_COMPARE_KEY const &,UnionFs::UfsPathTierNode &)
+0x140037bfc UnionFs::UfsPathTree::RBDeletePathTierNode(_RTL_BALANCED_NODE *,void *)
+0x140037c80 UnionFs::UfsPathTree::RBDeletePathTierNodeCallout(UnionFs::UFS_CALLOUT_PARAMETERS *)
+0x140037c9c UnionFs::UfsPathTree::RBDeletePathTierNodeImpl(_RTL_BALANCED_NODE *,void *)
+0x140037d20 UnionFs::UfsPathTree::RBDeletePathTierNodeOnNewStack(_RTL_BALANCED_NODE *,void *)
+0x140037dec UnionFs::UfsPathTree::RBTreeWalkFunction(_RTL_BALANCED_NODE *,void *)
+0x140037f80 UnionFs::UfsPathTree::RBTreeWalkFunctionCallout(UnionFs::UFS_CALLOUT_PARAMETERS *)
+0x140037fa8 UnionFs::UfsPathTree::RBTreeWalkFunctionImpl(_RTL_BALANCED_NODE *,void *)
+0x140038178 UnionFs::UfsPathTree::WalkTree(UnionFs::UFS_TABLE_TRAVERSE_CTX &,UnionFs::UfsPathTierNode *)
+0x140038290 utl::_RefCountVtable<utl::_RefCountNormal<UnionFs::UfsPathTree *,utl::default_delete<UnionFs::UfsPathTree>,utl::allocator<int>>,0>::_CallDeleter(void)
+0x1400382d4 Feature_Servicing_MSRC125438__private_IsEnabledDeviceUsageNoInline
+0x14003830c Feature_Servicing_MSRC125438__private_IsEnabledFallback
+0x140038330 UnionFs::UnionFsFilter::PostRead(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void *,ulong)
+0x140038400 UnionFs::UnionFsFilter::PreAcquireForSectionSynchronization(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x1400385c0 UnionFs::UnionFsFilter::PreRead(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x140038710 UnionFs::UnionFsFilter::PreReleaseForSectionSynchronization(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x140038a9c utl::make_unique_pool<gsl::byte [0],256,1735542357,0>(unsigned __int64)
+0x140038b0c UnionFs::UfsRegistryReader::AllocAndInit(_UNICODE_STRING const &,utl::unique_ptr<UnionFs::UfsRegistryReader,utl::default_delete<UnionFs::UfsRegistryReader>> &,UnionFs::StackEventTracer &)
+0x140038d80 UnionFs::UfsRegistryReader::ReadValue(_UNICODE_STRING const &,void *,UnionFs::StackEventTracer &)
+0x140038f28 UnionFs::UfsRegistryReader::ReadValue(_UNICODE_STRING const &,ulong *,UnionFs::StackEventTracer &)
+0x140039004 UnionFs::UfsRegistryReader::ReadValueFromSubkey(_UNICODE_STRING const &,void *,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &)
+0x140039170 UnionFs::UfsScratchMappingPayload::IsMapping(void)
+0x140039180 utl::_RefCountVtable<utl::_RefCountNormal<UnionFs::UfsScratchMappingPayload *,utl::default_delete<UnionFs::UfsScratchMappingPayload>,utl::allocator<int>>,0>::_CallDeleter(void)
+0x1400391bc UnionFs::UfsScratchMappingTable::AllocAndInit(utl::unique_ptr<UnionFs::UfsScratchMappingTable,utl::default_delete<UnionFs::UfsScratchMappingTable>> &,UnionFs::StackEventTracer &)
+0x140039338 UnionFs::UfsScratchMappingTable::DeleteScratchRoot(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,UnionFs::UfsUnionCtx const &,UnionFs::StackEventTracer &)
+0x1400394b8 UnionFs::UfsScratchMappingTable::InsertScratchRoot(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,utl::shared_ptr<UnionFs::UfsLayerCtx>,bool,UnionFs::StackEventTracer &)
+0x1400398a0 UnionFs::UfsScratchMappingTable::LookupScratchRoot(_FLT_INSTANCE const &,_FLT_FILE_NAME_INFORMATION &,bool,UnionFs::LookupScratchRootResults &,UnionFs::StackEventTracer &)
+0x140039974 UnionFs::UfsScratchMappingTable::LookupScratchRoot(_FLT_INSTANCE const &,_UNICODE_STRING const &,bool,UnionFs::LookupScratchRootResults &,UnionFs::StackEventTracer &)
+0x140039b14 UnionFs::StackEventTracer::OriginateError(long,unsigned __int64)
+0x140039b9c UnionFs::StackEventTracer::PassErrorFromAPI(long,unsigned __int64)
+0x140039c24 UnionFs::ProcessReturnIfFailedApi(long,UnionFs::StackEventTracer &,unsigned __int64,char *,char *)
+0x140039d04 UnionFs::ProcessReturnIfFailedOrigin(long,UnionFs::StackEventTracer &,unsigned __int64,char *,char *)
+0x140039de4 UnionFs::ProcessReturnIfFailedPush(long,UnionFs::StackEventTracer &,unsigned __int64,char *,char *)
+0x140039ec4 UnionFs::StackEventTracer::PushLocation(long,unsigned __int64)
+0x140039f58 UnionFs::UfsFsContext::UfsFsContext(utl::unique_ptr<UnionFs::UfsFsContextNP,utl::default_delete<UnionFs::UfsFsContextNP>>,wistd::unique_ptr<void,wil::function_deleter<void (*)(void *),&FsRtlFreeAePushLock(void *)>>,UnionFs::UfsStreamCtx &,UnionFs::UfsFileCtx const &,_FILE_OBJECT const &)
+0x14003a084 UnionFs::UfsFsContext::~UfsFsContext(void)
+0x14003a0f0 UnionFs::UfsFsContext::AllocAndInit(UnionFs::UfsStreamCtx &,UnionFs::UfsFileCtx const &,_FILE_OBJECT const &,utl::unique_ptr<UnionFs::UfsFsContext,utl::default_delete<UnionFs::UfsFsContext>> &,UnionFs::StackEventTracer &)
+0x14003a348 UnionFs::UfsShadowFileObject::Cleanup(UnionFs::StackEventTracer &)
+0x14003a548 UnionFs::UfsShadowFileObject::Close(_FLT_INSTANCE &)
+0x14003a72c UnionFs::UfsShadowFileObject::SetUp(_FLT_CALLBACK_DATA &,UnionFs::UfsLayerCtx const &,UnionFs::UfsPathCachePayload &,wistd::unique_ptr<UnionFs::UfsStreamHandleCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &,UnionFs::StackEventTracer &)
+0x14003b004 UnionFs::UfsFsContext2::TryGetBackingLayer(UnionFs::UfsLayerCtx * *,UnionFs::StackEventTracer &)
+0x14003b068 UnionFs::UfsFsContext2::TryGetBackingLayer(void)
+0x14003b0d8 UnionFs::UfsFsContext2::UnlockAll(UnionFs::StackEventTracer &)
+0x14003b1e0 UnionFs::UfsFsContext2::UpdateFileSizesFromBFO(UnionFs::UfsShadowFileObject const &)
+0x14003b268 UnionFs::UfsSiloCtx::~UfsSiloCtx(void)
+0x14003b300 UnionFs::UfsSiloCtx::Cleanup(void *)
+0x14003b318 UnionFs::UfsSiloCtx::Get(_EJOB const &,_FLT_INSTANCE const &,wistd::unique_ptr<UnionFs::UfsSiloCtx,wil::function_deleter<void (*)(void *),&PsDereferenceSiloContext(void *)>> &,UnionFs::StackEventTracer &)
+0x14003b3fc UnionFs::UfsSiloCtx::Get(_EJOB const &,UnionFs::UfsInstanceCtx const &,wistd::unique_ptr<UnionFs::UfsSiloCtx,wil::function_deleter<void (*)(void *),&PsDereferenceSiloContext(void *)>> &,UnionFs::StackEventTracer &)
+0x14003b5e0 UnionFs::UfsSiloCtx::GetSet(_EJOB const &,_FLT_INSTANCE const &,wistd::unique_ptr<UnionFs::UfsSiloCtx,wil::function_deleter<void (*)(void *),&PsDereferenceSiloContext(void *)>> &,UnionFs::StackEventTracer &)
+0x14003b9fc utl::make_unique_pool<gsl::byte [0],256,1836336725,0>(unsigned __int64)
+0x14003ba6c UnionFs::UfsTombstoneManager::~UfsTombstoneManager(void)
+0x14003baf0 <lambda_536fa99f8d903dda8be40b88c00e2b3e>::operator()
+0x14003bd58 <lambda_54f59aa74301555f37b191bca0c4ecf2>::operator()
+0x14003c0d0 wistd::__function::__func<<lambda_536fa99f8d903dda8be40b88c00e2b3e>,long __cdecl(UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)>::operator()
+0x14003c0f0 wistd::__function::__func<<lambda_54f59aa74301555f37b191bca0c4ecf2>,long __cdecl(UnionFs::UFS_TOMBSTONE_INFORMATION const &,UnionFs::StackEventTracer &)>::operator()
+0x14003c110 wistd::__function::__func<<lambda_5aaee1fbff953f6f3497bda16c94683b>,bool __cdecl(long)>::operator()
+0x14003c138 UnionFs::UfsTombstoneManager::AllocAndInit(utl::unique_ptr<UnionFs::UfsTombstoneManager,utl::default_delete<UnionFs::UfsTombstoneManager>> &,UnionFs::StackEventTracer &)
+0x14003c3dc UnionFs::UfsTombstoneManager::AppendRecentTombstoneListToFile(UnionFs::UfsUnionCtx &,UnionFs::StackEventTracer &)
+0x14003caa4 UnionFs::UfsTombstoneManager::ClearPersistedTombstones(UnionFs::UfsUnionCtx const &,UnionFs::StackEventTracer &)
+0x14003ccec UnionFs::UfsTombstoneManager::GeneratePersistentTombstoneFileName(UnionFs::UfsUnionCtx const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &,bool)
+0x14003d09c UnionFs::UfsTombstoneManager::OpenPersistentTombstoneFile(UnionFs::UfsUnionCtx const &,UnionFs::Utils::OpenOrCreateAccess,utl::pair<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&FltClose(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>> &,UnionFs::StackEventTracer &)
+0x14003d180 UnionFs::UfsTombstoneManager::PersistTombstones(bool *,UnionFs::StackEventTracer &)
+0x14003d524 UnionFs::UfsTombstoneManager::PersistTombstonesForUnion(UnionFs::UfsUnionCtx &,bool *,UnionFs::StackEventTracer &)
+0x14003d5f0 UnionFs::UfsTombstoneManager::PersistTombstonesWorker(void *)
+0x14003d7c8 UnionFs::UfsTombstoneManager::ReadPersistedTombstones(UnionFs::UfsUnionCtx const &,wistd::function<long (UnionFs::UFS_TOMBSTONE_INFORMATION const &,UnionFs::StackEventTracer &)>,ulong *,UnionFs::StackEventTracer &)
+0x14003db50 UnionFs::UfsTombstoneManager::ReadTombstoneFromFile(_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::UfsTombstoneManager::ReadTombstoneRecordCtx &,UnionFs::StackEventTracer &)
+0x14003df64 UnionFs::UfsTombstoneManager::RefreshTombstoneListFile(UnionFs::UfsUnionCtx &,utl::vector<utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState>,utl::allocator<utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState>>> const &,bool *,UnionFs::StackEventTracer &)
+0x14003e528 UnionFs::UfsTombstoneManager::RefreshTombstoneListForSingleUnion(UnionFs::UfsUnionCtx &,bool *,UnionFs::StackEventTracer &)
+0x14003e95c UnionFs::UfsTombstoneManager::RestorePersistedTombstones(UnionFs::UfsUnionCtx &,UnionFs::StackEventTracer &)
+0x14003eaa0 UnionFs::UfsTombstoneManager::WriteTombstoneToFile(_FLT_INSTANCE const &,_FILE_OBJECT const &,_UNICODE_STRING const &,TombstoneState,UnionFs::UfsTombstoneManager::WriteTombstoneRecordCtx &,UnionFs::StackEventTracer &,_UNICODE_STRING const *)
+0x14003ed70 utl::vector<utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState>,utl::allocator<utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState>>>::_SetCapacity(unsigned __int64)
+0x14003ee9c utl::vector<utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState>,utl::allocator<utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState>>>::_Uninit(void)
+0x14003ef2c utl::vector<utl::shared_ptr<UnionFs::UfsLayerCtx>,utl::allocator<utl::shared_ptr<UnionFs::UfsLayerCtx>>>::_Uninit(void)
+0x14003efb0 wistd::__function::__func<<lambda_536fa99f8d903dda8be40b88c00e2b3e>,long __cdecl(UnionFs::UfsPathTierNode &,UnionFs::UfsPathTierNode *,UnionFs::UFS_TABLE_TRAVERSE_CTX &)>::__move
+0x14003efe0 wistd::__function::__func<<lambda_54f59aa74301555f37b191bca0c4ecf2>,long __cdecl(UnionFs::UFS_TOMBSTONE_INFORMATION const &,UnionFs::StackEventTracer &)>::__move
+0x14003f010 wistd::__function::__func<<lambda_5aaee1fbff953f6f3497bda16c94683b>,bool __cdecl(long)>::__move
+0x14003f02c utl::vector<utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState>,utl::allocator<utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState>>>::push_back(utl::pair<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,TombstoneState> &&)
+0x14003f110 utl::make_unique_pool<gsl::byte [0],256,1668630101,0>(unsigned __int64)
+0x14003f180 utl::shared_ptr<UnionFs::UfsUnionCtx>::reset<UnionFs::UfsUnionCtx,0>(UnionFs::UfsUnionCtx *)
+0x14003f264 UnionFs::UfsUnionCtx::UfsUnionCtx(UFS_MSG_CREATE_CONFIG_UNION const &,UnionFs::UNION_SCOPE,wistd::unique_ptr<UnionFs::UfsSiloCtx,wil::function_deleter<void (*)(void *),&PsDereferenceSiloContext(void *)>>)
+0x14003f394 utl::_Tree<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::less<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>,0>::~_Tree<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::less<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>,0>(void)
+0x14003f44c utl::_Tree<UnionFs::UfsFileID,utl::pair<UnionFs::UfsFileID const,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>,utl::less<UnionFs::UfsFileID>,utl::allocator<utl::pair<UnionFs::UfsFileID const,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>>,0>::~_Tree<UnionFs::UfsFileID,utl::pair<UnionFs::UfsFileID const,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>,utl::less<UnionFs::UfsFileID>,utl::allocator<utl::pair<UnionFs::UfsFileID const,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>>,0>(void)
+0x14003f4f4 utl::vector<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>>::~vector<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>>(void)
+0x14003f56c UnionFs::UfsUnionCtx::~UfsUnionCtx(void)
+0x14003f7d8 <lambda_a7a284868a183059ecc6dad90f2b13b3>::operator()
+0x14003f8e8 <lambda_c2dfee99cde13dd77d5c8e93e46065d7>::operator()
+0x14003f9f0 wistd::__function::__func<<lambda_0bc8b1c3e72f40247e15389f8a0a031d>,long __cdecl(UnionFs::UFS_TOMBSTONE_INFORMATION const &,UnionFs::StackEventTracer &)>::operator()
+0x14003fbc0 wistd::__function::__func<<lambda_3dd0dac971d342628b19478e4a5a4925>,bool __cdecl(long)>::operator()
+0x14003fbd4 UnionFs::UfsUnionCtx::AddFileIDMapping(UnionFs::UfsFileID const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &&,UnionFs::StackEventTracer &)
+0x14003fd8c UnionFs::UfsUnionCtx::AddRootNodeToPathCache(UnionFs::StackEventTracer &)
+0x14003ff48 UnionFs::UfsUnionCtx::AddScratchAndLayers(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,UnionFs::StackEventTracer &,_GUID const *)
+0x140040a88 UnionFs::UfsUnionCtx::AddScratchToMappingTable(UnionFs::UfsScratchMappingTable &,UnionFs::StackEventTracer &,bool)
+0x140040b60 UnionFs::UfsUnionCtx::AddTombstoneToList(utl::shared_ptr<UnionFs::UfsPathCachePayload> &&)
+0x140040c9c UnionFs::UfsUnionCtx::AllocAndInitShared(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,UnionFs::UfsInstanceCtx &,utl::shared_ptr<UnionFs::UfsUnionCtx> &,UnionFs::StackEventTracer &,_GUID const *)
+0x140040f24 UnionFs::UfsUnionCtx::AllocAndInitShared(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,UnionFs::UfsInstanceCtx &,void *,utl::shared_ptr<UnionFs::UfsUnionCtx> &,UnionFs::StackEventTracer &,_GUID const *)
+0x140041374 UnionFs::UfsUnionCtx::ClearPathCacheForUnion(UnionFs::StackEventTracer &)
+0x140041768 UnionFs::UfsUnionCtx::EnsureParentPathInScratch(_FLT_CALLBACK_DATA const &,_FLT_INSTANCE const &,_UNICODE_STRING const &,ushort,bool,_UNICODE_STRING const &,bool,UnionFs::UfsStreamHandleCtx const &,UnionFs::UfsLayerCtx const &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x140041f98 UnionFs::UfsUnionCtx::EnsureParentPathInScratch(_FLT_CALLBACK_DATA const &,_FLT_RELATED_OBJECTS const &,_FLT_FILE_NAME_INFORMATION const &,_UNICODE_STRING const &,UnionFs::UfsStreamHandleCtx const &,UnionFs::UfsLayerCtx const &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x1400420c8 UnionFs::UfsUnionCtx::FindAndStatItemInLayers(_UNICODE_STRING const &,_UNICODE_STRING const &,bool,UnionFs::FindAndStatResults &,UnionFs::StackEventTracer &)
+0x140042138 UnionFs::UfsUnionCtx::FindAndStatItemInLayers(_UNICODE_STRING const &,UnionFs::UfsStreamHandleCtx const &,bool,UnionFs::FindAndStatResults &,UnionFs::StackEventTracer &)
+0x1400421a8 UnionFs::UfsUnionCtx::FindAndStatItemInLayersAsCaller(_FLT_CALLBACK_DATA const &,_UNICODE_STRING const &,UnionFs::UfsStreamHandleCtx const &,UnionFs::FindAndStatResults &,UnionFs::StackEventTracer &)
+0x140042224 UnionFs::UfsUnionCtx::FindAndStatItemInLayersPriv(_UNICODE_STRING const &,_UNICODE_STRING const &,bool,UnionFs::FindAndStatResults &,UnionFs::StackEventTracer &,_FLT_CALLBACK_DATA const *)
+0x140042490 UnionFs::UfsUnionCtx::FindAndStatItemInLayersPriv(_UNICODE_STRING const &,UnionFs::UfsStreamHandleCtx const &,bool,UnionFs::FindAndStatResults &,UnionFs::StackEventTracer &,_FLT_CALLBACK_DATA const *)
+0x140042568 UnionFs::UfsUnionCtx::GetNameFromFileID(UnionFs::UfsFileID const &,_UNICODE_STRING &,UnionFs::StackEventTracer &)
+0x140042650 UnionFs::UfsUnionCtx::InsertTombstonesFromConfig(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,UnionFs::StackEventTracer &)
+0x140042b04 UnionFs::UfsUnionCtx::MapHardLinkNamesAndPrepareScratch(_FLT_CALLBACK_DATA const &,_FLT_INSTANCE const &,_FILE_OBJECT const &,utl::vector<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>> const &,utl::vector<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>> &,UnionFs::StackEventTracer &)
+0x1400430d8 UnionFs::UfsUnionCtx::OpenAndCheckForEmptyDirectory(_FLT_FILE_NAME_INFORMATION const &,_EJOB const &,bool,bool *,UnionFs::StackEventTracer &)
+0x14004357c UnionFs::UfsUnionCtx::PrepareForUse(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,UnionFs::UfsScratchMappingTable &,UnionFs::StackEventTracer &,_GUID const *)
+0x140043a8c UnionFs::UfsUnionCtx::RemoveScratchFromMappingTable(UnionFs::StackEventTracer &)
+0x140043ddc UnionFs::UfsUnionCtx::RemoveUnion(UnionFs::UfsUnionCtx::RemoveUnionReason,UnionFs::StackEventTracer &,wistd::function<long (UnionFs::UfsUnionCtx const &,bool *,UnionFs::StackEventTracer &)>)
+0x140044438 UnionFs::UfsUnionCtx::ReserveSpaceForTombstone(void)
+0x14004450c UnionFs::UfsUnionCtx::WriteConfigIntoResponse(UFS_REMOVE_UNION_RESPONSE &,ulong,UFS_CONFIG_OPTIONS,ulong *,UnionFs::StackEventTracer &)
+0x140044ce0 utl::_RefCountVtable<utl::_RefCountNormal<UnionFs::UfsUnionCtx *,utl::default_delete<UnionFs::UfsUnionCtx>,utl::allocator<int>>,0>::_CallDeleter(void)
+0x140044d18 utl::_Tree<UnionFs::UfsFileID,utl::pair<UnionFs::UfsFileID const,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>,utl::less<UnionFs::UfsFileID>,utl::allocator<utl::pair<UnionFs::UfsFileID const,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>>,0>::_InsertAt(utl::pair<utl::_TreeNode<utl::pair<UnionFs::UfsFileID const,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>> *,bool> const &,utl::_TreeNode<utl::pair<UnionFs::UfsFileID const,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>> *)
+0x140044e94 utl::vector<utl::shared_ptr<UnionFs::UfsPathCachePayload>,utl::allocator<utl::shared_ptr<UnionFs::UfsPathCachePayload>>>::_SetCapacity(unsigned __int64)
+0x140044fa0 utl::vector<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>>::_SetCapacity(unsigned __int64)
+0x1400450f0 wistd::__function::__func<<lambda_0bc8b1c3e72f40247e15389f8a0a031d>,long __cdecl(UnionFs::UFS_TOMBSTONE_INFORMATION const &,UnionFs::StackEventTracer &)>::__move
+0x140045120 wistd::__function::__func<<lambda_1828877fbb3d02176b17d369eb9b3def>,bool __cdecl(long)>::__move
+0x140045140 wistd::__function::__func<<lambda_3dd0dac971d342628b19478e4a5a4925>,bool __cdecl(long)>::__move
+0x14004515c utl::_Tree<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>,utl::less<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>,utl::allocator<wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>>>,0>::insert(wistd::unique_ptr<UnionFs::UfsInstanceCtx,wil::function_deleter<void (*)(void *),&FltReleaseContext(void *)>> &&)
+0x1400452b0 utl::vector<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>,utl::allocator<wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0>>>::push_back(wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &&)
+0x140045374 Feature_366636344__private_IsEnabledDeviceUsageNoInline
+0x1400453ac Feature_366636344__private_IsEnabledFallback
+0x1400453c8 Feature_4217526585__private_IsEnabledDeviceUsageNoInline
+0x140045400 Feature_4217526585__private_IsEnabledFallback
+0x14004541c utl::make_unique_pool<gsl::byte [0],256,1902921301,0>(unsigned __int64)
+0x14004548c wil::details::lambda_call<<lambda_024b1cd43f8b1b72e587a20aeb342ba9> >::~lambda_call<<lambda_024b1cd43f8b1b72e587a20aeb342ba9> >
+0x1400454f4 wil::details::lambda_call<<lambda_68d9bd94a731c69bd572f1f8c21e8594> >::~lambda_call<<lambda_68d9bd94a731c69bd572f1f8c21e8594> >
+0x1400455d8 <lambda_02bc36f5c20cea88aa12558fc6ce768e>::operator()
+0x14004584c <lambda_0c7c0be8a65bd82c231d4cc450415fc6>::operator()
+0x140045c94 UnionFs::Utils::AccessCheck(_FLT_CALLBACK_DATA const &,_SECURITY_DESCRIPTOR const &,ulong *,UnionFs::StackEventTracer &)
+0x140045e44 UnionFs::Utils::AppendPath(_UNICODE_STRING &,_UNICODE_STRING const &,UnionFs::StackEventTracer &)
+0x14004603c UnionFs::Utils::CheckCurrentThreadIntegrity(UnionFs::StackEventTracer &,ulong)
+0x140046188 UnionFs::Utils::CombinePath(_UNICODE_STRING const &,_UNICODE_STRING const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &,ushort const *)
+0x140046430 UnionFs::Utils::ComputeCombinedPathLength(ushort,ushort,ushort *,UnionFs::StackEventTracer &)
+0x1400464ac UnionFs::Utils::ConvertContainerRootIdToShortNames(_FLT_INSTANCE const &,UnionFs::CONTAINER_ROOT_ID const &,utl::unique_ptr<UnionFs::CONTAINER_ROOT_ID,utl::default_delete<UnionFs::CONTAINER_ROOT_ID>> &,UnionFs::StackEventTracer &)
+0x1400466dc UnionFs::Utils::ConvertPathToShortNamePath(_FLT_INSTANCE const &,_UNICODE_STRING const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &)
+0x140046d7c UnionFs::Utils::CopyDataStream(_FLT_INSTANCE const &,_FILE_OBJECT const &,_FLT_INSTANCE const &,_FILE_OBJECT const &,__int64,bool,UnionFs::StackEventTracer &)
+0x140046fa0 UnionFs::Utils::CopyDataStream(_FLT_INSTANCE const &,void *,_FILE_OBJECT const &,_UNICODE_STRING const &,_FLT_INSTANCE const &,void *,_FILE_OBJECT const &,_UNICODE_STRING const &,__int64,UnionFs::StackEventTracer &)
+0x1400473c4 UnionFs::Utils::CopyFileCompression(_FLT_INSTANCE const &,_FILE_OBJECT const &,_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::StackEventTracer &)
+0x1400474b4 UnionFs::Utils::CopyFromNameInfoToContainerRootId(_FLT_FILE_NAME_INFORMATION &,utl::unique_ptr<UnionFs::CONTAINER_ROOT_ID,utl::default_delete<UnionFs::CONTAINER_ROOT_ID>> &,UnionFs::StackEventTracer &)
+0x1400476e0 UnionFs::Utils::CopyFromUnicodeStringToContainerRootId(_UNICODE_STRING const &,ushort,utl::unique_ptr<UnionFs::CONTAINER_ROOT_ID,utl::default_delete<UnionFs::CONTAINER_ROOT_ID>> &,UnionFs::StackEventTracer &)
+0x140047844 UnionFs::Utils::CopyHardLinks(_FLT_CALLBACK_DATA const &,_FLT_INSTANCE const &,_FILE_OBJECT const &,_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::UfsUnionCtx const &,UnionFs::Utils::CopyItemFlags,UnionFs::StackEventTracer &)
+0x14004833c UnionFs::Utils::CopyItem(_FLT_CALLBACK_DATA const &,UnionFs::UfsLayerCtx const &,_UNICODE_STRING const &,_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::Utils::CopyItemParams const &,UnionFs::StackEventTracer &,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>> *)
+0x140048508 UnionFs::Utils::CopyItemDataStreams(_FLT_INSTANCE const &,void *,_FILE_OBJECT const &,_FLT_INSTANCE const &,void *,_FILE_OBJECT const &,UnionFs::Utils::CopyItemFlags,UnionFs::StackEventTracer &)
+0x1400488a4 UnionFs::Utils::CopyItemPriv(_FLT_CALLBACK_DATA const &,UnionFs::UfsLayerCtx const &,_UNICODE_STRING const &,_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::Utils::CopyItemParams const &,UnionFs::StackEventTracer &,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>> *)
+0x140049a10 UnionFs::Utils::CopyItemPrivCallout(UnionFs::UFS_CALLOUT_PARAMETERS *)
+0x140049a60 UnionFs::Rtl::FindUnicodeSubstring(_UNICODE_STRING const *,_UNICODE_STRING const *,uchar)
+0x140049af8 UnionFs::Utils::FormatPathFromFileNameInfo(_FLT_FILE_NAME_INFORMATION &,_UNICODE_STRING &,UnionFs::StackEventTracer &)
+0x140049c28 UnionFs::Utils::GetCallerAccessForLayerFile(_FLT_CALLBACK_DATA const &,_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::Utils::CallerAccessParams &,UnionFs::StackEventTracer &)
+0x140049db8 UnionFs::Utils::GetFileNameInformation(UnionFs::Utils::NameInfoParams,ulong,wistd::unique_ptr<_FLT_FILE_NAME_INFORMATION,wil::function_deleter<void (*)(_FLT_FILE_NAME_INFORMATION *),&FltReleaseFileNameInformation(_FLT_FILE_NAME_INFORMATION *)>> &,UnionFs::StackEventTracer &)
+0x140049f64 UnionFs::Utils::GetInstanceForFileObject(_FILE_OBJECT const &,bool,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_FLT_INSTANCE *,void (*)(void *),&FltObjectDereference(void *),wistd::integral_constant<unsigned __int64,0>,_FLT_INSTANCE *,_FLT_INSTANCE *,0,std::nullptr_t>>> &,UnionFs::StackEventTracer &)
+0x14004a164 UnionFs::Utils::GetInstanceFromVolumeName(_UNICODE_STRING const &,wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<_FLT_INSTANCE *,void (*)(void *),&FltObjectDereference(void *),wistd::integral_constant<unsigned __int64,0>,_FLT_INSTANCE *,_FLT_INSTANCE *,0,std::nullptr_t>>> &,UnionFs::StackEventTracer &)
+0x14004a36c UnionFs::Utils::GetLayerListFromConfig(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,utl::vector<UnionFs::CONTAINER_ROOT_ID *,utl::allocator<UnionFs::CONTAINER_ROOT_ID *>> &,UnionFs::StackEventTracer &)
+0x14004a65c UnionFs::Utils::GetMappingTableForFileObject(_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::UfsScratchMappingTable * *,UnionFs::StackEventTracer &,wistd::unique_ptr<UnionFs::UfsSiloCtx,wil::function_deleter<void (*)(void *),&PsDereferenceSiloContext(void *)>> *)
+0x14004a7c0 UnionFs::Utils::GetObjectAttributesFlags(_FLT_CALLBACK_DATA const &,ulong *)
+0x14004a8c4 UnionFs::Utils::GetRemainingPath(_FLT_FILE_NAME_INFORMATION const &,_UNICODE_STRING const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &)
+0x14004aae0 UnionFs::Utils::GetRemainingPath(_UNICODE_STRING const &,ushort,_UNICODE_STRING const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &)
+0x14004acec UnionFs::Utils::GetReparseData(_FLT_INSTANCE const &,_FILE_OBJECT const &,utl::pair<utl::unique_ptr<_REPARSE_DATA_BUFFER,utl::default_delete<_REPARSE_DATA_BUFFER>>,ulong> &,UnionFs::StackEventTracer &,ulong)
+0x14004af4c UnionFs::Utils::GetTombstoneListFromConfig(UFS_MSG_CREATE_CONFIG_UNION const &,ulong,utl::vector<utl::pair<UnionFs::CONTAINER_ROOT_ID *,TombstoneState>,utl::allocator<utl::pair<UnionFs::CONTAINER_ROOT_ID *,TombstoneState>>> &,UnionFs::StackEventTracer &)
+0x14004b2a4 UnionFs::Utils::GetUserSidString(_FLT_CALLBACK_DATA const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &)
+0x14004b3d0 UnionFs::Utils::GetVolumeName(_FLT_VOLUME *,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &)
+0x14004b4b0 UnionFs::Utils::IsValidNtfsPathName(_UNICODE_STRING const &,UnionFs::StackEventTracer &)
+0x14004b5a4 UnionFs::Utils::MarkFileAsSoftTombstone(_FLT_INSTANCE const &,UnionFs::UfsUnionCtx &,_FLT_FILE_NAME_INFORMATION &,UnionFs::SoftTombstoneReason,utl::shared_ptr<UnionFs::UfsPathCachePayload> &,UnionFs::StackEventTracer &)
+0x14004b860 UnionFs::Utils::MoveQueryOnCreateEcpToResults(UnionFs::Utils::OpenAsReparsePointFlags,_ECP_LIST &,UnionFs::Utils::OpenAsReparsePointResults &,UnionFs::StackEventTracer &)
+0x14004ba10 UnionFs::Utils::MungeDirectoryEntry(_FILE_INFORMATION_CLASS,_FILE_INFORMATION_CLASS,bool,bool,gsl::span<gsl::byte,-1> const &,UnionFs::Utils::MungeDirectoryOutput &,UnionFs::StackEventTracer &)
+0x14004bd84 UnionFs::Utils::MungeDirectoryEnumerateWithShortname(_FILE_INFORMATION_CLASS,bool,bool,_FILE_ID_EXTD_BOTH_DIR_INFORMATION const &,UnionFs::Utils::MungeDirectoryOutput &,UnionFs::StackEventTracer &)
+0x14004bf88 UnionFs::Utils::MungeDirectoryEnumerateWithShortnameFileId64(_FILE_INFORMATION_CLASS,bool,bool,_FILE_ID_64_EXTD_BOTH_DIR_INFORMATION const &,UnionFs::Utils::MungeDirectoryOutput &,UnionFs::StackEventTracer &)
+0x14004c3ec UnionFs::Utils::MungeDirectoryEnumerateWithShortnameFileIdAll(_FILE_INFORMATION_CLASS,bool,bool,_FILE_ID_ALL_EXTD_BOTH_DIR_INFORMATION const &,UnionFs::Utils::MungeDirectoryOutput &,UnionFs::StackEventTracer &)
+0x14004c5f4 UnionFs::Utils::MungeDirectoryEnumerateWithoutShortname(_FILE_INFORMATION_CLASS,bool,bool,_FILE_ID_EXTD_DIR_INFORMATION const &,UnionFs::Utils::MungeDirectoryOutput &,UnionFs::StackEventTracer &)
+0x14004c7c4 UnionFs::Utils::MungeDirectoryEnumerateWithoutShortnameFileId64(_FILE_INFORMATION_CLASS,bool,bool,_FILE_ID_64_EXTD_DIR_INFORMATION const &,UnionFs::Utils::MungeDirectoryOutput &,UnionFs::StackEventTracer &)
+0x14004ccfc UnionFs::Utils::MungeDirectoryEnumerateWithoutShortnameFileIdAll(_FILE_INFORMATION_CLASS,bool,bool,_FILE_ID_ALL_EXTD_DIR_INFORMATION const &,UnionFs::Utils::MungeDirectoryOutput &,UnionFs::StackEventTracer &)
+0x14004ced0 UnionFs::Utils::MungeNamesEnumerate(_FILE_INFORMATION_CLASS,bool,_FILE_NAMES_INFORMATION const &,UnionFs::Utils::MungeDirectoryOutput &,UnionFs::StackEventTracer &)
+0x14004d008 UnionFs::Utils::OpenAsReparsePoint(_FLT_INSTANCE const &,_UNICODE_STRING const &,ulong,UnionFs::Utils::OpenAsReparsePointFlags,UnionFs::Utils::OpenAsReparsePointResults &,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *,void *)
+0x14004d444 UnionFs::Utils::OpenBackingFile(_FLT_CALLBACK_DATA &,_UNICODE_STRING const &,_FLT_INSTANCE const &,utl::pair<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&FltClose(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>> &,UnionFs::StackEventTracer &)
+0x14004d800 UnionFs::Utils::OpenOrCreateInternalFile(_FLT_INSTANCE const &,_UNICODE_STRING const &,UnionFs::Utils::OpenOrCreateAccess,UnionFs::Utils::OpenOrCreateDisposition,utl::pair<wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<void *,long (*)(void *),&FltClose(void *),wistd::integral_constant<unsigned __int64,0>,void *,void *,0,std::nullptr_t>>>,wistd::unique_ptr<_FILE_OBJECT,wil::function_deleter<__int64 (*)(void *),&ObfDereferenceObject(void *)>>> &,UnionFs::StackEventTracer &)
+0x14004d998 UnionFs::Utils::PrependVolumeName(_UNICODE_STRING const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &)
+0x14004db88 UnionFs::Utils::PrependVolumeNameFromInstance(_FLT_INSTANCE const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &,ushort *)
+0x14004dda0 UnionFs::Utils::QocEcpCleanupCallback(void *,_GUID const *)
+0x14004ddd8 UnionFs::Utils::QuerySecurity(_FLT_INSTANCE const &,_FILE_OBJECT const &,utl::unique_ptr<_SECURITY_DESCRIPTOR,utl::default_delete<_SECURITY_DESCRIPTOR>> &,UnionFs::StackEventTracer &,ulong)
+0x14004df7c UnionFs::Utils::QueryVolumeSerialNumber(_FLT_INSTANCE const &,_UNICODE_STRING &,unsigned __int64 *,UnionFs::StackEventTracer &)
+0x14004e1a8 UnionFs::Utils::RemoveFinalComponent(_UNICODE_STRING &,ushort,_UNICODE_STRING *)
+0x14004e2a8 UnionFs::Utils::RemovePrefixFromPathNoCopy(_UNICODE_STRING const &,_UNICODE_STRING const &,_UNICODE_STRING &,UnionFs::StackEventTracer &)
+0x14004e3c0 UnionFs::Utils::RemoveSubstringFromPath(_UNICODE_STRING const &,_UNICODE_STRING const &,UnionFs::StackEventTracer &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &)
+0x14004e5e4 UnionFs::Utils::ReplaceFirstSubstring(_UNICODE_STRING const &,_UNICODE_STRING const &,_UNICODE_STRING const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &)
+0x14004e93c UnionFs::Utils::RewritePath(_FLT_FILE_NAME_INFORMATION &,_UNICODE_STRING const &,_UNICODE_STRING const &,wil::unique_struct<_UNICODE_STRING,void (*)(_UNICODE_STRING *),&FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *),std::nullptr_t,0> &,UnionFs::StackEventTracer &,_FLT_INSTANCE const *)
+0x14004ea88 UnionFs::Utils::StatItem(_UNICODE_STRING const &,_FLT_INSTANCE const &,bool,_EJOB const &,_FILE_STAT_INFORMATION *,UnionFs::StackEventTracer &,_TXN_PARAMETER_BLOCK * const)
+0x14004ebb4 UnionFs::Utils::StatItemAsCaller(_UNICODE_STRING const &,_FLT_CALLBACK_DATA const &,_FLT_INSTANCE const &,_EJOB const &,_FILE_STAT_INFORMATION *,UnionFs::StackEventTracer &)
+0x14004ef90 UnionFs::Utils::StatItemAsCaller(_UNICODE_STRING const &,_FLT_CALLBACK_DATA const &,_FLT_INSTANCE const &,_FILE_STAT_INFORMATION *,UnionFs::StackEventTracer &,UnionFs::UfsSiloCtx const *)
+0x14004f008 UnionFs::Rtl::StringFromGUIDEx(_GUID const &,_UNICODE_STRING &)
+0x14004f0dc UnionFs::Utils::StripTrailingBackslashFromPath(_UNICODE_STRING &,ushort const *)
+0x14004f120 UnionFs::Utils::SuppressTimestampUpdates(_FLT_INSTANCE const &,_FILE_OBJECT const &,UnionFs::StackEventTracer &)
+0x14004f1d0 UnionFs::Utils::WalkContainerRootId(UnionFs::CONTAINER_ROOT_ID const &,_UNICODE_STRING &)
+0x14004f20c UnionFs::Utils::WalkPath(_UNICODE_STRING const &,_UNICODE_STRING &,ushort)
+0x14004f350 utl::vector<_UNICODE_STRING *,utl::allocator<_UNICODE_STRING *>>::_Grow(void)
+0x14004f44c utl::vector<UnionFs::CONTAINER_ROOT_ID *,utl::allocator<UnionFs::CONTAINER_ROOT_ID *>>::_SetCapacity(unsigned __int64)
+0x14004f514 utl::vector<utl::pair<UnionFs::CONTAINER_ROOT_ID *,TombstoneState>,utl::allocator<utl::pair<UnionFs::CONTAINER_ROOT_ID *,TombstoneState>>>::_SetCapacity(unsigned __int64)
+0x14004f608 Feature_3752219962__private_IsEnabledDeviceUsageNoInline
+0x14004f640 Feature_3752219962__private_IsEnabledFallback
+0x14004f65c Feature_635065659__private_IsEnabledDeviceUsageNoInline
+0x14004f694 Feature_635065659__private_IsEnabledFallback
+0x14004f6b0 UnionFs::UnionFsFilter::PreWrite(_FLT_CALLBACK_DATA *,_FLT_RELATED_OBJECTS const *,void * *)
+0x14004f844 operator new(unsigned __int64,std::nothrow_t const &)
+0x14004f878 FsFltWil::AcquireFastMutex(_FAST_MUTEX &)
+0x14004f8b0 FsFltWil::AcquirePushLockExclusive(unsigned __int64 &)
+0x14004f8f8 FsFltWil::AcquirePushLockShared(unsigned __int64 &)
+0x14004f940 FsFltWil::AcquireResourceExclusive(_ERESOURCE &)
+0x14004f988 FsFltWil::AcquireResourceShared(_ERESOURCE &)
+0x14004f9d0 FsFltWil::AcquireRundownReference(_EX_RUNDOWN_REF_CACHE_AWARE *,bool)
+0x14004fa58 FsFltWil::Details::FreeUnicodeString(_UNICODE_STRING *)
+0x14004faa8 FsFltWil::MakeUniqueUnicodeString(ushort,ulong,FSFLT_ALLOC_TYPE)
+0x14004fb1c FsFltWil::Details::ReleasePushLockExclusive(unsigned __int64 *)
+0x14004fb48 FsFltWil::Details::ReleasePushLockShared(unsigned __int64 *)
+0x14004fb74 FsFltWil::Details::ReleaseResource(_ERESOURCE *)
+0x14004fb9c FsFltWil::Details::ReleaseRundownProtectionCacheAware(FsFltWil::Details::RundownRefCacheAware *)
+0x14004fbe0 _CppDriverUnload
+0x14004fc50 DriverEntry
+0x14004fd44 wil_details_RecordCachedUsage
+0x14004fe90 wil_details_RecordFeatureUsageReporting
+0x14004ff14 doexit(int,int,int)
+0x14004ff88 CreateNewEventEntry
+0x1400501e4 DestroyEventEntry
+0x14005020c EnableFlushTimer
+0x140050268 FinishHash
+0x140050284 FlushLookUpTableBucket
+0x140050398 InsertEventEntryInLookUpTable
+0x14005082c RunningHash
+0x140050860 TlgAggregateInternalFlushTimerCallbackKernelMode(_EX_TIMER *,void *)
+0x1400508a4 _tlgWriteAgg
+0x1400509fc InitializeTelemetryAssertsKMByDriverObject
+0x140050b04 InitializeTelemetryAssertsKMWorkerInternal
+0x140050bc8 MicrosoftTelemetryAssertTriggeredMsgKM
+0x140050bf8 MicrosoftTelemetryAssertTriggeredNoArgsKM
+0x140050c28 MicrosoftTelemetryAssertTriggeredWorker
+0x140051208 UninitializeTelemetryAssertsKM
+0x140051348 __GSHandlerCheck
+0x14005136c __GSHandlerCheckCommon
+0x1400513d4 __GSHandlerCheck_SEH
+0x140051470 __cpu_features_init
+0x140051540 __security_check_cookie
+0x140051580 _guard_dispatch_icall
+0x1400515b0 _guard_dispatch_icall_nop
+0x1400515e0 _guard_xfg_dispatch_icall_nop
+0x140051620 memcmp
+0x140051740 memmove
+0x140051a40 memset
+0x140051b80 __memset_repmovs
+0x140051c00 __memset_query
+0x140051c80 __memset_spec_ermsb
+0x140051dc0 __memset_spec_ermsb_repmovsb
+0x140051e40 __memset_spec_plain
+0x140052010 _guard_dispatch_icall$thunk$10345483385596137414
+0x140052020 memset$thunk$772440563353939046
+0x14006d008 wil_details_EvaluateFeatureDependencies
+0x14006d120 wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState
+0x14006d158 wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState
+0x14006d270 wil_details_OnFeatureUsageProviderFlushNotification
+0x14006d2f0 wil_details_RecordFeatureUsageCallback
+0x14006d310 wil_details_ReevaluateOnFeatureConfigurationChange
+0x14006d43c CancelTimerCallbacksAndDeleteTimer
+0x14006d4cc CreateTlgAggregateSession
+0x14006d624 DestroyAggregateSession
+0x14006d670 FlushEventEntryList
+0x14006d710 LookUpTableFlushComplete
+0x14006dafc LookUpTableFlushPartial
+0x14006dbb0 TlgAggregateInternalFlushWorkItemRoutineKernelMode(void *)
+0x14006dc40 TlgAggregateInternalProviderCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x14006dcb0 TlgAggregateInternalRegisteredProviderEtwCallback(_GUID const *,ulong,uchar,unsigned __int64,unsigned __int64,_EVENT_FILTER_DESCRIPTOR *,void *)
+0x14006dd2c TlgRegisterAggregateProvider
+0x14006dd44 TlgRegisterAggregateProviderEx
+0x14006def0 TlgUnregisterAggregateProvider
+0x14006e014 TraceLoggingRegisterEx_EtwRegister_EtwSetInformation
+0x14006e0c0 _tlgEnableCallback
+0x14006f010 GsDriverEntry
+0x14006f044 __security_init_cookie
+0x14006f078 wil_InitializeFeatureStaging
+0x14006f208 wil_details_PopulateInitialConfiguredFeatureStates

@@ -1,0 +1,210 @@
+// Binary: vmbuspiper.dll (sub_=0/207)
+// Total: 207 | Decompiled: 51
+
+0x180001010 wil::details::`dynamic initializer for 'g_header_init_InitializeResultExceptions''
+0x180001040 wil::details::`dynamic initializer for 'g_header_init_InitializeResultHeader''
+0x180001080 wil::details::`dynamic initializer for 'g_header_init_WilInitialize_ResultMacros_DesktopOrSystem''
+0x1800010f0 wil::details::`dynamic initializer for 'g_processLocalData''
+0x180001110 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''
+0x180001130 initialize_legacy_wide_specifiers
+0x180001154 __local_stdio_printf_options
+0x180001164 __local_stdio_scanf_options
+0x180001180 initialize_msvcrt_compatibility
+0x1800011b0 dllmain_crt_dispatch
+0x180001208 dllmain_crt_process_attach
+0x180001320 dllmain_crt_process_detach
+0x1800013a8 dllmain_dispatch
+0x1800014e0 _DllMainCRTStartup
+0x180001530 __security_check_cookie
+0x180001554 operator delete(void *,unsigned __int64)
+0x180001560 __scrt_acquire_startup_lock
+0x1800015a0 __scrt_dllmain_after_initialize_c
+0x1800015dc __scrt_dllmain_before_initialize_c
+0x1800015f8 __scrt_dllmain_crt_thread_attach
+0x180001628 __scrt_dllmain_crt_thread_detach
+0x180001644 __scrt_dllmain_exception_filter
+0x1800016ac __scrt_dllmain_uninitialize_c
+0x1800016e4 __scrt_dllmain_uninitialize_critical
+0x180001700 __scrt_initialize_crt
+0x180001740 __scrt_initialize_onexit_tables
+0x1800017d4 __scrt_is_nonwritable_in_current_image
+0x180001874 __scrt_release_startup_lock
+0x1800018a0 __scrt_uninitialize_crt
+0x1800018d0 _onexit
+0x180001910 atexit
+0x180001930 operator new[](unsigned __int64,std::nothrow_t const &)
+0x180001940 type_info::`scalar deleting destructor'(uint)
+0x18000196c __security_init_cookie
+0x180001a24 __scrt_initialize_type_info(void)
+0x180001a38 __scrt_uninitialize_type_info(void)
+0x180001a4c __scrt_initialize_default_local_stdio_options
+0x180001a70 __scrt_get_dyn_tls_init_callback
+0x180001a80 __crt_debugger_hook
+0x180001a90 __scrt_fastfail
+0x180001bf8 _RTC_Initialize
+0x180001c3c _RTC_Terminate
+0x180001c88 __raise_securityfailure
+0x180001cd0 __report_gsfailure
+0x180001da8 capture_previous_context
+0x180001e34 operator delete(void *)
+0x180001e40 __isa_available_init
+0x180001ff4 _get_startup_argv_mode
+0x180002000 __scrt_is_ucrt_dll_in_use
+0x180002014 operator new(unsigned __int64,std::nothrow_t const &)
+0x180002040 _guard_check_icall_nop
+0x18000204c operator new(unsigned __int64)
+0x180002098 std::bad_alloc::bad_alloc(std::bad_alloc const &)
+0x1800020dc std::bad_alloc::bad_alloc(void)
+0x180002100 std::bad_array_new_length::bad_array_new_length(std::bad_array_new_length const &)
+0x180002144 std::bad_array_new_length::bad_array_new_length(void)
+0x180002168 std::bad_array_new_length::~bad_array_new_length(void)
+0x180002190 std::bad_alloc::`vector deleting destructor'(uint)
+0x1800021d4 __scrt_throw_std_bad_alloc(void)
+0x1800021fc __scrt_throw_std_bad_array_new_length(void)
+0x180002222 _initterm_0
+0x18000222e _initterm_e_0
+0x18000223a __CxxFrameHandler4_0
+0x180002246 __std_terminate_0
+0x180002252 _o___std_exception_copy_0
+0x18000225e _o___std_exception_destroy_0
+0x18000226a __std_type_info_destroy_list
+0x180002276 _o___stdio_common_vswprintf_0
+0x180002282 _o__callnewh_0
+0x18000228e _o__cexit_0
+0x18000229a _o__configure_narrow_argv_0
+0x1800022a6 _crt_atexit
+0x1800022b2 _execute_onexit_table
+0x1800022be _initialize_narrow_environment
+0x1800022ca _initialize_onexit_table
+0x1800022d6 _invalid_parameter_noinfo
+0x1800022e2 _o__register_onexit_function_0
+0x1800022ee _o__seh_filter_dll_0
+0x1800022fa free
+0x180002306 _o_malloc_0
+0x180002312 __C_specific_handler_0
+0x18000231e memset_0
+0x18000232a __CxxFrameHandler3_0
+0x180002336 _CxxThrowException_0
+0x180002344 _vsnwprintf
+0x1800023ac __scrt_stub_for_acrt_uninitialize_critical
+0x1800023b8 __scrt_stub_for_is_c_termination_complete
+0x1800023c4 wil::details::ReportFailure_Base<1,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x1800023d0 wil::details::ReportFailure_Base<2,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180002414 wil::details::ReportFailure_Base<3,0>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180002440 wil::details::ReportFailure_GetLastError<3>(void *,uint,char const *,char const *,char const *,void *)
+0x1800024c0 wil::details::ReportFailure_GetLastErrorHr<1>(void *,uint,char const *,char const *,char const *,void *)
+0x18000258c wil::details::ReportFailure_GetLastErrorHrMsg<1>(void *,uint,char const *,char const *,char const *,void *,char const *,char *)
+0x18000266c wil::details::ReportFailure_Hr<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800026c4 wil::details::ReportFailure_Hr<2>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180002724 wil::details::ReportFailure_Hr<3>(void *,uint,char const *,char const *,char const *,void *,long)
+0x180002780 wil::details::ReportFailure_Msg<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,char const *,char *)
+0x180002884 wil::details::ReportFailure_NoReturn<3>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180002b00 wil::details::ReportFailure_Return<1>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180002dc0 wil::details::ReportFailure_Return<2>(void *,uint,char const *,char const *,char const *,void *,wil::details::ResultStatus const &,ushort const *,wil::details::ReportFailureOptions)
+0x180002edc wil::details::ReportFailure_Win32<1>(void *,uint,char const *,char const *,char const *,void *,ulong)
+0x180002f48 wil::details::ReportFailure_Win32Msg<1>(void *,uint,char const *,char const *,char const *,void *,ulong,char const *,char *)
+0x180002fc8 wil::details::WriteResultString<ushort const *>(uchar *,uchar *,ushort const *,ushort const * *)
+0x180003050 wil::ResultException::ResultException(wil::FailureInfo const &)
+0x1800030a4 wil::ResultException::ResultException(wil::ResultException const &)
+0x1800031b8 std::exception::exception(std::exception const &)
+0x1800031f4 wil::details_abi::ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>::~ThreadLocalStorage<wil::details::ThreadFailureCallbackHolder *>(void)
+0x180003270 wil::details_abi::ThreadLocalStorage<wil::details_abi::ThreadLocalData>::~ThreadLocalStorage<wil::details_abi::ThreadLocalData>(void)
+0x1800032f4 wil::unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&DevObjDestroyDeviceInfoList(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_invalid_resource_policy<int (*)(void *),&DevObjDestroyDeviceInfoList(void *)>>>(void)
+0x180003320 wil::unique_any_t<wil::details::unique_storage<wil::details::handle_null_resource_policy<int (*)(void *),&CloseHandle(void *)>>>::~unique_any_t<wil::details::unique_storage<wil::details::handle_null_resource_policy<int (*)(void *),&CloseHandle(void *)>>>(void)
+0x18000334c wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HCMNOTIFICATION__ *,ulong (*)(HCMNOTIFICATION__ *),&CM_Unregister_Notification(HCMNOTIFICATION__ *),wistd::integral_constant<unsigned __int64,0>,HCMNOTIFICATION__ *,HCMNOTIFICATION__ *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HCMNOTIFICATION__ *,ulong (*)(HCMNOTIFICATION__ *),&CM_Unregister_Notification(HCMNOTIFICATION__ *),wistd::integral_constant<unsigned __int64,0>,HCMNOTIFICATION__ *,HCMNOTIFICATION__ *,0,std::nullptr_t>>>(void)
+0x180003370 wil::unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HKEY__ *,long (*)(HKEY__ *),&RegCloseKey(HKEY__ *),wistd::integral_constant<unsigned __int64,0>,HKEY__ *,HKEY__ *,0,std::nullptr_t>>>::~unique_any_t<wil::details::unique_storage<wil::details::resource_policy<HKEY__ *,long (*)(HKEY__ *),&RegCloseKey(HKEY__ *),wistd::integral_constant<unsigned __int64,0>,HKEY__ *,HKEY__ *,0,std::nullptr_t>>>(void)
+0x180003394 wil::ResultException::~ResultException(void)
+0x18000341c wil::details_abi::SemaphoreValue::~SemaphoreValue(void)
+0x180003484 wil::StoredFailureInfo::~StoredFailureInfo(void)
+0x1800034f4 wil::details_abi::ThreadLocalData::~ThreadLocalData(void)
+0x1800035b0 wil::ResultException::`scalar deleting destructor'(uint)
+0x1800035f0 std::exception::`scalar deleting destructor'(uint)
+0x18000363c wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Acquire(char const *,wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData> * *)
+0x180003930 wil::details::DebugBreak(void)
+0x180003944 wil::details::in1diag3::FailFast_Unexpected(void *,uint,char const *)
+0x180003980 wil::details::FormatNtStatusMsg(long,ushort *,ulong)
+0x180003a00 wil::details::ResultStatus::FromResult(long)
+0x180003a30 wil::details::GetContextAndNotifyFailure(wil::FailureInfo *,char *,unsigned __int64)
+0x180003bb0 wil::details::GetCurrentModuleName(void)
+0x180003bf4 wil::GetFailureLogString(ushort *,unsigned __int64,wil::FailureInfo const &)
+0x180003ebc GetInstanceIdFromDevInfo
+0x1800040e0 wil::details::GetLastErrorFail(void *,uint,char const *,char const *,char const *,void *)
+0x18000414c wil::details::GetLastErrorFailHr(void)
+0x1800041a8 wil::details::GetModuleInformation(void *,uint *,char *,unsigned __int64)
+0x1800042ec wil::details::ThreadFailureCallbackHolder::GetThreadContext(wil::FailureInfo *,wil::details::ThreadFailureCallbackHolder *,char *,unsigned __int64)
+0x1800043e4 wil::details_abi::GetThreadLocalDataCache(bool)
+0x1800044b0 wil::details_abi::SemaphoreValue::GetValueFromSemaphore(void *,long *)
+0x180004654 wil::details::HrToNtStatus(long)
+0x180004830 InternalOnOfferNotification
+0x1800048b8 IsChannelOffered(ClientChannelParameters *,bool *)
+0x180004944 wil::details::LogFailure(void *,uint,char const *,char const *,char const *,void *,wil::FailureType,wil::details::ResultStatus const &,ushort const *,bool,ushort *,unsigned __int64,char *,unsigned __int64,wil::FailureInfo *)
+0x180004c54 wil::details::LogStringPrintf(ushort *,ushort const *,ushort const *,...)
+0x180004cf0 ?MakeAndInitialize@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@CAJPEBG$$QEAV?$unique_any_t@V?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@@3@PEAPEAV123@@Z
+0x180004fc0 wil::details::MicrosoftInternalNotifyFailure(wil::FailureInfo *)
+0x180005100 OnDeviceNotification
+0x18000515c wil::details::ProcessHeapAlloc(ulong,unsigned __int64)
+0x18000521c wil::details::RecordException(long)
+0x180005240 wil::details::RecordFailFast(long)
+0x180005254 wil::details::RecordLog(long)
+0x180005274 wil::details::RecordReturn(long)
+0x180005294 wil::details_abi::ProcessLocalStorageData<wil::details_abi::ProcessLocalData>::Release(void)
+0x180005430 wil::details::Rethrow(void)
+0x180005444 wil::details::in1diag3::Return_GetLastError(void *,uint,char const *)
+0x180005464 wil::details::in1diag3::Return_GetLastErrorMsg(void *,uint,char const *,char const *,...)
+0x1800054b4 wil::details::in1diag3::Return_Hr(void *,uint,char const *,long)
+0x1800054dc wil::details::in1diag3::Return_Win32(void *,uint,char const *,ulong)
+0x180005504 wil::details::in1diag3::Return_Win32Msg(void *,uint,char const *,ulong,char const *,...)
+0x180005560 wil::details::RtlDllShutdownInProgress(void)
+0x1800055e0 wil::details::RtlNtStatusToDosErrorNoTeb(long)
+0x180005660 wil::details_abi::ThreadLocalFailureInfo::Set(wil::FailureInfo const &,uint)
+0x180005874 wil::StoredFailureInfo::SetFailureInfo(wil::FailureInfo const &)
+0x180005da4 wil::details_abi::ThreadLocalData::SetLastError(wil::FailureInfo const &)
+0x180005e98 StringCchCatW(ushort *,unsigned __int64,ushort const *)
+0x180005f40 StringCchPrintfW(ushort *,unsigned __int64,ushort const *,...)
+0x180005fd0 wil::details::ThrowResultExceptionInternal(wil::FailureInfo const &)
+0x180005ffc wil::details_abi::SemaphoreValue::TryGetValueInternal(ushort const *,bool,unsigned __int64 *,bool *)
+0x1800062e4 VmbusPipeClientEnumeratePipesInternal(_GUID const *,void *,void (*)(void *,uchar *,_VMBUS_PIPE_CHANNEL_INFO *,_GUID const *),bool *)
+0x18000669c VmbusPipeClientWaitChannelInternal(_GUID const *,_GUID const *,uint,_VMBUS_PIPE_CHANNEL_INFO *)
+0x1800068f0 wil::details::WilDynamicLoadRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x18000695c wil::details::WilFailFast(wil::FailureInfo const &)
+0x180006a0c wil::details::WilRaiseFailFastException(_EXCEPTION_RECORD *,_CONTEXT *,ulong)
+0x180006a38 wil::details::in1diag3::_FailFastImmediate_Unexpected(void)
+0x180006a3f nullsub_1
+0x180006a48 wil::details::in1diag3::_FailFast_GetLastError(void *,uint,char const *)
+0x180006a64 wil::details::in1diag3::_Log_Hr(void *,uint,char const *,long)
+0x180006aa0 wil::details::shared_buffer::create(unsigned __int64)
+0x180006b9c ?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@_E$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z
+0x180006c20 wil::ResultException::what(void)
+0x180006d30 std::exception::what(void)
+0x180006d50 VmbusPipeClientEnumeratePipes
+0x180006db0 VmbusPipeClientOpenChannel
+0x180006de0 VmbusPipeClientOpenChannelEx
+0x180006f60 VmbusPipeClientWaitChannel
+0x180006fa0 memcpy_s
+0x18000703c DllMain
+0x180007064 wil::details::ReportFailure_NtStatus<1>(void *,uint,char const *,char const *,char const *,void *,long)
+0x1800070e0 wil::details::NtStatusToHr(long)
+0x18000713c wil::details::in1diag3::Return_NtStatus(void *,uint,char const *,long)
+0x180007164 VmbusPipeOfferChannelInternal(_GUID *,void *,_VMBUS_CREATE_PIPE_INPUT_PARAMETERS *,uint,void * *)
+0x1800073ac VmbusPipeServerOfferChannelExInternal(_VMBUS_PIPE_SERVER_OFFER_EX const *,uint,uint,void * *)
+0x1800076a4 wil::details::in1diag3::_FailFast_Hr(void *,uint,char const *,long)
+0x1800076d0 wil::details::in1diag3::_FailFast_Unexpected(void *,uint,char const *)
+0x180007700 VmbusPipeServerConnectPipe
+0x1800077d0 VmbusPipeServerOfferChannel
+0x180007910 VmbusPipeServerOfferChannelEx
+0x180007938 __GSHandlerCheck
+0x18000795c __GSHandlerCheckCommon
+0x1800079c0 __GSHandlerCheck_EH4
+0x180007a50 _alloca_probe
+0x180007aa4 memcpy_0
+0x180007ad0 _guard_dispatch_icall
+0x180007af0 _guard_dispatch_icall_nop
+0x180007b10 _guard_xfg_dispatch_icall_nop
+0x180007bc6 `operator new'::`1'::catch$0
+0x180007be7 `VmbusPipeClientEnumeratePipesInternal'::`1'::dtor$0
+0x180007bf9 `VmbusPipeClientEnumeratePipesInternal'::`1'::dtor$1
+0x180007c0b `VmbusPipeClientWaitChannelInternal'::`1'::dtor$0
+0x180007c1d `VmbusPipeClientWaitChannelInternal'::`1'::dtor$1
+0x180007c30 wil::details::`dynamic atexit destructor for 'g_processLocalData''
+0x180007c60 wil::details::`dynamic atexit destructor for 'g_threadFailureCallbacks''_0
+0x180008010 _guard_dispatch_icall$thunk$10345483385596137414
