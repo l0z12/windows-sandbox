@@ -1,6 +1,6 @@
 # Subsystems & IPC Reference
 
-> [README](../README.md) · [Architecture](internals.md) · **Subsystems & IPC** · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · **Subsystems & IPC** · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [Boot & Firmware](boot_firmware.md) · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [VMBus, GPU-PV & Plan 9](vmbus_gpupv_plan9.md) · [TPM, Pluton & Crypto](tpm_pluton_crypto.md) · [Binaries](binaries.md)
 
 Detailed reference for Windows Sandbox's storage minifilters, Container Manager RPC interfaces, gRPC protobuf contract, guest agents, HCS cloning, vSMB, GPU-PV, and Synthetic RDP pipeline. See [`decompiled/c/`](../decompiled/c/) and [`decompiled/cs/`](../decompiled/cs/) for the underlying pseudocode.
 

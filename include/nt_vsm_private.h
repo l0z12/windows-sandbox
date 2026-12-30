@@ -426,11 +426,37 @@ typedef struct _IUM_CRYPTO_PARAMETERS {
     uint64_t TrustletId;         /* +0x78: target trustlet ID for EnclaveEncryptDataForTrustlet */
 } IUM_CRYPTO_PARAMETERS;
 
+/* =========================================================================
+ * VTL1 Platform CA Trustlet (vmplatformca.exe) RPC Interfaces & SSRP Report
+ * ========================================================================= */
+#define RPC_UUID_VMPCA_CERT_PROV_STR         "38d99c23-51e0-4487-8c43-5b83c7b5ec30" /* 5 ops */
+#define RPC_UUID_VMPCA_ISSUE_CERT_STR        "33d99c14-71e0-1487-8c43-9a8328b5ea30" /* 1 op  */
+
+#define VSM_SK_REPORT_MAGIC                  0x50525353u /* 'SSRP' (1347570515) */
+#define VSM_SK_REPORT_HEADER_SIZE            0x0000002Cu /* 44 bytes */
+#define VSM_SK_REPORT_VERSION_1              0x00000001u
+#define VSM_SK_REPORT_HASH_ALG_SHA256        0x0000800Cu /* CALG_SHA_256 */
+#define VSM_SK_REPORT_TRUSTLET_VMSP          2ULL        /* Required by vmplatformca.exe */
+
+#pragma pack(push, 1)
+typedef struct _VSM_SK_REPORT_HEADER {
+    uint32_t Magic;              /* +0x00: VSM_SK_REPORT_MAGIC ("SSRP") */
+    uint32_t TotalReportSize;    /* +0x04: total signed report bytes */
+    uint32_t HeaderSize;         /* +0x08: 0x2C (44) */
+    uint32_t Version;            /* +0x0C: 1 */
+    uint32_t HashAlgId;          /* +0x10: 0x800C (CALG_SHA_256) */
+    uint64_t NonceOrIdentity;    /* +0x14: non-zero report binding field */
+    uint64_t TrustletType;       /* +0x1C: 2 for vmsp.exe vTPM */
+    uint64_t Reserved;           /* +0x24 */
+} VSM_SK_REPORT_HEADER;          /* sizeof == 44 (0x2C) */
+#pragma pack(pop)
+
 #if defined(__STDC_VERSION__) && __STDC_VERSION__ >= 201112L
 _Static_assert(sizeof(VMP_HOST_INTERFACE) == 0x108, "VMP_HOST_INTERFACE must be 33 pointers (0x108 bytes)");
 _Static_assert(sizeof(VSL_SECURE_CALL_HEADER) == 8, "VSL_SECURE_CALL_HEADER size");
 _Static_assert(sizeof(IUM_CRYPTO_PARAMETERS) == 0x80, "IUM_CRYPTO_PARAMETERS must be 128 bytes");
 _Static_assert(sizeof(VMSVC_CALL_DESCRIPTOR) == 0x18, "VMSVC_CALL_DESCRIPTOR must be 24 bytes");
+_Static_assert(sizeof(VSM_SK_REPORT_HEADER) == 0x2C, "VSM_SK_REPORT_HEADER must be 44 bytes");
 #endif
 
 #ifdef __cplusplus

@@ -1,6 +1,6 @@
 # VTL1 Trustlets, TrEE, Shielded VM, HVSI & WSL2 Internals
 
-> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · **Trustlets, HVSI & WSL** · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · **Trustlets, HVSI & WSL** · [Boot & Firmware](boot_firmware.md) · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [VMBus, GPU-PV & Plan 9](vmbus_gpupv_plan9.md) · [TPM, Pluton & Crypto](tpm_pluton_crypto.md) · [Binaries](binaries.md)
 
 End-to-end architecture, IPC flows, RPC opnum tables, kernel IOCTL contracts, and binary formats for Windows 11 (`10.0.26300.10251`, x64) VTL1 IUM trustlets (**Credential Guard**, **Windows Hello NGC**, **Biometric & Secure Camera Frame Server Isolation**), the **Windows Trusted Runtime (`WindowsTrustedRT.sys`)**, **VBS/Shielded VM** libraries, **HVSI / MDAG**, and **WSL2** (NTFS POSIX metadata EAs, symlink reparse points, Rust OpenVMM VirtIO device hosting, and WSLg RDP Nano). Matching C11 definitions live in [`include/nt_vsm_private.h`](../include/nt_vsm_private.h), [`include/hv_drivers_private.h`](../include/hv_drivers_private.h), and [`include/wsb_formats.h`](../include/wsb_formats.h).
 
@@ -45,7 +45,7 @@ flowchart TB
 
 ---
 
-## 1. Credential Guard (`LsaIso.exe`) — How VTL0 `lsass.exe` Never Holds Plaintext Secrets
+## Credential Guard (`LsaIso.exe`) — How VTL0 `lsass.exe` Never Holds Plaintext Secrets
 
 Under Credential Guard, VTL0 `lsass.exe` continues to own network I/O, LSA packages, and session tables, but **never keeps plaintext NTLM hashes, Kerberos TGT session keys, or CloudAP PRTs in VTL0 RAM**. Instead, [`LsaIso.exe`](../decompiled/c/LsaIso/LsaIso.c) runs in VTL1 Ring 3 and intercepts every secret-bearing step over `ncalrpc`:
 
@@ -92,7 +92,7 @@ Extracted directly from `LsaIso.exe`'s MIDL `RPC_SERVER_INTERFACE` dispatch tabl
 
 ---
 
-## 2. Windows Hello NGC (`NgcIso.exe` <-> `NgcIsoCtnr.dll`) — Bidirectional VTL1 <-> TPM Tunneling
+## Windows Hello NGC (`NgcIso.exe` <-> `NgcIsoCtnr.dll`) — Bidirectional VTL1 <-> TPM Tunneling
 
 Because VTL1 trustlets have **no direct device driver I/O access** to the physical TPM (`tbs.sys` / `tpm.sys` live in VTL0), Windows Hello Next-Generation Credentials uses a **bidirectional RPC design** on shared UUID **`0f9719b5-6a85-4bad-abdf-d8a678600f9b`** (`v1.0`, `ngcisorpc`):
 
@@ -124,7 +124,7 @@ sequenceDiagram
 
 ---
 
-## 3. End-to-End Protected Camera Face Recognition (`FsIso.exe` -> `BioIso.exe`)
+## End-to-End Protected Camera Face Recognition (`FsIso.exe` -> `BioIso.exe`)
 
 Enhanced Sign-in Security (ESS) for Windows Hello Face prevents VTL0 malware from spoofing camera frames or reading biometric templates by chaining **two cooperating VTL1 trustlets** via VTL1 secure memory sections (`iumbase!CreateSecureSection`):
 
@@ -151,7 +151,7 @@ sequenceDiagram
 
 ---
 
-## 4. Windows Trusted Runtime — TrEE (`WindowsTrustedRT.sys`)
+## Windows Trusted Runtime — TrEE (`WindowsTrustedRT.sys`)
 
 [`WindowsTrustedRT.sys`](../decompiled/c/WindowsTrustedRT/WindowsTrustedRT.c) (`"Windows Trusted Runtime Interface Driver"`) and [`WindowsTrustedRTProxy.sys`](../decompiled/c/WindowsTrustedRTProxy/WindowsTrustedRTProxy.c) form the kernel **Trusted Execution Environment (TrEE)** WDF class-extension bus exposing secure-world services to VTL0 drivers and user-mode callers under `\DosDevices\WindowsTrustedRT`:
 
@@ -178,7 +178,7 @@ typedef struct _TREE_SERVICE_CALL_INPUT {
 
 ---
 
-## 5. VBS Host Readiness, Enclaves & Shielded VM Key Protector
+## VBS Host Readiness, Enclaves & Shielded VM Key Protector
 
 - **VBS / HVCI / Kernel Shadow Stack Readiness ([`vbsapi.dll`](../decompiled/c/vbsapi/vbsapi.c), 26 exports):** Implements the host capability and driver-incompatibility engine behind Windows Security (`VbsIsCapable`, `VbsIsRecommended`, `VbsGetIssues[ForWindowsPath]`, `HvciIsActive`, `HvciGetConfig[FromVBSKey]`, async `HvciIncompatibilityScan{Initialize,Initialize2,Start,Cancel,GetResult,Free}`, and `KernelShadowStacks{IsCapable,IsActive,GetConfig}`).
 - **VBS Enclaves & Sysprep ([`SfSEnclave.dll`](../decompiled/c/SfSEnclave/SfSEnclave.c), [`vbssysprep.dll`](../decompiled/c/vbssysprep/vbssysprep.c)):** `SfSEnclave.dll` exposes 4 ECALLs (`InitializePlatform`, `CleanupPlatformContext`, `Encrypt`, `Decrypt`) for enclave-bound platform sealing; `vbssysprep.dll` generalizes/specializes VBS state during OS image capture.
@@ -186,7 +186,7 @@ typedef struct _TREE_SERVICE_CALL_INPUT {
 
 ---
 
-## 6. MDAG / HVSI — How Application Guard Extends Windows Sandbox's Krypton Stack
+## MDAG / HVSI — How Application Guard Extends Windows Sandbox's Krypton Stack
 
 Microsoft Defender Application Guard (**MDAG / HVSI**) runs on the **exact same `CmService.dll` -> HCS Krypton Utility VM pipeline** as Windows Sandbox, adding enterprise file/URL handoff and live policy synchronization over Synthetic RDP:
 
@@ -196,7 +196,7 @@ Microsoft Defender Application Guard (**MDAG / HVSI**) runs on the **exact same 
 
 ---
 
-## 7. WSL2 Internals: NTFS POSIX Metadata, Rust OpenVMM VirtIO & WSLg RDP Nano
+## WSL2 Internals: NTFS POSIX Metadata, Rust OpenVMM VirtIO & WSLg RDP Nano
 
 ```mermaid
 flowchart LR

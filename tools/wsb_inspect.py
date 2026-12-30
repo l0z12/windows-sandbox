@@ -6,6 +6,9 @@ Supports:
   - vmrs : Hyper-V Runtime Saved State (.vmrs / VmDataStore)
   - bcf  : BindFlt Batched Configuration File (.bcf)
   - igvm : IGVM v1 Paravisor firmware files or PE resource DLLs (e.g., vmfirmwarehcl.dll)
+  - wci  : WCIFS reparse buffer (WCI_REPARSE_BUFFER)
+  - lx   : WSL2 NTFS Linux symlink reparse buffer (LX_SYMLINK_REPARSE_HEADER)
+  - ssrp : VSM Secure Kernel attestation report header (tag_VSM_SK_REPORT / "SSRP")
 """
 
 from __future__ import annotations
@@ -30,6 +33,34 @@ IGVM_PLATFORM_TYPES = {
     3: "TDX",
     4: "SEV",
     5: "SEV_ES",
+}
+
+IGVM_VHT_NAMES = {
+    0x0001: "SUPPORTED_PLATFORM",
+    0x0101: "REQUIRED_MEMORY",
+    0x0201: "VP_CONTEXT",
+    0x0301: "PARAMETER_AREA",
+    0x0302: "PAGE_DATA",
+    0x0303: "PARAMETER_INSERT",
+    0x0304: "VP_COUNT_PARAMETER",
+    0x0305: "SRAT",
+    0x0306: "MADT",
+    0x0307: "MMIO_RANGES",
+    0x0308: "SNP_ID_BLOCK",
+    0x0309: "MEMORY_MAP",
+    0x030A: "ERROR_RANGE",
+    0x030B: "COMMAND_LINE",
+    0x030C: "DEVICE_TREE",
+    0x030D: "ENVIRONMENT_INFO",
+    0x030E: "VBS_MEASUREMENT",
+    0x030F: "RELOCATABLE_REGION",
+    0x0310: "PAGE_TABLE_RELOCATION",
+}
+
+SSRP_MAGIC = 0x50525353
+SSRP_TRUSTLET_TYPES = {
+    1: "LsaIso / Generic",
+    2: "VMSP (vTPM / VMGS)",
 }
 
 
@@ -170,7 +201,8 @@ def _parse_igvm_blob(label: str, blob: bytes) -> None:
     while pos + 8 <= end:
         vht, vlen = struct.unpack_from("<II", blob, pos)
         payload = blob[pos + 8 : pos + 8 + vlen]
-        hdr_types[f"0x{vht:04X}"] += 1
+        vht_label = IGVM_VHT_NAMES.get(vht, f"0x{vht:04X}")
+        hdr_types[vht_label] += 1
         if vht == 0x0001 and len(payload) >= 16:
             cmask, hvtl, ptype, pver, sh_gpa = struct.unpack_from("<IBBHQ", payload, 0)
             pname = IGVM_PLATFORM_TYPES.get(ptype, str(ptype))
@@ -263,6 +295,40 @@ def cmd_wci(hex_bytes: str) -> int:
     return 0
 
 
+def cmd_lx(hex_bytes: str) -> int:
+    raw = bytes.fromhex(hex_bytes.replace(" ", "").replace("-", ""))
+    if len(raw) < 12:
+        print("error: LX_SYMLINK_REPARSE_HEADER requires at least 12 bytes", file=sys.stderr)
+        return 1
+    tag, data_len, reserved, version = struct.unpack_from("<IHHI", raw, 0)
+    target_bytes = raw[12 : 8 + data_len] if (8 + data_len) <= len(raw) else raw[12:]
+    target = target_bytes.decode("utf-8", errors="replace")
+    tag_ok = "OK" if tag == 0xA000001D else "UNEXPECTED_TAG"
+    print(
+        f"LX_SYMLINK_REPARSE_HEADER: tag=0x{tag:08X} [{tag_ok}] "
+        f"data_len={data_len} reserved=0x{reserved:04X} version={version} target={target!r}"
+    )
+    return 0
+
+
+def cmd_ssrp(source: str) -> int:
+    p = pathlib.Path(source)
+    raw = p.read_bytes() if p.is_file() else bytes.fromhex(source.replace(" ", "").replace("-", ""))
+    if len(raw) < 0x2C:
+        print("error: VSM_SK_REPORT_HEADER requires at least 44 bytes (0x2C)", file=sys.stderr)
+        return 1
+    magic, total_sz, hdr_sz, ver, alg, nonce, trustlet_type, reserved = struct.unpack_from("<IIIIIQQQ", raw, 0)
+    magic_ok = "OK" if magic == SSRP_MAGIC else "BAD_MAGIC"
+    tname = SSRP_TRUSTLET_TYPES.get(trustlet_type, f"Type_{trustlet_type}")
+    alg_name = "CALG_SHA_256" if alg == 0x800C else f"0x{alg:04X}"
+    print(
+        f"VSM_SK_REPORT_HEADER: magic=0x{magic:08X} [{magic_ok}] total_size={total_sz} "
+        f"hdr_size=0x{hdr_sz:X} version={ver} hash_alg={alg_name}"
+    )
+    print(f"  nonce_or_id=0x{nonce:016X} trustlet_type={trustlet_type} ({tname}) reserved=0x{reserved:016X}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Inspect Windows Sandbox & Hyper-V binary formats.")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -285,6 +351,12 @@ def main(argv: list[str] | None = None) -> int:
     p_wci = sub.add_parser("wci", help="Decode raw hex WCI_REPARSE_BUFFER bytes")
     p_wci.add_argument("hex_bytes", help="Hex-encoded WCI_REPARSE_BUFFER (>= 26 bytes)")
 
+    p_lx = sub.add_parser("lx", help="Decode raw hex WSL2 LX_SYMLINK_REPARSE_HEADER bytes")
+    p_lx.add_argument("hex_bytes", help="Hex-encoded LX_SYMLINK_REPARSE_HEADER (>= 12 bytes)")
+
+    p_ssrp = sub.add_parser("ssrp", help="Parse VSM Secure Kernel SSRP attestation report (file or hex)")
+    p_ssrp.add_argument("source", help="Path to SSRP report blob or hex-encoded header (>= 44 bytes)")
+
     args = parser.parse_args(argv)
     if args.cmd == "vmgs":
         return cmd_vmgs(args.path, args.json)
@@ -296,6 +368,10 @@ def main(argv: list[str] | None = None) -> int:
         return cmd_igvm(args.path)
     if args.cmd == "wci":
         return cmd_wci(args.hex_bytes)
+    if args.cmd == "lx":
+        return cmd_lx(args.hex_bytes)
+    if args.cmd == "ssrp":
+        return cmd_ssrp(args.source)
     return 1
 
 

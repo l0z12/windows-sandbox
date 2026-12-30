@@ -1,6 +1,6 @@
 # VMMS, VMSP, VDEV Stack & Auxiliary Hypervisor Drivers
 
-> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · **VMMS & VDEVs** · [VFP & Emulation](vfp_emulation_drivers.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [Boot & Firmware](boot_firmware.md) · **VMMS & VDEVs** · [VFP & Emulation](vfp_emulation_drivers.md) · [VMBus, GPU-PV & Plan 9](vmbus_gpupv_plan9.md) · [TPM, Pluton & Crypto](tpm_pluton_crypto.md) · [Binaries](binaries.md)
 
 End-to-end architecture of the Hyper-V management control plane (`vmms.exe`, `vmmsprox.dll`, `vmwpctrl.dll`), VTL1 vTPM & key-management isolation (`vmsp.exe` <-> `vmtpm.dll`), the modular `vmwp.exe` VDEV stack (VMBus, VPCI/DDA, VirtIO, FlexIOV, Dynamic Memory, vPMEM DAX, Synthetic Debug & Crash Dump, Integration Components), **hitless virtual-switch servicing (`VmsProxy.sys` + `VmsProxyHNic.sys` + `vmsif.dll`)**, **Composite Image File System (`cimfs.sys`)**, and auxiliary Hyper-V guest/host drivers on Windows 11 Build `10.0.26300.10251` (x64). Matching C11 constants live in [`include/hv_drivers_private.h`](../include/hv_drivers_private.h).
 
@@ -41,7 +41,7 @@ flowchart TB
 
 ---
 
-## 1. Hyper-V Management Control Plane (`vmms.exe`, `vmmsprox.dll`, `vmwpctrl.dll`)
+## Hyper-V Management Control Plane (`vmms.exe`, `vmmsprox.dll`, `vmwpctrl.dll`)
 
 ### How `vmms.exe` Orchestrates VMs vs. `vmcompute.exe`
 
@@ -62,7 +62,7 @@ Whereas HCS (`vmcompute.exe`) exposes a lightweight JSON-over-MIDL-RPC API optim
 
 ---
 
-## 2. VTL1 Virtual TPM & Key Isolation (`vmsp.exe` <-> `vmtpm.dll`)
+## VTL1 Virtual TPM & Key Isolation (`vmsp.exe` <-> `vmtpm.dll`)
 
 To keep virtual TPM 2.0 keys and VM state-encryption keys out of the untrusted `vmwp.exe` worker process, Hyper-V isolates the TPM 2.0 simulator and key-wrapping logic inside **[`vmsp.exe`](../decompiled/c/vmsp/vmsp.c)** (running as a VTL1 IUM trustlet when VSM/Shielded VMs are enabled, binding vTPM keys to the physical host TPM via `iumbase.dll!GetTpmBindingInfo` -> `IumCrypto` opcode `6`):
 
@@ -93,7 +93,7 @@ sequenceDiagram
 
 ---
 
-## 3. Modular `vmwp.exe` VDEV Stack
+## Modular `vmwp.exe` VDEV Stack
 
 Every Hyper-V virtual device registers as a COM class (`Vml::VmComClassObject<T>`) inside `vmwp.exe`'s `IVirtualDeviceRepository`, consuming core host services (`IVmMemoryManagement`, `IVmPartitionServices`, `IVmHandleBrokerServices`, `ISecurityManager`):
 
@@ -114,7 +114,7 @@ Every Hyper-V virtual device registers as a COM class (`Vml::VmComClassObject<T>
 
 ---
 
-## 4. Hitless Virtual Switch Servicing (PHU0: `VmsProxy.sys`, `VmsProxyHNic.sys`, `vmsif.dll`)
+## Hitless Virtual Switch Servicing (PHU0: `VmsProxy.sys`, `VmsProxyHNic.sys`, `vmsif.dll`)
 
 Updating `vmswitch.sys` on a live Hyper-V/Azure host without disconnecting active VMs or invalidating open `\Device\VmSwitch` handles in `vmms.exe`, `hostnetsvc.dll`, and `vmwp.exe` requires decoupling the kernel device namespace from the switch driver itself:
 
@@ -144,7 +144,7 @@ sequenceDiagram
 
 ---
 
-## 5. Composite Image File System (`cimfs.sys`), Storage & Auxiliary Guest Drivers
+## Composite Image File System (`cimfs.sys`), Storage & Auxiliary Guest Drivers
 
 ### `cimfs.sys` & `cimfs.dll` — Read-Only Composite Container Filesystem
 
@@ -161,3 +161,4 @@ sequenceDiagram
 | **[`vhdparser.sys`](../decompiled/c/vhdparser/vhdparser.c)** | Host VHD/VHDX SCSI Parser (`NVhdParser*`) | Bridges `storvsp.sys` virtual SCSI SRBs into `vhdmp.sys` across 19 private `0x002D191C`–`0x002D5A0C` IOCTLs (`NVhdIoInvokeVhdmpIoctlForwardProgress`) |
 | **[`vmgid.sys`](../decompiled/c/vmgid/vmgid.c)** & **[`vmgencounter.sys`](../decompiled/c/vmgencounter/vmgencounter.c)** | `\Device\VmGid` & `\Device\VmGenerationCounter` | Both expose FastIO + IRP IOCTL **`0x0032C004`**: `vmgid.sys` returns the 8-byte Hyper-V partition reference counter (`WinHvQueryReferenceCounter`); `vmgencounter.sys` listens to ACPI `GenCounterAcpiNotification` events and returns the 16-byte VM Generation GUID |
 | **[`vms3cap.sys`](../decompiled/c/vms3cap/vms3cap.c)**, **[`hnswfpdriver.sys`](../decompiled/c/hnswfpdriver/hnswfpdriver.c)** & **[`wc_storage.dll`](../decompiled/c/wc_storage/wc_storage.c)** | S3 Capability, HNS WFP & Container Storage | `vms3cap.sys` exposes Gen-1 S3 display capability (`S3CapEvtDeviceAdd`); `hnswfpdriver.sys` implements HNS outbound WFP connect redirection (`OutboundCalloutConnectRedirectClassifyFn`); `wc_storage.dll` exports 8 high-level sandbox/container storage wrappers (`WcInitializeSandbox[Ex]`, `WcCreateSandboxStubFiles`, `Wc{Attach,Detach}FilterEx`, `Wc{Destroy,Export,Import}Layer`) |
+| **[`vmhbmgmt.dll`](../decompiled/c/vmhbmgmt/vmhbmgmt.c)**, **[`vmsifproxystub.dll`](../decompiled/c/vmsifproxystub/vmsifproxystub.c)** & **[`VmApplicationHealthMonitorProxy.dll`](../decompiled/c/VmApplicationHealthMonitorProxy/VmApplicationHealthMonitorProxy.c)** | COM / WRL Host Helpers & Proxy/Stubs | `vmhbmgmt.dll` implements the Hyper-V **Handle Broker** (`IVmHandleBroker`, `IVmHandleBrokerManager`, `IVmHandleBrokerManagerModification`, `IVmHandleBrokerCopy`) for cross-process object handle brokering between `vmms.exe` and `vmwp.exe`; `vmsifproxystub.dll` and `VmApplicationHealthMonitorProxy.dll` provide MIDL/OLE COM proxy/stub marshaling for `vmsif.dll` and guest application health monitoring. *(For VTL1 vTPM EK certificate provisioning via `vmplatformca.exe`, see [TPM, Pluton & Crypto](tpm_pluton_crypto.md#vtl1-platform-ca-trustlet-vmplatformcaexe--attested-vtpm-ek-provisioning); for full VMBus, `storvsc`, `dmvsc`, `HyperVideo`, and `dxgkrnl` GPU-PV wire tables, see [VMBus, GPU-PV & Plan 9](vmbus_gpupv_plan9.md).)* |

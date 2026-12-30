@@ -28,8 +28,8 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
 
-      - name: Lint scripts
-        run: uvx ruff check scripts/fetch_binaries.py
+      - name: Lint scripts and tools
+        run: uvx ruff check scripts/fetch_binaries.py tools/wsb_inspect.py
 
       - name: Validate manifest and docs/binaries.md sync
         run: |
@@ -58,35 +58,90 @@ jobs:
           uv run scripts/fetch_binaries.py --generate-md --silent
           git diff --exit-code docs/binaries.md
 
-      - name: Verify Markdown links
+      - name: Verify Markdown links and #anchors
         run: |
           uv run python - <<'EOF'
           import pathlib, re
 
           root = pathlib.Path(".")
+          md_files = [root / "README.md", *sorted((root / "docs").glob("*.md"))]
+
+          def github_slug(heading: str) -> str:
+              s = heading.strip().lower()
+              s = re.sub(r"`([^`]*)`", r"\1", s)
+              s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
+              s = re.sub(r"[^\w\s-]", "", s)
+              return s.replace(" ", "-")
+
+          anchors = {}
+          for md in md_files:
+              seen = {}
+              file_anchors = set()
+              in_code = False
+              for line in md.read_text(encoding="utf-8").splitlines():
+                  if line.strip().startswith("```"):
+                      in_code = not in_code
+                      continue
+                  if in_code:
+                      continue
+                  hm = re.match(r"^#{1,6}\s+(.+?)\s*#*$", line)
+                  if hm:
+                      slug = github_slug(hm.group(1))
+                      if slug in seen:
+                          seen[slug] += 1
+                          file_anchors.add(f"{slug}-{seen[slug]}")
+                      else:
+                          seen[slug] = 0
+                          file_anchors.add(slug)
+              anchors[md.resolve()] = file_anchors
+
           link_re = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
           broken = []
+          broken_anchors = []
           total = 0
 
-          for md in [root / "README.md", *sorted((root / "docs").glob("*.md"))]:
+          for md in md_files:
               for match in link_re.finditer(md.read_text(encoding="utf-8")):
-                  target = match.group(1)
-                  if target.startswith(("http://", "https://", "#")):
+                  target = match.group(1).strip()
+                  if target.startswith(("http://", "https://", "mailto:")):
                       continue
                   total += 1
-                  resolved = (md.parent / target.split("#")[0]).resolve()
+                  if target.startswith("#"):
+                      if target[1:] not in anchors[md.resolve()]:
+                          broken_anchors.append((str(md), target))
+                      continue
+                  path_part, _, frag = target.partition("#")
+                  resolved = (md.parent / path_part).resolve()
                   if not resolved.exists():
                       broken.append((str(md), target))
+                  elif frag and resolved in anchors and frag not in anchors[resolved]:
+                      broken_anchors.append((str(md), target))
 
-          print(f"Checked {total} relative links ({len(broken)} broken)")
+          print(f"Checked {total} relative/anchor links ({len(broken)} broken files, {len(broken_anchors)} broken anchors)")
           assert not broken, f"Broken links: {broken}"
+          assert not broken_anchors, f"Broken anchors: {broken_anchors}"
           EOF
 
-      - name: Smoke-test fetch_binaries.py CLI
+      - name: Compile-check C11/C++17 headers and tools/hv_cpuid.c
+        run: |
+          for h in include/*.h; do
+            printf '#include "%s"\nint main(void) { return 0; }\n' "$(basename "$h")" > /tmp/hdr_check.c
+            gcc -std=c11 -fsyntax-only -Wall -Wextra -Werror -Iinclude /tmp/hdr_check.c
+            g++ -std=c++17 -fsyntax-only -Wall -Wextra -Werror -Iinclude -x c++ /tmp/hdr_check.c
+          done
+          printf '#include "vid_private.h"\n#include "winhv_hypercalls.h"\n#include "nt_vsm_private.h"\n#include "hv_drivers_private.h"\n#include "wsb_formats.h"\nint main(void) { return 0; }\n' > /tmp/all_hdrs.c
+          gcc -std=c11 -fsyntax-only -Wall -Wextra -Werror -Iinclude /tmp/all_hdrs.c
+          g++ -std=c++17 -fsyntax-only -Wall -Wextra -Werror -Iinclude -x c++ /tmp/all_hdrs.c
+          gcc -std=c11 -O2 -Wall -Wextra -Werror -Iinclude tools/hv_cpuid.c -o /tmp/hv_cpuid
+
+      - name: Smoke-test CLI utilities
         run: |
           uv run scripts/fetch_binaries.py --help >/dev/null
           out=$(uv run scripts/fetch_binaries.py --generate-md --silent 2>&1)
           test -z "$out"
+          uv run tools/wsb_inspect.py --help >/dev/null
+          uv run tools/wsb_inspect.py lx 1d0000a00f000000020000002f6574632f686f737473 >/dev/null
+          uv run tools/wsb_inspect.py ssrp 535352502c0000002c000000010000000c800000010000000000000002000000000000000000000000000000 >/dev/null
 
   check-symbol-server:
     if: github.event_name == 'workflow_dispatch' && inputs.check_symbol_server

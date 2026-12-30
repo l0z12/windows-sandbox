@@ -1,0 +1,316 @@
+0x140001008 _tlgWriteTransfer_EtwWriteTransfer
+0x1400010c0 __report_gsfailure
+0x1400010d0 <lambda_6147e7f0ea888d6333dcffafecd83788>::<lambda_invoker_cdecl><_RTL_BALANCED_NODE *,void *>
+0x1400010f0 <lambda_cd394d8ecd56021729833a0b47c31c76>::<lambda_invoker_cdecl><_RX_CONTEXT *>
+0x140001130 <lambda_dc7efe792c9d9606d3444dbabbc62522>::<lambda_invoker_cdecl><void *,long,bool>
+0x1400011f8 ??$ReinterpretSpan@GW4byte@gsl@@@p9fs@@YA?AV?$span@G$0?0@gsl@@V?$span@W4byte@gsl@@$0?0@2@@Z
+0x14000122c ??$copy@$$CBW4byte@gsl@@$0?0W412@$0?0@gsl@@YAXV?$span@$$CBW4byte@gsl@@$0?0@0@V?$span@W4byte@gsl@@$0?0@0@@Z
+0x1400012ac ??$copy@$$CBG$0?0G$0?0@gsl@@YAXV?$span@$$CBG$0?0@0@V?$span@G$0?0@0@@Z
+0x140001328 ??0ConnectionTargetKey@p9fs@@QEAA@U_LUID@@V?$basic_string_view@G@std@@@Z
+0x1400013a4 ?AddConnectionTarget@Device@p9fs@@AEAAJAEBU_P9RDR_ADD_CONNECTION_TARGET_INPUT@@U_LUID@@V?$span@$$CBW4byte@gsl@@$0?0@gsl@@@Z
+0x1400017a0 ?AddConnectionTarget@Device@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x140001978 ?CallUserCallback@Device@p9fs@@AEAAJPEAU_MRX_CREATENETROOT_CONTEXT@@V?$basic_string_view@G@std@@@Z
+0x140001a50 ?CheckIoctlAccess@Device@p9fs@@AEAAJXZ
+0x140001b38 ?Clear@ConnectionTargetTree@p9fs@@QEAAXXZ
+0x140001c40 ?CompareNode@ConnectionTargetTree@p9fs@@CAJPEAXPEAU_RTL_BALANCED_NODE@@@Z
+0x140001ce0 ?CreateAcl@Device@p9fs@@CA?AV?$BasicExpected@V?$unique_ptr@U_ACL@@U?$default_delete@U_ACL@@@wistd@@@wistd@@J@util@@V?$span@PEAX$0?0@gsl@@@Z
+0x140001e34 ?CreateNetRootAndVNetRoot@Device@p9fs@@QEAAXPEAU_MRX_CREATENETROOT_CONTEXT@@_N@Z
+0x140002130 ?CreateSecurityDescriptor@Device@p9fs@@CAJPEAXPEAU_ACL@@@Z
+0x1400021dc ?EnumerateConnections@Device@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x140002688 ?ExtractNetRootName@Device@p9fs@@SAXPEAU_UNICODE_STRING@@PEAU_MRX_SRV_CALL_@@00@Z
+0x1400027d8 ?Find@ConnectionTargetTree@p9fs@@QEAA?AV?$SharedPtr@VConnectionTarget@p9fs@@@2@AEBVConnectionTargetKey@2@@Z
+0x1400028dc ?Insert@ConnectionTargetTree@p9fs@@QEAA_NAEAVConnectionTarget@2@@Z
+0x140002a84 ?IsSupportedUser@Device@p9fs@@AEAAJPEAU_SECURITY_SUBJECT_CONTEXT@@@Z
+0x140002b60 ?OnStop@Device@p9fs@@QEAAXXZ
+0x140002d10 ?Register@Device@p9fs@@QEAAJPEAU_DRIVER_OBJECT@@AEBU_MINIRDR_DISPATCH@@@Z
+0x140003040 ?ReleasePrefixTableLock@details@p9fs@@YAXPEAU_RX_PREFIX_TABLE@@@Z
+0x14000306c ?ReleaseReference@ConnectionTarget@p9fs@@QEAA_NXZ
+0x1400030bc ?Remove@ConnectionTargetTree@p9fs@@QEAA_NAEBVConnectionTargetKey@2@@Z
+0x1400031d4 ?RemoveConnectionTarget@Device@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x1400033d0 ?default_terminate_handler@details@gsl@@YAXXZ
+0x1400033d4 nullsub_1
+0x1400033dc ?terminate@details@gsl@@YAXXZ
+0x1400033f8 Feature_3466560825__private_IsEnabledDeviceUsageNoInline
+0x140003430 Feature_3466560825__private_IsEnabledFallback
+0x14000344c wil_details_FeatureReporting_RecordUsageInCache
+0x140003738 wil_details_FeatureReporting_ReportUsageToService
+0x140003860 wil_details_FeatureReporting_ReportUsageToServiceDirect
+0x140003950 wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState
+0x140003c08 wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath
+0x140003c6c wil_details_IsEnabledFallback
+0x140003d00 <lambda_9e1816bf46d92e332471f74ea94ec544>::<lambda_invoker_cdecl><void *>
+0x140003d3c ??1DirectoryEnumerator@p9fs@@QEAA@XZ
+0x140003db0 ?DriverUnload@p9fs@@YAXPEAU_DRIVER_OBJECT@@@Z
+0x140003efc ?InitializeDispatchTable@p9fs@@YA?AU_MINIRDR_DISPATCH@@XZ
+0x1400040f0 ?P9CheckForCollapsibleOpen@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004100 ?P9CleanupFobx@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004150 ?P9CloseSrvOpen@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004300 ?P9Create@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004330 ?P9CreateSrvCall@p9fs@@YAJPEAU_MRX_SRV_CALL_@@PEAU_MRX_SRVCALL_CALLBACK_CONTEXT@@@Z
+0x1400043d0 ?P9CreateVNetRoot@p9fs@@YAJPEAU_MRX_CREATENETROOT_CONTEXT@@@Z
+0x1400043f0 ?P9FinalizeSrvCall@p9fs@@YAJPEAU_MRX_SRV_CALL_@@E@Z
+0x140004400 ?P9DevFcbXXXControlFile@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x1400045f0 ?P9ExtendFile@p9fs@@YAJPEAU_RX_CONTEXT@@PEAT_LARGE_INTEGER@@1@Z
+0x140004600 ?P9ExtractNetRootName@p9fs@@YAXPEAU_UNICODE_STRING@@PEAU_MRX_SRV_CALL_@@00@Z
+0x140004620 ?P9FinalizeVNetRoot@p9fs@@YAJPEAU_MRX_V_NET_ROOT_@@PEAE@Z
+0x1400046d0 ?P9Flush@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004730 ?P9ForceClosed@p9fs@@YAJPEAU_MRX_SRV_OPEN_@@@Z
+0x140004740 ?P9IsValidDirectory@p9fs@@YAJPEAU_RX_CONTEXT@@PEAU_UNICODE_STRING@@@Z
+0x140004790 ?P9NotImplemented@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x1400047f0 ?P9QueryDirectoryInfo@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004840 ?P9QueryFileInfo@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004870 ?P9QueryVolumeInfo@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x1400048a0 ?P9Read@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004940 ?P9SetFileInfo@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004970 ?P9Start@p9fs@@YAJPEAU_RX_CONTEXT@@PEAU_RDBSS_DEVICE_OBJECT@@@Z
+0x140004a10 ?P9Stop@p9fs@@YAJPEAU_RX_CONTEXT@@PEAU_RDBSS_DEVICE_OBJECT@@@Z
+0x140004a30 ?P9Write@p9fs@@YAJPEAU_RX_CONTEXT@@@Z
+0x140004acc DriverEntry
+0x140004c8c _tlgDefineProvider_annotation__TlgPlan9RedirectorTraceLoggingProviderProv
+0x140004c98 wil_details_RecordCachedUsage
+0x140004df0 wil_details_RecordFeatureUsageReporting
+0x140004e80 ??_GWskTransport@p9fs@@UEAAPEAXI@Z
+0x140004ed0 ?Close@WskTransport@p9fs@@UEAAJXZ
+0x140004fe0 ?Connect@WskTransport@p9fs@@UEAAJPEAUsockaddr@@P6AXJPEAX@Z1@Z
+0x140005300 ?ConnectComplete@WskTransport@p9fs@@CAJPEAU_DEVICE_OBJECT@@PEAU_IRP@@PEAX@Z
+0x14000539c ?CreateSocket@WskTransport@p9fs@@AEAA?AV?$BasicExpected@PEAU_WSK_SOCKET@@J@util@@GK@Z
+0x140005500 ?CreateSynchronousIrp@p9fs@@YA?AV?$BasicExpected@V?$unique_ptr@U_IRP@@V?$IrpDeleter@$0A@@p9fs@@@wistd@@J@util@@AEAVAutoResetEvent@1@@Z
+0x140005570 ?Receive@WskTransport@p9fs@@UEAAJV?$span@W4byte@gsl@@$0?0@gsl@@P6AXJKPEAX@Z1@Z
+0x1400056f8 ?Reset@?$DynamicArray@W4byte@gsl@@@util@@QEAAJ_K0@Z
+0x1400057c0 ?Send@WskTransport@p9fs@@UEAAJV?$span@$$CBW4byte@gsl@@$0?0@gsl@@P6AXJKPEAX@Z1@Z
+0x140005970 ?SendReceiveComplete@WskTransport@p9fs@@CAJPEAU_DEVICE_OBJECT@@PEAU_IRP@@PEAX@Z
+0x140005a30 ?SetSocketAfUnixPath@WskTransport@p9fs@@AEAAJXZ
+0x140005ba8 ?SetSocketOption@WskTransport@p9fs@@AEAAJKKPEAX_K@Z
+0x140005cd0 ?Stop@WskTransport@p9fs@@UEAAJXZ
+0x140005ce0 ?SynchronousWskComplete@p9fs@@YAJPEAU_DEVICE_OBJECT@@PEAU_IRP@@PEAX@Z
+0x140005d0c ?WaitForIrp@p9fs@@YAJPEAU_IRP@@AEAVAutoResetEvent@1@J@Z
+0x140005e20 <lambda_bcf30decff36993d57a95fb6b08fa600>::<lambda_invoker_cdecl><void *>
+0x140005e60 _guard_check_icall_nop
+0x140005e6c ??1?$SharedPtr@VExchange@p9fs@@@p9fs@@QEAA@XZ
+0x140005eec ?CleanupMidAtlas@p9fs@@YAXPEAU_RX_MID_ATLAS@@@Z
+0x140005f10 ?FindAndRemove@MidExchangeManager@p9fs@@UEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@G@Z
+0x140006050 ?RegisterExchange@MidExchangeManager@p9fs@@UEAAJV?$SharedPtr@VExchange@p9fs@@@2@@Z
+0x1400061f8 ?Release@kspin_lock_saved_irql@details@wil@@SAXAEBU123@@Z
+0x140006220 ?Stop@MidExchangeManager@p9fs@@UEAAXP6AXPEAX@Z@Z
+0x1400063c8 Feature_3244697913__private_IsEnabledDeviceUsageNoInline
+0x140006400 Feature_3244697913__private_IsEnabledFallback
+0x140006420 <lambda_8804cf93af8d009258c5b36c41b58831>::<lambda_invoker_cdecl><unsigned int,void *>
+0x140006500 <lambda_b3638c863a088673b8e5d9abfa4c3fac>::<lambda_invoker_cdecl><unsigned int,p9fs::Qid,void *>
+0x140006530 <lambda_ed524fdfd70bbebc8b2de28b7f45f083>::<lambda_invoker_cdecl><unsigned int,p9fs::Qid,void *>
+0x140006580 <lambda_03050e333895841c5623010b92b7b52d>::<lambda_invoker_cdecl><long,void *>
+0x1400065f0 <lambda_4a1100e556cc0c5790cecb8615841cd3>::<lambda_invoker_cdecl><long,void *>
+0x140006610 <lambda_ac6e3dfe5313820cec630216c13a3357>::<lambda_invoker_cdecl><long,void *>
+0x140006630 <lambda_23b9756acbd054bcd311d2b60eae7fdc>::<lambda_invoker_cdecl><void *>
+0x140006660 <lambda_29e28994f96b9e1fb9850352512e0e1f>::<lambda_invoker_cdecl><void *>
+0x140006730 <lambda_64ac325a1dbb1a2c9a536140b95bfdf4>::<lambda_invoker_cdecl><void *>
+0x140006810 <lambda_933469331779dd6d6184cf3716107e2a>::<lambda_invoker_cdecl><void *>
+0x140006860 <lambda_a272816bb16cd9cb6687a6cf4df9bec5>::<lambda_invoker_cdecl><void *>
+0x1400068e0 <lambda_a8cbd45afd2471e75b8ecf91e825f2f0>::<lambda_invoker_cdecl><void *>
+0x140006930 <lambda_acf277aeafc9bc3b9cfb30dfc01ea4b2>::<lambda_invoker_cdecl><void *,long,bool>
+0x140006990 <lambda_3fb1c450e0f042f5dc40e1c0009fe329>::<lambda_invoker_cdecl><gsl::span<enum gsl::byte const ,-1>,void *>
+0x140006b18 ??0Session@p9fs@@QEAA@AEAU_WSK_PROVIDER_NPI@@@Z
+0x140006c30 ??1Session@p9fs@@QEAA@XZ
+0x140006ca8 ?CallUserCallbackForReconnect@Session@p9fs@@AEAAJXZ
+0x140006de0 ?CancelRxContext@Session@p9fs@@SAJPEAU_RX_CONTEXT@@@Z
+0x140006e50 ?CancelWaitIrp@ContextCancellationManager@Session@p9fs@@UEBAPEAU_IRP@@XZ
+0x140006e60 ?Cleanup@ContextCancellationManager@Session@p9fs@@UEAAXXZ
+0x140006e8c ?CompleteRxContext@Session@p9fs@@CAXPEAU_RX_CONTEXT@@J_K@Z
+0x140006ed8 ?Connect@Session@p9fs@@QEAAXPEAU_MRX_CREATENETROOT_CONTEXT@@V?$SharedPtr@VConnectionTarget@p9fs@@@2@@Z
+0x140006fa8 ?DetermineIfDirectoryEmpty@Session@p9fs@@QEAAJIAEAVICancellationManager@2@@Z
+0x140007254 ?Disconnect@Session@p9fs@@QEAAXXZ
+0x1400074a0 ?ErrorCallback@Session@p9fs@@CAXJPEAX@Z
+0x1400074c0 ?FinalizeVNetRoot@p9fs@@YAXPEAU_MRX_CREATENETROOT_CONTEXT@@J@Z
+0x140007534 ?ReadWorker@Session@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x140007628 ?Reconnect@Session@p9fs@@AEAAX_N@Z
+0x140007840 ?ReconnectCallback@Session@p9fs@@CAXPEAX@Z
+0x140007860 ?RegisterExchange@ContextCancellationManager@Session@p9fs@@UEAAJAEAVExchange@3@@Z
+0x1400078a4 ?Reset@UniqueFid@p9fs@@QEAAJI@Z
+0x140007924 ?WriteWorker@Session@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x140007aa4 ??2@YAPEAX_K@Z
+0x140007ad0 ?ConvertFileAttributes@p9fs@@YAKAEBUStatResult@1@PEAK@Z
+0x140007b24 ?ConvertFileSize@p9fs@@YAXAEBUStatResult@1@AEAT_LARGE_INTEGER@@1@Z
+0x140007b60 ?ConvertFileTimes@p9fs@@YAXAEBUStatResult@1@AEAT_LARGE_INTEGER@@111@Z
+0x140007c20 ?DereferenceObject@details@p9fs@@YAXPEAX@Z
+0x140007c3c ?DispatchIfNecessary@p9fs@@YAJW4_RX_WORK_QUEUE_TYPE@@P6AXPEAX@Z1@Z
+0x140007ca4 ?GetLogonInformation@p9fs@@YA?AULogonInformation@1@PEAU_SECURITY_SUBJECT_CONTEXT@@@Z
+0x140007ea8 ?IsValidDistributionName@p9fs@@YA_NV?$basic_string_view@G@std@@@Z
+0x140007f28 ?NtPathUnescape@p9fs@@YA?AV?$BasicExpected@VUnescapedPath@p9fs@@J@util@@V?$basic_string_view@G@std@@@Z
+0x140008014 ?TraceLog@p9fs@@YAXAEBUErrorSite@@JZZ
+0x14000803c ?TraceLogHelper@@YAXAEBUErrorSite@@JPEAD@Z
+0x140008264 ?QueryFileInfo@Session@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x140008724 ?SetFileInfo@Session@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x140008990 ?SetRenameInfo@p9fs@@YAJAEAVP9Client@1@IIPEAU_RX_CONTEXT@@AEAU_FILE_RENAME_INFORMATION@@AEAVICancellationManager@1@@Z
+0x140008dd8 ?FillDirectoryInfo@p9fs@@YAXW4_FILE_INFORMATION_CLASS@@PEAXAEBUExtendedDirectoryEntry@DirectoryEnumerator@1@K@Z
+0x140008eb4 ?FillFullDirectoryInfo@p9fs@@YAXPEAU_FILE_FULL_DIR_INFORMATION@@AEBUExtendedDirectoryEntry@DirectoryEnumerator@1@K@Z
+0x140008f20 ?QueryDirectoryInfo@Session@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x140009470 ?QueryVolumeInfo@Session@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x1400097f4 ?Create@Session@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x14000a158 ?CreateNewItem@p9fs@@YAJAEAVP9Client@1@AEAVUniqueFid@1@1V?$basic_string_view@G@std@@AEAUQid@1@AEAVICancellationManager@1@AEAUCreateMethod@1@_NPEAU_RX_CONTEXT@@@Z
+0x14000a34c ?CreateWOpen@p9fs@@YAJAEAVP9Client@1@PEAU_RX_CONTEXT@@IV?$basic_string_view@G@std@@AEAUCreateMethod@1@@Z
+0x14000a5b8 ?DetermineCreateMethod@p9fs@@YA?AV?$BasicExpected@UCreateMethod@p9fs@@J@util@@AEBU_NT_CREATE_PARAMETERS@@_N@Z
+0x14000a700 ?FinalizeCreate@p9fs@@YAJPEAU_RX_CONTEXT@@AEAUQid@1@AEAUStatResult@1@$$QEAVUniqueFid@1@@Z
+0x14000a890 ?LookupItem@p9fs@@YA?AV?$BasicExpected@IJ@util@@AEAVP9Client@1@IV?$basic_string_view@G@std@@AEAUQid@1@AEAUCreateMethod@1@PEAU_RX_CONTEXT@@@Z
+0x14000aa04 ?LookupParent@p9fs@@YA?AV?$BasicExpected@IJ@util@@AEAVP9Client@1@IAEAV?$basic_string_view@G@std@@AEAUCreateMethod@1@@Z
+0x14000aaf0 <lambda_db9de5964e1bd3f2ba08d009c80347e5>::<lambda_invoker_cdecl><void *>
+0x14000ab18 ??0UserCallback@p9fs@@QEAA@PEAU_RX_CONTEXT@@U_LUID@@1PEAU_LIST_ENTRY@@@Z
+0x14000ab9c ?AddWaiter@UserCallback@p9fs@@QEAA?AV?$BasicExpected@_NJ@util@@AEAVWaitRxContext@2@@Z
+0x14000ac90 ?CallUserCallback@UserCallbackManager@p9fs@@QEAAJU_LUID@@AEAVWaitRxContext@2@V?$basic_string_view@G@std@@@Z
+0x14000b0d8 ?CancelCallback@UserCallbackManager@p9fs@@AEAAXAEAVUserCallback@2@@Z
+0x14000b230 ?CancelRxContext@UserCallbackManager@p9fs@@CAJPEAU_RX_CONTEXT@@@Z
+0x14000b26c ?CancelTimer@UserCallback@p9fs@@AEAAXXZ
+0x14000b2a8 ?CancelWaiters@UserCallback@p9fs@@QEAAXXZ
+0x14000b364 ?CompleteRequest@UserCallback@p9fs@@CAXPEAU_RX_CONTEXT@@J_K@Z
+0x14000b3cc ?CompleteRequest@UserCallback@p9fs@@QEAAXJ_K@Z
+0x14000b4bc ?DeleteTimer@details@p9fs@@YAXPEAU_EX_TIMER@@@Z
+0x14000b4e4 ?FindCallbackWithLockHeld@UserCallbackManager@p9fs@@AEBA?AV?$SharedPtr@VUserCallback@p9fs@@@2@U_LUID@@@Z
+0x14000b548 ?FindOrInsertCallbackWithLockHeld@UserCallbackManager@p9fs@@AEAA?AV?$SharedPtr@VUserCallback@p9fs@@@2@U_LUID@@@Z
+0x14000b620 ?Initialize@UserCallback@p9fs@@QEAAJXZ
+0x14000b6b8 ?InvokeRequest@UserCallback@p9fs@@QEAAXV?$basic_string_view@G@std@@@Z
+0x14000b86c ?NotifyUserProcess@UserCallbackManager@p9fs@@AEAAJU_LUID@@AEAVWaitRxContext@2@@Z
+0x14000ba7c ?RegisterUserCallback@UserCallbackManager@p9fs@@QEAAJPEAU_RX_CONTEXT@@@Z
+0x14000be4c ?ReleaseReference@UserCallback@p9fs@@QEAA_NXZ
+0x14000beb8 ?RemoveFromList@UserCallback@p9fs@@QEAAXXZ
+0x14000bef4 ?RemoveWaiter@UserCallback@p9fs@@AEAAXPEAVWaitRxContext@2@@Z
+0x14000bffc ?ReplyCallback@UserCallback@p9fs@@QEAA?AV?$BasicExpected@UWaiterList@p9fs@@J@util@@PEAU_RX_CONTEXT@@AEBULogonInformation@2@@Z
+0x14000c1cc ?ResumeWaiters@UserCallbackManager@p9fs@@CAXAEBUWaiterList@2@@Z
+0x14000c27c ?SetCallbackTimeout@UserCallback@p9fs@@AEAAJXZ
+0x14000c2d0 ?TimerCallback@UserCallback@p9fs@@CAXPEAU_EX_TIMER@@PEAX@Z
+0x14000c350 Feature_1724279097__private_IsEnabledDeviceUsageNoInline
+0x14000c388 Feature_1724279097__private_IsEnabledFallback
+0x14000c3a4 Feature_4077019448__private_IsEnabledDeviceUsageNoInline
+0x14000c3dc Feature_4077019448__private_IsEnabledFallback
+0x14000c3f8 ??1FidLease@p9fs@@QEAA@XZ
+0x14000c4c0 ??1FidProvider@p9fs@@QEAA@XZ
+0x14000c4f0 ?GetNewFid@FidProvider@p9fs@@QEAA?AV?$BasicExpected@VFidLease@p9fs@@J@util@@XZ
+0x14000c5c0 <lambda_22d39e197da456b3d32f68b152e2332a>::<lambda_invoker_cdecl><p9fs::StatFsResult const &,void *>
+0x14000c610 <lambda_edb110ea19d8f19021e8b0574b5db902>::<lambda_invoker_cdecl><unsigned int,unsigned short,gsl::span<enum gsl::byte const ,-1>,void *>
+0x14000c6b0 <lambda_a9925a96b5dba09fd9b9e575892a499b>::<lambda_invoker_cdecl><unsigned int,enum p9fs::WOpenStatus,unsigned int,p9fs::Qid,std::basic_string_view<char>,unsigned int,p9fs::StatResult const &,void *>
+0x14000c840 <lambda_30cf6f079ea55f4a40fdd58abaac4824>::<lambda_invoker_cdecl><long,void *>
+0x14000c940 <lambda_8faea8a631605488efaf5d06e1103da2>::<lambda_invoker_cdecl><long,void *>
+0x14000ca60 <lambda_c933fc9062ce2667756562a26b0fdb68>::<lambda_invoker_cdecl><void *>
+0x14000caa0 <lambda_eca00b9f7bec20695cca93b88e62ba91>::<lambda_invoker_cdecl><p9fs::Qid,unsigned int,void *>
+0x14000cae0 <lambda_cb63b31bc136f3dc874582943a742327>::<lambda_invoker_cdecl><p9fs::Qid,void *>
+0x14000cb10 <lambda_f2b2459de070180cb9d191c0493c3427>::<lambda_invoker_cdecl><gsl::span<enum gsl::byte const ,-1>,void *>
+0x14000cbc0 <lambda_0edc01e6e64b501bbf8dc1ae09b4c941>::<lambda_invoker_cdecl><unsigned __int64,p9fs::Qid,p9fs::StatResult const &,void *>
+0x14000cc60 ??1P9Client@p9fs@@QEAA@XZ
+0x14000ccc4 ?Access@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IW4AccessFlags@2@P6AXPEAX@ZP6AXJ1@Z1@Z
+0x14000ce88 ?Access@P9Client@p9fs@@QEAAJIW4AccessFlags@2@PEAVICancellationManager@2@@Z
+0x14000cf60 ?AllocateBuffer@P9Client@p9fs@@CA?AV?$BasicExpected@V?$DynamicArray@W4byte@gsl@@@util@@J@util@@W4MessageType@2@_K@Z
+0x14000cfd4 ?Attach@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@V?$basic_string_view@D@std@@0IP6AXIUQid@2@PEAX@ZP6AXJ2@Z2@Z
+0x14000d250 ?AttemptReconnect@P9Client@p9fs@@AEAAXAEAVExchange@2@@Z
+0x14000d31c ?CancelExchange@P9Client@p9fs@@SAXAEAVExchange@2@J@Z
+0x14000d380 ?CleanupExchange@P9Client@p9fs@@CAXPEAX@Z
+0x14000d3c4 ?Clunk@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IP6AXPEAX@ZP6AXJ0@Z0@Z
+0x14000d568 ?Clunk@P9Client@p9fs@@QEAAJI@Z
+0x14000d660 ?ClunkAsync@P9Client@p9fs@@QEAAJI@Z
+0x14000d724 ?Connect@P9Client@p9fs@@QEAAJPEAUsockaddr@@P6AXPEAX@ZP6AXJ1@Z1@Z
+0x14000d968 ?CountWalkPath@P9Client@p9fs@@CA?AV?$BasicExpected@UCountWalkPathResult@P9Client@p9fs@@J@util@@V?$basic_string_view@G@std@@G@Z
+0x14000da74 ?Create@P9Client@p9fs@@QEAA?AV?$BasicExpected@UOpenResult@P9Client@p9fs@@J@util@@IV?$basic_string_view@G@std@@W4OpenFlags@2@KKPEAVICancellationManager@2@@Z
+0x14000dbc0 ?Create@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IV?$basic_string_view@G@std@@W4OpenFlags@2@KKP6AXUQid@2@IPEAX@ZP6AXJ3@Z3@Z
+0x14000de54 ?CreateExchange@P9Client@p9fs@@AEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@AEAVSpanWriter@2@W4MessageType@2@$$QEAVFidLease@2@$$QEAV?$unique_ptr@$$BY0A@W4byte@gsl@@U?$default_delete@$$BY0A@W4byte@gsl@@@wistd@@@wistd@@PEAXP6AXJ4@Z4@Z
+0x14000e014 ?FillData@P9Client@p9fs@@AEAAJXZ
+0x14000e128 ?FinishReconnect@P9Client@p9fs@@QEAAXJ@Z
+0x14000e270 ?Fsync@P9Client@p9fs@@QEAAJIPEAVICancellationManager@2@@Z
+0x14000e48c ?GetAttr@P9Client@p9fs@@QEAA?AV?$BasicExpected@UGetAttrResult@P9Client@p9fs@@J@util@@I_KPEAVICancellationManager@2@@Z
+0x14000e608 ?GetAttr@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@I_KP6AX0UQid@2@AEBUStatResult@2@PEAX@ZP6AXJ3@Z3@Z
+0x14000e7d0 ?GetMessageSize@p9fs@@YAIW4MessageType@1@@Z
+0x14000ea24 ?HandleIoError@P9Client@p9fs@@AEAAXXZ
+0x14000ea60 ?HandleReply@P9Client@p9fs@@AEAAXXZ
+0x14000ebe8 ?MkDir@P9Client@p9fs@@QEAA?AV?$BasicExpected@UQid@p9fs@@J@util@@IV?$basic_string_view@G@std@@KKPEAVICancellationManager@2@@Z
+0x14000ed1c ?MkDir@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IV?$basic_string_view@G@std@@KKP6AXUQid@2@PEAX@ZP6AXJ2@Z2@Z
+0x14000ef8c ?Negotiate@P9Client@p9fs@@AEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IV?$basic_string_view@D@std@@P6AXPEAX@ZP6AXJ1@Z1@Z
+0x14000f144 ?Open@P9Client@p9fs@@QEAA?AV?$BasicExpected@UOpenResult@P9Client@p9fs@@J@util@@IW4OpenFlags@2@PEAVICancellationManager@2@@Z
+0x14000f280 ?Open@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IW4OpenFlags@2@P6AXUQid@2@IPEAX@ZP6AXJ2@Z2@Z
+0x14000f448 ?ProcessGetAttrReply@P9Client@p9fs@@AEAAXAEAVExchange@2@AEAVSpanReader@2@@Z
+0x14000f4f8 ?ProcessReadReply@P9Client@p9fs@@AEAAXAEAVExchange@2@AEAVSpanReader@2@@Z
+0x14000f5d0 ?ProcessReply@P9Client@p9fs@@AEAAXW4MessageType@2@GAEAVSpanReader@2@@Z
+0x14000f950 ?ProcessStatFsReply@P9Client@p9fs@@AEAAXAEAVExchange@2@AEAVSpanReader@2@@Z
+0x14000faa4 ?ProcessVersionReply@P9Client@p9fs@@AEAAXAEAVExchange@2@AEAVSpanReader@2@@Z
+0x14000fb9c ?ProcessWOpenReply@P9Client@p9fs@@AEAAXAEAVExchange@2@AEAVSpanReader@2@@Z
+0x14000fe64 ?ProcessWalkReply@P9Client@p9fs@@AEAAXAEAVExchange@2@AEAVSpanReader@2@@Z
+0x14000ff64 ?Qid@SpanReader@p9fs@@QEAA?AU02@XZ
+0x14000ffe8 ?Read@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@I_KIP6AXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@PEAX@ZP6AXJ2@Z2@Z
+0x1400101dc ?Read@SpanReader@p9fs@@QEAA?AV?$span@$$CBW4byte@gsl@@$0?0@gsl@@I@Z
+0x140010260 ?ReadDirHelper@P9Client@p9fs@@AEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@W4MessageType@2@I_KIP6AXV?$span@$$CBW4byte@gsl@@$0?0@gsl@@PEAX@ZP6AXJ3@Z3@Z
+0x14001044c ?ReadDirHelper@P9Client@p9fs@@AEAAJW4MessageType@2@I_KAEAV?$span@W4byte@gsl@@$0?0@gsl@@PEAVICancellationManager@2@@Z
+0x140010580 ?ReadStatResult@SpanReader@p9fs@@QEAA?AUStatResult@2@XZ
+0x14001073c ?Reattach@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IV?$basic_string_view@D@std@@0IP6AXIUQid@2@PEAX@ZP6AXJ2@Z2@Z
+0x140010970 ?ReceiveCallback@P9Client@p9fs@@CAXJKPEAX@Z
+0x1400109f0 ?Remove@P9Client@p9fs@@QEAAJIPEAVICancellationManager@2@@Z
+0x140010c0c ?Rename@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IIV?$basic_string_view@G@std@@P6AXPEAX@ZP6AXJ1@Z1@Z
+0x140010e58 ?Rename@P9Client@p9fs@@QEAAJIIV?$basic_string_view@G@std@@PEAVICancellationManager@2@@Z
+0x140010f50 ?SendCallback@P9Client@p9fs@@CAXJKPEAX@Z
+0x140011068 ?SendExchange@P9Client@p9fs@@QEAAJAEAVExchange@2@_N@Z
+0x14001119c ?SetAttr@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IIAEBUStatResult@2@P6AXPEAX@ZP6AXJ1@Z1@Z
+0x140011468 ?SetAttr@P9Client@p9fs@@QEAAJIIAEBUStatResult@2@PEAVICancellationManager@2@@Z
+0x140011554 ?StatFs@P9Client@p9fs@@QEAA?AV?$BasicExpected@UStatFsResult@p9fs@@J@util@@IPEAVICancellationManager@2@@Z
+0x1400117e8 ?String@SpanWriter@p9fs@@QEAAXV?$basic_string_view@D@std@@@Z
+0x1400118d0 ?SyncContextErrorCallback@P9Client@p9fs@@CAXJPEAX@Z
+0x140011900 ?SyncContextGenericCallback@P9Client@p9fs@@CAXPEAX@Z
+0x140011924 ?TryString@SpanReader@p9fs@@QEAA?AU?$ReadResult@V?$basic_string_view@D@std@@@2@XZ
+0x140011a3c ?WOpen@P9Client@p9fs@@QEAA?AV?$BasicExpected@UWOpenResult@P9Client@p9fs@@J@util@@IV?$basic_string_view@G@std@@GW4OpenFlags@2@W4WOpenFlags@2@KK_K@Z
+0x140011c68 ?WOpen@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IV?$basic_string_view@G@std@@GW4OpenFlags@2@W4WOpenFlags@2@KK_KP6AXIW4WOpenStatus@2@IUQid@2@V?$basic_string_view@D@6@IAEBUStatResult@2@PEAX@ZP6AXJ8@Z8@Z
+0x140011fc4 ?Wait@P9Client@p9fs@@CAJAEAUSyncContextHeader@2@AEAVExchange@2@PEAVICancellationManager@2@@Z
+0x1400120a4 ?WaitWithCancellation@P9Client@p9fs@@AEAAJAEAUSyncContextHeader@2@AEAVExchange@2@PEAVICancellationManager@2@@Z
+0x14001218c ?Walk@P9Client@p9fs@@QEAA?AV?$BasicExpected@UWalkResult@P9Client@p9fs@@J@util@@IV?$basic_string_view@D@std@@@Z
+0x1400122e8 ?Walk@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IV?$basic_string_view@D@std@@P6AXIGV?$span@$$CBW4byte@gsl@@$0?0@gsl@@PEAX@ZP6AXJ2@Z2@Z
+0x140012580 ?WalkPath@P9Client@p9fs@@QEAA?AV?$BasicExpected@UWalkResult@P9Client@p9fs@@J@util@@IV?$basic_string_view@G@std@@G@Z
+0x1400126e8 ?WalkPath@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@IV?$basic_string_view@G@std@@GP6AXIGV?$span@$$CBW4byte@gsl@@$0?0@gsl@@PEAX@ZP6AXJ2@Z2@Z
+0x1400129a8 ?Write@P9Client@p9fs@@QEAA?AV?$BasicExpected@V?$SharedPtr@VExchange@p9fs@@@p9fs@@J@util@@I_KV?$span@$$CBW4byte@gsl@@$0?0@gsl@@P6AXIPEAX@ZP6AXJ2@Z2@Z
+0x140012c30 ?WriteWalkPath@P9Client@p9fs@@CAXV?$basic_string_view@G@std@@GAEAVSpanWriter@2@@Z
+0x140012ca4 Feature_3126754618__private_IsEnabledDeviceUsageNoInline
+0x140012cdc Feature_3126754618__private_IsEnabledFallback
+0x140012cf8 Feature_4072558906__private_IsEnabledDeviceUsageNoInline
+0x140012d30 Feature_4072558906__private_IsEnabledFallback
+0x140012d4c Feature_69701945__private_IsEnabledDeviceUsageNoInline
+0x140012d84 Feature_69701945__private_IsEnabledFallback
+0x140012da0 ??0DirectoryEnumerator@p9fs@@QEAA@AEAVP9Client@1@IW4DirectoryEnumeratorFlags@1@@Z
+0x140012e74 ?HandleSingleFileQuery@DirectoryEnumerator@p9fs@@AEAAJPEAVICancellationManager@2@@Z
+0x140012fb8 ?Initialize@DirectoryEnumerator@p9fs@@QEAAJ_KV?$basic_string_view@G@std@@_N@Z
+0x140013044 ?Next@DirectoryEnumerator@p9fs@@QEAAJPEAVICancellationManager@2@@Z
+0x14001367c ?Reset@?$DynamicArray@G@util@@QEAAJ_K0@Z
+0x14001375c ?Restart@DirectoryEnumerator@p9fs@@QEAAJV?$basic_string_view@G@std@@_N@Z
+0x1400139f8 ?Stat@DirectoryEnumerator@p9fs@@AEAAJV?$basic_string_view@D@std@@PEAVICancellationManager@2@@Z
+0x140013c34 ?PathDissectFirst@p9fs@@YA?AUPathSplitResult@1@V?$basic_string_view@G@std@@G@Z
+0x140013cec ?PathDissectLast@p9fs@@YA?AUPathSplitResult@1@V?$basic_string_view@G@std@@G@Z
+0x140013db4 ?SpanWriterWriteUnicodeString@p9fs@@YAXAEAVSpanWriter@1@V?$basic_string_view@G@std@@@Z
+0x140013ea4 ?StringUnicodeToUtf8@p9fs@@YA?AV?$BasicExpected@KJ@util@@V?$basic_string_view@G@std@@V?$span@D$0?0@gsl@@@Z
+0x140013f40 ?StringUnicodeToUtf8@p9fs@@YA?AV?$BasicExpected@V?$DynamicArray@D@util@@J@util@@V?$basic_string_view@G@std@@@Z
+0x14001413c ?StringUnicodeToUtf8Length@p9fs@@YA?AV?$BasicExpected@KJ@util@@V?$basic_string_view@G@std@@@Z
+0x1400141d0 ?StringUtf8ToUnicode@p9fs@@YA?AV?$BasicExpected@V?$span@G$0?0@gsl@@J@util@@V?$basic_string_view@D@std@@V?$span@G$0?0@gsl@@@Z
+0x1400142a4 LxUtilLxErrorToNtStatus
+0x140014468 __GSHandlerCheck
+0x14001448c __GSHandlerCheckCommon
+0x140014500 __cpu_features_init
+0x1400145d0 __security_check_cookie
+0x140014610 _guard_dispatch_icall
+0x140014640 _guard_dispatch_icall_nop
+0x140014670 _guard_xfg_dispatch_icall_nop
+0x1400146a0 memcmp
+0x1400147c0 memmove
+0x140014ac0 memset
+0x140014c00 __memset_repmovs
+0x140014c80 __memset_query
+0x140014d00 __memset_spec_ermsb
+0x140014e40 __memset_spec_ermsb_repmovsb
+0x140014ec0 __memset_spec_plain
+0x140015010 _guard_dispatch_icall$thunk$10345483385596137414
+0x140015020 memset$thunk$772440563353939046
+0x14001e010 _tlgEnableCallback
+0x14001e08c wil_details_EvaluateFeatureDependencies
+0x14001e1a4 wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState
+0x14001e1dc wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState
+0x14001e2f0 wil_details_OnFeatureUsageProviderFlushNotification
+0x14001e370 wil_details_RecordFeatureUsageCallback
+0x14001e390 wil_details_ReevaluateOnFeatureConfigurationChange
+0x14001e4bc LxUtilFsFileModeToReparseTag
+0x14001e518 LxUtilNtFileNameEscapeInPlace
+0x14001e568 LxUtilNtPathUnescape
+0x14001e714 LxUtilNtStatusToLxError
+0x14001ec48 LxUtilNtTimeToTimespec
+0x14001ec9c LxUtilTimespecToNtTime
+0x14001ed4c LxUtilpNtPathCharNeedsEscape
+0x14001f010 GsDriverEntry
+0x14001f044 __security_init_cookie
+0x14001f078 wil_InitializeFeatureStaging
+0x14001f208 wil_details_PopulateInitialConfiguredFeatureStates

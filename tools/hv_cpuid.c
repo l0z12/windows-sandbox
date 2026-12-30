@@ -131,10 +131,64 @@ int main(void) {
         puts(" )");
     }
 
-    for (uint32_t leaf = 0x40000007u; leaf <= max_leaf && leaf <= 0x4000000Cu; ++leaf) {
-        do_cpuid(leaf, 0u, r);
-        printf("0x%08X Extended    : EAX=0x%08X EBX=0x%08X ECX=0x%08X EDX=0x%08X\n",
-               leaf, r[0], r[1], r[2], r[3]);
+    if (max_leaf >= 0x40000007u) {
+        do_cpuid(0x40000007u, 0u, r);
+        printf("0x40000007 CpuMgmt     : EAX=0x%08X EBX=0x%08X ECX=0x%08X (", r[0], r[1], r[2]);
+        print_flag("StartLP", r[0], 0);
+        print_flag("CreateRootVP", r[0], 1);
+        print_flag("PerfCounterSync", r[0], 2);
+        print_flag("ReservedIdBit", r[0], 31);
+        print_flag("ProcessorPowerMgmt", r[1], 0);
+        print_flag("MwaitIdleStates", r[1], 1);
+        print_flag("LogicalProcessorIdling", r[1], 2);
+        puts(" )");
+    }
+
+    if (max_leaf >= 0x40000008u) {
+        do_cpuid(0x40000008u, 0u, r);
+        printf("0x40000008 SvmFeatures : EAX=0x%08X MaxPasidSpace=%u\n", r[0], r[0] & 0x3FFu);
+    }
+
+    if (max_leaf >= 0x40000009u) {
+        do_cpuid(0x40000009u, 0u, r);
+        printf("0x40000009 NestedFeat  : EAX=0x%08X EDX=0x%08X (", r[0], r[3]);
+        print_flag("AccessSynicRegs", r[0], 2);
+        print_flag("AccessIntrCtrlRegs", r[0], 4);
+        print_flag("AccessHypercallMsrs", r[0], 5);
+        print_flag("AccessVpIndex", r[0], 6);
+        print_flag("AccessReenlightenment", r[0], 13);
+        print_flag("EnlightenedVmcs", r[0], 14);
+        print_flag("NestedDirectFlush", r[3], 17);
+        print_flag("GuestMappingFlush", r[3], 18);
+        print_flag("ExtGvaRangesFlush", r[3], 19);
+        puts(" )");
+    }
+
+    if (max_leaf >= 0x4000000Au) {
+        do_cpuid(0x4000000Au, 0u, r);
+        printf("0x4000000A NestedEnl   : EAX=0x%08X eVMCS v%u..v%u (",
+               r[0], r[0] & 0xFFu, (r[0] >> 8) & 0xFFu);
+        print_flag("DirectVirtualFlush", r[0], 17);
+        print_flag("FlushGuestPhysAddr", r[0], 18);
+        print_flag("EnlightenedMsrBitmap", r[0], 19);
+        print_flag("DirectLocalFlushEntire", r[0], 20);
+        print_flag("NoNonArchCoreSharing", r[0], 21);
+        puts(" )");
+    }
+
+    if (max_leaf >= 0x4000000Bu) {
+        do_cpuid(0x4000000Bu, 0u, r);
+        printf("0x4000000B Extended    : EAX=0x%08X EBX=0x%08X ECX=0x%08X EDX=0x%08X\n",
+               r[0], r[1], r[2], r[3]);
+    }
+
+    if (max_leaf >= 0x4000000Cu) {
+        static const char *const iso_types[] = { "None", "VBS", "SEV-SNP", "TDX" };
+        do_cpuid(0x4000000Cu, 0u, r);
+        uint32_t iso = r[1] & 0xFu;
+        const char *iso_name = iso < 4u ? iso_types[iso] : "Unknown";
+        printf("0x4000000C Isolation   : EAX=0x%08X EBX=0x%08X Type=%s(%u) SharedGpaBit=%u\n",
+               r[0], r[1], iso_name, iso, (r[1] >> 5) & 0x3Fu);
     }
 
     return 0;

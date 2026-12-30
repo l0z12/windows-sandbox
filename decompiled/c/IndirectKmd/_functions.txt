@@ -1,0 +1,224 @@
+0x140001010 __report_gsfailure
+0x14000101d __C_specific_handler_0
+0x140001030 __cpu_features_init
+0x1400010ec __GSHandlerCheck
+0x140001110 __GSHandlerCheckCommon
+0x140001178 `anonymous namespace'::CALLONEXIT<<lambda_bd554ddd1f9fda9e2fe11075810952ec> >
+0x140001188 `anonymous namespace'::TargetModeKnown
+0x140001224 Feature_FixIndirectKmdDdcPollOneAv__private_IsEnabledDeviceUsageNoInline
+0x14000125c Feature_FixIndirectKmdDdcPollOneAv__private_IsEnabledFallback
+0x140001278 Feature_IndirectKmdAutoNew__private_IsEnabledDeviceUsageNoInline
+0x1400012b0 Feature_IndirectKmdAutoNew__private_IsEnabledFallback
+0x1400012cc Feature_IndirectKmd_SkipDuplicateGammaUpdates__private_IsEnabledDeviceUsageNoInline
+0x140001304 Feature_IndirectKmd_SkipDuplicateGammaUpdates__private_IsEnabledFallback
+0x140001320 McGenEventWrite_EtwWriteTransfer
+0x140001384 McTemplateK0x_EtwWriteTransfer
+0x1400013e8 McTemplateK0xq_EtwWriteTransfer
+0x140001460 McTemplateK0xqqtqqqqq_EtwWriteTransfer
+0x14000154c wil_details_FeatureReporting_RecordUsageInCache
+0x140001838 wil_details_FeatureReporting_ReportUsageToService
+0x140001960 wil_details_FeatureReporting_ReportUsageToServiceDirect
+0x140001a50 wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState
+0x140001d08 wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath
+0x140001d6c wil_details_IsEnabledFallback
+0x140001e00 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int),&INDIRECT_DEVICE::TerminateOutput>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140001e30 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,unsigned long,unsigned long,unsigned long,void *),&INDIRECT_DEVICE::I2CReceiveDataFromDisplay>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140001e70 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,unsigned long,unsigned long,void const *),&INDIRECT_DEVICE::I2CTransmitDataToDisplay>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140001eb0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,unsigned long,unsigned long,void const *,unsigned long,unsigned long,unsigned long,void *),&INDIRECT_DEVICE::I2CTransmitAndReceiveDataFromDisplay>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140001f20 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,unsigned int *,unsigned int *),&INDIRECT_DEVICE::GetMonitorPhysicalSizeOverride>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140001f50 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,_DXGK_IDD_VIRTUAL_MONITOR_INFO *),&INDIRECT_DEVICE::GetIdVirtualMonitorInfo>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140001f80 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,_LUID *),&INDIRECT_DEVICE::GetIdRenderAdapter>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140001fb0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,void *,_LUID),&INDIRECT_DEVICE::SetSwapChainHandle>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140001fe0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,unsigned __int64 *),&INDIRECT_DEVICE::GetOpmMftContext>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002010 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned int,enum _DXGKMDT_OPM_VIDEO_OUTPUT_SEMANTICS,void * *),&INDIRECT_DEVICE::OPMCreateProtectedOutput>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002040 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(long),&INDIRECT_DEVICE::PostStartDevice>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002070 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned long,_DXGK_CHILD_CONTAINER_ID *),&INDIRECT_DEVICE::GetChildContainerId>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400020a0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned long,_DXGK_DEVICE_DESCRIPTOR *),&INDIRECT_DEVICE::QueryDeviceDescriptor>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400020d0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned long,_DXGK_MIRACAST_CAPS *),&INDIRECT_DEVICE::MiracastQueryCaps>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002100 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned long,_VIDEO_REQUEST_PACKET *),&INDIRECT_DEVICE::DispatchIoRequest>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002130 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned long,void *,unsigned long,void *,unsigned long *),&INDIRECT_DEVICE::ReceiveMessageFromUserMode>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002170 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned long,void const *),&INDIRECT_DEVICE::SetPreStartPrivateData>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400021a0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(unsigned long,enum _DEVICE_POWER_STATE,enum POWER_ACTION),&INDIRECT_DEVICE::SetPowerState>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400021d0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_QUERYCONNECTIONCHANGE *),&INDIRECT_DEVICE::QueryConnectionChange>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002200 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_SETTARGETADJUSTEDCOLORIMETRY2 *),&INDIRECT_DEVICE::SetTargetAdjustedColorimetry>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002230 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_SETTIMINGSFROMVIDPN *),&INDIRECT_DEVICE::SetTimingsFromVidPn>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002260 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_UPDATEMONITORLINKINFO *),&INDIRECT_DEVICE::UpdateMonitorLinkInfo>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002290 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGK_CHILD_DESCRIPTOR *,unsigned long),&INDIRECT_DEVICE::QueryChildRelations>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400022c0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGK_CHILD_STATUS *,unsigned char),&INDIRECT_DEVICE::QueryChildStatus>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400022f0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGK_IDD_DISPLAY_CAPS *),&INDIRECT_DEVICE::GetIdDisplayCaps>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002320 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGK_MIRACAST_DISPLAY_CALLBACKS *,void * *,unsigned long *),&INDIRECT_DEVICE::MiracastCreateContext>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002350 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGK_START_INFO *,_DXGKRNL_INTERFACE *,unsigned long *,unsigned long *),&INDIRECT_DEVICE::StartDevice>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002390 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_QUERY_INTERFACE *),&INDIRECT_DEVICE::QueryInterface>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400023c0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(void *),&INDIRECT_DEVICE::OPMDestroyProtectedOutput>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400023f0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(void *,unsigned long,void *,unsigned long,void *,unsigned long *),&INDIRECT_DEVICE::MiracastHandleIoControl>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002440 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(void *,_DXGKMDT_OPM_RANDOM_NUMBER *),&INDIRECT_DEVICE::OPMGetRandomNumber>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002470 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(void *,_DXGKMDT_OPM_CONFIGURE_PARAMETERS const *,unsigned long,void const *),&INDIRECT_DEVICE::OPMConfigureProtectedOutput>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400024b0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(void *,_DXGKMDT_OPM_COPP_COMPATIBLE_GET_INFO_PARAMETERS const *,_DXGKMDT_OPM_REQUESTED_INFORMATION *),&INDIRECT_DEVICE::OPMGetCOPPCompatibleInformation>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400024e0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(void *,_DXGKMDT_OPM_ENCRYPTED_PARAMETERS const *),&INDIRECT_DEVICE::OPMSetSigningKeyAndSequenceNumbers>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002510 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(void *,_DXGKMDT_OPM_GET_INFO_PARAMETERS const *,_DXGKMDT_OPM_REQUESTED_INFORMATION *),&INDIRECT_DEVICE::OPMGetInformation>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002540 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_DISPLAYDETECTCONTROL const *),&INDIRECT_DEVICE::DisplayDetectControl>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002570 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_PRESENT_DISPLAYONLY const *),&INDIRECT_DEVICE::PresentDisplayOnly>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400025a0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_SETPALETTE const *),&INDIRECT_DEVICE::SetPalette>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400025d0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_SETPOINTERPOSITION const *),&INDIRECT_DEVICE::SetPointerPosition>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002600 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_SETPOINTERSHAPE const *),&INDIRECT_DEVICE::SetPointerShape>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002630 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_SETTARGETGAMMA const *),&INDIRECT_DEVICE::SetTargetGamma>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002660 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(enum _DXGKMDT_CERTIFICATE_TYPE,unsigned long,void *),&INDIRECT_DEVICE::OPMGetCertificate>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002690 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(enum _DXGKMDT_CERTIFICATE_TYPE,unsigned long *),&INDIRECT_DEVICE::OPMGetCertificateSize>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400026c0 CallNtThunk<void *,long (__cdecl INDIRECT_DEVICE::*)(void),&INDIRECT_DEVICE::StopDevice>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400026f0 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_ISSUPPORTEDVIDPN *),&INDIRECT_DEVICE::IsSupportedVidPn>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002720 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_QUERYVIDPNHWCAPABILITY *),&INDIRECT_DEVICE::QueryVidPnHWCapability>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002750 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_ENUMVIDPNCOFUNCMODALITY const *),&INDIRECT_DEVICE::EnumVidPnCofuncModality>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002780 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_ESCAPE const *),&INDIRECT_DEVICE::Escape>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400027b0 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_QUERYADAPTERINFO const *),&INDIRECT_DEVICE::QueryAdapterInfo>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x1400027e0 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_RECOMMENDFUNCTIONALVIDPN const *),&INDIRECT_DEVICE::RecommendFunctionalVidPn>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002810 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_RECOMMENDMONITORMODES const *),&INDIRECT_DEVICE::RecommendMonitorModes>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002840 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_SETVIDPNSOURCEVISIBILITY const *),&INDIRECT_DEVICE::SetVidPnSourceVisibility>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x140002870 CallNtThunk<void * const,long (__cdecl INDIRECT_DEVICE::*)(_DXGKARG_UPDATEACTIVEVIDPNPRESENTPATH const *),&INDIRECT_DEVICE::UpdateActiveVidPnPresentPath>::CallWithVerify<&VerifyAdapter,-1073741811>
+0x14000289c ??0VIDPN_SOURCE_INFO@@QEAA@XZ
+0x1400028ac ??0VIDPN_TARGET_INFO@@QEAA@XZ
+0x1400028d8 ??1?$AutoPtrImpl@UVIDPN_SOURCE_INFO@@U?$AutoDeleter@$$BY0A@UVIDPN_SOURCE_INFO@@@AUTO_PTR_DETAILS@@@AUTO_PTR_DETAILS@@QEAA@XZ
+0x14000295c ??1?$AutoPtrImpl@UVIDPN_TARGET_INFO@@U?$AutoDeleter@$$BY0A@UVIDPN_TARGET_INFO@@@AUTO_PTR_DETAILS@@@AUTO_PTR_DETAILS@@QEAA@XZ
+0x1400029e0 ??1VIDPN_SOURCE_INFO@@QEAA@XZ
+0x140002a14 ??1VIDPN_TARGET_INFO@@QEAA@XZ
+0x140002ab4 ?KmdDodCopyFromUserMode@@YAJPEAXK0@Z
+0x140002afc ?KmdDodCopyToUserMode@@YAJPEAXK0@Z
+0x140002b60 ?KmdDodDdiResetDevice@@YAXPEAX@Z
+0x140002b70 ?KmdDodDdiSystemDisplayEnable@@YAJPEAXIPEAU_DXGKARG_SYSTEM_DISPLAY_ENABLE_FLAGS@@PEAI2PEAW4_D3DDDIFORMAT@@@Z
+0x140002b80 ?KmdDodDdiSystemDisplayWrite@@YAXPEAX0IIIII@Z
+0x140002bb0 ?KmdDodInterruptRoutine@@YAEPEAXK@Z
+0x140002bbc Feature_IdAtomicI2C__private_IsEnabledDeviceUsageNoInline
+0x140002bf4 Feature_IdAtomicI2C__private_IsEnabledFallback
+0x140002c10 Feature_IddCx_Fix_IndirectKmdMessageOrdering__private_IsEnabledDeviceUsageNoInline
+0x140002c48 Feature_IddCx_Fix_IndirectKmdMessageOrdering__private_IsEnabledFallback
+0x140002c70 McGenControlCallbackV2
+0x140002d80 McGenEventRegister_EtwRegister
+0x140002dc0 McGenEventUnregister_EtwUnregister
+0x140002df4 wil_details_RecordCachedUsage
+0x140002f40 wil_details_RecordFeatureUsageReporting
+0x140002fc4 ?OnSourcePowerOff@INDIRECT_DEVICE@@AEAAXAEAUVIDPN_SOURCE_INFO@@@Z
+0x140003028 ?OnSourcePowerOn@INDIRECT_DEVICE@@AEAAXAEAUVIDPN_SOURCE_INFO@@@Z
+0x140003094 ?QueueConnectionChangedEvent@INDIRECT_DEVICE@@AEAAJIAEAUVIDPN_TARGET_INFO@@@Z
+0x140003170 ?SendSequencedMessageToUserMode@INDIRECT_DEVICE@@CAJPEAXK0K0P6AX0PEAU_IO_STATUS_BLOCK@@@Z0PEAH@Z
+0x1400031b4 Feature_IndirectKmdFuzzing_Fixes__private_IsEnabledDeviceUsageNoInline
+0x1400031ec Feature_IndirectKmdFuzzing_Fixes__private_IsEnabledFallback
+0x140003208 ?HandleRequestQueryMouseCursor@INDIRECT_DEVICE@@QEAAJPEBUIDD_USER_QUERY_MOUSE_CURSOR_IN@@PEAUIDD_USER_QUERY_MOUSE_CURSOR_OUT@@@Z
+0x1400033c8 ?HandleRequestSetupMouseCursor@INDIRECT_DEVICE@@QEAAJPEBUIDD_USER_SETUP_MOUSE_CURSOR@@@Z
+0x140003604 ?SetPointerPosition@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_SETPOINTERPOSITION@@@Z
+0x140003758 ?SetPointerShape@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_SETPOINTERSHAPE@@@Z
+0x140003948 Feature_IddCxMonitorSetupHardwareCursor2__private_IsEnabledDeviceUsageNoInline
+0x140003980 Feature_IddCxMonitorSetupHardwareCursor2__private_IsEnabledFallback
+0x14000399c Feature_3097655609__private_IsEnabledDeviceUsageNoInline
+0x1400039d4 Feature_3097655609__private_IsEnabledFallback
+0x1400039f0 DlpGetServiceNameInSystemSpace
+0x140003aa4 DlpLoadDxgkrnl
+0x140003be4 DlpUnloadDxgkrnl
+0x140003c44 DxgkInitializeDisplayOnlyDriver
+0x140003e20 __security_check_cookie
+0x140003e60 _guard_dispatch_icall
+0x140003e90 _guard_dispatch_icall_nop
+0x140003ec0 _guard_xfg_dispatch_icall_nop
+0x140003f40 memset
+0x140004080 __memset_repmovs
+0x140004100 __memset_query
+0x140004180 __memset_spec_ermsb
+0x1400042c0 __memset_spec_ermsb_repmovsb
+0x140004340 __memset_spec_plain
+0x140004460 memcmp
+0x140004580 memmove
+0x140005010 _guard_dispatch_icall$thunk$10345483385596137414
+0x140005020 memset$thunk$772440563353939046
+0x14000b008 ??ETopologyIterator@@QEAAAEAV0@XZ
+0x14000b0d8 ?AddSingleSourceMode@INDIRECT_DEVICE@@QEAAJPEBU_DXGK_VIDPNSOURCEMODESET_INTERFACE@@PEAUD3DKMDT_HVIDPNSOURCEMODESET__@@IAEBUTARGET_MONITOR_MODE@@IH@Z
+0x14000b254 ?AddSingleTargetMode@INDIRECT_DEVICE@@QEAAJPEBU_DXGK_VIDPNTARGETMODESET_INTERFACE@@PEAUD3DKMDT_HVIDPNTARGETMODESET__@@AEBUTARGET_MONITOR_MODE@@I@Z
+0x14000b414 ?ComputeVidPnBandwidth@INDIRECT_DEVICE@@QEAAJAEAVTopologyHelper@@PEA_K11@Z
+0x14000b57c ?DisplayDetectControl@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_DISPLAYDETECTCONTROL@@@Z
+0x14000b710 ?EnumVidPnCofuncModality@INDIRECT_DEVICE@@QEAAJQEBU_DXGKARG_ENUMVIDPNCOFUNCMODALITY@@@Z
+0x14000c0c4 ?IsSupportedVidPn@INDIRECT_DEVICE@@QEAAJPEAU_DXGKARG_ISSUPPORTEDVIDPN@@@Z
+0x14000c30c ?QueryConnectionChange@INDIRECT_DEVICE@@QEAAJPEAU_DXGKARG_QUERYCONNECTIONCHANGE@@@Z
+0x14000c3d4 ?QueryVidPnHWCapability@INDIRECT_DEVICE@@QEAAJPEAU_DXGKARG_QUERYVIDPNHWCAPABILITY@@@Z
+0x14000c3e4 ?RecommendFunctionalVidPn@INDIRECT_DEVICE@@QEAAJQEBU_DXGKARG_RECOMMENDFUNCTIONALVIDPN@@@Z
+0x14000c428 ?RecommendMonitorModes@INDIRECT_DEVICE@@QEAAJQEBU_DXGKARG_RECOMMENDMONITORMODES@@@Z
+0x14000c6b0 ?SetTargetAdjustedColorimetry@INDIRECT_DEVICE@@QEAAJPEAU_DXGKARG_SETTARGETADJUSTEDCOLORIMETRY2@@@Z
+0x14000c764 ?SetTargetGamma@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_SETTARGETGAMMA@@@Z
+0x14000cd00 ?SetTimingsFromVidPn@INDIRECT_DEVICE@@QEAAJPEAU_DXGKARG_SETTIMINGSFROMVIDPN@@@Z
+0x14000d660 ?SetVidPnSourceVisibility@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_SETVIDPNSOURCEVISIBILITY@@@Z
+0x14000d7dc ?UpdateActiveVidPnPresentPath@INDIRECT_DEVICE@@QEAAJQEBU_DXGKARG_UPDATEACTIVEVIDPNPRESENTPATH@@@Z
+0x14000d974 ?UpdateMinBandwidth@VIDPN_TARGET_INFO@@QEAAXXZ
+0x14000d9d4 ?UpdateMonitorLinkInfo@INDIRECT_DEVICE@@QEAAJPEAU_DXGKARG_UPDATEMONITORLINKINFO@@@Z
+0x14000daa0 ??0TopologyIterator@@QEAA@PEAVTopologyHelper@@@Z
+0x14000db3c ??1TopologyIterator@@QEAA@XZ
+0x14000dbf4 ?AcquireModes@TopologyIterator@@QEAAJ_N0@Z
+0x14000dd54 ?Init@TopologyHelper@@QEAAJAEBU_DXGKRNL_INTERFACE@@@Z
+0x14000ddbc ?ReleaseModes@TopologyIterator@@QEAAJ_N0@Z
+0x14000df10 <lambda_d3f6885b853900ca9f7e79fb41d94694>::<lambda_invoker_cdecl>
+0x14000df28 ??0INDIRECT_DEVICE@@QEAA@PEAU_DEVICE_OBJECT@@U_LUID@@IU_GUID@@@Z
+0x14000e0a0 ??1INDIRECT_DEVICE@@QEAA@XZ
+0x14000e100 ?DispatchIoRequest@INDIRECT_DEVICE@@QEAAJKPEAU_VIDEO_REQUEST_PACKET@@@Z
+0x14000e118 ?Escape@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_ESCAPE@@@Z
+0x14000e124 ?GetChildContainerId@INDIRECT_DEVICE@@QEAAJKPEAU_DXGK_CHILD_CONTAINER_ID@@@Z
+0x14000e1e4 ?KmdDodAllocUnicodeString@@YAJPEAU_UNICODE_STRING@@K@Z
+0x14000e260 ?KmdDodDdiAddDevice@@YAJPEAU_DEVICE_OBJECT@@PEAPEAX@Z
+0x14000e4a0 ?KmdDodDdiRemoveDevice@@YAJPEAX@Z
+0x14000e4f0 ?KmdDodDdiUnload@@YAXXZ
+0x14000e570 ?KmdDodInterfaceReferenceNop@@YAXPEAX@Z
+0x14000e57c ?PostStartDevice@INDIRECT_DEVICE@@QEAAJJ@Z
+0x14000e62c ?PostStartDeviceCallback@INDIRECT_DEVICE@@QEAAXPEAU_IO_STATUS_BLOCK@@@Z
+0x14000e84c ?PresentDisplayOnly@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_PRESENT_DISPLAYONLY@@@Z
+0x14000e890 ?QueryAdapterInfo@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_QUERYADAPTERINFO@@@Z
+0x14000eab0 ?QueryChildRelations@INDIRECT_DEVICE@@QEAAJPEAU_DXGK_CHILD_DESCRIPTOR@@K@Z
+0x14000ebb0 ?QueryChildStatus@INDIRECT_DEVICE@@QEAAJPEAU_DXGK_CHILD_STATUS@@E@Z
+0x14000ecb0 ?QueryDeviceDescriptor@INDIRECT_DEVICE@@QEAAJKPEAU_DXGK_DEVICE_DESCRIPTOR@@@Z
+0x14000edc8 ?QueryInterface@INDIRECT_DEVICE@@QEAAJPEAU_QUERY_INTERFACE@@@Z
+0x14000f0b0 ?SetPalette@INDIRECT_DEVICE@@QEAAJPEBU_DXGKARG_SETPALETTE@@@Z
+0x14000f0c8 ?SetPowerState@INDIRECT_DEVICE@@QEAAJKW4_DEVICE_POWER_STATE@@W4POWER_ACTION@@@Z
+0x14000f1e4 ?SetPreStartPrivateData@INDIRECT_DEVICE@@QEAAJKPEBX@Z
+0x14000f540 ?StartDevice@INDIRECT_DEVICE@@QEAAJPEAU_DXGK_START_INFO@@PEAU_DXGKRNL_INTERFACE@@PEAK2@Z
+0x14000faa4 ?StopDevice@INDIRECT_DEVICE@@QEAAJXZ
+0x14000fca0 wil_details_EvaluateFeatureDependencies
+0x14000fdb8 wil_details_EvaluateFeatureDependencies_GetCachedFeatureEnabledState
+0x14000fdf0 wil_details_EvaluateFeatureDependencies_ReevaluateCachedFeatureEnabledState
+0x14000ff00 wil_details_OnFeatureUsageProviderFlushNotification
+0x14000ff80 wil_details_RecordFeatureUsageCallback
+0x14000ffa0 wil_details_ReevaluateOnFeatureConfigurationChange
+0x1400100d0 <lambda_cefeaa2627d10002cdb3d195751e9860>::<lambda_invoker_cdecl>
+0x14001013c ?CleanupTargetInfoResources@INDIRECT_DEVICE@@QEAAXPEAUVIDPN_TARGET_INFO@@@Z
+0x14001025c ?GetIdDisplayCaps@INDIRECT_DEVICE@@QEAAJPEAU_DXGK_IDD_DISPLAY_CAPS@@@Z
+0x1400102b8 ?GetIdRenderAdapter@INDIRECT_DEVICE@@QEAAJIPEAU_LUID@@@Z
+0x140010370 ?GetIdVirtualMonitorInfo@INDIRECT_DEVICE@@QEAAJIPEAU_DXGK_IDD_VIRTUAL_MONITOR_INFO@@@Z
+0x140010474 ?GetMonitorPhysicalSizeOverride@INDIRECT_DEVICE@@QEAAJIPEAI0@Z
+0x140010538 ?HandleRequestMonitorConnect@INDIRECT_DEVICE@@QEAAJPEBUIDD_USER_MONITOR_CONNECT@@PEBUIDD_USER_VIRTUAL_MONITOR_INFO@@@Z
+0x140010c2c ?HandleRequestMonitorDisconnect@INDIRECT_DEVICE@@QEAAJPEBUIDD_USER_MONITOR_DISCONNECT@@_N@Z
+0x140010d14 ?HandleRequestMonitorUpdate@INDIRECT_DEVICE@@QEAAJPEBUIDD_USER_MONITOR_UPDATE@@@Z
+0x140010f34 ?HandleTriggerWppDiagDump@INDIRECT_DEVICE@@QEAAJAEAVAUTO_RWLOCK@@@Z
+0x14001120c ?I2CReceiveDataFromDisplay@INDIRECT_DEVICE@@QEAAJIKKKPEAX@Z
+0x1400112e4 ?I2CTransmitAndReceiveDataFromDisplay@INDIRECT_DEVICE@@QEAAJIKKPEBXKKKPEAX@Z
+0x1400115dc ?I2CTransmitDataToDisplay@INDIRECT_DEVICE@@QEAAJIKKPEBX@Z
+0x1400117e0 ?ReceiveMessageFromUserMode@INDIRECT_DEVICE@@QEAAJKPEAXK0PEAK@Z
+0x140011c30 ?SendMessageToUserMode@INDIRECT_DEVICE@@QEBAJKPEAXK0P6AX0PEAU_IO_STATUS_BLOCK@@@Z0PEAH@Z
+0x140011dfc ?SendSyncMessageToUserMode@INDIRECT_DEVICE@@QEAAJKPEAXK0I@Z
+0x140011ee4 ?SendSyncMessageToUserModeInternal@INDIRECT_DEVICE@@CAJKPEAXK0I0P6AJ0K0K0P6AX0PEAU_IO_STATUS_BLOCK@@@Z0PEAH@Z@Z
+0x1400121e4 ?SetSwapChainHandle@INDIRECT_DEVICE@@QEAAJIQEAXU_LUID@@@Z
+0x14001244c ?TerminateOutput@INDIRECT_DEVICE@@QEAAJI@Z
+0x140012540 ?KmdDodMiraDisplayDestroyContext@@YAXPEAX0@Z
+0x1400125fc ?MiracastCreateContext@INDIRECT_DEVICE@@QEAAJPEAU_DXGK_MIRACAST_DISPLAY_CALLBACKS@@PEAPEAXPEAK@Z
+0x140012688 ?MiracastHandleIoControl@INDIRECT_DEVICE@@QEAAJPEAXK0K0PEAK@Z
+0x140012714 ?MiracastQueryCaps@INDIRECT_DEVICE@@QEAAJKPEAU_DXGK_MIRACAST_CAPS@@@Z
+0x140012734 ?GetOpmMftContext@INDIRECT_DEVICE@@QEAAJIPEA_K@Z
+0x14001281c ?HandleRequestGetSrmListVersion@INDIRECT_DEVICE@@QEAAJPEBUIDD_USER_GET_SRM_LIST_VERSION_IN@@PEAUIDD_USER_GET_SRM_LIST_VERSION_OUT@@@Z
+0x140012978 ?HandleRequestSetSrmList@INDIRECT_DEVICE@@QEAAJPEBUIDD_USER_SET_SRM_LIST@@@Z
+0x140012a74 ?OPMConfigureProtectedOutput@INDIRECT_DEVICE@@QEAAJPEAXPEBU_DXGKMDT_OPM_CONFIGURE_PARAMETERS@@KPEBX@Z
+0x140012bc8 ?OPMCreateProtectedOutput@INDIRECT_DEVICE@@QEAAJIW4_DXGKMDT_OPM_VIDEO_OUTPUT_SEMANTICS@@PEAPEAX@Z
+0x140012c74 ?OPMDestroyProtectedOutput@INDIRECT_DEVICE@@QEAAJPEAX@Z
+0x140012ce4 ?OPMGetCOPPCompatibleInformation@INDIRECT_DEVICE@@QEAAJPEAXPEBU_DXGKMDT_OPM_COPP_COMPATIBLE_GET_INFO_PARAMETERS@@PEAU_DXGKMDT_OPM_REQUESTED_INFORMATION@@@Z
+0x140012cf4 ?OPMGetCertificate@INDIRECT_DEVICE@@QEAAJW4_DXGKMDT_CERTIFICATE_TYPE@@KPEAX@Z
+0x140012d84 ?OPMGetCertificateSize@INDIRECT_DEVICE@@QEAAJW4_DXGKMDT_CERTIFICATE_TYPE@@PEAK@Z
+0x140012e2c ?OPMGetInformation@INDIRECT_DEVICE@@QEAAJPEAXPEBU_DXGKMDT_OPM_GET_INFO_PARAMETERS@@PEAU_DXGKMDT_OPM_REQUESTED_INFORMATION@@@Z
+0x140012f84 ?OPMGetRandomNumber@INDIRECT_DEVICE@@QEAAJPEAXPEAU_DXGKMDT_OPM_RANDOM_NUMBER@@@Z
+0x140013034 ?OPMSetSigningKeyAndSequenceNumbers@INDIRECT_DEVICE@@QEAAJPEAXPEBU_DXGKMDT_OPM_ENCRYPTED_PARAMETERS@@@Z
+0x140013140 DlpCallSyncDeviceIoControl
+0x140013240 DlpStartDevice
+0x140014010 GsDriverEntry
+0x140014044 __security_init_cookie
+0x140014078 DriverEntry
+0x140014370 wil_InitializeFeatureStaging
+0x140014500 wil_details_PopulateInitialConfiguredFeatureStates

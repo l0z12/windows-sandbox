@@ -1,6 +1,6 @@
 # VSM, VTL1 Secure Kernel & VBS Enclaves
 
-> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · **VSM / VTL1** · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · **VSM / VTL1** · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [Boot & Firmware](boot_firmware.md) · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [VMBus, GPU-PV & Plan 9](vmbus_gpupv_plan9.md) · [TPM, Pluton & Crypto](tpm_pluton_crypto.md) · [Binaries](binaries.md)
 
 Reverse-engineered reference of Windows Virtualization-Based Security (**VBS**), Virtual Secure Mode (**VSM / VTL1**), the Secure Kernel ([`securekernel.exe`](../decompiled/c/securekernel/)), Secure Kernel Code Integrity ([`skci.dll`](../decompiled/c/skci/skci.c)), Isolated User Mode (IUM) trustlet runtimes ([`iumdll.dll`](../decompiled/c/iumdll/iumdll.c), [`iumbase.dll`](../decompiled/c/iumbase/iumbase.c)), VBS Enclaves ([`vertdll.dll`](../decompiled/c/vertdll/vertdll.c)), and the VTL0/VTL1 service extension proxy ([`vmsvcext.sys`](../decompiled/c/vmsvcext/vmsvcext.c)) on Windows 11 Build `10.0.26300.10251` (x64). Matching standalone C11 definitions live in [`include/nt_vsm_private.h`](../include/nt_vsm_private.h).
 
@@ -52,7 +52,7 @@ flowchart TB
 
 ---
 
-## 1. VTL0 -> VTL1 Secure Kernel Calls (`IumInvokeSecureService`)
+## VTL0 -> VTL1 Secure Kernel Calls (`IumInvokeSecureService`)
 
 Normal-mode `ntoskrnl.exe` invokes VTL1 via `VslpEnterIumSecureMode` ([`nt_vsl.c`](../decompiled/c/ntoskrnl/nt_vsl.c)), populating an 8-byte `VSL_SECURE_CALL_HEADER` (`{ uint8_t CallType; uint8_t Flags; uint16_t CallCode; uint32_t SecureThreadCookie; }`) and executing `HvlSwitchToVsmVtl1` (`HvCallVtlCall` = `0x0011`).
 
@@ -146,7 +146,7 @@ During crash dumps and hibernation, `securekernel.exe` switches into a restricte
 
 ---
 
-## 2. VTL1 -> VTL0 Reverse Calls (`PsDispatchIumService`) & VTL1 IDT
+## VTL1 -> VTL0 Reverse Calls (`PsDispatchIumService`) & VTL1 IDT
 
 ### `VslpEnterIumSecureMode` Return-Type State Machine (`0x14025FF30`)
 
@@ -203,7 +203,7 @@ Installs paired normal + KVA-shadow handlers for x64 exceptions (`0x00..0x13`), 
 
 ---
 
-## 3. VTL1 Trustlet Syscalls (`iumdll.dll`, `iumbase.dll`, `SkiSecureServiceTable`)
+## VTL1 Trustlet Syscalls (`iumdll.dll`, `iumbase.dll`, `SkiSecureServiceTable`)
 
 User-mode VTL1 trustlets (e.g., `LsaIso.exe`, `vmsp.exe`) link against [`iumbase.dll`](../decompiled/c/iumbase/iumbase.c) (37 high-level wrappers) and [`iumdll.dll`](../decompiled/c/iumdll/iumdll.c) (25 raw syscall stubs). Every `iumdll.dll` stub executes `syscall` with **`EAX = 0x08000000 | Index`** (bit 27 selects **`SkiSecureServiceTable`** at `0x14014f000` in `securekernel.exe`, limit `26` at `SkiSecureServiceLimit`):
 
@@ -262,7 +262,7 @@ When a VTL1 trustlet invokes a normal NT syscall (`EAX < 0x08000000`), `secureke
 
 ---
 
-## 4. VBS Enclaves (`vertdll.dll` & `SkpspDispatchBasicEnclaveCall`)
+## VBS Enclaves (`vertdll.dll` & `SkpspDispatchBasicEnclaveCall`)
 
 [`vertdll.dll`](../decompiled/c/vertdll/vertdll.c) (**196 exports**) is the minimal NTDLL/KernelBase-equivalent runtime loaded inside every VBS Enclave. Enclave calls into VTL1 flow either through `IumCrypto` (`0x08000005`), `IumCopyEnclaveMemory` (`0x08000019`), or `LdrpIssueEnclaveCall` -> **`securekernel!SkpspDispatchBasicEnclaveCall`** (`0x1400a761c`), which dispatches **13 basic enclave operations**:
 
@@ -282,7 +282,7 @@ When a VTL1 trustlet invokes a normal NT syscall (`EAX < 0x08000000`), `secureke
 
 ---
 
-## 5. Secure Kernel Code Integrity (`skci.dll`), VTL1 Hypercalls (`Shvl*`) & `vmsvcext.sys`
+## Secure Kernel Code Integrity (`skci.dll`), VTL1 Hypercalls (`Shvl*`) & `vmsvcext.sys`
 
 - **[`skci.dll`](../decompiled/c/skci/skci.c) (19 exports):** VTL1's in-kernel code-integrity and attestation engine embedding SymCrypt + MinCrypt. Core exports: `SkciInitialize`, `SkciCreateSecureImage`, `SkciFinalizeSecureImageHash`, `SkciFinishImageValidation`, `SkciFreeImageContext`, `SkciValidateImageData`, `SkciValidateDynamicCodePages`, `SkciMatchHotPatch`, `SkciBuildAttestationReport`, `SkciQueryImageAttestationData`, `SkciQueryImageAuthorID`, `SkciQueryImageUniqueID`, `SkciCompareSigningLevels`, `SkciSetCodeIntegrityPolicy`, `SkciCreateCodeCatalog`, `SkciQueryInformation`, `SkciTransferVersionResource`, `SkciValidateCertChain`, `SkciValidateAmeCertChain`.
 - **VTL1 Hypercall Layer (`Shvl*`, [`sk_shvl.c`](../decompiled/c/securekernel/sk_shvl.c), 95 functions):** `securekernel.exe` maintains its own Ring -1 hypercall page (`ShvlpHypercallCodePage` / `ShvlpHypercallEntry`) and issues VTL1-privileged hypercalls directly, including:

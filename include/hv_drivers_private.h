@@ -357,11 +357,187 @@ typedef enum _SYNTH_HID_MESSAGE_TYPE {
     SynthHidInputReport                      = 4
 } SYNTH_HID_MESSAGE_TYPE;
 
+/* =========================================================================
+ * 10. VMBus Control Protocol, StorVSC, Dynamic Memory & SynthVid (vmbus/storvsc/dmvsc/HyperVideo)
+ * ========================================================================= */
+#define VMBUS_VERSION_WIN11_6_0                  0x00060000u
+#define VMBUS_VERSION_WIN10_5_3                  0x00050003u
+#define VMBUS_VERSION_WIN10_5_2                  0x00050002u
+#define VMBUS_VERSION_WIN10_4_1                  0x00040001u
+#define VMBUS_VERSION_WIN10_4_0                  0x00040000u
+#define VMBUS_VERSION_WIN8_1_3_0                 0x00030000u
+
+typedef enum _VMBUS_CHANNEL_MESSAGE_TYPE {
+    VmbusChannelMsgOfferChannel              = 1,
+    VmbusChannelMsgRescindOffer              = 2,
+    VmbusChannelMsgRequestOffers             = 3,
+    VmbusChannelMsgAllOffersDelivered        = 4,
+    VmbusChannelMsgOpenChannel               = 5,
+    VmbusChannelMsgOpenResult                = 6,
+    VmbusChannelMsgCloseChannel              = 7,
+    VmbusChannelMsgGpadlHeader               = 8,
+    VmbusChannelMsgGpadlBody                 = 9,
+    VmbusChannelMsgGpadlCreated              = 10,
+    VmbusChannelMsgGpadlTeardown             = 11,
+    VmbusChannelMsgGpadlTorndown             = 12,
+    VmbusChannelMsgRelIdReleased             = 13,
+    VmbusChannelMsgInitiateContact           = 14,
+    VmbusChannelMsgVersionResponse           = 15,
+    VmbusChannelMsgUnload                    = 16,
+    VmbusChannelMsgUnloadComplete            = 17,
+    VmbusChannelMsgTlConnectRequest          = 21,
+    VmbusChannelMsgModifyChannel             = 22,
+    VmbusChannelMsgTlConnectRequestResult    = 23,
+    VmbusChannelMsgModifyChannelResponse     = 24
+} VMBUS_CHANNEL_MESSAGE_TYPE;
+
+typedef enum _VSTOR_OPERATION {
+    VstorOpCompleteIo                        = 1,
+    VstorOpRemoveDevice                      = 2,
+    VstorOpExecuteSrb                        = 3,
+    VstorOpResetLun                          = 4,
+    VstorOpResetAdapter                      = 5,
+    VstorOpResetBus                          = 6,
+    VstorOpBeginInitialization               = 7,
+    VstorOpEndInitialization                 = 8,
+    VstorOpQueryProtocolVersion              = 9,
+    VstorOpQueryProperties                   = 10,
+    VstorOpEnumerateBus                      = 11,
+    VstorOpFcHbaData                         = 12,
+    VstorOpCreateSubChannels                 = 13,
+    VstorOpEventNotification                 = 14
+} VSTOR_OPERATION;
+
+#define VSTOR_PROTOCOL_VER_10_0                  0x0A00u
+#define VSTOR_PROTOCOL_VER_6_2                   0x0602u
+#define VSTOR_PROTOCOL_VER_6_0                   0x0600u
+#define VSTOR_PROTOCOL_VER_5_1                   0x0501u
+
+typedef enum _DM_MESSAGE_TYPE {
+    DmMsgVersionRequest                      = 1,
+    DmMsgVersionResponse                     = 2,
+    DmMsgCapabilitiesReport                  = 3,
+    DmMsgCapabilitiesResponse                = 4,
+    DmMsgStatusReport                        = 5,
+    DmMsgBalloonMessage                      = 6,
+    DmMsgBalloonResponse                     = 7,
+    DmMsgUnballoonRequest                    = 8,
+    DmMsgUnballoonResponse                   = 9,
+    DmMsgHotAddRequest                       = 10,
+    DmMsgHotAddResponse                      = 11,
+    DmMsgInfoMessage                         = 12,
+    DmMsgRemoveRequest                       = 14
+} DM_MESSAGE_TYPE;
+
+typedef struct _DM_HEADER {
+    uint16_t Type;       /* +0x00: DM_MESSAGE_TYPE */
+    uint16_t Size;       /* +0x02: total message bytes */
+    uint32_t TransId;    /* +0x04 */
+} DM_HEADER;             /* sizeof == 8 */
+
+typedef struct _SYNTHVID_MESSAGE_HEADER {
+    uint32_t Type;       /* +0x00: 1=Ver, 3=Vram, 5=Sit, 7=PtrPos, 8=PtrShape, 9=Feat, 10=Dirt, 11=Bios, 13=Res, 15=Cap */
+    uint32_t Size;       /* +0x04 */
+} SYNTHVID_MESSAGE_HEADER; /* sizeof == 8 */
+
+#define IOCTL_VMGENCOUNTER_READ                  0x0032C004u /* In: 0 B (sync) or 16 B (pend until ACPI 0x80), Out: 16 B */
+
+/* =========================================================================
+ * 11. GPU-PV VMBus Wire Framing (dxgkrnl.sys — 69 VgpuToHost, 23 VmToHost, 7 HostToVm)
+ * ========================================================================= */
+typedef enum _DXGKVMB_CHANNEL_TYPE {
+    DxgkVmbChannelVgpuToHost                 = 0, /* CommandType 0x000..0x044 (69 ops) */
+    DxgkVmbChannelVmToHost                   = 1, /* CommandType 1000..1022 (23 ops) */
+    DxgkVmbChannelHostToVm                   = 2  /* CommandType 0..6 (3 DPC + 4 worker ops) */
+} DXGKVMB_CHANNEL_TYPE;
+
+typedef struct _DXGKVMB_COMMAND_BASE {
+    uint64_t ProcessHandle;   /* +0x00: host proxy DXGPROCESS handle */
+    uint32_t Reserved0;       /* +0x08 */
+    uint8_t  ChannelType;     /* +0x0C: DXGKVMB_CHANNEL_TYPE */
+    uint8_t  Flags;           /* +0x0D */
+    uint16_t Reserved1;       /* +0x0E */
+    uint32_t CommandType;     /* +0x10: dispatch index */
+    uint32_t Reserved2;       /* +0x14 */
+} DXGKVMB_COMMAND_BASE;       /* sizeof == 24 (0x18) */
+
+#define DXGKVMB_VGPU_TO_HOST_MAX                 0x0044u
+#define DXGKVMB_VM_TO_HOST_BASE                  1000u
+#define DXGKVMB_VM_TO_HOST_MAX                   1022u
+#define DXGKVMB_HOST_TO_VM_MAX                   6u
+
+/* =========================================================================
+ * 12. Plan 9 Redirector (p9rdr.sys / vp9fs.dll), vdrvroot.sys & storqosflt.sys
+ * ========================================================================= */
+#define P9RDR_DEVICE_PATH_W                      L"\\Device\\P9Rdr"
+#define IOCTL_P9RDR_START                        0x00220007u /* Starts RDBSS minirdr + WNF_9P_REDIRECTOR_STARTED */
+#define IOCTL_P9RDR_ADD_CONNECTION_TARGET        0x00220008u /* In: >= 0x90 B header + share name [+ AF_UNIX path] */
+#define IOCTL_P9RDR_REMOVE_CONNECTION_TARGET     0x0022000Cu
+#define IOCTL_P9RDR_CLEAR_CONNECTION_TARGETS     0x00220013u
+#define IOCTL_P9RDR_REGISTER_USER_CALLBACK       0x00220014u /* Overlapped demand-start callback */
+#define IOCTL_P9RDR_ENUMERATE_CONNECTIONS        0x00220018u
+#define FSCTL_P9RDR_FORCE_DISCONNECT             0x00140007u
+#define FSCTL_P9RDR_GRACEFUL_DISCONNECT          0x0014000Bu
+
+/* Microsoft 9P2000.W Windows extension opcodes (vp9fs.dll) */
+#define P9_MSG_TWACCESS                          0x80u /* 128: Windows ACCESS_MASK check */
+#define P9_MSG_TWREADDIR                         0x82u /* 130: Extended directory enum with Windows stat */
+#define P9_MSG_TWOPEN                            0x84u /* 132: NT DesiredAccess/Share/Disposition open */
+
+#define STORQOS_PORT_NAME_W                      L"\\storqosfltport"
+#define STORQOS_MSG_VERSION                      257u
+#define STORQOS_MSG_MIN_SIZE                     0x0210u /* 528 bytes */
+#define STORQOS_MSG_OP_VOLUME_STATS              2u
+#define STORQOS_MSG_OP_THROUGHPUT_ALLOC          4u
+
+/* =========================================================================
+ * 13. TPM 2.0 (tpm.sys), Microsoft Pluton (hsp.sys), KSecDD & CNG IOCTLs
+ * ========================================================================= */
+#define TPM_DEVICE_PATH_W                        L"\\??\\TPM"
+#define IOCTL_TPM_CANCEL_CONTEXT                 0x0022C004u
+#define IOCTL_TPM_SUBMIT_COMMAND                 0x0022C00Cu
+#define IOCTL_TPM_SUBMIT_PPI_COMMAND             0x0022C014u
+#define IOCTL_TPM_REVOKE_ATTESTATION             0x0022C018u
+#define IOCTL_TPM_GET_DEVICE_INFO                0x0022C01Cu
+#define IOCTL_TPM_SUBMIT_NONBLOCKING             0x0022C194u
+#define IOCTL_TPM_TEST_INTERRUPT                 0x0022C198u
+#define IOCTL_TPM_TEST_MOR_BIT                   0x0022C19Cu
+#define IOCTL_TPM_CREATE_CONTEXT                 0x0022C1A0u
+
+#define IOCTL_HSP_SUBMIT_SPI                     0x9C402400u /* Allows CommandId in [0x50..0x9F] */
+#define IOCTL_HSP_SUBMIT_FEATURE                 0x9C402404u /* 16-B response header, len in [16..4096] */
+#define IOCTL_HSP_SUBMIT_AUX                     0x9C402408u
+#define HSP_SPI_ALLOWED_CMD_MIN                  0x00000050u
+#define HSP_SPI_ALLOWED_CMD_MAX                  0x0000009Fu
+
+#define IOCTL_KSEC_ALLOC_POOL                    0x00390028u
+#define IOCTL_KSEC_FREE_POOL                     0x0039002Cu
+#define IOCTL_KSEC_COPY_POOL                     0x00390030u
+#define IOCTL_KSEC_DUP_LSA_HANDLE                0x00390034u
+#define IOCTL_KSEC_CLIENT_CALLBACK               0x0039003Cu
+#define IOCTL_KSEC_ALLOC_VM                      0x0039004Cu
+#define IOCTL_KSEC_FREE_VM                       0x00390050u
+#define IOCTL_KSEC_COPY_VM                       0x00390054u
+#define IOCTL_KSEC_INSERT_PPL_ADDR               0x0039005Cu
+#define IOCTL_KSEC_REMOVE_PPL_ADDR               0x00390060u
+#define IOCTL_KSEC_HANDLE_FN_RETURN              0x0039006Fu
+#define IOCTL_KSEC_UPDATE_TOKEN_SESSION          0x00390080u
+
+#define IOCTL_CNG_SYSTEM_PRNG                    0x00390004u
+#define IOCTL_CNG_SYSTEM_PRNG_EX                 0x00390008u
+#define IOCTL_CNG_FIPS_VTABLE                    0x00390024u
+#define IOCTL_CNG_AUDIT_SELFTESTS                0x00390074u
+#define IOCTL_CNG_SELFTEST_DURATION              0x00390084u
+#define IOCTL_CNG_CONFIG_SAFEGUARDED             0x00390400u
+
 #if defined(__STDC_VERSION__) && __STDC_VERSION__ >= 201112L
 _Static_assert(sizeof(HVSERVICE_MAP_STATS_INPUT) == 8, "HVSERVICE_MAP_STATS_INPUT size");
 _Static_assert(sizeof(TREE_SERVICE_CALL_INPUT) == 0x30, "TREE_SERVICE_CALL_INPUT must be 48 bytes");
 _Static_assert(sizeof(VMS_FILTER_CONTROL_BLOCK) == 0x218, "VMS_FILTER_CONTROL_BLOCK must be 536 bytes");
 _Static_assert(sizeof(SYNTH_KBD_KEYSTROKE_MSG) == 12, "SYNTH_KBD_KEYSTROKE_MSG must be 12 bytes");
+_Static_assert(sizeof(DM_HEADER) == 8, "DM_HEADER must be 8 bytes");
+_Static_assert(sizeof(SYNTHVID_MESSAGE_HEADER) == 8, "SYNTHVID_MESSAGE_HEADER must be 8 bytes");
+_Static_assert(sizeof(DXGKVMB_COMMAND_BASE) == 0x18, "DXGKVMB_COMMAND_BASE must be 24 bytes");
 #endif
 
 #ifdef __cplusplus

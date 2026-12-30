@@ -1,6 +1,6 @@
 # Ring -1 Hyper-V Hypervisor Core (`hvix64.exe` & `hvax64.exe`)
 
-> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · **Hypervisor Core** · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · **Hypervisor Core** · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [Boot & Firmware](boot_firmware.md) · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [VMBus, GPU-PV & Plan 9](vmbus_gpupv_plan9.md) · [TPM, Pluton & Crypto](tpm_pluton_crypto.md) · [Binaries](binaries.md)
 
 Reverse-engineered architecture and Ring -1 internals of Microsoft's bare-metal Hyper-V hypervisor binaries — **`hvix64.exe`** (Intel VT-x / EPT / TDX) and **`hvax64.exe`** (AMD-V / NPT / SEV-SNP) — on Windows 11 Build `10.0.26300.10251` (x64). Matching standalone C11 structures and constants live in [`include/winhv_hypercalls.h`](../include/winhv_hypercalls.h).
 
@@ -33,7 +33,7 @@ flowchart TB
 
 ---
 
-## 1. Intel VT-x (`hvix64.exe`) vs. AMD-V (`hvax64.exe`): Shared Core, Divergent Silicon Backends
+## Intel VT-x (`hvix64.exe`) vs. AMD-V (`hvax64.exe`): Shared Core, Divergent Silicon Backends
 
 Comparing both Ring -1 binaries reveals that Microsoft builds `hvix64.exe` and `hvax64.exe` from a **single unified core** linked against an Intel VT-x or AMD-V backend. Both load at identical base address `0xFFFFF80000000000` with matching `.rdata` (`0x1000`–`0x21000`), `.data` (`0x22000`–`0x123000`), IDT (`0x22000`), hypercall table (`0x2000`), saved-state table (`0x41F0`), and shared intercept table (`0x49A8`):
 
@@ -51,7 +51,7 @@ Comparing both Ring -1 binaries reveals that Microsoft builds `hvix64.exe` and `
 
 ---
 
-## 2. Hypercall Dispatch Pipeline & 54-Byte Code Page Templates
+## Hypercall Dispatch Pipeline & 54-Byte Code Page Templates
 
 ### 24-Byte Hypercall Descriptor (`0xFFFFF80000002000`) & Gatekeeping Order
 
@@ -95,7 +95,7 @@ When a guest writes `HV_X64_MSR_HYPERCALL` (`0x40000001`), Ring -1 copies a **54
 
 ---
 
-## 3. `StatsIndex` Subsystem Taxonomy & Special-Flag Hypercalls
+## `StatsIndex` Subsystem Taxonomy & Special-Flag Hypercalls
 
 Because every table entry carries a `StatsIndex` (`+0x14`), Ring -1 itself classifies all **221 active hypercalls** into 16 internal subsystems — exposing the domain even of undocumented hypercall codes:
 
@@ -122,7 +122,7 @@ Because every table entry carries a `StatsIndex` (`+0x14`), Ring -1 itself class
 
 ---
 
-## 4. VM-Exit Loops, Enlightened VMCS (`eVMCS`) & Confidential Compute (`TDX` / `SEV-SNP`)
+## VM-Exit Loops, Enlightened VMCS (`eVMCS`) & Confidential Compute (`TDX` / `SEV-SNP`)
 
 ### Why Enlightened VMCS (`eVMCS`) Exists & Its Hardware-Exact Layout (`hvix64.exe`)
 
@@ -163,7 +163,7 @@ When the root partition bugchecks or enters hibernate (`ShvlEnterMinimalDispatch
 
 ---
 
-## 5. Synthetic CPUID, Synthetic MSRs, Saved-State Chunks & Boot Options
+## Synthetic CPUID, Synthetic MSRs, Saved-State Chunks & Boot Options
 
 ### Synthetic CPUID (`0x40000000`–`0x4000000C`) & Synthetic MSRs (`0x40000000`–`0x4000109F`)
 

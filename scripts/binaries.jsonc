@@ -422,6 +422,15 @@
       "decompiled": "decompiled/c/NgcIsoCtnr/"
     },
     {
+      "name": "ngcsvc.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "17EEC84613b000",
+      "pdb_name": "ngcsvc.pdb",
+      "pdb_key": "81B45331A62A461E18C3B1C20B90F2901",
+      "sha256": "620485905720a3a8e4567ee3226132e1d0fff983c8dad1be9c9795ac573b8c97",
+      "decompiled": "decompiled/c/ngcsvc/"
+    },
+    {
       "name": "ntdll.dll",
       "version": "10.0.26100.10248",
       "pe_key": "363D4CB026c000",
@@ -444,7 +453,8 @@
       "pe_key": "F9FEE70A22000",
       "pdb_name": "p9np.pdb",
       "pdb_key": "DBD4F3A3A5C88D5927733BDB8A0DD1BD1",
-      "sha256": "571c36425c567bf0b98ff66b45f9c1bc183f09e8764064936a870a82060d2bd1"
+      "sha256": "571c36425c567bf0b98ff66b45f9c1bc183f09e8764064936a870a82060d2bd1",
+      "decompiled": "decompiled/c/p9np/"
     },
     {
       "name": "p9rdrservice.dll",
@@ -452,7 +462,8 @@
       "pe_key": "6D70663E16000",
       "pdb_name": "p9rdrservice.pdb",
       "pdb_key": "96DC95CF91196D951F23E4CFD966B6581",
-      "sha256": "1be42a136d9eeab81c0caf6c98b2be0d61c7a8bd3c62ea9bbdf1d4e1b517faea"
+      "sha256": "1be42a136d9eeab81c0caf6c98b2be0d61c7a8bd3c62ea9bbdf1d4e1b517faea",
+      "decompiled": "decompiled/c/p9rdrservice/"
     },
     {
       "name": "rdp4vs.dll",
@@ -516,6 +527,15 @@
       "pdb_key": "544CBBDD7671E382971C98FFEE51850A1",
       "sha256": "85c8e05eb97b014ed893f314ea7876c61262d2c46f13cadd893ea8245ede4f15",
       "decompiled": "decompiled/c/skci/"
+    },
+    {
+      "name": "tbs.dll",
+      "version": "10.0.26100.10248",
+      "pe_key": "09DDD3891a000",
+      "pdb_name": "tbs.pdb",
+      "pdb_key": "9282B9B7606736A30DB1CE1991C92F071",
+      "sha256": "dcbb69138ab7e3d5cc04d298fd09cf554ff2cc48e2bfac1c13b040100c7d13ac",
+      "decompiled": "decompiled/c/tbs_dll/"
     },
     {
       "name": "tcblaunch.exe",
@@ -615,6 +635,15 @@
       "pdb_key": "2BC233E5CCE7F63E91866C12AFEE285F1",
       "sha256": "513165d0cc08ba3cdf4ee4ea0bb1984c003e245c30d8bfcfa93c87d5c952bc8a",
       "decompiled": "decompiled/c/virtdisk/"
+    },
+    {
+      "name": "VmApplicationHealthMonitorProxy.dll",
+      "version": "10.0.26100.9818",
+      "pe_key": "576856A7b000",
+      "pdb_name": "VmApplicationHealthMonitorProxy.pdb",
+      "pdb_key": "7DEAE5E5E529CFB0927D84A069E0F33C1",
+      "sha256": "7a7c4ba4d0a70ee15f66c6c23cd91ab1ad216a6d663948659c6c6a59fac524a6",
+      "decompiled": "decompiled/c/VmApplicationHealthMonitorProxy/"
     },
     {
       "name": "vmbuspipe.dll",
@@ -769,6 +798,15 @@
       "decompiled": "decompiled/c/vmflexio/"
     },
     {
+      "name": "vmhbmgmt.dll",
+      "version": "10.0.26100.9278",
+      "pe_key": "F72353CB21000",
+      "pdb_name": "vmhbmgmt.pdb",
+      "pdb_key": "7F2E419F99E0EF8883D6673273F255DB1",
+      "sha256": "b4b3f4b420e455a0615de56f8fadce083980a0ad6503215563db1c6af53247c7",
+      "decompiled": "decompiled/c/vmhbmgmt/"
+    },
+    {
       "name": "vmhgs.dll",
       "version": "10.0.26100.9818",
       "pe_key": "3469E4CC1f000",
@@ -841,6 +879,15 @@
       "decompiled": "decompiled/c/vmmsprox/"
     },
     {
+      "name": "vmplatformca.exe",
+      "version": "10.0.26100.9444",
+      "pe_key": "D09CFBAEf000",
+      "pdb_name": "vmplatformca.pdb",
+      "pdb_key": "58BECDE73B7FA70A564666C85DC0E94D1",
+      "sha256": "95bd6e2724b1754ae23eb17e5cdf08f69a0ed05e463a312f866d0af00d2bb3eb",
+      "decompiled": "decompiled/c/vmplatformca/"
+    },
+    {
       "name": "vmpmem.dll",
       "version": "10.0.26100.10248",
       "pe_key": "2509AA1086000",
@@ -893,6 +940,15 @@
       "pdb_key": "5B1E7162E25E7FCD1CF4F2111E72DC421",
       "sha256": "95c0911ef23e8cb8346eda44f6f804bb3ffb931b589a049ce6bd0bd80846d86b",
       "decompiled": "decompiled/c/vmsifcore/"
+    },
+    {
+      "name": "vmsifproxystub.dll",
+      "version": "10.0.26100.3037",
+      "pe_key": "22984C26a000",
+      "pdb_name": "vmsifproxystub.pdb",
+      "pdb_key": "252ABB54FC16E5CE58CF5C7D54C330691",
+      "sha256": "f91e571226c0f6bb089d579ca0064fa30dbbaab2ebbf16d7f78262410a27b438",
+      "decompiled": "decompiled/c/vmsifproxystub/"
     },
     {
       "name": "vmsmb.dll",
@@ -1017,7 +1073,8 @@
       "pe_key": "887CDC4853000",
       "pdb_name": "vp9fs.pdb",
       "pdb_key": "99EE5E606281565DD600DAE2C72072591",
-      "sha256": "208e6115c64eff027408eac49b884b402dc123c3164139fd87c458605794c820"
+      "sha256": "208e6115c64eff027408eac49b884b402dc123c3164139fd87c458605794c820",
+      "decompiled": "decompiled/c/vp9fs/"
     },
     {
       "name": "vpcievdev.dll",
@@ -1173,6 +1230,15 @@
       "decompiled": "decompiled/c/cimfs/"
     },
     {
+      "name": "cng.sys",
+      "version": "10.0.26100.10248",
+      "pe_key": "92506D91e9000",
+      "pdb_name": "cng.pdb",
+      "pdb_key": "277232A592E71813D370F1C48D1325481",
+      "sha256": "165add5a05d5e713a99b55e11f5dfe747a473cf66b0503ed34b6d1c2bfb7ef96",
+      "decompiled": "decompiled/c/cng/"
+    },
+    {
       "name": "dmvsc.sys",
       "version": "10.0.26100.5074",
       "pe_key": "5456D2A916000",
@@ -1198,6 +1264,15 @@
       "pdb_key": "801E2EA41877189BE4047C64256983971",
       "sha256": "7d8c29641e4771fb748cf80b2646c3b453fafcb47850bf2d645caaa76e7833ed",
       "decompiled": "decompiled/c/hnswfpdriver/"
+    },
+    {
+      "name": "hsp.sys",
+      "version": "10.0.26100.9818",
+      "pe_key": "E96861BD1c000",
+      "pdb_name": "hsp.pdb",
+      "pdb_key": "070FC0A5DB4B80F28C61BD3B375582271",
+      "sha256": "b01666e5a238c3a3dd95ba00c017f157b9828ef1563e199400a43b47e77d5d69",
+      "decompiled": "decompiled/c/hsp/"
     },
     {
       "name": "hvcrash.sys",
@@ -1254,6 +1329,24 @@
       "decompiled": "decompiled/c/HyperVideo/"
     },
     {
+      "name": "IndirectKmd.sys",
+      "version": "10.0.26100.10068",
+      "pe_key": "64E50BB818000",
+      "pdb_name": "IndirectKmd.pdb",
+      "pdb_key": "80F320423AF523D01B818DC618D43C5A1",
+      "sha256": "c2a19ac1587b9a525cedc611211497c423a1bd55a0cac93bf119279089c54ca9",
+      "decompiled": "decompiled/c/IndirectKmd/"
+    },
+    {
+      "name": "ksecdd.sys",
+      "version": "10.0.26100.10248",
+      "pe_key": "C158D28D30000",
+      "pdb_name": "ksecdd.pdb",
+      "pdb_key": "1EE43EA87D1C82D4303467F7168F5FCC1",
+      "sha256": "631f61264914f77f07bceaafd72ac467e222184acd396864cf996875c86abb9b",
+      "decompiled": "decompiled/c/ksecdd/"
+    },
+    {
       "name": "netvsc.sys",
       "version": "10.0.26100.10068",
       "pe_key": "910D6D5A5a000",
@@ -1268,7 +1361,8 @@
       "pe_key": "3D54A9B323000",
       "pdb_name": "p9rdr.pdb",
       "pdb_key": "E94AEA014EF224037C305AEFF39965A11",
-      "sha256": "2c130da5ba4bfdd379a3620caf00d85d79938c0537f4a0bac1923ac44d214e51"
+      "sha256": "2c130da5ba4bfdd379a3620caf00d85d79938c0537f4a0bac1923ac44d214e51",
+      "decompiled": "decompiled/c/p9rdr/"
     },
     {
       "name": "pvhdparser.sys",
@@ -1278,6 +1372,15 @@
       "pdb_key": "6830D4D5162D863AE2B621B2A6BA837E1",
       "sha256": "07c54dc7bb067672ceff5d37744d041f23cf5b2cc634c88a32017f149bf5d85c",
       "decompiled": "decompiled/c/pvhdparser/"
+    },
+    {
+      "name": "storqosflt.sys",
+      "version": "10.0.26100.10068",
+      "pe_key": "B80898391b000",
+      "pdb_name": "storqosflt.pdb",
+      "pdb_key": "16DA128757DFA9960C99F127415645C71",
+      "sha256": "125abe6fc48e325ef8a965ad1a87b3d87d8a52af81f0c912f3b7448a32dd4ea3",
+      "decompiled": "decompiled/c/storqosflt/"
     },
     {
       "name": "storvsc.sys",
@@ -1298,6 +1401,24 @@
       "decompiled": "decompiled/c/storvsp/"
     },
     {
+      "name": "tbs.sys",
+      "version": "10.0.26100.10248",
+      "pe_key": "652DFA8410000",
+      "pdb_name": "tbs.pdb",
+      "pdb_key": "DD5A2E9B77DC630138D1F924AAA55A181",
+      "sha256": "c69d70186575c0e890a5cae7981c57f287429e89af37a8c6f34cbdd866168ad1",
+      "decompiled": "decompiled/c/tbs/"
+    },
+    {
+      "name": "tpm.sys",
+      "version": "10.0.26100.10248",
+      "pe_key": "1034CF7D5a000",
+      "pdb_name": "tpm.pdb",
+      "pdb_key": "15CE26EA83661396AFBEEFF9EB15A8561",
+      "sha256": "10e10e2c853de9c6286bade1609b88c722abd1189374833b2ab8f53b984019a3",
+      "decompiled": "decompiled/c/tpm/"
+    },
+    {
       "name": "UnionFS.sys",
       "version": "10.0.26100.10068",
       "pe_key": "DF3E309C78000",
@@ -1305,6 +1426,15 @@
       "pdb_key": "E164486C74584CF675661C7D0E95595E1",
       "sha256": "bf4532629ed8d0cc880e7fc7e7eaa7f66b5040715a4f15b066634baa2a18e489",
       "decompiled": "decompiled/c/UnionFS/"
+    },
+    {
+      "name": "vdrvroot.sys",
+      "version": "10.0.26100.1591",
+      "pe_key": "87DB08091c000",
+      "pdb_name": "vdrvroot.pdb",
+      "pdb_key": "113FEBA02CC4EDF3AA31A3E5D75FA7AB1",
+      "sha256": "0029fa9fe4f3055244d25646bf833705b937a7553430c50d055f643e993bdb6d",
+      "decompiled": "decompiled/c/vdrvroot/"
     },
     {
       "name": "vhdmp.sys",

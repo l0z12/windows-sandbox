@@ -1,6 +1,6 @@
 # Boot Chain, VTL1 Bootstrap, Paravisor & Firmware Internals
 
-> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · **Boot & Firmware** · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · **Boot & Firmware** · [VMMS & VDEVs](vmms_vdevs.md) · [VFP & Emulation](vfp_emulation_drivers.md) · [VMBus, GPU-PV & Plan 9](vmbus_gpupv_plan9.md) · [TPM, Pluton & Crypto](tpm_pluton_crypto.md) · [Binaries](binaries.md)
 
 End-to-end architecture of how Windows 11 (`10.0.26300.10251`, x64) boots into **Ring -1 Hyper-V** and **VTL1 Virtual Secure Mode (VSM)**, enforces HVCI across `ci.dll` and `skci.dll`, isolates confidential guest partitions in VTL1 (`drivers\vmsvc.dll`), packages **IGVM v1 VTL2 Paravisor** and UEFI/ACPI firmware images, persists transactional `.vmrs` saved states (`VmDataStore.dll`), and hosts out-of-process virtual devices (`vmdevicehost.dll`).
 
@@ -39,7 +39,7 @@ flowchart TB
 
 ---
 
-## 1. How Windows Boots Into Ring -1 Hyper-V and VTL1 (`winload.efi` -> `hvloader.dll` -> `tcblaunch.exe`)
+## How Windows Boots Into Ring -1 Hyper-V and VTL1 (`winload.efi` -> `hvloader.dll` -> `tcblaunch.exe`)
 
 Booting a modern VBS-enabled Windows 11 host is **not** a single jump from `winload.efi` to `ntoskrnl.exe`. Before VTL0 `ntoskrnl.exe` executes a single instruction, `winload.efi` must lift the CPU into VMX/SVM root operation (`hvix64.exe`/`hvax64.exe`), optionally execute a hardware Dynamic Root of Trust for Measurement (DRTM) launch (`tcblaunch.exe`), build isolated VTL1 page tables from dedicated physical slabs, preload `securekernel.exe` and crash-dump keys, and start VTL1 so that VTL0 boots *already confined* beneath VTL1's SLAT protections.
 
@@ -83,13 +83,13 @@ sequenceDiagram
 
 ---
 
-## 2. VTL0 Code Integrity (`ci.dll`) <-> VTL1 `skci.dll` & VTL1 VM Service (`drivers\vmsvc.dll`)
+## VTL0 Code Integrity (`ci.dll`) <-> VTL1 `skci.dll` & VTL1 VM Service (`drivers\vmsvc.dll`)
 
 ### How HVCI Splits Code Integrity Across VTL0 and VTL1 (`ci.dll`)
 
 Without VBS, [`ci.dll`](../decompiled/c/ci/ci.c) runs solely in VTL0 Ring 0, parsing WDAC/SIPolicy binaries (`CipInitializeSiPolicy` -> `SIPolicyInitializeFromSerializedPolicies`), locking runtime signer tables under `g_CipRuntimeSignersLock` (`CipRegisterPreparedSigners`), and exposing 10 kernel exports (`CiInitialize`, `CiValidateFileObject`, `CiCheckSignedFile`, `CiVerifyHashInCatalog`, `CiFindPageHashesInSignedFile`, `CiFindPageHashesInCatalog`, `CiGetPEInformation`, `CiGetCertPublisherName`, `CiFreePolicyInfo`, `CiSetTrustedOriginClaimId`).
 
-When **HVCI (Hypervisor-Protected Code Integrity)** is active, VTL0 `ci.dll` is no longer the final authority for executable kernel pages: `ntoskrnl.exe` forwards signed-image and dynamic-code validation through `Vsl*` calls (`VslSetCodeIntegrityPolicy` `0x0022`, `VslValidateDynamicCodePages` `0x0020`, `VslValidateSecureImagePages` `0x00C1`) into VTL1 `securekernel.exe` -> [`skci.dll`](vsm_securekernel.md#5-secure-kernel-code-integrity-skcidll-vtl1-hypercalls-shvl--vmsvcextsys), which alone holds the Ring -1 permission to flip a VTL0 page's EPT/SLAT attribute from `RW` to `RX` (`ShvlSetGpaPageAttributes`).
+When **HVCI (Hypervisor-Protected Code Integrity)** is active, VTL0 `ci.dll` is no longer the final authority for executable kernel pages: `ntoskrnl.exe` forwards signed-image and dynamic-code validation through `Vsl*` calls (`VslSetCodeIntegrityPolicy` `0x0022`, `VslValidateDynamicCodePages` `0x0020`, `VslValidateSecureImagePages` `0x00C1`) into VTL1 `securekernel.exe` -> [`skci.dll`](vsm_securekernel.md#secure-kernel-code-integrity-skcidll-vtl1-hypercalls-shvl--vmsvcextsys), which alone holds the Ring -1 permission to flip a VTL0 page's EPT/SLAT attribute from `RW` to `RX` (`ShvlSetGpaPageAttributes`).
 
 ### VTL1 Secure Virtual Machine Service (`drivers\vmsvc.dll`)
 
@@ -121,7 +121,7 @@ When running **VBS-isolated / Confidential Guest VMs**, the host VTL0 kernel can
 
 ---
 
-## 3. Embedded Paravisor (IGVM v1) & Hyper-V Firmware Images
+## Embedded Paravisor (IGVM v1) & Hyper-V Firmware Images
 
 Hyper-V ships guest firmware as resource-only PE DLLs in `System32` (`VMFW` Win32 resources) rather than loose `.bin`/`.rom` files on disk, allowing `vmwp.exe` to verify Authenticode signatures on the DLL before loading firmware into guest GPA space.
 
@@ -179,7 +179,7 @@ typedef struct _IGVM_VHS_SUPPORTED_PLATFORM {
 
 ---
 
-## 4. Transactional `.vmrs` Storage (`VmDataStore.dll`) & Host Device Virtualization (`vmdevicehost.dll`)
+## Transactional `.vmrs` Storage (`VmDataStore.dll`) & Host Device Virtualization (`vmdevicehost.dll`)
 
 ### How `VmDataStore.dll` Powers Both Disk `.vmrs` and In-Memory Zygote Clone Templates
 

@@ -1,6 +1,6 @@
 # Virtual Filtering Platform (VFP), WHP Emulation, Guest Drivers & Legacy VDEVs
 
-> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [VMMS & VDEVs](vmms_vdevs.md) · **VFP & Emulation** · [Boot & Firmware](boot_firmware.md) · [Binaries](binaries.md)
+> [README](../README.md) · [Architecture](internals.md) · [Subsystems & IPC](subsystems.md) · [Kernel & Formats](lower_layers.md) · [Hypervisor APIs](hypervisor_apis.md) · [Hypervisor Core](hypervisor_core.md) · [VSM / VTL1](vsm_securekernel.md) · [Trustlets, HVSI & WSL](vsm_trustlets_hvsi.md) · [Boot & Firmware](boot_firmware.md) · [VMMS & VDEVs](vmms_vdevs.md) · **VFP & Emulation** · [VMBus, GPU-PV & Plan 9](vmbus_gpupv_plan9.md) · [TPM, Pluton & Crypto](tpm_pluton_crypto.md) · [Binaries](binaries.md)
 
 End-to-end packet processing, control-plane IOCTL contracts, VMBus wire protocols, instruction emulation, and legacy motherboard virtualization on Windows 11 (`10.0.26300.10251`, x64): **Virtual Filtering Platform (`vfpext.sys` / `vfpapi.dll`)**, **Guest Synthetic Networking (`netvsc.sys`) & SR-IOV VF failover**, **Guest Network Service (`gns.dll`) & `AF_HYPERV` Winsock (`wshhyperv.dll`)**, **`virtdisk.dll` -> `vhdmp.sys` & Shared VHDX (`pvhdparser.sys`)**, guest synthetic input/debug drivers (`hyperkbd.sys`, `VMBusHID.sys`, `kd_02_1414.dll`), **`WinHvEmulation.dll`**, and Hyper-V's Gen-1/auxiliary VDEVs. Matching C11 structs and constants live in [`include/hv_drivers_private.h`](../include/hv_drivers_private.h).
 
@@ -38,7 +38,7 @@ flowchart TB
 
 ---
 
-## 1. Virtual Filtering Platform (`vfpext.sys` & `vfpapi.dll`) — Inside the SDN & NAT Data Plane
+## Virtual Filtering Platform (`vfpext.sys` & `vfpapi.dll`) — Inside the SDN & NAT Data Plane
 
 Every packet leaving Windows Sandbox over `<Networking>Enable</Networking>` (as well as every Azure / SDN VM packet) traverses **[`vfpext.sys`](../decompiled/c/vfpext/vfpext.c)** — an NDIS Hyper-V Virtual Switch forwarding extension (`L"VfpExt"`, Filter GUID **`{F74F241B-440F-4433-BB28-00F89EAD20D8}`**). Rather than evaluating hundreds of firewall, NAT, QoS, and load-balancer rules on every packet, VFP compiles multi-layer policy decisions into exact-match **Unified Flows** and optionally offloads them straight to SmartNIC hardware via **Generic Flow Tables (GFT)**.
 
@@ -91,7 +91,7 @@ typedef struct _VMS_FILTER_CONTROL_BLOCK {
 
 ---
 
-## 2. Guest Synthetic Networking (`netvsc.sys`), SR-IOV VF Failover, GNS & `AF_HYPERV` Winsock
+## Guest Synthetic Networking (`netvsc.sys`), SR-IOV VF Failover, GNS & `AF_HYPERV` Winsock
 
 ### `netvsc.sys` — EverParse-Hardened NVSP Protocol & Live SR-IOV Datapath Switching
 
@@ -114,7 +114,7 @@ Inside every Windows Hyper-V/Sandbox guest, [`netvsc.sys`](../decompiled/c/netvs
 
 ---
 
-## 3. Virtual Disk Control Plane (`virtdisk.dll` -> `vhdmp.sys` & Shared VHDX `pvhdparser.sys`)
+## Virtual Disk Control Plane (`virtdisk.dll` -> `vhdmp.sys` & Shared VHDX `pvhdparser.sys`)
 
 ### Complete 1:1 `virtdisk.dll` -> `vhdmp.sys` IOCTL Lowering Table (`0x002Dxxxx`)
 
@@ -148,7 +148,7 @@ When two clustered VMs share a single virtual disk over SMB3 Scale-Out File Serv
 
 ---
 
-## 4. Guest Synthetic Input & Kernel Debug (`hyperkbd.sys`, `VMBusHID.sys`, `kd_02_1414.dll`)
+## Guest Synthetic Input & Kernel Debug (`hyperkbd.sys`, `VMBusHID.sys`, `kd_02_1414.dll`)
 
 - **Synthetic Keyboard ([`hyperkbd.sys`](../decompiled/c/hyperkbd/hyperkbd.c)):** Processes VMBus keyboard packets in `HkEvtChannelProcessPacket`, immediately calling `__fastfail(0x3A)` if any packet fails length or type checks. Also watches PS/2 Set-1 modifier scancodes (`0x1D` Ctrl, `0x2A` LShift, `0x36` RShift, `0x38` Alt) in `HkProcessCrashDump` so a host hotkey can trigger a guest bugcheck crash dump (`\hyperkbd\crashdump`):
   ```c
@@ -165,7 +165,7 @@ When two clustered VMs share a single virtual disk over SMB3 Scale-Out File Serv
 
 ---
 
-## 5. WHP Instruction Emulation (`WinHvEmulation.dll`) & Gen-1 vs. Gen-2 Devices
+## WHP Instruction Emulation (`WinHvEmulation.dll`) & Gen-1 vs. Gen-2 Devices
 
 ### Why WHP VMMs Need `WinHvEmulation.dll`
 
